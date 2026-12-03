@@ -1,0 +1,9 @@
+{
+  "plan": "wave5-plan.json",
+  "stage": "Before examining complete pick results and before A-F or common dev results for any new composite.",
+  "reference": 7,
+  "initial_candidates_on_pick": [3,6,8,9,10,11],
+  "additional_candidates": [12,13,14,15],
+  "additional_sources": "Two direct neural heads learned with a real physical terminal success/failure. The second uses 45,621 paired simulated branches; both use the same frozen post-service correction as the reference.",
+  "rule": "Consider initial candidates that reached pick and all additional ones with >= baseline minus 1 on 80 fit maps. Retain at most two candidates with pick >= reference, rank by pick, then fit, then smaller id. Compare these two against the requirements of wave5-plan using exactly the same starts. Any future distinct controller family requires a new registration."
+}

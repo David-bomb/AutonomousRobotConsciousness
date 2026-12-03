@@ -1,0 +1,6 @@
+{
+  "hypothesis":"Train the robot to predict where a shortest path to a service first leaves its revealed map. At each step enumerate every possible first unknown edge and every complete known shortest path. Aggregate estimated probability over their known approaches to choose among the eight actual actions.",
+  "training":"Use the first 6000 training geometries of the spatial bank, with their existing genuine public snapshots. The true path distances and walls label training edges only. Independently check that all true descending first actions are represented by positive labels whenever the measured distance is positive. No additional memory during validation.",
+  "frozen_selection":"Twelve residual interventions vs the frozen wave9. Standard fit80 and pick100, then two new balanced hundreds. Require at least four additional complete finishes and no losing hundred before a new central transfer test. Reject a candidate if any available public-state path construction loses an independently verified true first move.",
+  "seeds":[291129710,291129711]
+}

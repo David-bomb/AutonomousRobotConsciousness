@@ -1,0 +1,12 @@
+{
+  "hypothesis": "On sufficiently explored maps, late trajectories lose reachable exits on choices between fuel-safe exploration and irreversible advances. Identify actions whose full physical continuation changes success after an identical actual prefix.",
+  "parent": "a9c29a3bdb3400cc32ac7267cbd421f6cb83b9dcf58ad8265f20d28a8f6053ca",
+  "source": "results/E-0016/sequence/spatial/large.jsonl",
+  "training_rows_zero_based": [0, 600],
+  "initial_collection": 600,
+  "failure_selection": "Find the first action that makes any true physical finish impossible, using a monotone binary search with the full-map teacher on a training geometry. Use the three latest physically distinct late forks up to that action if the actual late controller is active there.",
+  "success_selection": "On one in four successful training maps sample two late forks before a known exit certificate. Prefer small positive fuel margin and a separate earlier fork. Include terminal rewards for every legal first move.",
+  "continuation": "Frozen wave 9 after one real alternative movement. Environment and observations are unchanged. No teacher actions. Save full suffix actions, parent prefix, selected times and true terminal outcomes.",
+  "deployable_information": "Ordinary view and previous F/R pair only. Teacher viability is unavailable at evaluation.",
+  "further_selection": "Fit on terminal contrasts only if there are both gains and losses to fit. Use separate, untouched training geometries for selection before central testing. No historical I/II/III action labels."
+}

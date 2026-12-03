@@ -1,0 +1,227 @@
+{
+  "source": "held-second.jsonl",
+  "sha256": "5a914db2ef60a2eb3fc165845e325afc36856f6f1f6be950bd2b230f84ba18d1",
+  "roots": 100,
+  "counts": {
+    "unique_trajectories": 120,
+    "physical_actions": 134005
+  },
+  "outcomes": {
+    "effect-hybridwide-simple": {
+      "n": 100,
+      "success": 84,
+      "rescued": 1,
+      "lost": 3,
+      "edited": 11,
+      "swaps": 73
+    },
+    "effect-hybridwide-simple:one": {
+      "n": 100,
+      "success": 85,
+      "rescued": 0,
+      "lost": 1,
+      "edited": 11,
+      "swaps": 11
+    },
+    "parent": {
+      "n": 100,
+      "success": 86,
+      "rescued": 0,
+      "lost": 0,
+      "edited": 0,
+      "swaps": 0
+    }
+  },
+  "exceptions": [
+    {
+      "geometry": "448f7c5ab097d2ee0d0713b8d4464cf15acb1a6cca4efcd5d4a822f3be8cddf7",
+      "name": "late-train-791128702-H3-21",
+      "group": "from_A",
+      "step": 0,
+      "policy": "effect-hybridwide-simple",
+      "status": "EMPTY",
+      "parent": "SUCCESS",
+      "steps": 1515,
+      "parent_steps": 1509,
+      "first_edit": {
+        "step": 1493,
+        "refuels": 16,
+        "repairs": 27,
+        "stock": [
+          22,
+          67
+        ],
+        "sensor": [
+          19,
+          22
+        ],
+        "position": [
+          18,
+          24
+        ],
+        "goal_delta": [
+          -5,
+          3
+        ]
+      },
+      "first_moves": [
+        "SOUTH",
+        "EAST"
+      ],
+      "changes": 5,
+      "trajectory_sha": "8ab8af469f56e8e103229f0eb719896f296c751347d578805c9f41dfc2ff309f"
+    },
+    {
+      "geometry": "c0b6f884d4b1a9b3c387e772a76076001a15f9cd70404b1b494f7b5aecc00374",
+      "name": "late-train-791128702-H3-24",
+      "group": "from_A",
+      "step": 0,
+      "policy": "effect-hybridwide-simple:one",
+      "status": "EMPTY",
+      "parent": "SUCCESS",
+      "steps": 1165,
+      "parent_steps": 1165,
+      "first_edit": {
+        "step": 1142,
+        "refuels": 14,
+        "repairs": 9,
+        "stock": [
+          23,
+          93
+        ],
+        "sensor": [
+          25,
+          13
+        ],
+        "position": [
+          5,
+          9
+        ],
+        "goal_delta": [
+          -4,
+          -1
+        ]
+      },
+      "first_moves": [
+        "WEST",
+        "NORTH"
+      ],
+      "changes": 1,
+      "trajectory_sha": "314155ca028c559eb4af1c4a2d0f0ccccbb30848a271c377a4967468ddba6567"
+    },
+    {
+      "geometry": "d1ffa90d184a475981d114011b5255614c899ba9648357ba966cfb0b99161ed7",
+      "name": "late-train-791128702-H4-01",
+      "group": "from_A",
+      "step": 0,
+      "policy": "effect-hybridwide-simple",
+      "status": "EMPTY",
+      "parent": "SUCCESS",
+      "steps": 2763,
+      "parent_steps": 2749,
+      "first_edit": {
+        "step": 2709,
+        "refuels": 28,
+        "repairs": 55,
+        "stock": [
+          54,
+          79
+        ],
+        "sensor": [
+          42,
+          42
+        ],
+        "position": [
+          7,
+          17
+        ],
+        "goal_delta": [
+          0,
+          6
+        ]
+      },
+      "first_moves": [
+        "SOUTH",
+        "NORTH"
+      ],
+      "changes": 13,
+      "trajectory_sha": "632949f50b50e8c625a57c98adfde9f446f9c6fb88b63a5a0f229848061014cc"
+    },
+    {
+      "geometry": "5a94d7d3f8cf1f557dc28ec11de0ea3d68aa24f103f1117d822538c1c171e8b8",
+      "name": "late-train-791128702-H4-18",
+      "group": "from_A",
+      "step": 0,
+      "policy": "effect-hybridwide-simple",
+      "status": "BROKEN",
+      "parent": "SUCCESS",
+      "steps": 4748,
+      "parent_steps": 4725,
+      "first_edit": {
+        "step": 4712,
+        "refuels": 57,
+        "repairs": 28,
+        "stock": [
+          57,
+          18
+        ],
+        "sensor": [
+          43,
+          33
+        ],
+        "position": [
+          13,
+          13
+        ],
+        "goal_delta": [
+          7,
+          6
+        ]
+      },
+      "first_moves": [
+        "SOUTH",
+        "EAST"
+      ],
+      "changes": 5,
+      "trajectory_sha": "6783d5da6bcd55c6b1b88941cb371043bbcf79fe203b730618c4bd6e2d1e2fbe"
+    },
+    {
+      "geometry": "384e14bf179839cb6be3d15d14b3bea112481bd3382d66c037849c79a03dd2ee",
+      "name": "late-train-791128702-H4-23",
+      "group": "from_A",
+      "step": 0,
+      "policy": "effect-hybridwide-simple",
+      "status": "SUCCESS",
+      "parent": "EMPTY",
+      "steps": 1945,
+      "parent_steps": 1978,
+      "first_edit": {
+        "step": 1916,
+        "refuels": 26,
+        "repairs": 19,
+        "stock": [
+          62,
+          90
+        ],
+        "sensor": [
+          38,
+          19
+        ],
+        "position": [
+          31,
+          9
+        ],
+        "goal_delta": [
+          -8,
+          5
+        ]
+      },
+      "first_moves": [
+        "WEST",
+        "SOUTH"
+      ],
+      "changes": 13,
+      "trajectory_sha": "3999dfb5b45b06f3ccdc1b5ec04b80d2be21825648ab7c877abb507776af1232"
+    }
+  ]
+}

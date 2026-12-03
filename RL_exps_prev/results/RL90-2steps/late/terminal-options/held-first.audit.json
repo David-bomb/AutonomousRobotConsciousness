@@ -1,0 +1,75 @@
+{
+  "source": "held-first.jsonl",
+  "sha256": "0d3fd0671858a121426a594b5f22f5a78abd28219432ec05937bc0d9622f46a4",
+  "roots": 100,
+  "counts": {
+    "unique_trajectories": 115,
+    "physical_actions": 83270
+  },
+  "outcomes": {
+    "effect-hybridwide-simple": {
+      "n": 100,
+      "success": 83,
+      "rescued": 0,
+      "lost": 1,
+      "edited": 9,
+      "swaps": 56
+    },
+    "effect-hybridwide-simple:one": {
+      "n": 100,
+      "success": 84,
+      "rescued": 0,
+      "lost": 0,
+      "edited": 9,
+      "swaps": 9
+    },
+    "parent": {
+      "n": 100,
+      "success": 84,
+      "rescued": 0,
+      "lost": 0,
+      "edited": 0,
+      "swaps": 0
+    }
+  },
+  "exceptions": [
+    {
+      "geometry": "2d258b5d6002daa64e515bcbf900c5b1fe07bc43e3c3525da0dd3b7a9d44d96c",
+      "name": "late-train-791128701-H3-10",
+      "group": "from_A",
+      "step": 0,
+      "policy": "effect-hybridwide-simple",
+      "status": "EMPTY",
+      "parent": "SUCCESS",
+      "steps": 768,
+      "parent_steps": 749,
+      "first_edit": {
+        "step": 744,
+        "refuels": 10,
+        "repairs": 23,
+        "stock": [
+          24,
+          67
+        ],
+        "sensor": [
+          17,
+          66
+        ],
+        "position": [
+          13,
+          14
+        ],
+        "goal_delta": [
+          2,
+          -1
+        ]
+      },
+      "first_moves": [
+        "SOUTH",
+        "NORTH"
+      ],
+      "changes": 9,
+      "trajectory_sha": "cc64a83c0b325f018c11bf4e583a9af2d956da67ee27cfc584ef54f09f95cc6a"
+    }
+  ]
+}

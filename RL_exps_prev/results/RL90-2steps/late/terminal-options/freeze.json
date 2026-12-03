@@ -1,0 +1,50 @@
+{
+  "policy": "effect-hybridwide-simple",
+  "config": {
+    "type": "effect",
+    "head": "actor-hybridwide",
+    "rules": [
+      [
+        [
+          7,
+          8.0,
+          true
+        ]
+      ]
+    ]
+  },
+  "frozen_utc": "2026-11-28T01:50:07.798712+00:00",
+  "parent": "a9c29a3bdb3400cc32ac7267cbd421f6cb83b9dcf58ad8265f20d28a8f6053ca",
+  "reward": "physical SUCCESS only",
+  "runtime": {
+    "effect_gate.py": "d5118e4901037c7f33d18de927c2bc270ef383268c7f24139cdee66285f654c9",
+    "front.py": "5b7afce5c00740e991b2871eae1e3371d5c1427dfefa34a137c2c2524a1fa3e5",
+    "frontiers.dll": "7947adb54deaf6496fc50388262ed5f7275a0ac98614fde24ea455d413afea15",
+    "hybrid-head.pt": "a709e24e83ec0b6f9b7ecff13deb3420a8e43c12aa7fa2254172821a91132ff5",
+    "option_actor.py": "2b2e5c9072f8c88315548a5302c5cceb39c67a2f3c784fa4e1202ba4d035a198",
+    "public_runtime.py": "c2da061826e066f14f3db8b04cdd9842cabf909e16218f4f3b2847d844a75e41",
+    "route_guard.py": "fa181fa8954445d8d26f03af762a264c481f5a4cc3180c252e205c5e0026e2f7",
+    "route_policy.py": "ed2909225a287e344b4dd65be1bd053b7fdd9dee5429b0ba74ae6d2e7867258c",
+    "teacher-head.pt": "ca31ee3055e4b13eadb78d64591417c2b9d08069a12732e55ee4354ba367b41d",
+    "terminal_entry.py": "891564360c115b8ba129123d4d97145aaa6ed990dc846dd6a649ea58be6c8e40",
+    "terminal_routes.dll": "b3405e73c9675d8f4cf699c62f0df56738c180043567483d97b799824b75adbc"
+  },
+  "training_basis": {
+    "bank-audit.json": "a2e02c87246a77d64eb4699824d3150b79f3c1e1bc2e5bb9a31db3e43e72d2a0",
+    "cal-comparison.json": "e686454a38a24e847abfdd199a8fa25152db06636177263c7f3d3e41230ddfe1",
+    "causal.summary.json": "3482315b80e08ddb8cf10ab45f4533030825597c298b47f8361a5cd23cc6e7e5",
+    "choice.json": "acc0d713684ebf7b838874503357c1a7188703b71ba07f17c03b5c0313743968",
+    "effect-fit.json": "d271549091f8a51da37941c8472816116c246341854018f7c811bafa6f6d1464",
+    "evolution.json": "de79798cc7571dc1336cc8fea7a4caaa8b8e6cb42b5209a53217492170b31e9f",
+    "frontier-evolution.json": "247ef67245cb997600c5c87c4fc3d3e20f617119a65877c4958b41264fa9f11b",
+    "hybrid-fit.json": "cf1d4b278b8945f5cf78c40ec96ddc970080a159e6b7757d32c95025f2a98b06",
+    "registration.json": "df716673d07a1b227731845112126211701d9306a21598c7d7fc9d49c3d90bcc",
+    "risk-fit.json": "4e1d5f6a9798a1c9fd713d1e25096adcf027479585deb954abf56dee5c229b72",
+    "tree-evolution.json": "cc1594f026d7a78f00d46ad35cc15e6ae1c4a569e3bb9ded0df99bccc2d2f172"
+  },
+  "held_banks": {
+    "first": "62dd1e0e4dd10bbd22a557d7e43fb2345bf62bd750cd3ea25d14d6e25fd708e9",
+    "second": "684ad231e341076c2aa01122567067154e680d188c3c9d592b83666f188e0786"
+  },
+  "entry": "terminal_entry.load(selection_bytes).scores(view)"
+}

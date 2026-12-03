@@ -1,0 +1,597 @@
+{
+  "candidate": "effect-hybridwide-simple",
+  "rule": "Complete 200-map calibration, at least one real changed trip. Rank by rescued - 1.7 lost, then rescues and configuration length.",
+  "ranking": [
+    {
+      "name": "effect-hybridwide-simple",
+      "n": 200,
+      "success": 168,
+      "parent_success": 167,
+      "rescued": 1,
+      "lost": 0,
+      "edited": 23,
+      "once": 3,
+      "changes": 153,
+      "wins": [
+        174
+      ],
+      "losses": [],
+      "objective": 1.0
+    },
+    {
+      "name": "effect-mixed-simple",
+      "n": 200,
+      "success": 167,
+      "parent_success": 167,
+      "rescued": 0,
+      "lost": 0,
+      "edited": 7,
+      "once": 1,
+      "changes": 69,
+      "wins": [],
+      "losses": [],
+      "objective": 0.0
+    },
+    {
+      "name": "branch0",
+      "n": 200,
+      "success": 166,
+      "parent_success": 167,
+      "rescued": 0,
+      "lost": 1,
+      "edited": 10,
+      "once": 4,
+      "changes": 44,
+      "wins": [],
+      "losses": [
+        69
+      ],
+      "objective": -1.7
+    },
+    {
+      "name": "actor-valuefirm",
+      "n": 200,
+      "success": 166,
+      "parent_success": 167,
+      "rescued": 1,
+      "lost": 2,
+      "edited": 6,
+      "once": 2,
+      "changes": 40,
+      "wins": [
+        28
+      ],
+      "losses": [
+        69,
+        184
+      ],
+      "objective": -2.4
+    },
+    {
+      "name": "effect-mixed-union",
+      "n": 200,
+      "success": 165,
+      "parent_success": 167,
+      "rescued": 0,
+      "lost": 2,
+      "edited": 20,
+      "once": 5,
+      "changes": 140,
+      "wins": [],
+      "losses": [
+        97,
+        190
+      ],
+      "objective": -3.4
+    },
+    {
+      "name": "branch1",
+      "n": 200,
+      "success": 165,
+      "parent_success": 167,
+      "rescued": 0,
+      "lost": 2,
+      "edited": 10,
+      "once": 4,
+      "changes": 50,
+      "wins": [],
+      "losses": [
+        69,
+        97
+      ],
+      "objective": -3.4
+    },
+    {
+      "name": "branch2",
+      "n": 200,
+      "success": 165,
+      "parent_success": 167,
+      "rescued": 0,
+      "lost": 2,
+      "edited": 10,
+      "once": 4,
+      "changes": 39,
+      "wins": [],
+      "losses": [
+        69,
+        97
+      ],
+      "objective": -3.4
+    },
+    {
+      "name": "branch5",
+      "n": 200,
+      "success": 165,
+      "parent_success": 167,
+      "rescued": 0,
+      "lost": 2,
+      "edited": 9,
+      "once": 3,
+      "changes": 38,
+      "wins": [],
+      "losses": [
+        69,
+        97
+      ],
+      "objective": -3.4
+    },
+    {
+      "name": "frontier-strong",
+      "n": 200,
+      "success": 165,
+      "parent_success": 167,
+      "rescued": 1,
+      "lost": 3,
+      "edited": 14,
+      "once": 9,
+      "changes": 23,
+      "wins": [
+        99
+      ],
+      "losses": [
+        97,
+        125,
+        187
+      ],
+      "objective": -4.1
+    },
+    {
+      "name": "frontier-exit",
+      "n": 200,
+      "success": 164,
+      "parent_success": 167,
+      "rescued": 0,
+      "lost": 3,
+      "edited": 14,
+      "once": 9,
+      "changes": 30,
+      "wins": [],
+      "losses": [
+        97,
+        125,
+        187
+      ],
+      "objective": -5.1
+    },
+    {
+      "name": "guard-confident",
+      "n": 200,
+      "success": 164,
+      "parent_success": 167,
+      "rescued": 0,
+      "lost": 3,
+      "edited": 20,
+      "once": 6,
+      "changes": 130,
+      "wins": [],
+      "losses": [
+        30,
+        43,
+        182
+      ],
+      "objective": -5.1
+    },
+    {
+      "name": "routefit7",
+      "n": 200,
+      "success": 164,
+      "parent_success": 167,
+      "rescued": 0,
+      "lost": 3,
+      "edited": 14,
+      "once": 10,
+      "changes": 21,
+      "wins": [],
+      "losses": [
+        97,
+        125,
+        187
+      ],
+      "objective": -5.1
+    },
+    {
+      "name": "routefit3",
+      "n": 200,
+      "success": 164,
+      "parent_success": 167,
+      "rescued": 0,
+      "lost": 3,
+      "edited": 14,
+      "once": 10,
+      "changes": 22,
+      "wins": [],
+      "losses": [
+        97,
+        125,
+        187
+      ],
+      "objective": -5.1
+    },
+    {
+      "name": "routefit5",
+      "n": 200,
+      "success": 164,
+      "parent_success": 167,
+      "rescued": 0,
+      "lost": 3,
+      "edited": 14,
+      "once": 8,
+      "changes": 31,
+      "wins": [],
+      "losses": [
+        97,
+        125,
+        187
+      ],
+      "objective": -5.1
+    },
+    {
+      "name": "effect-firm-simple",
+      "n": 200,
+      "success": 165,
+      "parent_success": 167,
+      "rescued": 3,
+      "lost": 5,
+      "edited": 27,
+      "once": 6,
+      "changes": 1159,
+      "wins": [
+        28,
+        99,
+        174
+      ],
+      "losses": [
+        43,
+        69,
+        128,
+        166,
+        190
+      ],
+      "objective": -5.5
+    },
+    {
+      "name": "risk-edge",
+      "n": 200,
+      "success": 164,
+      "parent_success": 167,
+      "rescued": 2,
+      "lost": 5,
+      "edited": 15,
+      "once": 1,
+      "changes": 2361,
+      "wins": [
+        28,
+        174
+      ],
+      "losses": [
+        50,
+        95,
+        97,
+        128,
+        166
+      ],
+      "objective": -6.5
+    },
+    {
+      "name": "frontier-lateexit",
+      "n": 200,
+      "success": 163,
+      "parent_success": 167,
+      "rescued": 0,
+      "lost": 4,
+      "edited": 16,
+      "once": 7,
+      "changes": 58,
+      "wins": [],
+      "losses": [
+        21,
+        43,
+        45,
+        187
+      ],
+      "objective": -6.8
+    },
+    {
+      "name": "guard-explore",
+      "n": 200,
+      "success": 163,
+      "parent_success": 167,
+      "rescued": 0,
+      "lost": 4,
+      "edited": 19,
+      "once": 6,
+      "changes": 95,
+      "wins": [],
+      "losses": [
+        21,
+        30,
+        43,
+        97
+      ],
+      "objective": -6.8
+    },
+    {
+      "name": "routefit4",
+      "n": 200,
+      "success": 163,
+      "parent_success": 167,
+      "rescued": 0,
+      "lost": 4,
+      "edited": 17,
+      "once": 9,
+      "changes": 39,
+      "wins": [],
+      "losses": [
+        97,
+        125,
+        146,
+        187
+      ],
+      "objective": -6.8
+    },
+    {
+      "name": "actor-firm",
+      "n": 200,
+      "success": 164,
+      "parent_success": 167,
+      "rescued": 3,
+      "lost": 6,
+      "edited": 31,
+      "once": 5,
+      "changes": 1776,
+      "wins": [
+        28,
+        99,
+        174
+      ],
+      "losses": [
+        43,
+        50,
+        69,
+        128,
+        166,
+        190
+      ],
+      "objective": -7.199999999999999
+    },
+    {
+      "name": "effect-firm-union",
+      "n": 200,
+      "success": 164,
+      "parent_success": 167,
+      "rescued": 3,
+      "lost": 6,
+      "edited": 30,
+      "once": 5,
+      "changes": 1751,
+      "wins": [
+        28,
+        99,
+        174
+      ],
+      "losses": [
+        43,
+        50,
+        69,
+        128,
+        166,
+        190
+      ],
+      "objective": -7.199999999999999
+    },
+    {
+      "name": "cem10",
+      "n": 200,
+      "success": 164,
+      "parent_success": 167,
+      "rescued": 4,
+      "lost": 7,
+      "edited": 35,
+      "once": 5,
+      "changes": 2694,
+      "wins": [
+        81,
+        99,
+        174,
+        195
+      ],
+      "losses": [
+        50,
+        61,
+        69,
+        128,
+        146,
+        166,
+        184
+      ],
+      "objective": -7.9
+    },
+    {
+      "name": "slowplan",
+      "n": 200,
+      "success": 163,
+      "parent_success": 167,
+      "rescued": 3,
+      "lost": 7,
+      "edited": 28,
+      "once": 3,
+      "changes": 1579,
+      "wins": [
+        28,
+        99,
+        195
+      ],
+      "losses": [
+        50,
+        61,
+        69,
+        146,
+        166,
+        184,
+        189
+      ],
+      "objective": -8.9
+    },
+    {
+      "name": "risk-high",
+      "n": 200,
+      "success": 162,
+      "parent_success": 167,
+      "rescued": 2,
+      "lost": 7,
+      "edited": 22,
+      "once": 2,
+      "changes": 2418,
+      "wins": [
+        28,
+        174
+      ],
+      "losses": [
+        50,
+        69,
+        95,
+        97,
+        128,
+        166,
+        177
+      ],
+      "objective": -9.9
+    },
+    {
+      "name": "actor-mixed",
+      "n": 200,
+      "success": 160,
+      "parent_success": 167,
+      "rescued": 3,
+      "lost": 10,
+      "edited": 36,
+      "once": 8,
+      "changes": 3013,
+      "wins": [
+        28,
+        99,
+        174
+      ],
+      "losses": [
+        21,
+        43,
+        50,
+        69,
+        95,
+        97,
+        128,
+        166,
+        176,
+        196
+      ],
+      "objective": -14.0
+    },
+    {
+      "name": "tree-tight",
+      "n": 200,
+      "success": 159,
+      "parent_success": 167,
+      "rescued": 1,
+      "lost": 9,
+      "edited": 26,
+      "once": 6,
+      "changes": 1773,
+      "wins": [
+        99
+      ],
+      "losses": [
+        43,
+        45,
+        50,
+        95,
+        97,
+        128,
+        166,
+        182,
+        186
+      ],
+      "objective": -14.299999999999999
+    },
+    {
+      "name": "branch4",
+      "n": 200,
+      "success": 155,
+      "parent_success": 167,
+      "rescued": 0,
+      "lost": 12,
+      "edited": 25,
+      "once": 10,
+      "changes": 127,
+      "wins": [],
+      "losses": [
+        43,
+        45,
+        57,
+        95,
+        97,
+        123,
+        125,
+        128,
+        182,
+        186,
+        187,
+        196
+      ],
+      "objective": -20.4
+    },
+    {
+      "name": "branch8",
+      "n": 200,
+      "success": 155,
+      "parent_success": 167,
+      "rescued": 0,
+      "lost": 12,
+      "edited": 25,
+      "once": 10,
+      "changes": 118,
+      "wins": [],
+      "losses": [
+        43,
+        45,
+        57,
+        95,
+        97,
+        123,
+        125,
+        128,
+        182,
+        186,
+        187,
+        196
+      ],
+      "objective": -20.4
+    }
+  ],
+  "source": [
+    "cal-full",
+    "cal-gated",
+    "cal-retained",
+    "cal-effect",
+    "cal-effect-tail"
+  ]
+}

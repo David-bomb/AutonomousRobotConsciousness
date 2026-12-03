@@ -1,0 +1,383 @@
+{
+  "stages": {
+    "control96": {
+      "counts": {
+        "maps": 96,
+        "actions": 50628,
+        "trips": 96
+      },
+      "outcomes": {
+        "control": {
+          "SUCCESS": 78,
+          "EMPTY": 15,
+          "BROKEN": 3
+        }
+      }
+    },
+    "initial96": {
+      "counts": {
+        "maps": 96,
+        "actions": 270150,
+        "trips": 576
+      },
+      "outcomes": {
+        "control": {
+          "SUCCESS": 78,
+          "EMPTY": 15,
+          "BROKEN": 3
+        },
+        "tight": {
+          "SUCCESS": 62,
+          "EMPTY": 25,
+          "BROKEN": 9
+        },
+        "plan": {
+          "SUCCESS": 67,
+          "EMPTY": 23,
+          "BROKEN": 6
+        },
+        "cert": {
+          "SUCCESS": 72,
+          "EMPTY": 18,
+          "BROKEN": 6
+        },
+        "joint": {
+          "SUCCESS": 68,
+          "EMPTY": 22,
+          "BROKEN": 6
+        },
+        "exact": {
+          "SUCCESS": 77,
+          "EMPTY": 15,
+          "BROKEN": 4
+        }
+      }
+    },
+    "fitted96": {
+      "counts": {
+        "maps": 96,
+        "actions": 766440,
+        "trips": 1440
+      },
+      "outcomes": {
+        "control": {
+          "SUCCESS": 78,
+          "EMPTY": 15,
+          "BROKEN": 3
+        },
+        "learn0": {
+          "SUCCESS": 74,
+          "EMPTY": 16,
+          "BROKEN": 6
+        },
+        "learn1": {
+          "SUCCESS": 78,
+          "EMPTY": 14,
+          "BROKEN": 4
+        },
+        "learn2": {
+          "SUCCESS": 78,
+          "EMPTY": 15,
+          "BROKEN": 3
+        },
+        "learn3": {
+          "SUCCESS": 78,
+          "EMPTY": 13,
+          "BROKEN": 5
+        },
+        "learn4": {
+          "SUCCESS": 78,
+          "EMPTY": 14,
+          "BROKEN": 4
+        },
+        "learn5": {
+          "SUCCESS": 78,
+          "EMPTY": 13,
+          "BROKEN": 5
+        },
+        "learn6": {
+          "SUCCESS": 78,
+          "EMPTY": 13,
+          "BROKEN": 5
+        },
+        "learn7": {
+          "SUCCESS": 78,
+          "EMPTY": 15,
+          "BROKEN": 3
+        },
+        "credible": {
+          "SUCCESS": 73,
+          "EMPTY": 17,
+          "BROKEN": 6
+        },
+        "guidedCert": {
+          "SUCCESS": 79,
+          "EMPTY": 14,
+          "BROKEN": 3
+        },
+        "jointSite": {
+          "SUCCESS": 78,
+          "EMPTY": 16,
+          "BROKEN": 2
+        },
+        "jointFuel": {
+          "SUCCESS": 78,
+          "EMPTY": 15,
+          "BROKEN": 3
+        },
+        "jointPlan": {
+          "SUCCESS": 80,
+          "EMPTY": 13,
+          "BROKEN": 3
+        },
+        "jointRepair": {
+          "SUCCESS": 78,
+          "EMPTY": 16,
+          "BROKEN": 2
+        }
+      }
+    },
+    "sequence-primary100": {
+      "counts": {
+        "maps": 100,
+        "actions": 105614,
+        "trips": 200
+      },
+      "outcomes": {
+        "control": {
+          "SUCCESS": 85,
+          "EMPTY": 15
+        },
+        "jointPlan": {
+          "SUCCESS": 88,
+          "EMPTY": 12
+        }
+      }
+    },
+    "sequence-primary-next100": {
+      "counts": {
+        "maps": 100,
+        "actions": 133800,
+        "trips": 200
+      },
+      "outcomes": {
+        "control": {
+          "SUCCESS": 88,
+          "EMPTY": 12
+        },
+        "jointPlan": {
+          "SUCCESS": 89,
+          "EMPTY": 11
+        }
+      }
+    },
+    "reserved80": {
+      "counts": {
+        "maps": 80,
+        "actions": 667079,
+        "trips": 1200
+      },
+      "outcomes": {
+        "control": {
+          "SUCCESS": 64,
+          "EMPTY": 15,
+          "BROKEN": 1
+        },
+        "jointPlan": {
+          "SUCCESS": 65,
+          "EMPTY": 14,
+          "BROKEN": 1
+        },
+        "familyPlan": {
+          "SUCCESS": 68,
+          "EMPTY": 11,
+          "BROKEN": 1
+        },
+        "familyStrong": {
+          "SUCCESS": 69,
+          "EMPTY": 10,
+          "BROKEN": 1
+        },
+        "sitePlan": {
+          "SUCCESS": 64,
+          "EMPTY": 13,
+          "BROKEN": 3
+        },
+        "siteWitness": {
+          "SUCCESS": 66,
+          "EMPTY": 12,
+          "BROKEN": 2
+        },
+        "siteFuel": {
+          "SUCCESS": 62,
+          "EMPTY": 14,
+          "BROKEN": 4
+        },
+        "siteEarly": {
+          "SUCCESS": 63,
+          "EMPTY": 14,
+          "BROKEN": 3
+        },
+        "siteStrong": {
+          "SUCCESS": 63,
+          "EMPTY": 14,
+          "BROKEN": 3
+        },
+        "probeBase": {
+          "SUCCESS": 60,
+          "EMPTY": 14,
+          "BROKEN": 6
+        },
+        "probeRisk": {
+          "SUCCESS": 65,
+          "EMPTY": 15
+        },
+        "probeAdapt": {
+          "SUCCESS": 65,
+          "EMPTY": 15
+        },
+        "probePlan": {
+          "SUCCESS": 68,
+          "EMPTY": 11,
+          "BROKEN": 1
+        },
+        "probePlanRisk": {
+          "SUCCESS": 68,
+          "EMPTY": 11,
+          "BROKEN": 1
+        },
+        "probePlanAdapt": {
+          "SUCCESS": 66,
+          "EMPTY": 13,
+          "BROKEN": 1
+        }
+      }
+    },
+    "sequence-select100": {
+      "counts": {
+        "maps": 100,
+        "actions": 316738,
+        "trips": 500
+      },
+      "outcomes": {
+        "control": {
+          "SUCCESS": 80,
+          "EMPTY": 17,
+          "BROKEN": 3
+        },
+        "jointPlan": {
+          "SUCCESS": 83,
+          "EMPTY": 14,
+          "BROKEN": 3
+        },
+        "familyStrong": {
+          "SUCCESS": 84,
+          "EMPTY": 13,
+          "BROKEN": 3
+        },
+        "siteWitness": {
+          "SUCCESS": 82,
+          "EMPTY": 14,
+          "BROKEN": 4
+        },
+        "probePlanRisk": {
+          "SUCCESS": 85,
+          "EMPTY": 12,
+          "BROKEN": 3
+        }
+      }
+    },
+    "terminal320": {
+      "counts": {
+        "maps": 62,
+        "actions": 57497,
+        "trips": 154
+      },
+      "outcomes": {
+        "control": {
+          "SUCCESS": 53,
+          "EMPTY": 8,
+          "BROKEN": 1
+        },
+        "branch0": {
+          "SUCCESS": 46,
+          "EMPTY": 7,
+          "BROKEN": 1
+        },
+        "branch1": {
+          "SUCCESS": 23,
+          "EMPTY": 11,
+          "BROKEN": 1
+        },
+        "branch2": {
+          "EMPTY": 3
+        }
+      }
+    },
+    "loop48": {
+      "counts": {
+        "maps": 48,
+        "actions": 218331,
+        "trips": 240
+      },
+      "outcomes": {
+        "control": {
+          "SUCCESS": 41,
+          "EMPTY": 6,
+          "BROKEN": 1
+        },
+        "familyPlan": {
+          "SUCCESS": 39,
+          "EMPTY": 7,
+          "BROKEN": 2
+        },
+        "loopPlan": {
+          "SUCCESS": 40,
+          "EMPTY": 6,
+          "BROKEN": 2
+        },
+        "probePlanRisk": {
+          "SUCCESS": 40,
+          "EMPTY": 6,
+          "BROKEN": 2
+        },
+        "loopProbeRisk": {
+          "SUCCESS": 40,
+          "EMPTY": 6,
+          "BROKEN": 2
+        }
+      }
+    },
+    "dev-final": {
+      "counts": {
+        "maps": 100,
+        "actions": 230978,
+        "trips": 300
+      },
+      "outcomes": {
+        "control": {
+          "SUCCESS": 89,
+          "BROKEN": 2,
+          "EMPTY": 9
+        },
+        "jointPlan": {
+          "SUCCESS": 90,
+          "BROKEN": 1,
+          "EMPTY": 9
+        },
+        "probePlanRisk": {
+          "SUCCESS": 88,
+          "BROKEN": 2,
+          "EMPTY": 10
+        }
+      }
+    }
+  },
+  "total": {
+    "maps": 878,
+    "trips": 4906,
+    "actions": 2817255
+  },
+  "collisions": 0,
+  "source": "fresh decimal integer replay of every recorded action with two-action wear, legal diagonals, service restoration and original simulator precedence"
+}

@@ -1,0 +1,35 @@
+{
+  "type": "composed",
+  "rules": [
+    {
+      "expert": "hybrid",
+      "bounds": [],
+      "fit_gain": 1,
+      "fit_loss": 0,
+      "fit_maps": 22
+    }
+  ],
+  "repair": null,
+  "training": {
+    "maps": 22,
+    "experts": [
+      "excursion",
+      "exit",
+      "hybrid",
+      "seek",
+      "svc-all",
+      "svc-direct",
+      "svc-emergency",
+      "svc-goal",
+      "svc-goal-home",
+      "svc-goal50",
+      "svc-goal80",
+      "svc-goal95",
+      "svc-return"
+    ],
+    "sources": [
+      "station-options.jsonl",
+      "station-goal.jsonl"
+    ]
+  }
+}

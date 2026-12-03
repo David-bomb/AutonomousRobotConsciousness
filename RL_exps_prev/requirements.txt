@@ -1,0 +1,18 @@
+# -*- coding: utf-8 -*-
+# Версии из рабочего окружения проекта (Python 3.13.2).
+numpy==2.2.6
+scipy==1.17.1
+
+# В Windows нейронные эксперименты используют сборку PyTorch для CUDA 12.9.
+--find-links https://download.pytorch.org/whl/cu129/torch/
+torch==2.8.0+cu129 ; sys_platform == "win32"
+torch==2.8.0 ; sys_platform != "win32"
+
+# Графики, иллюстрации и проверка ограничений в экспериментах RL90.
+matplotlib
+Pillow
+z3-solver
+
+# Ограничение загрузки процессора при прогонах E-0010 в Windows.
+psutil ; sys_platform == "win32"
+pywin32 ; sys_platform == "win32"

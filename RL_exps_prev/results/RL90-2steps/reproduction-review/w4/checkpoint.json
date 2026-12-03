@@ -1,0 +1,125 @@
+{
+  "state": "complete",
+  "backup_sha256": "dbe81e697f98415f8d79173c149fc9cc4802cb6be105e7925fd8c1e30919c926",
+  "archive_items": 507,
+  "clean_input": "54-file frozen W4 seal, input map banks, training/selection code. Historical winner, gate, proposal, scores and rollouts excluded.",
+  "gate": {
+    "maps": 1800,
+    "training_rows": 31699,
+    "validation_rows": 3471,
+    "epochs": 24,
+    "features_sha256": "ec381d09474be86e4cff7fc800473ba7688ae4112f63bad7ae4241b5139a9320",
+    "weights_sha256": "65c666922f26c0271c51132eeea463707ff657647d0eeb598a80237666b14261",
+    "training_log_sha256": "97d37700d624938c812240cf99f59ca0890176953b950be05a2674d1ad3265c1",
+    "all_equal_to_backup": true
+  },
+  "pending": [],
+  "environment": {
+    "python": "3.13.2",
+    "numpy": "2.2.6",
+    "torch": "2.8.0+cu129",
+    "seed_collect": 90761,
+    "seed_torch": 9042,
+    "seed_shuffling": 7162
+  },
+  "fit": {
+    "maps": 200,
+    "arms": 67,
+    "episode_records": 13400,
+    "elapsed_seconds": 646.5,
+    "all_seven_raw_ledgers_identical": true
+  },
+  "parent_status": {
+    "spatial": "new CUDA weight a203da800be104446592675534ee9b87f27a03990d01c39cdeb25b255d5c9781; all 536324514 regenerated training input bytes equal; new best step 3600; old best 4000",
+    "conservative": "Historical period1 select, trained candidate, selected threshold and frozen.pt all byte-identical. See parents/conservative-comparison.json.",
+    "path_head": "independently rebuilt in ../path-heads",
+    "departure_reserve": "New original 560 complete options across 80 fit maps; 560/560 actions and endpoints equal. Selected index 3, true parameter file 2f72402f8dcdc9cb2ad0aa7a060271d0d6cef31268dee22ba6ac62e60fa012d3.",
+    "departure_phase": "640/640 action sequences and outcomes exact; selected index 6, mode 1. See parents/departure-comparison.json."
+  },
+  "selection": {
+    "candidate": 0,
+    "candidate_weights_sha256": "862d36800e9d82cdd5e179d9d8f71a249265c5ab38b082df26006edf10ea8073",
+    "pick": 90,
+    "control_pick": 85,
+    "all_fit_pick_raw_ledgers_match": true
+  },
+  "second_build_input_sha256": "6469ae005f44e165613299c002d9297a37b9f9c89051e4363dbc8955454e13cf",
+  "control_protocol": "Director runs the new official verify/evaluate.py final once in retrained/wave4-control at promotion. Use rebuild.py harvest locally afterward.",
+  "second_root_fit": {
+    "geometries": 200,
+    "preliminary_trips": 13400,
+    "different_sequences_to_old": 23,
+    "different_terminals_to_old": 1,
+    "same_ten_nominated_formulas_in_order": true
+  },
+  "new_choice": {
+    "index": 0,
+    "success": 90,
+    "control": 85,
+    "steps": 50362,
+    "provisional_seal_sha256": "a650f06a18b37db8cef4a289a75ce2af3c411af68db71b7eecf2a783b9ffe5f8",
+    "candidate_sha256": "862d36800e9d82cdd5e179d9d8f71a249265c5ab38b082df26006edf10ea8073"
+  },
+  "promotion": {
+    "original_parent": [
+      89,
+      80,
+      84,
+      90,
+      84
+    ],
+    "all_retrained": [
+      89,
+      80,
+      84,
+      89,
+      84
+    ],
+    "both_promoted": true,
+    "order": [
+      "dev",
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "seal_sha256": "a650f06a18b37db8cef4a289a75ce2af3c411af68db71b7eecf2a783b9ffe5f8"
+  },
+  "official": {
+    "dev": 89,
+    "I": 86,
+    "II": 88,
+    "III": 82,
+    "held_total": 256
+  },
+  "diagnostic": {
+    "dev": 89,
+    "I": 85,
+    "II": 88,
+    "III": 83,
+    "all_280457_step_records_equal": true
+  },
+  "rollback": "retained because learned spatial and behavior differ",
+  "archives": {
+    "retrained/wave4-control": 400,
+    "computed/wave4-control": 400
+  },
+  "deliverables_sha256": {
+    "README.md": "38b33f2a82cf58ea5ab734983c0d04788dcf5cc9c16441b6b0e27dab7d1779c0",
+    "rebuilt/results/RL90-2steps/wave4/seal.json": "a650f06a18b37db8cef4a289a75ce2af3c411af68db71b7eecf2a783b9ffe5f8",
+    "retrained/wave4-control/summary.json": "f47711dac60a2408c4ad2ba7e5ca68ae15c04032cb83123eb2ce19f5e89ab3b5",
+    "retrained/wave4-control/episodes.json": "cb9e90f7fe6fe7fd9a682f9b0e26a7ace9886dba217c106aebcefe8002e08038",
+    "retrained/wave4-control/conditions.json": "16915db3bdf59148eb5d713369fc5e9c1385219b5244194fb00d96847cdd9379",
+    "retrained-comparison.json": "facf9d5ab94cfe37e400a59b5a59cac55f6749ed4dd51096559c343a9558cae8",
+    "w4-comparison.json": "6b52f576b804a6fb0ad8c45f2acf1eac4c94e14edee0b1d1eec81664b525eba3",
+    "diagnostic-tapes.json": "fcb17680b1d90d6a044269e690b7629e3ce03c2de466db7b9e0564b22f2a95e0",
+    "qualification-pairs.json": "fc1bf8350758dc3b957e15184aa06aca9f476becb451533958087a7323fa581b",
+    "retrained-inputs.json": "6469ae005f44e165613299c002d9297a37b9f9c89051e4363dbc8955454e13cf",
+    "backup/inventory.json": "8297a0dd1b2a7e1a790e3c866bb1211d0e09d1badae63b04d4ea922617a61e36",
+    "backup/original-w4.zip": "dbe81e697f98415f8d79173c149fc9cc4802cb6be105e7925fd8c1e30919c926",
+    "parents/conservative-comparison.json": "86bef37b284e50c54b3d5d4c50c31183dd699162ac5b546fe4ea606013dd825a",
+    "parents/departure-comparison.json": "fcc234c2a64fdc0f3629233a2888956547105ad0e47e69255ecaf42e2d689d63",
+    "parents/spatial/inputs.json": "9fc0aa25e55338c505fbf6e4e7dc8616b143b2f865f23913039d52d91a523521",
+    "parents/spatial/spatial-fit.json": "9f1b5f49e1f68e47c306b26e1d664919d510bc744ce73fd190912784514b6a8e"
+  }
+}

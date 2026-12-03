@@ -1,0 +1,8 @@
+@echo off
+setlocal
+call "%ProgramFiles(x86)%\Microsoft Visual Studio\2019\BuildTools\VC\Auxiliary\Build\vcvars64.bat" >nul
+pushd "%~dp0"
+cl /nologo /O2 /MT /EHsc /std:c++17 /LD frontiers.cpp /link /out:frontiers.dll
+set "code=%errorlevel%"
+popd
+exit /b %code%

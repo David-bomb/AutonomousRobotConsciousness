@@ -1,0 +1,9 @@
+{
+  "control": "release_phase.load() then survey.search.early(view,past,candidates()[13])",
+  "environment": "Health period 2; original start, stocks, limit and one terminal physical trajectory for each map/head.",
+  "fit": "E-0016/data/train.jsonl rows 200:400; comparisons use the same complete trips.",
+  "pick": "E-0016/data/train.jsonl rows 500:600; choose a trained candidate before reserve/development.",
+  "independent": "Spatial training reserve A/B at large.jsonl rows 9000:9100 and 9100:9200; held apart from all fitting.",
+  "common": "E-0016/data/dev.jsonl only after choosing candidate; no I/II/III or previous confirmation.",
+  "metrics": "SUCCESS, physical first F and first R contacts, outcome conditional on at least one physical service, number entering late scorer and paired discordant outcomes."
+}

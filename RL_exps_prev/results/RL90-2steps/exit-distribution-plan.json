@@ -1,0 +1,7 @@
+{
+  "question":"How well can we estimate the distribution of the remaining physical distance to B from public terrain, service markers and gauge readings, and does it improve the decision to abandon a move for a service?",
+  "data":"Use archived public partial-map frames and exact B fields from up to 6000 spatial training maps. Use at most twelve uniformly spaced frames per map and all legal adjacent actions. Retain every seventh geometry for a within-training evaluation. The previous full-map auxiliary model used these same source files. No dev or historical layouts are used to learn this predictor.",
+  "method":"Predict the distribution of the excess of true successor-to-B distance over the optimistic known-wall lower bound. Train on the full integer distance and all thresholds. At deployment intersect the distribution with the optimistic and confirmed public route limits. Compare against the seven fixed travel-cost models, reporting absolute error and Brier score for whether B is beyond the actual remaining fuel. Evaluate each error on the exact same held geometries.",
+  "physical":"Only the ordinary current snapshot and preceding two readings are used. Combine the predicted probability of a too-distant exit with the publicly predicted probability of missing a service learned by the budget-risk family. Compare three fixed combinations, each with four preselected margins, to unchanged wave9 on fit80 and pick100. Freeze before two new balanced hundreds. Existing independent transfer and control rules apply.",
+  "seeds":[291131310,291131311]
+}

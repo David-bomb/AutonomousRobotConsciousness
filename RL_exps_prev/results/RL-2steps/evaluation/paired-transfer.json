@@ -1,0 +1,585 @@
+{
+  "conservative": {
+    "original_dev": {
+      "matched_per_step_actions": 100,
+      "archived_log": "E-0016/prev-two/conservative/dev.json",
+      "sha256": "ca995e0fdc7a9d2ec5a099e952951e99b04a48fc510d847063ef5e57b65cf36f"
+    },
+    "conditions": {
+      "original_period1": {
+        "weights": "f9bd509a7d4778f4d0e33cd1ad3924f8eb8a0923086c8448b42ac7ebddee35bf",
+        "rows_sha256": "f1962d9f60f88a356a2067dbcf3611c91deb8b91dcd2b3b7a7d59b01c4a6adae",
+        "splits": {
+          "dev": {
+            "maps": 100,
+            "wins": 78,
+            "outcomes": {
+              "SUCCESS": 78,
+              "BROKEN": 10,
+              "EMPTY": 12
+            },
+            "successes_by_tier": {
+              "H1": 24,
+              "H2": 22,
+              "H3": 19,
+              "H4": 13
+            },
+            "median_repairs_success": 7.0
+          },
+          "I": {
+            "maps": 100,
+            "wins": 73,
+            "outcomes": {
+              "SUCCESS": 73,
+              "BROKEN": 17,
+              "EMPTY": 10
+            },
+            "successes_by_tier": {
+              "H1": 24,
+              "H2": 24,
+              "H3": 16,
+              "H4": 9
+            },
+            "median_repairs_success": 8
+          },
+          "II": {
+            "maps": 100,
+            "wins": 71,
+            "outcomes": {
+              "SUCCESS": 71,
+              "BROKEN": 15,
+              "EMPTY": 13,
+              "LIMIT": 1
+            },
+            "successes_by_tier": {
+              "H1": 24,
+              "H2": 20,
+              "H3": 17,
+              "H4": 10
+            },
+            "median_repairs_success": 7
+          },
+          "III": {
+            "maps": 100,
+            "wins": 67,
+            "outcomes": {
+              "SUCCESS": 67,
+              "BROKEN": 15,
+              "EMPTY": 17,
+              "LIMIT": 1
+            },
+            "successes_by_tier": {
+              "H1": 24,
+              "H2": 21,
+              "H3": 13,
+              "H4": 9
+            },
+            "median_repairs_success": 5
+          }
+        }
+      },
+      "original_period2": {
+        "weights": "f9bd509a7d4778f4d0e33cd1ad3924f8eb8a0923086c8448b42ac7ebddee35bf",
+        "rows_sha256": "11ccfc6ea80a38b97c8a72f1d5dd44f55268082848eb189b3a6d5b47eabb8ad8",
+        "splits": {
+          "dev": {
+            "maps": 100,
+            "wins": 81,
+            "outcomes": {
+              "SUCCESS": 81,
+              "EMPTY": 18,
+              "LIMIT": 1
+            },
+            "successes_by_tier": {
+              "H1": 24,
+              "H2": 23,
+              "H3": 19,
+              "H4": 15
+            },
+            "median_repairs_success": 5
+          },
+          "I": {
+            "maps": 100,
+            "wins": 79,
+            "outcomes": {
+              "SUCCESS": 79,
+              "EMPTY": 19,
+              "BROKEN": 2
+            },
+            "successes_by_tier": {
+              "H1": 24,
+              "H2": 23,
+              "H3": 18,
+              "H4": 14
+            },
+            "median_repairs_success": 5
+          },
+          "II": {
+            "maps": 100,
+            "wins": 81,
+            "outcomes": {
+              "SUCCESS": 81,
+              "EMPTY": 17,
+              "LIMIT": 1,
+              "BROKEN": 1
+            },
+            "successes_by_tier": {
+              "H1": 25,
+              "H2": 24,
+              "H3": 20,
+              "H4": 12
+            },
+            "median_repairs_success": 4
+          },
+          "III": {
+            "maps": 100,
+            "wins": 74,
+            "outcomes": {
+              "SUCCESS": 74,
+              "LIMIT": 2,
+              "EMPTY": 20,
+              "BROKEN": 4
+            },
+            "successes_by_tier": {
+              "H1": 23,
+              "H2": 21,
+              "H3": 16,
+              "H4": 14
+            },
+            "median_repairs_success": 5.0
+          }
+        }
+      }
+    },
+    "paired": {
+      "physics_only": {
+        "dev": {
+          "total": 100,
+          "counts": {
+            "both_success": 75,
+            "gained": 6,
+            "lost": 3,
+            "both_failed": 16
+          },
+          "wins_change": 3,
+          "median_step_change_paired_success": -12,
+          "gained": [
+            "dev-9160200-H1-03",
+            "dev-9160200-H2-11",
+            "dev-9160200-H3-18",
+            "dev-9160200-H4-09",
+            "dev-9160200-H4-12",
+            "dev-9160200-H4-15"
+          ],
+          "lost": [
+            "dev-9160200-H1-25",
+            "dev-9160200-H3-09",
+            "dev-9160200-H4-18"
+          ]
+        },
+        "I": {
+          "total": 100,
+          "counts": {
+            "both_success": 68,
+            "lost": 5,
+            "gained": 11,
+            "both_failed": 16
+          },
+          "wins_change": 6,
+          "median_step_change_paired_success": -25.5,
+          "gained": [
+            "H1-25",
+            "H2-19",
+            "H3-14",
+            "H3-24",
+            "H4-04",
+            "H4-07",
+            "H4-09",
+            "H4-12",
+            "H4-18",
+            "H4-19",
+            "H4-24"
+          ],
+          "lost": [
+            "H1-10",
+            "H2-02",
+            "H2-07",
+            "H4-01",
+            "H4-06"
+          ]
+        },
+        "II": {
+          "total": 100,
+          "counts": {
+            "both_success": 68,
+            "gained": 13,
+            "both_failed": 16,
+            "lost": 3
+          },
+          "wins_change": 10,
+          "median_step_change_paired_success": -16.0,
+          "gained": [
+            "fresh-H1-21",
+            "fresh-H2-03",
+            "fresh-H2-04",
+            "fresh-H2-13",
+            "fresh-H2-16",
+            "fresh-H3-01",
+            "fresh-H3-02",
+            "fresh-H3-07",
+            "fresh-H3-16",
+            "fresh-H4-01",
+            "fresh-H4-06",
+            "fresh-H4-15",
+            "fresh-H4-24"
+          ],
+          "lost": [
+            "fresh-H3-25",
+            "fresh-H4-02",
+            "fresh-H4-09"
+          ]
+        },
+        "III": {
+          "total": 100,
+          "counts": {
+            "both_success": 64,
+            "lost": 3,
+            "gained": 10,
+            "both_failed": 23
+          },
+          "wins_change": 7,
+          "median_step_change_paired_success": -5.0,
+          "gained": [
+            "check-H1-11",
+            "check-H3-07",
+            "check-H3-14",
+            "check-H3-17",
+            "check-H3-24",
+            "check-H4-01",
+            "check-H4-03",
+            "check-H4-06",
+            "check-H4-18",
+            "check-H4-21"
+          ],
+          "lost": [
+            "check-H1-03",
+            "check-H1-24",
+            "check-H3-06"
+          ]
+        }
+      }
+    },
+    "matched_historical_source_files": {
+      "results/E-0016/critical_policy.py": "c9dad199b61b29cc83cf1149cecd8e1eb81d51136b01d6c96e6cc30e6fa32dc5",
+      "results/E-0016/geometry.cpp": "9fc9d25f67a16d9c94a1347c7ea0dbe93dfab5e0ad16a44ba28bb3af197533a5",
+      "results/E-0016/geometry.dll": "eea172cff574f53ca95a42d99634862a5e4dd71f61d23f0b24a302d19b302133",
+      "results/E-0016/policy.py": "ba5510803d53fe2f394336d192f1ae5b0e7c34a6e65a74e192583a693bdac101",
+      "results/E-0016/prev-two/adapter.py": "f48a45134776d68c73f1e46daf9e909fdeeeddb15b2cb91e24da945866e48772",
+      "results/E-0016/prev-two/cautious_geometry.cpp": "39373806198c11fa858c9efb876e18c6995422cae2b324e8e32d41114a2a20af",
+      "results/E-0016/prev-two/cautious_geometry.dll": "647f1ff0946b1b1a7f943cce69bdb8a5081fcaf4ed36adba1d34eefe49512534",
+      "results/E-0016/prev-two/cautious_policy.py": "85d37f27fd57e1b2c320e757f7febb37c5a9350f0c0043350041454a0bd34d1a",
+      "results/E-0016/prev-two/early_policy.py": "080699067ee419965439a62d4063fc5b348746677b3d1a6a158a69e10a02f4d6",
+      "results/E-0016/rich_policy.py": "41bebfb12845274ee6300495df4b50772cbc43ae0f938449f454d615671cbe46",
+      "results/E-0016/sequence/alt_model.py": "babd5088de57c2c2b9d42c45e6b7cb4a6e548aa48183207b53f82cd32f020757",
+      "results/E-0016/sequence/alternatives.cpp": "be1f60856fbf655e213c6662060edbc08113a5da04ab3f359a4afcaf90108d16",
+      "results/E-0016/sequence/alternatives.dll": "1b17565bf1637c3bfcb8eee42d3dc4b8550dd6b6d3ff5174ee3c35679b07c3b2",
+      "results/E-0016/sequence/belief/features.py": "9b4994e8f72d0d248c99126d567a54d6dd024070520e0d7134e10becd1cf4f94",
+      "results/E-0016/sequence/belief/itineraries.cpp": "d9b19658ff7e2d5ce33d94757781b965e80578eff1d8ba5bdd65f2933c011d98",
+      "results/E-0016/sequence/belief/itineraries.dll": "7711a2b36d3691307c8f739d1de7c10471377e7a9a79122dd2cecef472f1050c",
+      "results/E-0016/sequence/belief/itineraries.py": "cbb06793c7d39d41a5c8ed91e85f77e1f2b05206aa8faf8be3c99375aa34d0a4",
+      "results/E-0016/sequence/belief/joint_model.py": "cb0d08cbf37b9b98e555b1e04569b8afd44624b2c840119fd5e9bb57809a6446",
+      "results/E-0016/sequence/belief/safety_net.py": "4db390c0d9dca54937f30005459128a236ecb018de3af1028c931c721e56a36f",
+      "results/E-0016/sequence/belief/walks.cpp": "bcaeb211c53d8b0e70ad0a5c343cd835dbd4ec6a3000e7a06d53fb2a55d5a0e4",
+      "results/E-0016/sequence/belief/walks.dll": "21d1d6b49aecd8f5d122999276d3efbba86875970ef242189cf93d609ea6713d",
+      "results/E-0016/sequence/geometry.cpp": "11d17aa98f626590e8270ef582dc8abb68790b17910f146319fd565aeea1197e",
+      "results/E-0016/sequence/model.py": "909793dc8e1855d0a62923505d7284687fb1f2deed84ebf00005af3a2121876d",
+      "results/E-0016/sequence/sequence.dll": "02c34dd6d02d1a9f5a6b9d815534aa7af740dcd23220770d8e75f68481130eff"
+    }
+  },
+  "protected": {
+    "original_dev": {
+      "matched_per_step_actions": 100,
+      "archived_log": "diplom-rl80/protected-search/learned/dev.json",
+      "sha256": "6326160a31e74c95055df5b4cdbaed4f168c4fa95ae0a6d3d4c641c5d3cf26e4"
+    },
+    "conditions": {
+      "original_period1": {
+        "weights": "8f651f28b813ee16cf6f27759a692aa3c12af351ab3ec0d22f3f0e1fb4595c3f",
+        "rows_sha256": "481fa69cfe1da4036326e6aad5f29b2a88951e02bbf16635bc9a150b23fb3fbb",
+        "splits": {
+          "dev": {
+            "maps": 100,
+            "wins": 80,
+            "outcomes": {
+              "SUCCESS": 80,
+              "BROKEN": 7,
+              "EMPTY": 13
+            },
+            "successes_by_tier": {
+              "H1": 24,
+              "H2": 22,
+              "H3": 20,
+              "H4": 14
+            },
+            "median_repairs_success": 7.0
+          },
+          "I": {
+            "maps": 100,
+            "wins": 70,
+            "outcomes": {
+              "SUCCESS": 70,
+              "BROKEN": 17,
+              "EMPTY": 13
+            },
+            "successes_by_tier": {
+              "H1": 24,
+              "H2": 22,
+              "H3": 17,
+              "H4": 7
+            },
+            "median_repairs_success": 7.5
+          },
+          "II": {
+            "maps": 100,
+            "wins": 69,
+            "outcomes": {
+              "SUCCESS": 69,
+              "EMPTY": 13,
+              "BROKEN": 17,
+              "LIMIT": 1
+            },
+            "successes_by_tier": {
+              "H1": 24,
+              "H2": 21,
+              "H3": 16,
+              "H4": 8
+            },
+            "median_repairs_success": 7
+          },
+          "III": {
+            "maps": 100,
+            "wins": 71,
+            "outcomes": {
+              "SUCCESS": 71,
+              "BROKEN": 17,
+              "EMPTY": 11,
+              "LIMIT": 1
+            },
+            "successes_by_tier": {
+              "H1": 24,
+              "H2": 22,
+              "H3": 14,
+              "H4": 11
+            },
+            "median_repairs_success": 6
+          }
+        }
+      },
+      "original_period2": {
+        "weights": "8f651f28b813ee16cf6f27759a692aa3c12af351ab3ec0d22f3f0e1fb4595c3f",
+        "rows_sha256": "4797ea7d3d2255e5ec7f2287e80a947e563793799874664b6636112027cc0180",
+        "splits": {
+          "dev": {
+            "maps": 100,
+            "wins": 77,
+            "outcomes": {
+              "SUCCESS": 77,
+              "EMPTY": 19,
+              "BROKEN": 3,
+              "LIMIT": 1
+            },
+            "successes_by_tier": {
+              "H1": 25,
+              "H2": 21,
+              "H3": 18,
+              "H4": 13
+            },
+            "median_repairs_success": 4
+          },
+          "I": {
+            "maps": 100,
+            "wins": 75,
+            "outcomes": {
+              "SUCCESS": 75,
+              "EMPTY": 21,
+              "BROKEN": 4
+            },
+            "successes_by_tier": {
+              "H1": 23,
+              "H2": 18,
+              "H3": 19,
+              "H4": 15
+            },
+            "median_repairs_success": 5
+          },
+          "II": {
+            "maps": 100,
+            "wins": 67,
+            "outcomes": {
+              "SUCCESS": 67,
+              "EMPTY": 23,
+              "BROKEN": 9,
+              "LIMIT": 1
+            },
+            "successes_by_tier": {
+              "H1": 24,
+              "H2": 19,
+              "H3": 13,
+              "H4": 11
+            },
+            "median_repairs_success": 5
+          },
+          "III": {
+            "maps": 100,
+            "wins": 69,
+            "outcomes": {
+              "SUCCESS": 69,
+              "LIMIT": 2,
+              "EMPTY": 22,
+              "BROKEN": 7
+            },
+            "successes_by_tier": {
+              "H1": 23,
+              "H2": 21,
+              "H3": 15,
+              "H4": 10
+            },
+            "median_repairs_success": 4
+          }
+        }
+      }
+    },
+    "paired": {
+      "physics_only": {
+        "dev": {
+          "total": 100,
+          "counts": {
+            "both_success": 74,
+            "gained": 3,
+            "both_failed": 17,
+            "lost": 6
+          },
+          "wins_change": -3,
+          "median_step_change_paired_success": -12.0,
+          "gained": [
+            "dev-9160200-H1-03",
+            "dev-9160200-H3-18",
+            "dev-9160200-H4-25"
+          ],
+          "lost": [
+            "dev-9160200-H2-18",
+            "dev-9160200-H3-09",
+            "dev-9160200-H3-14",
+            "dev-9160200-H3-20",
+            "dev-9160200-H4-18",
+            "dev-9160200-H4-21"
+          ]
+        },
+        "I": {
+          "total": 100,
+          "counts": {
+            "both_success": 62,
+            "both_failed": 17,
+            "lost": 8,
+            "gained": 13
+          },
+          "wins_change": 5,
+          "median_step_change_paired_success": -18.5,
+          "gained": [
+            "H2-19",
+            "H2-20",
+            "H3-06",
+            "H3-18",
+            "H3-24",
+            "H4-04",
+            "H4-07",
+            "H4-09",
+            "H4-17",
+            "H4-18",
+            "H4-19",
+            "H4-21",
+            "H4-24"
+          ],
+          "lost": [
+            "H1-10",
+            "H2-02",
+            "H2-03",
+            "H2-04",
+            "H2-07",
+            "H2-17",
+            "H2-24",
+            "H3-13"
+          ]
+        },
+        "II": {
+          "total": 100,
+          "counts": {
+            "both_success": 56,
+            "lost": 13,
+            "gained": 11,
+            "both_failed": 20
+          },
+          "wins_change": -2,
+          "median_step_change_paired_success": -5.0,
+          "gained": [
+            "fresh-H1-21",
+            "fresh-H2-13",
+            "fresh-H2-16",
+            "fresh-H3-01",
+            "fresh-H3-02",
+            "fresh-H3-07",
+            "fresh-H3-16",
+            "fresh-H4-01",
+            "fresh-H4-06",
+            "fresh-H4-15",
+            "fresh-H4-24"
+          ],
+          "lost": [
+            "fresh-H1-14",
+            "fresh-H2-04",
+            "fresh-H2-07",
+            "fresh-H2-19",
+            "fresh-H2-24",
+            "fresh-H3-04",
+            "fresh-H3-05",
+            "fresh-H3-08",
+            "fresh-H3-12",
+            "fresh-H3-14",
+            "fresh-H3-15",
+            "fresh-H3-25",
+            "fresh-H4-02"
+          ]
+        },
+        "III": {
+          "total": 100,
+          "counts": {
+            "both_success": 63,
+            "lost": 8,
+            "gained": 6,
+            "both_failed": 23
+          },
+          "wins_change": -2,
+          "median_step_change_paired_success": -30,
+          "gained": [
+            "check-H1-11",
+            "check-H2-17",
+            "check-H2-22",
+            "check-H3-17",
+            "check-H3-24",
+            "check-H4-18"
+          ],
+          "lost": [
+            "check-H1-03",
+            "check-H1-24",
+            "check-H2-03",
+            "check-H2-06",
+            "check-H2-08",
+            "check-H3-06",
+            "check-H4-06",
+            "check-H4-21"
+          ]
+        }
+      }
+    }
+  }
+}

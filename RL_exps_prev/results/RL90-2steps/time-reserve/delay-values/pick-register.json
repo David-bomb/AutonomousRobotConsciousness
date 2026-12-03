@@ -1,0 +1,106 @@
+{
+  "pairs": [
+    {
+      "prefix": "pair0",
+      "config": "early",
+      "arms": {
+        "zero": "c0-zero",
+        "dense": "c0-dense"
+      }
+    },
+    {
+      "prefix": "pair-m4000-w800",
+      "config": "required",
+      "arms": {
+        "zero": "c1-zero",
+        "dense": "c1-dense"
+      }
+    },
+    {
+      "prefix": "pair-m4000-w800",
+      "config": "confirmed",
+      "arms": {
+        "zero": "c2-zero",
+        "dense": "c2-dense"
+      }
+    },
+    {
+      "prefix": "ensemble",
+      "config": "early",
+      "arms": {
+        "zero": "c3-zero",
+        "dense": "c3-dense"
+      }
+    },
+    {
+      "prefix": "large",
+      "config": "certain",
+      "arms": {
+        "zero": "c4-zero",
+        "dense": "c4-dense"
+      }
+    }
+  ],
+  "entries": {
+    "c0-zero": [
+      "pair0-zero",
+      "early"
+    ],
+    "c0-dense": [
+      "pair0-dense",
+      "early"
+    ],
+    "c1-zero": [
+      "pair-m4000-w800-zero",
+      "required"
+    ],
+    "c1-dense": [
+      "pair-m4000-w800-dense",
+      "required"
+    ],
+    "c2-zero": [
+      "pair-m4000-w800-zero",
+      "confirmed"
+    ],
+    "c2-dense": [
+      "pair-m4000-w800-dense",
+      "confirmed"
+    ],
+    "c3-zero": [
+      "ensemble-zero",
+      "early"
+    ],
+    "c3-dense": [
+      "ensemble-dense",
+      "early"
+    ],
+    "c4-zero": [
+      "large-zero",
+      "certain"
+    ],
+    "c4-dense": [
+      "large-dense",
+      "certain"
+    ]
+  },
+  "runtime": {
+    "entry_delay.py": "dbfc22e6d7e4297494d716b63f26bbd4bd715408c17c5f15943421424b004004",
+    "infer_delay.py": "21517dbe83de7e88e4bca90655f7b20c11f1735667ad5816fef3cd852c97ca0b",
+    "large-dense.pt": "b6e8cf475229356aa1a43b1c41784d3bb77c84fd0edb5a57527764cef616434c",
+    "large-zero.pt": "2214969b855c3d34950d932dbc48529b24656bfccd5fdd46ad26899fa53af459",
+    "pair-m4000-w800-dense.pt": "e7d93f6393c507eee9583d4f7c2ec11e0f7c56ecc6f5aad3e091dc024f731347",
+    "pair-m4000-w800-zero.pt": "9ad4b22ea34c0da58830ebb2596ee078e5d244b14ff2c83c12c9f6341ec71465",
+    "pair0-dense.pt": "4413f9e2b2f14e6f1fa1dec36d77c82d398a3452b11d0c4df2cbc2267d91990d",
+    "pair0-zero.pt": "a1fe94d317de1249ec2f6a2046dabb24b3d932386e84aa867ef62a2211799661",
+    "pair_model.py": "11c3393d633371f49f465bb05226579b45fa0198113f048d2b5d18d06725cd1d",
+    "pair_policy.py": "ac23918fa9c219faa037d2280322dfe04b6f7edfd2f929676354286aca741171",
+    "public_input.py": "3339050af86e66ef9107345a7d62265ee57f9daf8c55f40313788c8efff60231",
+    "reserve.dll": "dee42f3d27e4a255b66cea037d61851529ed285dd42e7bd0e0a8e6df59f7ab0c",
+    "small-dense.pt": "ed7fcebed4e1d228eace8c5100ffeef52a5060651fce3135c563c7ab7a977050",
+    "small-zero.pt": "585d13e9a1c78a17a637dc4d0b0fc84eaf8b0c39260c3cab225fc06f3d8f5ccc",
+    "value_model.py": "51db072e218d7da5020c668a006ee06401dba8d980adfb451a0b5ec3c2cad9c2"
+  },
+  "rule": "Choose the common configuration with the most total finishes over both heads, then the higher minimum finish count, then fewer losses of a W9 finish, fewer map-level interventions, and the earlier registered candidate. Both heads share architecture, training and operating point.",
+  "registration": "3bba8b38cfe6368e52ae258d2c78712fdef8d2f92c96821b25d919ea8124bdd1",
+  "seed": 891137103
+}

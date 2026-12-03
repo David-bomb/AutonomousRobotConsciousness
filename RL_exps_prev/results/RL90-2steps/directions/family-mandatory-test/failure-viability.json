@@ -1,0 +1,133 @@
+{
+  "role": "Privileged diagnostic replay after all principal actions were fixed; not a controller input or threshold selection.",
+  "teacher_sha": "75850468d93ae2b25c05ebc23110919049a50557330d746900c364127eb8d0c7",
+  "cases": [
+    {
+      "bank": "pick",
+      "index": 99,
+      "geometry": "75e44bb82985464887c67abd8e77437cd10912d22987d98da6b003ef5e5d3f9b",
+      "family_outcome": "SUCCESS",
+      "first": {
+        "step": 5,
+        "position": [
+          4,
+          7
+        ],
+        "state_can_finish": true,
+        "wave9_can_finish": false,
+        "alternative_can_finish": true,
+        "real_teacher_finish": "SUCCESS",
+        "physical_solution_from_alternative": "030303000000000000010101010101010102010100010101010202010100000101010101010202020203030202010101010000000000000101010105020202020201010102020303020202030302020201010202020203",
+        "viable_actions": [
+          3
+        ]
+      },
+      "first_avoidable_loss": null
+    },
+    {
+      "bank": "first",
+      "index": 76,
+      "geometry": "e2f15ed3bce356196eae5ca01611b942a0df29fe8e946438b9f2d7102c27ccfa",
+      "family_outcome": "EMPTY",
+      "first": {
+        "step": 19,
+        "position": [
+          5,
+          25
+        ],
+        "state_can_finish": false,
+        "wave9_can_finish": false,
+        "alternative_can_finish": false,
+        "real_teacher_finish": null,
+        "physical_solution_from_alternative": "",
+        "viable_actions": []
+      },
+      "first_avoidable_loss": {
+        "step": 9,
+        "position": [
+          11,
+          23
+        ],
+        "action": 3,
+        "legal_finishing_actions": [
+          2
+        ],
+        "changed": false,
+        "fuel": 32,
+        "health": 13,
+        "F": 13,
+        "R": 9
+      }
+    },
+    {
+      "bank": "second",
+      "index": 80,
+      "geometry": "4eeaabf27fc86d20f0c352edc5f84e2d246dcd09267a26c68baa37dfdc89ff66",
+      "family_outcome": "EMPTY",
+      "first": {
+        "step": 29,
+        "position": [
+          1,
+          21
+        ],
+        "state_can_finish": false,
+        "wave9_can_finish": false,
+        "alternative_can_finish": false,
+        "real_teacher_finish": null,
+        "physical_solution_from_alternative": "",
+        "viable_actions": []
+      },
+      "first_avoidable_loss": {
+        "step": 15,
+        "position": [
+          7,
+          21
+        ],
+        "action": 0,
+        "legal_finishing_actions": [
+          2
+        ],
+        "changed": false,
+        "fuel": 41,
+        "health": 21,
+        "F": 13,
+        "R": 15
+      }
+    },
+    {
+      "bank": "second",
+      "index": 92,
+      "geometry": "f44eae86b2364e327e180468c98835cfc780107f3e0f61c11b6457b7c36d8d56",
+      "family_outcome": "EMPTY",
+      "first": {
+        "step": 26,
+        "position": [
+          12,
+          11
+        ],
+        "state_can_finish": false,
+        "wave9_can_finish": false,
+        "alternative_can_finish": false,
+        "real_teacher_finish": null,
+        "physical_solution_from_alternative": "",
+        "viable_actions": []
+      },
+      "first_avoidable_loss": {
+        "step": 1,
+        "position": [
+          11,
+          17
+        ],
+        "action": 0,
+        "legal_finishing_actions": [
+          3
+        ],
+        "changed": false,
+        "fuel": 61,
+        "health": 27,
+        "F": 52,
+        "R": 24
+      }
+    }
+  ]
+}

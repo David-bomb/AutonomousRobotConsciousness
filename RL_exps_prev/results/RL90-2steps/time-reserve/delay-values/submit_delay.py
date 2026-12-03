@@ -1,0 +1,19 @@
+"""Build the evidence submission from measured and independently replayed results."""
+import json,shutil
+from banks_delay import HERE,digest,save
+def main():
+    res=json.loads((HERE/'results.json').read_bytes());w=HERE.parent/'work/delay-values/attempt-1';w.mkdir(exist_ok=True,parents=True);dst=json.loads((HERE/'delivery.json').read_bytes())['destination'];counts=res['total200'];common='delay-physical-archive'
+    msg=f"Две новые сотни, wave9 {counts['wave9']}/200, контроль k=0 {counts['zero']}/200, плотная кривая {counts['dense']}/200. Плотная политика спасла {res['dense_rescues']} и потеряла {res['dense_lost_baseline_finishes']} финишей относительно wave9."
+    def experiment(i,body,method,scope,files):
+        return dict(id=i,kind='experiment',text=body,refs=[common],files=files,details=dict(state='executed',method=method,scope=scope,reproduce='Команды и версии исходных файлов перечислены в REPRODUCE.md и delivery.json.',family='time-reserve-direction-values'))
+    records=[dict(id=common,kind='source',text='Архив полных физических маршрутов, геометрий, разметки, весов и воспроизводимой сборки обычного контроллера.',refs=[],files=['delivery.json','export-check.json','cold-check.json','README.md','REPRODUCE.md','seal.json','zero-seal.json','bank-audit.json'],details=dict(locator=dst+'/delivery.json',sha256=digest(HERE/'delivery.json'),source_type='frozen-controller-and-physical-episodes',family='time-reserve-direction-values')),
+        experiment('delay-exact-teacher','36 256 проверок стоимости решений совпали с независимой средой и Python-поиском. На отдельной серии при знании предельного времени нулевая и плотная защита дали 100/100 при 86/100 у wave9.','Чётностный поиск по станциям, независимые физические такты задержки, проверка продолжения до B. Затем закрытые полные старты со скрытым учителем.','Учебные карты; будущий маршрут использует законные безударные перемещения. Игнорирование остатка лимита — отдельная абляция.',['oracle-audit.json','stored-label-audit.json','oracle-development-a-results.json','oracle-clock-development-a-results.json','label-coverage.json']),
+        experiment('delay-model-scale','Увеличение учебной выборки с 3200 до 17 200 геометрий повысило точность выбора жизнеспособного раннего действия. Дополнительные цели отличают допустимость действий после разных физических задержек.','Совпадающие начальные параметры, обновления и примеры для обеих целей; оценка на 800 новых геометриях и 399 траекториях wave9, исключённых из обучения голов.','Состояния из физических учебных маршрутов. Точность предсказания и финиши считаются отдельно.',['train-small.json','train-large.json','prediction.json','original-boundary-predictions.json','held-shadow-precision.json','pair-m4000-w800-fit.json','scale-development-a-results.json']),
+        experiment('delay-prospective-finish',msg,'Общий критерий отбора по финишам на одной зарегистрированной сотне. Однократные штатные старты на двух других сотнях, полное независимое воспроизведение команд, проверка автономного ABI.','Две новые независимые сотни, seed 891137101 и 891137102. В deploy используются только обычное наблюдение и предыдущие фактические F/R.',['freeze.json','pick-register.json','results.json','student-pick-results.json','student-first-results.json','student-second-results.json','first-physics.json','second-physics.json','three-prior-failures.json','contract-check.json'])]
+    records[1]['files'].append('clock-counterexamples.json')
+    records[2]['files'].append('training-coverage.json')
+    for rec in records:
+        for name in rec['files']:shutil.copy2(HERE/name,w/name)
+    save(w/'submission.json',dict(summary=msg,records=records,next=['Сопоставить физический итог с независимой центральной проверкой и хранить режим знания лимита отдельно от возможностей штатного робота.']))
+    print(msg,flush=True)
+if __name__=='__main__':main()

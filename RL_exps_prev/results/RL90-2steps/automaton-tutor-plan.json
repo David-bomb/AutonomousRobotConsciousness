@@ -1,0 +1,6 @@
+{
+ "hypothesis":"A persistent adapted discrete automaton uses an early route choice that a stateless clone may learn from the public partial map, action result and the previous F/R readings. Its choice may complement wave9 even though neither solves all maps.",
+ "training":"Use only spatial training rows 0..399 for the paired pilot. For each row run four full physical outcomes: frozen wave9; persistent unseen-return until the first actual service; persistent unseen-return until wave9 first has a late plan; and persistent unseen-return only at low-slack early decisions with wave9 in between. Teacher receives only ordinary observations during driving but has private route history. No automaton or history is available to the candidate at evaluation.",
+ "measure":"Retain selected actions and physically observed inputs with the shadow teacher suggestion on the real reference trajectory. Replay raw actions in independent period-two physics. Report per-map complementarity even if the average benefit is negative. Any additional training uses rows 400..5999. Fit action distillation and a conservative selector on training maps, with separate geometry validation; all model choices precede any use of original controls.",
+ "seeds":[291130310,291130311]
+}

@@ -1,0 +1,9 @@
+{
+  "parent": "wave4 sealed 51b7192831575f572dcd726abd1e896213bf10cf9d2e13425c77dcf3c1bf3fb3",
+  "families": ["advantage", "field"],
+  "seeds": [28112761, 28112762, 28112763, 28112764],
+  "fit": "Score the thirteen fixed options per family on 80 stratified E-0016/data/train starts 0..99. Retain at most three nonzero options, ordering by finishes then smaller option id and requiring no more than one fewer finish than the paired wave4.",
+  "pick": "Evaluate retained options and wave4 on the next 100 E-0016/data/train starts 100..199. Retain at most one from each family with at least as many pick finishes as wave4. Order by pick finishes, then fit finishes, then smaller id. Register the complete source and weights before fresh development evaluation.",
+  "validation": "Test each frozen finalist on the common dev and four new 100-map banks generated from seeds 28112761, 28112762, 28112763, 28112764. Each contains 25 per tier and excludes original banks, four wave6 banks and prior new banks by transform-invariant geometry. Apply the wave6 success rule on these fresh starts: dev >=87, at least four more finishes in the combined four blocks versus frozen wave4, and no individual block more than four below wave4. Prefer the largest minimum, combined total and common dev, in order. Break exact ties by family order above.",
+  "control": "One separately sealed winner, if any, runs on I, II and III. Full-map fields, movement labels, teacher suffixes and bank identifications are for training or simulator evaluation only."
+}

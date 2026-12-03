@@ -1,0 +1,221 @@
+{
+  "source_sha256": "a9d3bc68f4593cef1df16b3b153ab8e5a290fcb0e425217a02f245d631fc3765",
+  "counts": {
+    "cell_checks": 80,
+    "actions": 3991,
+    "feasible_under_teacher": 2479,
+    "feasible_but_rollout_failed": 868,
+    "prefixes": 1280,
+    "no_feasible_action": 365,
+    "all_shortest_fail_but_longer_wins": 9,
+    "incumbent_shortest_fails_longer_wins": 10,
+    "gap_cell_checks": 42
+  },
+  "examples": [
+    {
+      "name": "train-9160100-H4-03",
+      "step": 2,
+      "position": [
+        5,
+        25
+      ],
+      "fuel": 4,
+      "health": 32,
+      "own": "3",
+      "lengths": {
+        "1": 61,
+        "2": 61,
+        "3": 59
+      },
+      "actual": {
+        "1": true,
+        "2": true,
+        "3": false
+      },
+      "all_shortest_fail_but_longer_wins": true
+    },
+    {
+      "name": "train-9160100-H4-03",
+      "step": 4,
+      "position": [
+        3,
+        24
+      ],
+      "fuel": 100,
+      "health": 31,
+      "own": "4",
+      "lengths": {
+        "0": 58,
+        "1": 58,
+        "2": 59,
+        "4": 57,
+        "5": 59
+      },
+      "actual": {
+        "0": true,
+        "1": false,
+        "2": true,
+        "4": false,
+        "5": true
+      },
+      "all_shortest_fail_but_longer_wins": true
+    },
+    {
+      "name": "train-9160100-H2-02",
+      "step": 7,
+      "position": [
+        15,
+        5
+      ],
+      "fuel": 14,
+      "health": 38,
+      "own": "3",
+      "lengths": {
+        "0": 50,
+        "2": 52,
+        "3": 52
+      },
+      "actual": {
+        "0": false,
+        "2": true,
+        "3": true
+      },
+      "all_shortest_fail_but_longer_wins": true
+    },
+    {
+      "name": "train-9160102-H4-17",
+      "step": 18,
+      "position": [
+        29,
+        9
+      ],
+      "fuel": 13,
+      "health": 15,
+      "own": "0",
+      "lengths": {
+        "0": 65,
+        "2": 67,
+        "3": 67
+      },
+      "actual": {
+        "0": false,
+        "2": true,
+        "3": false
+      },
+      "all_shortest_fail_but_longer_wins": true
+    },
+    {
+      "name": "train-9160101-H4-20",
+      "step": 37,
+      "position": [
+        12,
+        6
+      ],
+      "fuel": 92,
+      "health": 17,
+      "own": "5",
+      "lengths": {
+        "0": 88,
+        "1": 87,
+        "2": 87,
+        "3": 88,
+        "4": 88,
+        "5": 86,
+        "6": 88,
+        "7": 88
+      },
+      "actual": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": true,
+        "5": false,
+        "6": false,
+        "7": false
+      },
+      "all_shortest_fail_but_longer_wins": true
+    },
+    {
+      "name": "train-9160101-H2-10",
+      "step": 17,
+      "position": [
+        17,
+        19
+      ],
+      "fuel": 100,
+      "health": 38,
+      "own": "3",
+      "lengths": {
+        "1": 54,
+        "2": 53,
+        "3": 52,
+        "5": 54,
+        "6": 53
+      },
+      "actual": {
+        "1": true,
+        "2": false,
+        "3": false,
+        "5": false,
+        "6": false
+      },
+      "all_shortest_fail_but_longer_wins": true
+    },
+    {
+      "name": "train-9160101-H2-10",
+      "step": 18,
+      "position": [
+        16,
+        19
+      ],
+      "fuel": 99,
+      "health": 37,
+      "own": "7",
+      "lengths": {
+        "0": 52,
+        "1": 53,
+        "2": 53,
+        "3": 52,
+        "5": 53,
+        "6": 53,
+        "7": 51
+      },
+      "actual": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "5": false,
+        "6": true,
+        "7": false
+      },
+      "all_shortest_fail_but_longer_wins": true
+    },
+    {
+      "name": "train-9160102-H3-14",
+      "step": 10,
+      "position": [
+        15,
+        5
+      ],
+      "fuel": 31,
+      "health": 20,
+      "own": "1",
+      "lengths": {
+        "0": 66,
+        "1": 64,
+        "2": 66,
+        "3": 66
+      },
+      "actual": {
+        "0": false,
+        "1": false,
+        "2": true,
+        "3": false
+      },
+      "all_shortest_fail_but_longer_wins": true
+    }
+  ],
+  "output_sha256": "5a2fc953ac1390e5d121bfee71c4de8e9c69d2dcd272a499f15f0bd8a2e95155"
+}

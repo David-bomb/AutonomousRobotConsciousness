@@ -1,0 +1,6 @@
+{
+ "registered":"2026-11-28T10:29Z, before held-effect calculations",
+ "purpose":"Assess Monte Carlo instability attributable to two versus four versus eight hypothetical worlds, on the identical upstream generator stream. This is a fixed diagnostic and does not create another promotion test.",
+ "scope":"Use all 164 held and the first 160 training branches by SHA256('world-count'+geometry+':'+branch). Compare nested first 2,4,8 accepted worlds, preserving identical phases and actions. Estimate at most 60 CPU minutes from the measured four-world pilot; admit this secondary job only with >=40 minutes of working budget available after primary/terminal/prospective obligations. No change to the primary or terminal release gates.",
+ "outputs":"Within each width and on identical cases, immediate vs H24 AUC for actual gain vs actual loss; net real finishes using the primary thresholds unmodified. Number and size of sign changes relative to two worlds; 4 vs 8 and collapsed fallback where fewer worlds were accepted."
+}

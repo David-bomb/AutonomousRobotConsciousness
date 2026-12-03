@@ -1,0 +1,6 @@
+{
+  "hypothesis":"The layout generator leaves all interior odd-odd cells open and its grid of odd-cell centers connected even before inserting loops or rooms. Every graph bridge surviving observed walls is therefore open. Observed passages at even-even coordinates also constrain which neighboring cells its loop or room generator could have opened. These properties can certify a complete exit or service route before observing every tile on that route.",
+  "inference":"Start each decision with the ordinary memory, known goal and dimensions. Derive logical consequences in a separate scratch board. The external memory, gauge measurements, and input to the baseline remain ordinary. For each geometry compare every derived road and wall with the actual layout during training. Use independent fresh verification on terminal routes.",
+  "selection":"Train or select among policies that switch to a provable route to B or a measured service. Prioritize physical finishes. Fit80 and pick100, then two new balanced hundreds (seeds below). Require no losing hundred and four additional wins before opening another central transfer suite.",
+  "seeds":[291129910,291129911]
+}

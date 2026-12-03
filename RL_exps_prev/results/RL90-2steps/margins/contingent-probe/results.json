@@ -1,0 +1,682 @@
+{
+  "stages": {
+    "physical": {
+      "maps": 48,
+      "trips": 288,
+      "actions": 163902,
+      "summary": {
+        "plan-old": {
+          "outcomes": {
+            "SUCCESS": 43,
+            "EMPTY": 5
+          },
+          "first": 46,
+          "both": 44
+        },
+        "plan-distance": {
+          "outcomes": {
+            "SUCCESS": 43,
+            "EMPTY": 5
+          },
+          "first": 46,
+          "both": 44
+        },
+        "plan-window": {
+          "outcomes": {
+            "SUCCESS": 43,
+            "EMPTY": 5
+          },
+          "first": 46,
+          "both": 44
+        },
+        "adapt-old": {
+          "outcomes": {
+            "SUCCESS": 43,
+            "EMPTY": 4,
+            "BROKEN": 1
+          },
+          "first": 47,
+          "both": 44
+        },
+        "adapt-distance": {
+          "outcomes": {
+            "SUCCESS": 43,
+            "EMPTY": 4,
+            "BROKEN": 1
+          },
+          "first": 47,
+          "both": 44
+        },
+        "adapt-window": {
+          "outcomes": {
+            "SUCCESS": 43,
+            "EMPTY": 4,
+            "BROKEN": 1
+          },
+          "first": 47,
+          "both": 44
+        }
+      },
+      "pairs": {
+        "plan-old/plan-distance": {
+          "rescued": [],
+          "lost": [],
+          "different_actions": []
+        },
+        "plan-old/plan-window": {
+          "rescued": [],
+          "lost": [],
+          "different_actions": []
+        },
+        "plan-distance/plan-window": {
+          "rescued": [],
+          "lost": [],
+          "different_actions": []
+        },
+        "adapt-old/adapt-distance": {
+          "rescued": [],
+          "lost": [],
+          "different_actions": []
+        },
+        "adapt-old/adapt-window": {
+          "rescued": [],
+          "lost": [],
+          "different_actions": []
+        },
+        "adapt-distance/adapt-window": {
+          "rescued": [],
+          "lost": [],
+          "different_actions": []
+        }
+      },
+      "statistics": {
+        "views": 764,
+        "upstream_equal": 48,
+        "first_action_values": 1819,
+        "window_gain_sum": 0.11892858301672518,
+        "oracle_gap_sum": 1.6300168974186822,
+        "old_minus_full_sum": 0.23129564106896783,
+        "window_improves": 248,
+        "per_world_optimistic": 725,
+        "legacy_above_full": 293,
+        "legacy_below_full": 406
+      }
+    },
+    "physical-mixed": {
+      "maps": 48,
+      "trips": 480,
+      "actions": 273170,
+      "summary": {
+        "plan-old": {
+          "outcomes": {
+            "SUCCESS": 43,
+            "EMPTY": 5
+          },
+          "first": 46,
+          "both": 44
+        },
+        "plan-distance": {
+          "outcomes": {
+            "SUCCESS": 43,
+            "EMPTY": 5
+          },
+          "first": 46,
+          "both": 44
+        },
+        "plan-window": {
+          "outcomes": {
+            "SUCCESS": 43,
+            "EMPTY": 5
+          },
+          "first": 46,
+          "both": 44
+        },
+        "plan-distance-all": {
+          "outcomes": {
+            "SUCCESS": 43,
+            "EMPTY": 5
+          },
+          "first": 46,
+          "both": 44
+        },
+        "plan-window-all": {
+          "outcomes": {
+            "SUCCESS": 43,
+            "EMPTY": 5
+          },
+          "first": 46,
+          "both": 44
+        },
+        "adapt-old": {
+          "outcomes": {
+            "SUCCESS": 43,
+            "EMPTY": 4,
+            "BROKEN": 1
+          },
+          "first": 47,
+          "both": 44
+        },
+        "adapt-distance": {
+          "outcomes": {
+            "SUCCESS": 43,
+            "EMPTY": 4,
+            "BROKEN": 1
+          },
+          "first": 47,
+          "both": 44
+        },
+        "adapt-window": {
+          "outcomes": {
+            "SUCCESS": 43,
+            "EMPTY": 4,
+            "BROKEN": 1
+          },
+          "first": 47,
+          "both": 44
+        },
+        "adapt-distance-all": {
+          "outcomes": {
+            "SUCCESS": 43,
+            "EMPTY": 4,
+            "BROKEN": 1
+          },
+          "first": 47,
+          "both": 44
+        },
+        "adapt-window-all": {
+          "outcomes": {
+            "SUCCESS": 43,
+            "EMPTY": 4,
+            "BROKEN": 1
+          },
+          "first": 47,
+          "both": 44
+        }
+      },
+      "pairs": {
+        "plan-old/plan-distance": {
+          "rescued": [],
+          "lost": [],
+          "different_actions": []
+        },
+        "plan-old/plan-window": {
+          "rescued": [],
+          "lost": [],
+          "different_actions": []
+        },
+        "plan-old/plan-distance-all": {
+          "rescued": [],
+          "lost": [],
+          "different_actions": []
+        },
+        "plan-old/plan-window-all": {
+          "rescued": [],
+          "lost": [],
+          "different_actions": []
+        },
+        "plan-distance/plan-window": {
+          "rescued": [],
+          "lost": [],
+          "different_actions": []
+        },
+        "plan-distance/plan-distance-all": {
+          "rescued": [],
+          "lost": [],
+          "different_actions": []
+        },
+        "plan-distance/plan-window-all": {
+          "rescued": [],
+          "lost": [],
+          "different_actions": []
+        },
+        "plan-window/plan-distance-all": {
+          "rescued": [],
+          "lost": [],
+          "different_actions": []
+        },
+        "plan-window/plan-window-all": {
+          "rescued": [],
+          "lost": [],
+          "different_actions": []
+        },
+        "plan-distance-all/plan-window-all": {
+          "rescued": [],
+          "lost": [],
+          "different_actions": []
+        },
+        "adapt-old/adapt-distance": {
+          "rescued": [],
+          "lost": [],
+          "different_actions": []
+        },
+        "adapt-old/adapt-window": {
+          "rescued": [],
+          "lost": [],
+          "different_actions": []
+        },
+        "adapt-old/adapt-distance-all": {
+          "rescued": [],
+          "lost": [],
+          "different_actions": []
+        },
+        "adapt-old/adapt-window-all": {
+          "rescued": [],
+          "lost": [],
+          "different_actions": []
+        },
+        "adapt-distance/adapt-window": {
+          "rescued": [],
+          "lost": [],
+          "different_actions": []
+        },
+        "adapt-distance/adapt-distance-all": {
+          "rescued": [],
+          "lost": [],
+          "different_actions": []
+        },
+        "adapt-distance/adapt-window-all": {
+          "rescued": [],
+          "lost": [],
+          "different_actions": []
+        },
+        "adapt-window/adapt-distance-all": {
+          "rescued": [],
+          "lost": [],
+          "different_actions": []
+        },
+        "adapt-window/adapt-window-all": {
+          "rescued": [],
+          "lost": [],
+          "different_actions": []
+        },
+        "adapt-distance-all/adapt-window-all": {
+          "rescued": [],
+          "lost": [],
+          "different_actions": []
+        }
+      },
+      "statistics": {
+        "views": 764,
+        "upstream_equal": 48,
+        "first_action_values": 1819,
+        "window_gain_sum": 0.1305340327185517,
+        "oracle_gap_sum": 1.7563320208418127,
+        "old_minus_full_sum": 0.35761076449211704,
+        "window_improves": 234,
+        "per_world_optimistic": 725,
+        "legacy_above_full": 313,
+        "legacy_below_full": 384,
+        "group_values_recomputed": 56538,
+        "readings_with_window_action_gain": 322
+      }
+    },
+    "physical-replication": {
+      "maps": 48,
+      "trips": 480,
+      "actions": 370390,
+      "summary": {
+        "plan-old": {
+          "outcomes": {
+            "SUCCESS": 43,
+            "EMPTY": 5
+          },
+          "first": 45,
+          "both": 44
+        },
+        "plan-distance": {
+          "outcomes": {
+            "SUCCESS": 43,
+            "EMPTY": 5
+          },
+          "first": 45,
+          "both": 44
+        },
+        "plan-window": {
+          "outcomes": {
+            "SUCCESS": 43,
+            "EMPTY": 5
+          },
+          "first": 45,
+          "both": 44
+        },
+        "plan-distance-all": {
+          "outcomes": {
+            "SUCCESS": 43,
+            "EMPTY": 5
+          },
+          "first": 45,
+          "both": 44
+        },
+        "plan-window-all": {
+          "outcomes": {
+            "SUCCESS": 43,
+            "EMPTY": 5
+          },
+          "first": 45,
+          "both": 44
+        },
+        "adapt-old": {
+          "outcomes": {
+            "SUCCESS": 40,
+            "EMPTY": 8
+          },
+          "first": 44,
+          "both": 41
+        },
+        "adapt-distance": {
+          "outcomes": {
+            "SUCCESS": 40,
+            "EMPTY": 8
+          },
+          "first": 44,
+          "both": 41
+        },
+        "adapt-window": {
+          "outcomes": {
+            "SUCCESS": 40,
+            "EMPTY": 8
+          },
+          "first": 44,
+          "both": 41
+        },
+        "adapt-distance-all": {
+          "outcomes": {
+            "SUCCESS": 40,
+            "EMPTY": 8
+          },
+          "first": 44,
+          "both": 41
+        },
+        "adapt-window-all": {
+          "outcomes": {
+            "SUCCESS": 40,
+            "EMPTY": 8
+          },
+          "first": 44,
+          "both": 41
+        }
+      },
+      "pairs": {
+        "plan-old/plan-distance": {
+          "rescued": [],
+          "lost": [],
+          "different_actions": []
+        },
+        "plan-old/plan-window": {
+          "rescued": [],
+          "lost": [],
+          "different_actions": []
+        },
+        "plan-old/plan-distance-all": {
+          "rescued": [],
+          "lost": [],
+          "different_actions": []
+        },
+        "plan-old/plan-window-all": {
+          "rescued": [],
+          "lost": [],
+          "different_actions": []
+        },
+        "plan-distance/plan-window": {
+          "rescued": [],
+          "lost": [],
+          "different_actions": []
+        },
+        "plan-distance/plan-distance-all": {
+          "rescued": [],
+          "lost": [],
+          "different_actions": []
+        },
+        "plan-distance/plan-window-all": {
+          "rescued": [],
+          "lost": [],
+          "different_actions": []
+        },
+        "plan-window/plan-distance-all": {
+          "rescued": [],
+          "lost": [],
+          "different_actions": []
+        },
+        "plan-window/plan-window-all": {
+          "rescued": [],
+          "lost": [],
+          "different_actions": []
+        },
+        "plan-distance-all/plan-window-all": {
+          "rescued": [],
+          "lost": [],
+          "different_actions": []
+        },
+        "adapt-old/adapt-distance": {
+          "rescued": [],
+          "lost": [],
+          "different_actions": []
+        },
+        "adapt-old/adapt-window": {
+          "rescued": [],
+          "lost": [],
+          "different_actions": []
+        },
+        "adapt-old/adapt-distance-all": {
+          "rescued": [],
+          "lost": [],
+          "different_actions": []
+        },
+        "adapt-old/adapt-window-all": {
+          "rescued": [],
+          "lost": [],
+          "different_actions": []
+        },
+        "adapt-distance/adapt-window": {
+          "rescued": [],
+          "lost": [],
+          "different_actions": []
+        },
+        "adapt-distance/adapt-distance-all": {
+          "rescued": [],
+          "lost": [],
+          "different_actions": []
+        },
+        "adapt-distance/adapt-window-all": {
+          "rescued": [],
+          "lost": [],
+          "different_actions": []
+        },
+        "adapt-window/adapt-distance-all": {
+          "rescued": [],
+          "lost": [],
+          "different_actions": []
+        },
+        "adapt-window/adapt-window-all": {
+          "rescued": [],
+          "lost": [],
+          "different_actions": []
+        },
+        "adapt-distance-all/adapt-window-all": {
+          "rescued": [],
+          "lost": [],
+          "different_actions": []
+        }
+      },
+      "statistics": {
+        "views": 756,
+        "upstream_equal": 48,
+        "first_action_values": 1930,
+        "window_gain_sum": 0.7240583055740459,
+        "oracle_gap_sum": 1.5732307130048402,
+        "old_minus_full_sum": 0.6611099721488819,
+        "window_improves": 239,
+        "per_world_optimistic": 693,
+        "legacy_above_full": 355,
+        "legacy_below_full": 316,
+        "group_values_recomputed": 58919,
+        "readings_with_window_action_gain": 337
+      }
+    }
+  },
+  "combined": {
+    "maps": 96,
+    "counts": {
+      "plan-old": {
+        "outcomes": {
+          "SUCCESS": 86,
+          "EMPTY": 10
+        },
+        "first": 91,
+        "both": 88
+      },
+      "plan-distance": {
+        "outcomes": {
+          "SUCCESS": 86,
+          "EMPTY": 10
+        },
+        "first": 91,
+        "both": 88
+      },
+      "plan-window": {
+        "outcomes": {
+          "SUCCESS": 86,
+          "EMPTY": 10
+        },
+        "first": 91,
+        "both": 88
+      },
+      "plan-distance-all": {
+        "outcomes": {
+          "SUCCESS": 86,
+          "EMPTY": 10
+        },
+        "first": 91,
+        "both": 88
+      },
+      "plan-window-all": {
+        "outcomes": {
+          "SUCCESS": 86,
+          "EMPTY": 10
+        },
+        "first": 91,
+        "both": 88
+      },
+      "adapt-old": {
+        "outcomes": {
+          "SUCCESS": 83,
+          "EMPTY": 12,
+          "BROKEN": 1
+        },
+        "first": 91,
+        "both": 85
+      },
+      "adapt-distance": {
+        "outcomes": {
+          "SUCCESS": 83,
+          "EMPTY": 12,
+          "BROKEN": 1
+        },
+        "first": 91,
+        "both": 85
+      },
+      "adapt-window": {
+        "outcomes": {
+          "SUCCESS": 83,
+          "EMPTY": 12,
+          "BROKEN": 1
+        },
+        "first": 91,
+        "both": 85
+      },
+      "adapt-distance-all": {
+        "outcomes": {
+          "SUCCESS": 83,
+          "EMPTY": 12,
+          "BROKEN": 1
+        },
+        "first": 91,
+        "both": 85
+      },
+      "adapt-window-all": {
+        "outcomes": {
+          "SUCCESS": 83,
+          "EMPTY": 12,
+          "BROKEN": 1
+        },
+        "first": 91,
+        "both": 85
+      }
+    },
+    "pairs": {
+      "plan-distance": {
+        "changed": [],
+        "rescued": [],
+        "lost": []
+      },
+      "plan-window": {
+        "changed": [],
+        "rescued": [],
+        "lost": []
+      },
+      "plan-distance-all": {
+        "changed": [],
+        "rescued": [],
+        "lost": []
+      },
+      "plan-window-all": {
+        "changed": [],
+        "rescued": [],
+        "lost": []
+      },
+      "adapt-distance": {
+        "changed": [],
+        "rescued": [],
+        "lost": []
+      },
+      "adapt-window": {
+        "changed": [],
+        "rescued": [],
+        "lost": []
+      },
+      "adapt-distance-all": {
+        "changed": [],
+        "rescued": [],
+        "lost": []
+      },
+      "adapt-window-all": {
+        "changed": [],
+        "rescued": [],
+        "lost": []
+      }
+    },
+    "diagnostics": {
+      "views": 1520,
+      "upstream_equal": 96,
+      "first_action_values": 3749,
+      "window_gain_sum": 0.8545923382925976,
+      "oracle_gap_sum": 3.329562733846653,
+      "old_minus_full_sum": 1.018720736640999,
+      "window_improves": 473,
+      "per_world_optimistic": 1418,
+      "legacy_above_full": 668,
+      "legacy_below_full": 700,
+      "group_values_recomputed": 115457,
+      "readings_with_window_action_gain": 659
+    }
+  },
+  "independent_replay": {
+    "trips": 1248,
+    "actions": 807462
+  },
+  "original_train_sha256": "524c9b98b433779eb5cf51cbb654fe59c8a15ed78338deae6dd442785e2db0f5",
+  "parent_hashes": {
+    "common.py": "2730f1d2d1f31a90fd9dd96cfe2281344d059a79a1302afc889f47d78667d455",
+    "maps.bin": "da0bdeab3cbc2dc0dd4b5f3ea0a50a6346f6dc0f88ddb3506d5935c1690f1d6d",
+    "probe.dll": "e6b5973a6d53cda8bf0b8fa1d9afe7543f5634e92ac88fb0792638f472d6d7a4",
+    "seal.json": "d275cf0f34b3bbaffe6164d02e0a0d5ba326d469e91c5c59785f9eca6cab94e1",
+    "topology.py": "2e41d3d02a668828c3db0bc38e5c509d77d7d71f562c44f28e02838c9b0ee5fe",
+    "weights.json": "7980b114aaf8d54b2dbe9187724892d77d1c8550102e59aeeb0d83655f26fbbb"
+  },
+  "particle_audit": {
+    "first_observations_verified": 56,
+    "two_step_physics": 896,
+    "second_collisions": 622,
+    "particle_worlds": 27
+  }
+}

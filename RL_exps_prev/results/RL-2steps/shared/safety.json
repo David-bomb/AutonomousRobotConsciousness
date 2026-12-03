@@ -1,0 +1,75 @@
+{
+  "seed": 1616,
+  "train_maps": 320,
+  "held_maps": 80,
+  "training_states": 26371,
+  "default_fatal_training": 730,
+  "held_parts": [
+    "safety-0080.npz",
+    "safety-0140.npz",
+    "safety-0150.npz",
+    "safety-0170.npz",
+    "safety-0190.npz",
+    "safety-0220.npz",
+    "safety-0230.npz",
+    "safety-0390.npz"
+  ],
+  "source": "452cfee54a49ce335035d53ad70c06cd101b07831dfd3020a4709b6e27d04b7d",
+  "checkpoints": [
+    {
+      "step": 450,
+      "sha256": "90fb76abad6dd7603e2371872c170381ac6251897d4647ed63f6410af2690eb1",
+      "held_geometry_result": {
+        "sensor": {
+          "fatal_n": 216,
+          "retained_after_default_fatal": 157,
+          "preserved_when_default_viable": 1910,
+          "viable_default_n": 2230,
+          "downhill_when_default_fatal": 167
+        },
+        "viability": {
+          "fatal_n": 216,
+          "retained_after_default_fatal": 146,
+          "preserved_when_default_viable": 2115,
+          "viable_default_n": 2230,
+          "downhill_when_default_fatal": 139
+        },
+        "combined": {
+          "fatal_n": 216,
+          "retained_after_default_fatal": 156,
+          "preserved_when_default_viable": 1942,
+          "viable_default_n": 2230,
+          "downhill_when_default_fatal": 166
+        }
+      }
+    },
+    {
+      "step": 1800,
+      "sha256": "1046ab3f0687d3a75b4b3bf56b6e91188e0468f6492bab523daf5e4b45e6711e",
+      "held_geometry_result": {
+        "sensor": {
+          "fatal_n": 216,
+          "retained_after_default_fatal": 155,
+          "preserved_when_default_viable": 1899,
+          "viable_default_n": 2230,
+          "downhill_when_default_fatal": 166
+        },
+        "viability": {
+          "fatal_n": 216,
+          "retained_after_default_fatal": 148,
+          "preserved_when_default_viable": 2070,
+          "viable_default_n": 2230,
+          "downhill_when_default_fatal": 140
+        },
+        "combined": {
+          "fatal_n": 216,
+          "retained_after_default_fatal": 156,
+          "preserved_when_default_viable": 1924,
+          "viable_default_n": 2230,
+          "downhill_when_default_fatal": 167
+        }
+      }
+    }
+  ],
+  "selected": 450
+}

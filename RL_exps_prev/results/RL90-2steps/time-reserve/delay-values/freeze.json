@@ -1,0 +1,82 @@
+{
+  "entries": {
+    "zero": [
+      "ensemble-zero",
+      "early"
+    ],
+    "dense": [
+      "ensemble-dense",
+      "early"
+    ]
+  },
+  "chosen": {
+    "prefix": "ensemble",
+    "config": "early",
+    "arms": {
+      "zero": "c3-zero",
+      "dense": "c3-dense"
+    }
+  },
+  "frozen_utc": "2026-11-28T09:46:02.140052+00:00",
+  "held_results_present_at_freeze": 0,
+  "pick_rule": "Choose the common configuration with the most total finishes over both heads, then the higher minimum finish count, then fewer losses of a W9 finish, fewer map-level interventions, and the earlier registered candidate. Both heads share architecture, training and operating point.",
+  "pick_ranks": [
+    [
+      170,
+      84,
+      -6,
+      -15,
+      0
+    ],
+    [
+      165,
+      81,
+      -13,
+      -49,
+      -1
+    ],
+    [
+      165,
+      82,
+      -9,
+      -26,
+      -2
+    ],
+    [
+      170,
+      85,
+      -4,
+      -6,
+      -3
+    ],
+    [
+      148,
+      73,
+      -26,
+      -67,
+      -4
+    ]
+  ],
+  "pick_result": "de56f0b254f70a7d48715055b4d6a0be88be5b201795865736c2fb468233ff72",
+  "pick_registration": "2d131292d54a84de78e85d6d9945efa89fb359d8739c3d590cad847ff67b2b4c",
+  "prospective": "3bba8b38cfe6368e52ae258d2c78712fdef8d2f92c96821b25d919ea8124bdd1",
+  "runtime": {
+    "entry_delay.py": "dbfc22e6d7e4297494d716b63f26bbd4bd715408c17c5f15943421424b004004",
+    "infer_delay.py": "21517dbe83de7e88e4bca90655f7b20c11f1735667ad5816fef3cd852c97ca0b",
+    "pair_policy.py": "ac23918fa9c219faa037d2280322dfe04b6f7edfd2f929676354286aca741171",
+    "pair_model.py": "11c3393d633371f49f465bb05226579b45fa0198113f048d2b5d18d06725cd1d",
+    "value_model.py": "51db072e218d7da5020c668a006ee06401dba8d980adfb451a0b5ec3c2cad9c2",
+    "public_input.py": "3339050af86e66ef9107345a7d62265ee57f9daf8c55f40313788c8efff60231",
+    "reserve.dll": "dee42f3d27e4a255b66cea037d61851529ed285dd42e7bd0e0a8e6df59f7ab0c",
+    "large-zero.pt": "2214969b855c3d34950d932dbc48529b24656bfccd5fdd46ad26899fa53af459",
+    "large-dense.pt": "b6e8cf475229356aa1a43b1c41784d3bb77c84fd0edb5a57527764cef616434c",
+    "small-zero.pt": "585d13e9a1c78a17a637dc4d0b0fc84eaf8b0c39260c3cab225fc06f3d8f5ccc",
+    "small-dense.pt": "ed7fcebed4e1d228eace8c5100ffeef52a5060651fce3135c563c7ab7a977050"
+  },
+  "family_seal": "61c9d5e171b1deb13f05bef335d318be282b8d6d5fa1d34b19e0ace2675154f0",
+  "station_proof": "0025646a76ee29220963df3aa349a6be81ae7098724cf3e0a36f6fb6c30287f3",
+  "external_seeds": [
+    891137101,
+    891137102
+  ]
+}

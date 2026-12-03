@@ -1,0 +1,1467 @@
+{
+  "source": "teacher-options.jsonl",
+  "sha256": "d45fc5aa524d0cb87916f9020da44326feddcf91e3fdb9898c0fa1a118889462",
+  "roots": 34,
+  "counts": {
+    "unique_trajectories": 96,
+    "physical_actions": 157484
+  },
+  "outcomes": {
+    "parent": {
+      "n": 34,
+      "success": 17,
+      "rescued": 0,
+      "lost": 0,
+      "edited": 0,
+      "swaps": 0
+    },
+    "one": {
+      "n": 34,
+      "success": 18,
+      "rescued": 1,
+      "lost": 0,
+      "edited": 21,
+      "swaps": 21
+    },
+    "eight": {
+      "n": 34,
+      "success": 19,
+      "rescued": 2,
+      "lost": 0,
+      "edited": 21,
+      "swaps": 111
+    },
+    "twentyfour": {
+      "n": 34,
+      "success": 26,
+      "rescued": 9,
+      "lost": 0,
+      "edited": 21,
+      "swaps": 172
+    },
+    "service": {
+      "n": 34,
+      "success": 25,
+      "rescued": 8,
+      "lost": 0,
+      "edited": 21,
+      "swaps": 165
+    },
+    "complete": {
+      "n": 34,
+      "success": 34,
+      "rescued": 17,
+      "lost": 0,
+      "edited": 22,
+      "swaps": 560
+    }
+  },
+  "exceptions": [
+    {
+      "geometry": "e6d7e60febb9290984688cb038bde7827dbc3b99220f5c28cd426c9bc47882e2",
+      "name": "spatial-large-9163168-H4-04",
+      "group": "natural_loss",
+      "step": 1722,
+      "policy": "complete",
+      "status": "SUCCESS",
+      "parent": "BROKEN",
+      "steps": 1850,
+      "parent_steps": 1772,
+      "first_edit": {
+        "step": 1722,
+        "refuels": 20,
+        "repairs": 17,
+        "stock": [
+          70,
+          25
+        ],
+        "sensor": [
+          30,
+          49
+        ],
+        "position": [
+          12,
+          27
+        ],
+        "goal_delta": [
+          -4,
+          -14
+        ]
+      },
+      "first_moves": [
+        "EAST",
+        "WEST"
+      ],
+      "changes": 35,
+      "trajectory_sha": "e5b7db764d6336794baa574bf09b96fb6d34de321e178f99c6664855e5f82293"
+    },
+    {
+      "geometry": "990c86884bd09bacd2638d1a6210a78707260894dd25e6880b726ac68dae4e44",
+      "name": "spatial-large-9163168-H4-20",
+      "group": "natural_loss",
+      "step": 979,
+      "policy": "twentyfour",
+      "status": "SUCCESS",
+      "parent": "EMPTY",
+      "steps": 1209,
+      "parent_steps": 1029,
+      "first_edit": {
+        "step": 979,
+        "refuels": 11,
+        "repairs": 12,
+        "stock": [
+          50,
+          77
+        ],
+        "sensor": [
+          49,
+          33
+        ],
+        "position": [
+          21,
+          19
+        ],
+        "goal_delta": [
+          -18,
+          -7
+        ]
+      },
+      "first_moves": [
+        "NORTH",
+        "EAST"
+      ],
+      "changes": 6,
+      "trajectory_sha": "6b1f97fcf86a9e1c795da086388af8a6087b14a285f9db63b7ebbe19dbc06df4"
+    },
+    {
+      "geometry": "990c86884bd09bacd2638d1a6210a78707260894dd25e6880b726ac68dae4e44",
+      "name": "spatial-large-9163168-H4-20",
+      "group": "natural_loss",
+      "step": 979,
+      "policy": "service",
+      "status": "SUCCESS",
+      "parent": "EMPTY",
+      "steps": 1209,
+      "parent_steps": 1029,
+      "first_edit": {
+        "step": 979,
+        "refuels": 11,
+        "repairs": 12,
+        "stock": [
+          50,
+          77
+        ],
+        "sensor": [
+          49,
+          33
+        ],
+        "position": [
+          21,
+          19
+        ],
+        "goal_delta": [
+          -18,
+          -7
+        ]
+      },
+      "first_moves": [
+        "NORTH",
+        "EAST"
+      ],
+      "changes": 6,
+      "trajectory_sha": "6b1f97fcf86a9e1c795da086388af8a6087b14a285f9db63b7ebbe19dbc06df4"
+    },
+    {
+      "geometry": "990c86884bd09bacd2638d1a6210a78707260894dd25e6880b726ac68dae4e44",
+      "name": "spatial-large-9163168-H4-20",
+      "group": "natural_loss",
+      "step": 979,
+      "policy": "complete",
+      "status": "SUCCESS",
+      "parent": "EMPTY",
+      "steps": 1065,
+      "parent_steps": 1029,
+      "first_edit": {
+        "step": 979,
+        "refuels": 11,
+        "repairs": 12,
+        "stock": [
+          50,
+          77
+        ],
+        "sensor": [
+          49,
+          33
+        ],
+        "position": [
+          21,
+          19
+        ],
+        "goal_delta": [
+          -18,
+          -7
+        ]
+      },
+      "first_moves": [
+        "NORTH",
+        "EAST"
+      ],
+      "changes": 18,
+      "trajectory_sha": "4623f838e554729b38e2b7242dae21c3f62bd0525d314e1a36bc7f99b986e419"
+    },
+    {
+      "geometry": "02b01b07ddb3350c866a646723dae0c653c6a5426e19434b0cb939dc653a4ccf",
+      "name": "spatial-large-9163169-H1-19",
+      "group": "natural_loss",
+      "step": 767,
+      "policy": "eight",
+      "status": "SUCCESS",
+      "parent": "EMPTY",
+      "steps": 794,
+      "parent_steps": 794,
+      "first_edit": {
+        "step": 767,
+        "refuels": 17,
+        "repairs": 8,
+        "stock": [
+          27,
+          52
+        ],
+        "sensor": [
+          51,
+          56
+        ],
+        "position": [
+          4,
+          1
+        ],
+        "goal_delta": [
+          1,
+          2
+        ]
+      },
+      "first_moves": [
+        "WEST",
+        "EAST"
+      ],
+      "changes": 6,
+      "trajectory_sha": "d48440d58bbc9481f3bd01c53958e595b2a67e3620ef174a8793958b8f650874"
+    },
+    {
+      "geometry": "02b01b07ddb3350c866a646723dae0c653c6a5426e19434b0cb939dc653a4ccf",
+      "name": "spatial-large-9163169-H1-19",
+      "group": "natural_loss",
+      "step": 767,
+      "policy": "twentyfour",
+      "status": "SUCCESS",
+      "parent": "EMPTY",
+      "steps": 794,
+      "parent_steps": 794,
+      "first_edit": {
+        "step": 767,
+        "refuels": 17,
+        "repairs": 8,
+        "stock": [
+          27,
+          52
+        ],
+        "sensor": [
+          51,
+          56
+        ],
+        "position": [
+          4,
+          1
+        ],
+        "goal_delta": [
+          1,
+          2
+        ]
+      },
+      "first_moves": [
+        "WEST",
+        "EAST"
+      ],
+      "changes": 6,
+      "trajectory_sha": "d48440d58bbc9481f3bd01c53958e595b2a67e3620ef174a8793958b8f650874"
+    },
+    {
+      "geometry": "02b01b07ddb3350c866a646723dae0c653c6a5426e19434b0cb939dc653a4ccf",
+      "name": "spatial-large-9163169-H1-19",
+      "group": "natural_loss",
+      "step": 767,
+      "policy": "service",
+      "status": "SUCCESS",
+      "parent": "EMPTY",
+      "steps": 794,
+      "parent_steps": 794,
+      "first_edit": {
+        "step": 767,
+        "refuels": 17,
+        "repairs": 8,
+        "stock": [
+          27,
+          52
+        ],
+        "sensor": [
+          51,
+          56
+        ],
+        "position": [
+          4,
+          1
+        ],
+        "goal_delta": [
+          1,
+          2
+        ]
+      },
+      "first_moves": [
+        "WEST",
+        "EAST"
+      ],
+      "changes": 6,
+      "trajectory_sha": "d48440d58bbc9481f3bd01c53958e595b2a67e3620ef174a8793958b8f650874"
+    },
+    {
+      "geometry": "02b01b07ddb3350c866a646723dae0c653c6a5426e19434b0cb939dc653a4ccf",
+      "name": "spatial-large-9163169-H1-19",
+      "group": "natural_loss",
+      "step": 767,
+      "policy": "complete",
+      "status": "SUCCESS",
+      "parent": "EMPTY",
+      "steps": 794,
+      "parent_steps": 794,
+      "first_edit": {
+        "step": 767,
+        "refuels": 17,
+        "repairs": 8,
+        "stock": [
+          27,
+          52
+        ],
+        "sensor": [
+          51,
+          56
+        ],
+        "position": [
+          4,
+          1
+        ],
+        "goal_delta": [
+          1,
+          2
+        ]
+      },
+      "first_moves": [
+        "WEST",
+        "EAST"
+      ],
+      "changes": 6,
+      "trajectory_sha": "d48440d58bbc9481f3bd01c53958e595b2a67e3620ef174a8793958b8f650874"
+    },
+    {
+      "geometry": "4c545f9c6c1cb47693f02fcaec2fccef1b1919b071421023224551ff645525b2",
+      "name": "spatial-large-9163169-H3-09",
+      "group": "natural_loss",
+      "step": 1442,
+      "policy": "complete",
+      "status": "SUCCESS",
+      "parent": "BROKEN",
+      "steps": 1576,
+      "parent_steps": 1492,
+      "first_edit": {
+        "step": 1442,
+        "refuels": 21,
+        "repairs": 18,
+        "stock": [
+          56,
+          25
+        ],
+        "sensor": [
+          44,
+          50
+        ],
+        "position": [
+          2,
+          3
+        ],
+        "goal_delta": [
+          -1,
+          13
+        ]
+      },
+      "first_moves": [
+        "EAST",
+        "WEST"
+      ],
+      "changes": 59,
+      "trajectory_sha": "e06f4d79f254e8c023fcb62612a82f15876dd6a095ea8f667386ae80257b3989"
+    },
+    {
+      "geometry": "e9d21b7a74efe9fd114a9b6ea78a3a8300a2b3a9fea7b1c24141bc0f79406deb",
+      "name": "spatial-large-9163169-H4-22",
+      "group": "natural_loss",
+      "step": 305,
+      "policy": "complete",
+      "status": "SUCCESS",
+      "parent": "EMPTY",
+      "steps": 437,
+      "parent_steps": 355,
+      "first_edit": {
+        "step": 305,
+        "refuels": 4,
+        "repairs": 4,
+        "stock": [
+          50,
+          65
+        ],
+        "sensor": [
+          50,
+          71
+        ],
+        "position": [
+          11,
+          7
+        ],
+        "goal_delta": [
+          0,
+          12
+        ]
+      },
+      "first_moves": [
+        "EAST",
+        "NORTH"
+      ],
+      "changes": 43,
+      "trajectory_sha": "4f1e969cce4eb4b8709ad20dd0df5bb191b4700629cfa896d433542d9c0721b1"
+    },
+    {
+      "geometry": "39232d6656105bea9f56ef213eca5d1018eccea34857ea6668c4f4f06c7e0eb1",
+      "name": "spatial-large-9163170-H2-14",
+      "group": "natural_loss",
+      "step": 709,
+      "policy": "complete",
+      "status": "SUCCESS",
+      "parent": "EMPTY",
+      "steps": 847,
+      "parent_steps": 759,
+      "first_edit": {
+        "step": 709,
+        "refuels": 10,
+        "repairs": 9,
+        "stock": [
+          50,
+          73
+        ],
+        "sensor": [
+          50,
+          54
+        ],
+        "position": [
+          23,
+          18
+        ],
+        "goal_delta": [
+          0,
+          4
+        ]
+      },
+      "first_moves": [
+        "SOUTH",
+        "NORTH"
+      ],
+      "changes": 66,
+      "trajectory_sha": "7e67257babe7309981add94eeda44209649447b036291446925151a19df5c2c3"
+    },
+    {
+      "geometry": "0d787a3b069d014569c852f808c677ca14398088231de2944f9107735f33a007",
+      "name": "spatial-large-9163170-H3-07",
+      "group": "natural_loss",
+      "step": 3667,
+      "policy": "twentyfour",
+      "status": "SUCCESS",
+      "parent": "BROKEN",
+      "steps": 3687,
+      "parent_steps": 3688,
+      "first_edit": {
+        "step": 3667,
+        "refuels": 52,
+        "repairs": 24,
+        "stock": [
+          39,
+          11
+        ],
+        "sensor": [
+          8,
+          25
+        ],
+        "position": [
+          29,
+          3
+        ],
+        "goal_delta": [
+          0,
+          4
+        ]
+      },
+      "first_moves": [
+        "EAST",
+        "WEST"
+      ],
+      "changes": 7,
+      "trajectory_sha": "130eaa3bd4b2e0b824fee557d7de7fa08d66ce5e7920eb09d0cdd3c1cb99f32a"
+    },
+    {
+      "geometry": "0d787a3b069d014569c852f808c677ca14398088231de2944f9107735f33a007",
+      "name": "spatial-large-9163170-H3-07",
+      "group": "natural_loss",
+      "step": 3667,
+      "policy": "complete",
+      "status": "SUCCESS",
+      "parent": "BROKEN",
+      "steps": 3687,
+      "parent_steps": 3688,
+      "first_edit": {
+        "step": 3667,
+        "refuels": 52,
+        "repairs": 24,
+        "stock": [
+          39,
+          11
+        ],
+        "sensor": [
+          8,
+          25
+        ],
+        "position": [
+          29,
+          3
+        ],
+        "goal_delta": [
+          0,
+          4
+        ]
+      },
+      "first_moves": [
+        "EAST",
+        "WEST"
+      ],
+      "changes": 7,
+      "trajectory_sha": "130eaa3bd4b2e0b824fee557d7de7fa08d66ce5e7920eb09d0cdd3c1cb99f32a"
+    },
+    {
+      "geometry": "b2fb4f45d2eb0dbb94b3351bf0d4e8a31c2f8ed861be07590fe69662313e2f79",
+      "name": "spatial-large-9163170-H3-18",
+      "group": "natural_loss",
+      "step": 725,
+      "policy": "twentyfour",
+      "status": "SUCCESS",
+      "parent": "EMPTY",
+      "steps": 762,
+      "parent_steps": 763,
+      "first_edit": {
+        "step": 725,
+        "refuels": 10,
+        "repairs": 7,
+        "stock": [
+          38,
+          59
+        ],
+        "sensor": [
+          39,
+          62
+        ],
+        "position": [
+          8,
+          17
+        ],
+        "goal_delta": [
+          6,
+          -1
+        ]
+      },
+      "first_moves": [
+        "WEST",
+        "EAST"
+      ],
+      "changes": 14,
+      "trajectory_sha": "be361a12933cc25a2686b556610ade53cd61fcf9e79118d89ea58fe3794af2ba"
+    },
+    {
+      "geometry": "b2fb4f45d2eb0dbb94b3351bf0d4e8a31c2f8ed861be07590fe69662313e2f79",
+      "name": "spatial-large-9163170-H3-18",
+      "group": "natural_loss",
+      "step": 725,
+      "policy": "service",
+      "status": "SUCCESS",
+      "parent": "EMPTY",
+      "steps": 762,
+      "parent_steps": 763,
+      "first_edit": {
+        "step": 725,
+        "refuels": 10,
+        "repairs": 7,
+        "stock": [
+          38,
+          59
+        ],
+        "sensor": [
+          39,
+          62
+        ],
+        "position": [
+          8,
+          17
+        ],
+        "goal_delta": [
+          6,
+          -1
+        ]
+      },
+      "first_moves": [
+        "WEST",
+        "EAST"
+      ],
+      "changes": 14,
+      "trajectory_sha": "be361a12933cc25a2686b556610ade53cd61fcf9e79118d89ea58fe3794af2ba"
+    },
+    {
+      "geometry": "b2fb4f45d2eb0dbb94b3351bf0d4e8a31c2f8ed861be07590fe69662313e2f79",
+      "name": "spatial-large-9163170-H3-18",
+      "group": "natural_loss",
+      "step": 725,
+      "policy": "complete",
+      "status": "SUCCESS",
+      "parent": "EMPTY",
+      "steps": 762,
+      "parent_steps": 763,
+      "first_edit": {
+        "step": 725,
+        "refuels": 10,
+        "repairs": 7,
+        "stock": [
+          38,
+          59
+        ],
+        "sensor": [
+          39,
+          62
+        ],
+        "position": [
+          8,
+          17
+        ],
+        "goal_delta": [
+          6,
+          -1
+        ]
+      },
+      "first_moves": [
+        "WEST",
+        "EAST"
+      ],
+      "changes": 14,
+      "trajectory_sha": "be361a12933cc25a2686b556610ade53cd61fcf9e79118d89ea58fe3794af2ba"
+    },
+    {
+      "geometry": "f29345b565064174cf445952a7d4d9c96e747e9b7aad105d5ab58fa6c6e8453d",
+      "name": "spatial-large-9163170-H3-21",
+      "group": "natural_loss",
+      "step": 1122,
+      "policy": "complete",
+      "status": "SUCCESS",
+      "parent": "EMPTY",
+      "steps": 1262,
+      "parent_steps": 1172,
+      "first_edit": {
+        "step": 1122,
+        "refuels": 14,
+        "repairs": 14,
+        "stock": [
+          50,
+          63
+        ],
+        "sensor": [
+          50,
+          16
+        ],
+        "position": [
+          11,
+          6
+        ],
+        "goal_delta": [
+          3,
+          -5
+        ]
+      },
+      "first_moves": [
+        "NORTH",
+        "SOUTH"
+      ],
+      "changes": 55,
+      "trajectory_sha": "cc7b01d2e43eca490792efd1d0ecc574eda6cf2bc244231c243cb4efad7d5f96"
+    },
+    {
+      "geometry": "163fbf0c5521e3b1545c3f3fd6772d2adfbf5df4e0b9ab8f02e75ae617792831",
+      "name": "spatial-large-9163170-H4-02",
+      "group": "natural_loss",
+      "step": 3316,
+      "policy": "twentyfour",
+      "status": "SUCCESS",
+      "parent": "BROKEN",
+      "steps": 3483,
+      "parent_steps": 3368,
+      "first_edit": {
+        "step": 3316,
+        "refuels": 46,
+        "repairs": 26,
+        "stock": [
+          68,
+          26
+        ],
+        "sensor": [
+          32,
+          52
+        ],
+        "position": [
+          13,
+          11
+        ],
+        "goal_delta": [
+          -10,
+          9
+        ]
+      },
+      "first_moves": [
+        "NORTH",
+        "EAST"
+      ],
+      "changes": 10,
+      "trajectory_sha": "fb36ebee907157e8ee3a53b770e0608c39b5144584fc08898af2036ac05aef76"
+    },
+    {
+      "geometry": "163fbf0c5521e3b1545c3f3fd6772d2adfbf5df4e0b9ab8f02e75ae617792831",
+      "name": "spatial-large-9163170-H4-02",
+      "group": "natural_loss",
+      "step": 3316,
+      "policy": "service",
+      "status": "SUCCESS",
+      "parent": "BROKEN",
+      "steps": 3483,
+      "parent_steps": 3368,
+      "first_edit": {
+        "step": 3316,
+        "refuels": 46,
+        "repairs": 26,
+        "stock": [
+          68,
+          26
+        ],
+        "sensor": [
+          32,
+          52
+        ],
+        "position": [
+          13,
+          11
+        ],
+        "goal_delta": [
+          -10,
+          9
+        ]
+      },
+      "first_moves": [
+        "NORTH",
+        "EAST"
+      ],
+      "changes": 10,
+      "trajectory_sha": "fb36ebee907157e8ee3a53b770e0608c39b5144584fc08898af2036ac05aef76"
+    },
+    {
+      "geometry": "163fbf0c5521e3b1545c3f3fd6772d2adfbf5df4e0b9ab8f02e75ae617792831",
+      "name": "spatial-large-9163170-H4-02",
+      "group": "natural_loss",
+      "step": 3316,
+      "policy": "complete",
+      "status": "SUCCESS",
+      "parent": "BROKEN",
+      "steps": 3461,
+      "parent_steps": 3368,
+      "first_edit": {
+        "step": 3316,
+        "refuels": 46,
+        "repairs": 26,
+        "stock": [
+          68,
+          26
+        ],
+        "sensor": [
+          32,
+          52
+        ],
+        "position": [
+          13,
+          11
+        ],
+        "goal_delta": [
+          -10,
+          9
+        ]
+      },
+      "first_moves": [
+        "NORTH",
+        "EAST"
+      ],
+      "changes": 37,
+      "trajectory_sha": "e9a70658e3a230fac25e3b6bf52d72ff410eab5f8feade0b63dcbd96f0bf0343"
+    },
+    {
+      "geometry": "e4df89baa20bda5448fa99b140a55170a64be9554dc07f94904204fa6056e3be",
+      "name": "spatial-large-9163170-H4-15",
+      "group": "natural_loss",
+      "step": 3949,
+      "policy": "complete",
+      "status": "SUCCESS",
+      "parent": "EMPTY",
+      "steps": 4068,
+      "parent_steps": 3999,
+      "first_edit": {
+        "step": 3949,
+        "refuels": 42,
+        "repairs": 82,
+        "stock": [
+          50,
+          80
+        ],
+        "sensor": [
+          50,
+          41
+        ],
+        "position": [
+          16,
+          17
+        ],
+        "goal_delta": [
+          -3,
+          12
+        ]
+      },
+      "first_moves": [
+        "WEST",
+        "EAST"
+      ],
+      "changes": 32,
+      "trajectory_sha": "b6a9e1294691d7c69d151a56fcb0b4754e09cf26b7952e8f57b5751c6edc7d04"
+    },
+    {
+      "geometry": "700a2879dc409d5da6a1511b639e773aba351b2e05db63d98185af08b8ea7c70",
+      "name": "spatial-large-9163170-H4-18",
+      "group": "natural_loss",
+      "step": 4162,
+      "policy": "complete",
+      "status": "SUCCESS",
+      "parent": "EMPTY",
+      "steps": 4296,
+      "parent_steps": 4212,
+      "first_edit": {
+        "step": 4162,
+        "refuels": 66,
+        "repairs": 24,
+        "stock": [
+          50,
+          53
+        ],
+        "sensor": [
+          50,
+          62
+        ],
+        "position": [
+          28,
+          29
+        ],
+        "goal_delta": [
+          3,
+          3
+        ]
+      },
+      "first_moves": [
+        "EAST",
+        "WEST"
+      ],
+      "changes": 42,
+      "trajectory_sha": "1b6f9be2f44246b635bcd4f2b804f48f946b67072ac8078d2d24b75266e3ac55"
+    },
+    {
+      "geometry": "6c1c1f7356eb332b852667baf0a4768b89c67efa0b180cc38c5ff890e5fcc014",
+      "name": "spatial-large-9163171-H3-02",
+      "group": "natural_loss",
+      "step": 582,
+      "policy": "service",
+      "status": "SUCCESS",
+      "parent": "EMPTY",
+      "steps": 619,
+      "parent_steps": 620,
+      "first_edit": {
+        "step": 582,
+        "refuels": 7,
+        "repairs": 5,
+        "stock": [
+          38,
+          72
+        ],
+        "sensor": [
+          48,
+          56
+        ],
+        "position": [
+          5,
+          5
+        ],
+        "goal_delta": [
+          4,
+          5
+        ]
+      },
+      "first_moves": [
+        "NORTH",
+        "EAST"
+      ],
+      "changes": 7,
+      "trajectory_sha": "0fe5618389a8a0c052b04f85f5726f3912a8dc75e99f2c18a895e726da9e19a6"
+    },
+    {
+      "geometry": "6c1c1f7356eb332b852667baf0a4768b89c67efa0b180cc38c5ff890e5fcc014",
+      "name": "spatial-large-9163171-H3-02",
+      "group": "natural_loss",
+      "step": 582,
+      "policy": "complete",
+      "status": "SUCCESS",
+      "parent": "EMPTY",
+      "steps": 619,
+      "parent_steps": 620,
+      "first_edit": {
+        "step": 582,
+        "refuels": 7,
+        "repairs": 5,
+        "stock": [
+          38,
+          72
+        ],
+        "sensor": [
+          48,
+          56
+        ],
+        "position": [
+          5,
+          5
+        ],
+        "goal_delta": [
+          4,
+          5
+        ]
+      },
+      "first_moves": [
+        "NORTH",
+        "EAST"
+      ],
+      "changes": 7,
+      "trajectory_sha": "0fe5618389a8a0c052b04f85f5726f3912a8dc75e99f2c18a895e726da9e19a6"
+    },
+    {
+      "geometry": "e7203953ff80388ac5dcf835c6ff0b1e25f74473c303f0c37dfc164b53fcf3b1",
+      "name": "spatial-large-9163171-H4-03",
+      "group": "natural_loss",
+      "step": 4351,
+      "policy": "one",
+      "status": "SUCCESS",
+      "parent": "EMPTY",
+      "steps": 4374,
+      "parent_steps": 4375,
+      "first_edit": {
+        "step": 4351,
+        "refuels": 49,
+        "repairs": 24,
+        "stock": [
+          24,
+          53
+        ],
+        "sensor": [
+          54,
+          53
+        ],
+        "position": [
+          6,
+          24
+        ],
+        "goal_delta": [
+          -4,
+          1
+        ]
+      },
+      "first_moves": [
+        "EAST",
+        "WEST"
+      ],
+      "changes": 1,
+      "trajectory_sha": "dea777681612cfb6463e2e41b89ff5ba88e01d122b4afd0bffa5dc11b7a375c2"
+    },
+    {
+      "geometry": "e7203953ff80388ac5dcf835c6ff0b1e25f74473c303f0c37dfc164b53fcf3b1",
+      "name": "spatial-large-9163171-H4-03",
+      "group": "natural_loss",
+      "step": 4351,
+      "policy": "eight",
+      "status": "SUCCESS",
+      "parent": "EMPTY",
+      "steps": 4374,
+      "parent_steps": 4375,
+      "first_edit": {
+        "step": 4351,
+        "refuels": 49,
+        "repairs": 24,
+        "stock": [
+          24,
+          53
+        ],
+        "sensor": [
+          54,
+          53
+        ],
+        "position": [
+          6,
+          24
+        ],
+        "goal_delta": [
+          -4,
+          1
+        ]
+      },
+      "first_moves": [
+        "EAST",
+        "WEST"
+      ],
+      "changes": 1,
+      "trajectory_sha": "dea777681612cfb6463e2e41b89ff5ba88e01d122b4afd0bffa5dc11b7a375c2"
+    },
+    {
+      "geometry": "e7203953ff80388ac5dcf835c6ff0b1e25f74473c303f0c37dfc164b53fcf3b1",
+      "name": "spatial-large-9163171-H4-03",
+      "group": "natural_loss",
+      "step": 4351,
+      "policy": "twentyfour",
+      "status": "SUCCESS",
+      "parent": "EMPTY",
+      "steps": 4374,
+      "parent_steps": 4375,
+      "first_edit": {
+        "step": 4351,
+        "refuels": 49,
+        "repairs": 24,
+        "stock": [
+          24,
+          53
+        ],
+        "sensor": [
+          54,
+          53
+        ],
+        "position": [
+          6,
+          24
+        ],
+        "goal_delta": [
+          -4,
+          1
+        ]
+      },
+      "first_moves": [
+        "EAST",
+        "WEST"
+      ],
+      "changes": 1,
+      "trajectory_sha": "dea777681612cfb6463e2e41b89ff5ba88e01d122b4afd0bffa5dc11b7a375c2"
+    },
+    {
+      "geometry": "e7203953ff80388ac5dcf835c6ff0b1e25f74473c303f0c37dfc164b53fcf3b1",
+      "name": "spatial-large-9163171-H4-03",
+      "group": "natural_loss",
+      "step": 4351,
+      "policy": "service",
+      "status": "SUCCESS",
+      "parent": "EMPTY",
+      "steps": 4374,
+      "parent_steps": 4375,
+      "first_edit": {
+        "step": 4351,
+        "refuels": 49,
+        "repairs": 24,
+        "stock": [
+          24,
+          53
+        ],
+        "sensor": [
+          54,
+          53
+        ],
+        "position": [
+          6,
+          24
+        ],
+        "goal_delta": [
+          -4,
+          1
+        ]
+      },
+      "first_moves": [
+        "EAST",
+        "WEST"
+      ],
+      "changes": 1,
+      "trajectory_sha": "dea777681612cfb6463e2e41b89ff5ba88e01d122b4afd0bffa5dc11b7a375c2"
+    },
+    {
+      "geometry": "e7203953ff80388ac5dcf835c6ff0b1e25f74473c303f0c37dfc164b53fcf3b1",
+      "name": "spatial-large-9163171-H4-03",
+      "group": "natural_loss",
+      "step": 4351,
+      "policy": "complete",
+      "status": "SUCCESS",
+      "parent": "EMPTY",
+      "steps": 4374,
+      "parent_steps": 4375,
+      "first_edit": {
+        "step": 4351,
+        "refuels": 49,
+        "repairs": 24,
+        "stock": [
+          24,
+          53
+        ],
+        "sensor": [
+          54,
+          53
+        ],
+        "position": [
+          6,
+          24
+        ],
+        "goal_delta": [
+          -4,
+          1
+        ]
+      },
+      "first_moves": [
+        "EAST",
+        "WEST"
+      ],
+      "changes": 1,
+      "trajectory_sha": "dea777681612cfb6463e2e41b89ff5ba88e01d122b4afd0bffa5dc11b7a375c2"
+    },
+    {
+      "geometry": "19428c53fef4d53e822363ec9356897514d379291ce8dc484f1fd78f10972c84",
+      "name": "spatial-large-9163172-H2-10",
+      "group": "natural_loss",
+      "step": 295,
+      "policy": "twentyfour",
+      "status": "SUCCESS",
+      "parent": "EMPTY",
+      "steps": 316,
+      "parent_steps": 317,
+      "first_edit": {
+        "step": 295,
+        "refuels": 3,
+        "repairs": 6,
+        "stock": [
+          22,
+          64
+        ],
+        "sensor": [
+          45,
+          6
+        ],
+        "position": [
+          3,
+          7
+        ],
+        "goal_delta": [
+          2,
+          6
+        ]
+      },
+      "first_moves": [
+        "WEST",
+        "SOUTH"
+      ],
+      "changes": 10,
+      "trajectory_sha": "e64c736be2286bc00ecd345729651632f94911592f63402bc82ea2c9cb2d6f2c"
+    },
+    {
+      "geometry": "19428c53fef4d53e822363ec9356897514d379291ce8dc484f1fd78f10972c84",
+      "name": "spatial-large-9163172-H2-10",
+      "group": "natural_loss",
+      "step": 295,
+      "policy": "complete",
+      "status": "SUCCESS",
+      "parent": "EMPTY",
+      "steps": 316,
+      "parent_steps": 317,
+      "first_edit": {
+        "step": 295,
+        "refuels": 3,
+        "repairs": 6,
+        "stock": [
+          22,
+          64
+        ],
+        "sensor": [
+          45,
+          6
+        ],
+        "position": [
+          3,
+          7
+        ],
+        "goal_delta": [
+          2,
+          6
+        ]
+      },
+      "first_moves": [
+        "WEST",
+        "SOUTH"
+      ],
+      "changes": 10,
+      "trajectory_sha": "e64c736be2286bc00ecd345729651632f94911592f63402bc82ea2c9cb2d6f2c"
+    },
+    {
+      "geometry": "9a2744af8cdd4c8e9a649376a8b94177d55d060713706fe18df6a93ee0447c35",
+      "name": "spatial-large-9163172-H4-05",
+      "group": "natural_loss",
+      "step": 4857,
+      "policy": "twentyfour",
+      "status": "SUCCESS",
+      "parent": "EMPTY",
+      "steps": 4886,
+      "parent_steps": 4886,
+      "first_edit": {
+        "step": 4857,
+        "refuels": 60,
+        "repairs": 30,
+        "stock": [
+          29,
+          56
+        ],
+        "sensor": [
+          68,
+          49
+        ],
+        "position": [
+          34,
+          13
+        ],
+        "goal_delta": [
+          -3,
+          6
+        ]
+      },
+      "first_moves": [
+        "EAST",
+        "WEST"
+      ],
+      "changes": 12,
+      "trajectory_sha": "82b6410925edc6e5bfb25f20ee2c08aa8ad5c0bca2eae2f1f5573c8182b83ec4"
+    },
+    {
+      "geometry": "9a2744af8cdd4c8e9a649376a8b94177d55d060713706fe18df6a93ee0447c35",
+      "name": "spatial-large-9163172-H4-05",
+      "group": "natural_loss",
+      "step": 4857,
+      "policy": "service",
+      "status": "SUCCESS",
+      "parent": "EMPTY",
+      "steps": 4886,
+      "parent_steps": 4886,
+      "first_edit": {
+        "step": 4857,
+        "refuels": 60,
+        "repairs": 30,
+        "stock": [
+          29,
+          56
+        ],
+        "sensor": [
+          68,
+          49
+        ],
+        "position": [
+          34,
+          13
+        ],
+        "goal_delta": [
+          -3,
+          6
+        ]
+      },
+      "first_moves": [
+        "EAST",
+        "WEST"
+      ],
+      "changes": 12,
+      "trajectory_sha": "82b6410925edc6e5bfb25f20ee2c08aa8ad5c0bca2eae2f1f5573c8182b83ec4"
+    },
+    {
+      "geometry": "9a2744af8cdd4c8e9a649376a8b94177d55d060713706fe18df6a93ee0447c35",
+      "name": "spatial-large-9163172-H4-05",
+      "group": "natural_loss",
+      "step": 4857,
+      "policy": "complete",
+      "status": "SUCCESS",
+      "parent": "EMPTY",
+      "steps": 4886,
+      "parent_steps": 4886,
+      "first_edit": {
+        "step": 4857,
+        "refuels": 60,
+        "repairs": 30,
+        "stock": [
+          29,
+          56
+        ],
+        "sensor": [
+          68,
+          49
+        ],
+        "position": [
+          34,
+          13
+        ],
+        "goal_delta": [
+          -3,
+          6
+        ]
+      },
+      "first_moves": [
+        "EAST",
+        "WEST"
+      ],
+      "changes": 12,
+      "trajectory_sha": "82b6410925edc6e5bfb25f20ee2c08aa8ad5c0bca2eae2f1f5573c8182b83ec4"
+    },
+    {
+      "geometry": "3166c028edd1d2154340bf1cd1736f86205d68ffea94bee6ad711455b0afe755",
+      "name": "spatial-large-9163172-H4-14",
+      "group": "natural_loss",
+      "step": 2219,
+      "policy": "twentyfour",
+      "status": "SUCCESS",
+      "parent": "EMPTY",
+      "steps": 2267,
+      "parent_steps": 2267,
+      "first_edit": {
+        "step": 2219,
+        "refuels": 23,
+        "repairs": 25,
+        "stock": [
+          48,
+          78
+        ],
+        "sensor": [
+          50,
+          40
+        ],
+        "position": [
+          22,
+          7
+        ],
+        "goal_delta": [
+          -3,
+          -6
+        ]
+      },
+      "first_moves": [
+        "WEST",
+        "EAST"
+      ],
+      "changes": 17,
+      "trajectory_sha": "5ee17e299ed83782c2ed476df9061379b48e221de9718667dc7e3f6749d829dc"
+    },
+    {
+      "geometry": "3166c028edd1d2154340bf1cd1736f86205d68ffea94bee6ad711455b0afe755",
+      "name": "spatial-large-9163172-H4-14",
+      "group": "natural_loss",
+      "step": 2219,
+      "policy": "service",
+      "status": "SUCCESS",
+      "parent": "EMPTY",
+      "steps": 2267,
+      "parent_steps": 2267,
+      "first_edit": {
+        "step": 2219,
+        "refuels": 23,
+        "repairs": 25,
+        "stock": [
+          48,
+          78
+        ],
+        "sensor": [
+          50,
+          40
+        ],
+        "position": [
+          22,
+          7
+        ],
+        "goal_delta": [
+          -3,
+          -6
+        ]
+      },
+      "first_moves": [
+        "WEST",
+        "EAST"
+      ],
+      "changes": 17,
+      "trajectory_sha": "5ee17e299ed83782c2ed476df9061379b48e221de9718667dc7e3f6749d829dc"
+    },
+    {
+      "geometry": "3166c028edd1d2154340bf1cd1736f86205d68ffea94bee6ad711455b0afe755",
+      "name": "spatial-large-9163172-H4-14",
+      "group": "natural_loss",
+      "step": 2219,
+      "policy": "complete",
+      "status": "SUCCESS",
+      "parent": "EMPTY",
+      "steps": 2267,
+      "parent_steps": 2267,
+      "first_edit": {
+        "step": 2219,
+        "refuels": 23,
+        "repairs": 25,
+        "stock": [
+          48,
+          78
+        ],
+        "sensor": [
+          50,
+          40
+        ],
+        "position": [
+          22,
+          7
+        ],
+        "goal_delta": [
+          -3,
+          -6
+        ]
+      },
+      "first_moves": [
+        "WEST",
+        "EAST"
+      ],
+      "changes": 17,
+      "trajectory_sha": "5ee17e299ed83782c2ed476df9061379b48e221de9718667dc7e3f6749d829dc"
+    }
+  ]
+}

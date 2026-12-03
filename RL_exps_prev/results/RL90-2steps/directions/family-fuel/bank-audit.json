@@ -1,0 +1,56 @@
+{
+  "source": "0bb741c6a1fe660e9c1f63cfd3df2b27fe9c6d73005c37aaeadea4ae05d47ec1",
+  "source_count": 12000,
+  "source_duplicate_sha": 0,
+  "head_train": 11000,
+  "head_validation": 1000,
+  "excluded": 40076,
+  "banks": {
+    "pick": {
+      "n": 100,
+      "excluded_overlap": 0,
+      "sha256": "5eac81cd3375e837d8b1d5d86caf0d97654d1a8066fd7e8b2aa7ff24256f6319",
+      "tiers": {
+        "H1": 25,
+        "H2": 25,
+        "H3": 25,
+        "H4": 25
+      }
+    },
+    "first": {
+      "n": 100,
+      "excluded_overlap": 0,
+      "sha256": "3f2b9b4b95d5910646f5dfc32e32b6d775cd4772627196e3af3c01a02625e4bd",
+      "tiers": {
+        "H1": 25,
+        "H2": 25,
+        "H3": 25,
+        "H4": 25
+      }
+    },
+    "second": {
+      "n": 100,
+      "excluded_overlap": 0,
+      "sha256": "5485e65f9c8ca957997b6911d2af2c76bb9ab04f615565cf92d723c8bc5aa1b4",
+      "tiers": {
+        "H1": 25,
+        "H2": 25,
+        "H3": 25,
+        "H4": 25
+      }
+    }
+  },
+  "pairs": {
+    "head-train / head-validation": 0,
+    "head-train / pick": 0,
+    "head-train / first": 0,
+    "head-train / second": 0,
+    "head-validation / pick": 0,
+    "head-validation / first": 0,
+    "head-validation / second": 0,
+    "pick / first": 0,
+    "pick / second": 0,
+    "first / second": 0
+  },
+  "pretraining_overlap": "The fixed spatial trunk was originally trained on source rows [0,8000); W9 validation indices [200,300) and [6960,7060) are held only from the new heads. Rows [10000,10800) and each fresh map are outside the spatial trunk training layouts."
+}

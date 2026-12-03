@@ -1,0 +1,5 @@
+{
+  "question": "Does enforcing compulsory first refuelling throughout the predicted sequence remove spurious exit-before-fuel routes from otherwise gauge-compatible maps?",
+  "method": "For the ordinary previously audited no-prior-F predicate, allow arbitrary repeated repairs, require the first entry into either F and then allow any valid service sequence ending at B. In all other states use the unrestricted thresholds. Reaching B at zero stock remains success after F. Test the solver with independently expanded small-state reachability including a has-entered-F bit. True maps and the bit are for tests only.",
+  "ablation": "Compare unrestricted and compulsory-F solver votes on exactly the same hypothetical mazes, gauges, phases, reserve and actions. Start with the fixed 368 training snapshots and true pre-F state when replayed from A. Keep candidate scoring separate from independent physical transfer and historic controls."
+}

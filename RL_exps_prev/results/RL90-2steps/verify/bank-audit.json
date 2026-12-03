@@ -1,0 +1,63 @@
+{
+  "banks": {
+    "train": {
+      "source": "results/E-0016/data/train.jsonl",
+      "sha256_lf": "524c9b98b433779eb5cf51cbb654fe59c8a15ed78338deae6dd442785e2db0f5",
+      "sha256_raw": "524c9b98b433779eb5cf51cbb654fe59c8a15ed78338deae6dd442785e2db0f5",
+      "count": 800,
+      "distinct": 800,
+      "prior_overlap": 0,
+      "sorted_geometry_sha256": "9b894d7b2e9b1dba244af3518d9b5bd0907d6f30adce7bde870038317a4a734e"
+    },
+    "dev": {
+      "source": "results/E-0016/data/dev.jsonl",
+      "sha256_lf": "4ce3fcd9106332497bf6a6e6ad26040aae303fc297a77dc7606828c5edabe8a6",
+      "sha256_raw": "4ce3fcd9106332497bf6a6e6ad26040aae303fc297a77dc7606828c5edabe8a6",
+      "count": 100,
+      "distinct": 100,
+      "prior_overlap": 0,
+      "sorted_geometry_sha256": "c38140b4cb4b7e7d4b930e2f5bf4fd6201815a82308a4951f91a4f0733efc09f"
+    },
+    "I": {
+      "source": "results/ARC-dot/source/ARC-stress-100/maps.jsonl",
+      "sha256_lf": "ea09b467f486a64ffcabe20086c632da27c9c431e55d017be2732174971ef899",
+      "sha256_raw": "ea09b467f486a64ffcabe20086c632da27c9c431e55d017be2732174971ef899",
+      "count": 100,
+      "distinct": 100,
+      "prior_overlap": 0,
+      "sorted_geometry_sha256": "6602c3b05d48480e096d07d365cccedb72bead5dec9c794386819c4550473555"
+    },
+    "II": {
+      "source": "results/E-0007/fresh.jsonl",
+      "sha256_lf": "ed26050bcb1cd455e9fad8a19bd522e82426615ededac10dbf244e91d8c79e64",
+      "sha256_raw": "ed26050bcb1cd455e9fad8a19bd522e82426615ededac10dbf244e91d8c79e64",
+      "count": 100,
+      "distinct": 100,
+      "prior_overlap": 0,
+      "sorted_geometry_sha256": "d0f506e6f297ae480afa49924384717d03f9d91532d7769193981c5fc39962b1"
+    },
+    "III": {
+      "source": "results/E-0009/fresh.jsonl",
+      "sha256_lf": "daf93cb623f52361a60c89dac63ba29ee99bc6ec6a7231d4effd1ee48d73f9e3",
+      "sha256_raw": "daf93cb623f52361a60c89dac63ba29ee99bc6ec6a7231d4effd1ee48d73f9e3",
+      "count": 100,
+      "distinct": 100,
+      "prior_overlap": 0,
+      "sorted_geometry_sha256": "8552d3012063a4d5b28036c1c2b15f60fe11622ace8a8f64bb47928da0cf6206"
+    }
+  },
+  "historical": {
+    "weight_sha256": "f9bd509a7d4778f4d0e33cd1ad3924f8eb8a0923086c8448b42ac7ebddee35bf",
+    "episodes_sha256": "11ccfc6ea80a38b97c8a72f1d5dd44f55268082848eb189b3a6d5b47eabb8ad8",
+    "wins": {
+      "dev": 81,
+      "I": 79,
+      "II": 81,
+      "III": 74
+    },
+    "replayed_steps": 277885,
+    "episodes": 400
+  },
+  "hand_checks": 6,
+  "geometry": "wall-only, canonical minimum over eight rotations/reflections"
+}

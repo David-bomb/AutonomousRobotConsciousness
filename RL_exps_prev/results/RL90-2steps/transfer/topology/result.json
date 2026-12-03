@@ -1,0 +1,2419 @@
+{
+  "candidate": "probePlanRisk",
+  "selected_api": {
+    "name": "probePlanRisk",
+    "canonical_path": "C:\\Users\\David\\University\\Diplom\\results\\RL90-2steps\\transfer\\topology\\selected",
+    "seal": "d275cf0f34b3bbaffe6164d02e0a0d5ba326d469e91c5c59785f9eca6cab94e1",
+    "geometry": "8f9e5409e2dc4f4a91235b8f03556c5ca984efc94c1ee808fbcfe72ee0979bb9",
+    "map": "train-9160105-H1-17",
+    "checked_steps": 20,
+    "correction": [
+      19,
+      4,
+      7,
+      [
+        18,
+        18
+      ],
+      [
+        7,
+        8
+      ]
+    ],
+    "all_eight_scores_equal": true
+  },
+  "rebuild": {
+    "joint.dll": {
+      "observations": 34,
+      "matching_values": 5712,
+      "maximum_error": 0.0
+    },
+    "probe.dll": {
+      "observations": 34,
+      "matching_values": 11424,
+      "maximum_error": 0.0
+    }
+  },
+  "freeze": {
+    "candidate": "probePlanRisk",
+    "frozen": "freeze-secondary",
+    "seal": "d275cf0f34b3bbaffe6164d02e0a0d5ba326d469e91c5c59785f9eca6cab94e1",
+    "original_nomination": "e4ca1a72ef56b2c395f9c3848d4faba12b81591cb33125b122c058eab33d1080",
+    "eligible_secondary": [
+      "probePlanRisk"
+    ],
+    "training": {
+      "control96": "748cc5a554425801e2a880d8a6842b89b89a3e951193301d71fd497a6d692b1b",
+      "initial96": "1ffe8fa066971dee159b305ce21c4b9774d7252af3342f990456fdac66240139",
+      "fitted96": "26c42cc92398fbb87319a0eea8fffa2e09c9a2a0eef314fd046434199004b284",
+      "sequence-primary100": "b836bda0b1e13c04b927a353e1b3611034c5e17e559c3e07569160a4938837ab",
+      "sequence-primary-next100": "b212a98855c0e1dfcc9a76753603e99e59181f98109d05fa61ed352274d6cfdc",
+      "reserved80": "8292823c70ad2dcdc6184285cc44f2a57344d1fbac9c0c045ef5ca48f611f74d",
+      "sequence-select100": "3f9fdbf6ca9f6482d9383a48bd7906e75542c830b5a2b9677297366c51cdd6d5"
+    },
+    "rule": "7f04b71dbfb61b1a62ae186ce48b9f858c111903db47a7e0efa55294cf0718b1",
+    "dev_seen": false
+  },
+  "primary_seal": "e4ca1a72ef56b2c395f9c3848d4faba12b81591cb33125b122c058eab33d1080",
+  "primary": {
+    "fitted96": {
+      "cases": 96,
+      "policies": [
+        "control",
+        "jointPlan"
+      ],
+      "summary": {
+        "control": {
+          "success": 78,
+          "both": 82,
+          "first": 88,
+          "changes": 0,
+          "actions": 50628
+        },
+        "jointPlan": {
+          "success": 80,
+          "both": 84,
+          "first": 89,
+          "changes": 40,
+          "actions": 50533
+        }
+      },
+      "rescued": [
+        "train-9160101-H3-07",
+        "train-9160106-H1-02",
+        "train-9160104-H4-17",
+        "train-9160104-H4-25"
+      ],
+      "lost": [
+        "train-9160100-H4-20",
+        "train-9160101-H4-23"
+      ],
+      "changed_trajectories": [
+        "train-9160105-H3-22",
+        "train-9160100-H4-20",
+        "train-9160106-H2-09",
+        "train-9160103-H4-07",
+        "train-9160102-H2-10",
+        "train-9160107-H3-03",
+        "train-9160107-H2-06",
+        "train-9160101-H3-07",
+        "train-9160106-H4-16",
+        "train-9160101-H4-23",
+        "train-9160106-H1-02",
+        "train-9160106-H4-11",
+        "train-9160104-H4-17",
+        "train-9160105-H2-08",
+        "train-9160103-H2-24",
+        "train-9160106-H1-12",
+        "train-9160104-H3-11",
+        "train-9160104-H4-01",
+        "train-9160104-H1-08",
+        "train-9160100-H3-15",
+        "train-9160104-H4-25",
+        "train-9160103-H1-09"
+      ]
+    },
+    "sequence-primary100": {
+      "cases": 100,
+      "policies": [
+        "control",
+        "jointPlan"
+      ],
+      "summary": {
+        "control": {
+          "success": 85,
+          "both": 89,
+          "first": 93,
+          "changes": 0,
+          "actions": 48248
+        },
+        "jointPlan": {
+          "success": 88,
+          "both": 91,
+          "first": 94,
+          "changes": 50,
+          "actions": 57366
+        }
+      },
+      "rescued": [
+        "sequence-train-9161111-H4-22",
+        "sequence-train-9161100-H4-10",
+        "sequence-train-9161107-H4-13"
+      ],
+      "lost": [],
+      "changed_trajectories": [
+        "sequence-train-9161106-H1-12",
+        "sequence-train-9161113-H4-22",
+        "sequence-train-9161112-H4-19",
+        "sequence-train-9161111-H4-22",
+        "sequence-train-9161114-H4-25",
+        "sequence-train-9161111-H1-25",
+        "sequence-train-9161112-H2-10",
+        "sequence-train-9161100-H3-09",
+        "sequence-train-9161101-H1-02",
+        "sequence-train-9161104-H4-04",
+        "sequence-train-9161100-H4-10",
+        "sequence-train-9161105-H4-17",
+        "sequence-train-9161108-H2-21",
+        "sequence-train-9161107-H4-13",
+        "sequence-train-9161100-H1-06",
+        "sequence-train-9161112-H3-18",
+        "sequence-train-9161101-H3-03",
+        "sequence-train-9161101-H1-08",
+        "sequence-train-9161108-H3-18",
+        "sequence-train-9161101-H4-25"
+      ]
+    },
+    "sequence-primary-next100": {
+      "cases": 100,
+      "policies": [
+        "control",
+        "jointPlan"
+      ],
+      "summary": {
+        "control": {
+          "success": 88,
+          "both": 91,
+          "first": 96,
+          "changes": 0,
+          "actions": 66455
+        },
+        "jointPlan": {
+          "success": 89,
+          "both": 92,
+          "first": 95,
+          "changes": 39,
+          "actions": 67345
+        }
+      },
+      "rescued": [
+        "sequence-train-9161113-H3-23"
+      ],
+      "lost": [],
+      "changed_trajectories": [
+        "sequence-train-9161104-H1-09",
+        "sequence-train-9161106-H1-21",
+        "sequence-train-9161105-H2-05",
+        "sequence-train-9161109-H2-08",
+        "sequence-train-9161115-H3-10",
+        "sequence-train-9161113-H2-21",
+        "sequence-train-9161100-H3-11",
+        "sequence-train-9161111-H2-25",
+        "sequence-train-9161114-H3-18",
+        "sequence-train-9161109-H1-03",
+        "sequence-train-9161114-H2-18",
+        "sequence-train-9161113-H3-23",
+        "sequence-train-9161113-H2-07",
+        "sequence-train-9161113-H4-13",
+        "sequence-train-9161113-H2-25",
+        "sequence-train-9161104-H2-02",
+        "sequence-train-9161102-H3-16",
+        "sequence-train-9161104-H4-14",
+        "sequence-train-9161102-H4-12",
+        "sequence-train-9161101-H4-17"
+      ]
+    },
+    "sequence-select100": {
+      "cases": 100,
+      "policies": [
+        "control",
+        "jointPlan"
+      ],
+      "summary": {
+        "control": {
+          "success": 80,
+          "both": 85,
+          "first": 97,
+          "changes": 0,
+          "actions": 60824
+        },
+        "jointPlan": {
+          "success": 83,
+          "both": 87,
+          "first": 97,
+          "changes": 42,
+          "actions": 64605
+        }
+      },
+      "rescued": [
+        "sequence-train-9161111-H3-19",
+        "sequence-train-9161113-H4-21",
+        "sequence-train-9161109-H2-06",
+        "sequence-train-9161101-H4-04",
+        "sequence-train-9161110-H4-15"
+      ],
+      "lost": [
+        "sequence-train-9161110-H3-25",
+        "sequence-train-9161104-H3-21"
+      ],
+      "changed_trajectories": [
+        "sequence-train-9161107-H2-25",
+        "sequence-train-9161114-H4-06",
+        "sequence-train-9161111-H3-19",
+        "sequence-train-9161101-H4-02",
+        "sequence-train-9161110-H2-01",
+        "sequence-train-9161113-H4-21",
+        "sequence-train-9161103-H1-18",
+        "sequence-train-9161107-H3-03",
+        "sequence-train-9161110-H4-01",
+        "sequence-train-9161109-H2-12",
+        "sequence-train-9161109-H2-06",
+        "sequence-train-9161102-H3-07",
+        "sequence-train-9161107-H1-16",
+        "sequence-train-9161110-H3-25",
+        "sequence-train-9161104-H2-08",
+        "sequence-train-9161114-H3-01",
+        "sequence-train-9161114-H1-05",
+        "sequence-train-9161111-H3-22",
+        "sequence-train-9161101-H4-04",
+        "sequence-train-9161110-H4-15",
+        "sequence-train-9161113-H2-01",
+        "sequence-train-9161107-H3-13",
+        "sequence-train-9161104-H2-11",
+        "sequence-train-9161110-H3-15",
+        "sequence-train-9161113-H2-23",
+        "sequence-train-9161107-H1-03",
+        "sequence-train-9161100-H1-09",
+        "sequence-train-9161104-H3-21"
+      ]
+    },
+    "dev-final": {
+      "cases": 100,
+      "policies": [
+        "control",
+        "jointPlan"
+      ],
+      "summary": {
+        "control": {
+          "success": 89,
+          "both": 91,
+          "first": 95,
+          "changes": 0,
+          "actions": 78829
+        },
+        "jointPlan": {
+          "success": 90,
+          "both": 91,
+          "first": 95,
+          "changes": 45,
+          "actions": 75651
+        }
+      },
+      "rescued": [
+        "dev-9160200-H4-25"
+      ],
+      "lost": [],
+      "changed_trajectories": [
+        "dev-9160200-H1-14",
+        "dev-9160200-H3-03",
+        "dev-9160200-H1-13",
+        "dev-9160200-H2-18",
+        "dev-9160200-H3-23",
+        "dev-9160200-H2-22",
+        "dev-9160200-H3-02",
+        "dev-9160200-H4-19",
+        "dev-9160200-H4-07",
+        "dev-9160200-H1-22",
+        "dev-9160200-H1-20",
+        "dev-9160200-H3-12",
+        "dev-9160200-H2-12",
+        "dev-9160200-H3-24",
+        "dev-9160200-H4-20",
+        "dev-9160200-H4-03",
+        "dev-9160200-H3-18",
+        "dev-9160200-H4-04",
+        "dev-9160200-H3-14",
+        "dev-9160200-H1-15",
+        "dev-9160200-H3-05",
+        "dev-9160200-H4-06",
+        "dev-9160200-H4-25"
+      ]
+    }
+  },
+  "final_dev": {
+    "cases": 100,
+    "policies": [
+      "control",
+      "probePlanRisk"
+    ],
+    "summary": {
+      "control": {
+        "success": 89,
+        "both": 91,
+        "first": 95,
+        "changes": 0,
+        "actions": 78829
+      },
+      "probePlanRisk": {
+        "success": 88,
+        "both": 90,
+        "first": 94,
+        "changes": 51,
+        "actions": 76498
+      }
+    },
+    "rescued": [],
+    "lost": [
+      "dev-9160200-H4-09"
+    ],
+    "changed_trajectories": [
+      "dev-9160200-H1-14",
+      "dev-9160200-H3-03",
+      "dev-9160200-H1-13",
+      "dev-9160200-H2-18",
+      "dev-9160200-H3-23",
+      "dev-9160200-H4-10",
+      "dev-9160200-H4-19",
+      "dev-9160200-H1-22",
+      "dev-9160200-H1-20",
+      "dev-9160200-H4-20",
+      "dev-9160200-H1-02",
+      "dev-9160200-H3-06",
+      "dev-9160200-H4-09",
+      "dev-9160200-H4-03",
+      "dev-9160200-H4-04",
+      "dev-9160200-H3-14",
+      "dev-9160200-H4-22",
+      "dev-9160200-H2-20",
+      "dev-9160200-H3-13",
+      "dev-9160200-H2-07",
+      "dev-9160200-H2-17",
+      "dev-9160200-H1-15",
+      "dev-9160200-H4-06",
+      "dev-9160200-H4-25"
+    ]
+  },
+  "physical_summaries": {
+    "initial96": {
+      "control": {
+        "outcomes": {
+          "SUCCESS": 78,
+          "EMPTY": 15,
+          "BROKEN": 3
+        },
+        "both": 82,
+        "first": 88,
+        "changed": 0,
+        "paired": {
+          "[False, True]": [],
+          "[True, False]": []
+        }
+      },
+      "tight": {
+        "outcomes": {
+          "SUCCESS": 62,
+          "EMPTY": 25,
+          "BROKEN": 9
+        },
+        "both": 65,
+        "first": 74,
+        "changed": 139,
+        "paired": {
+          "[False, True]": [],
+          "[True, False]": [
+            "train-9160105-H3-22",
+            "train-9160100-H4-20",
+            "train-9160101-H4-07",
+            "train-9160107-H3-08",
+            "train-9160102-H4-11",
+            "train-9160102-H2-10",
+            "train-9160105-H2-17",
+            "train-9160107-H3-03",
+            "train-9160101-H4-23",
+            "train-9160106-H4-11",
+            "train-9160100-H3-21",
+            "train-9160101-H2-04",
+            "train-9160102-H2-24",
+            "train-9160103-H3-23",
+            "train-9160100-H3-15",
+            "train-9160100-H3-02"
+          ]
+        }
+      },
+      "plan": {
+        "outcomes": {
+          "SUCCESS": 67,
+          "EMPTY": 23,
+          "BROKEN": 6
+        },
+        "both": 70,
+        "first": 75,
+        "changed": 250,
+        "paired": {
+          "[False, True]": [
+            "train-9160106-H4-14",
+            "train-9160104-H4-17"
+          ],
+          "[True, False]": [
+            "train-9160105-H3-22",
+            "train-9160101-H2-09",
+            "train-9160100-H4-20",
+            "train-9160101-H4-07",
+            "train-9160102-H2-10",
+            "train-9160107-H1-07",
+            "train-9160107-H2-06",
+            "train-9160101-H4-23",
+            "train-9160100-H3-21",
+            "train-9160106-H1-12",
+            "train-9160104-H1-08",
+            "train-9160100-H3-02",
+            "train-9160104-H4-02"
+          ]
+        }
+      },
+      "cert": {
+        "outcomes": {
+          "SUCCESS": 72,
+          "EMPTY": 18,
+          "BROKEN": 6
+        },
+        "both": 75,
+        "first": 79,
+        "changed": 157,
+        "paired": {
+          "[False, True]": [
+            "train-9160106-H4-14",
+            "train-9160104-H4-17"
+          ],
+          "[True, False]": [
+            "train-9160100-H4-20",
+            "train-9160101-H4-07",
+            "train-9160107-H1-07",
+            "train-9160100-H3-21",
+            "train-9160106-H1-12",
+            "train-9160103-H2-14",
+            "train-9160101-H1-17",
+            "train-9160104-H1-08"
+          ]
+        }
+      },
+      "joint": {
+        "outcomes": {
+          "SUCCESS": 68,
+          "EMPTY": 22,
+          "BROKEN": 6
+        },
+        "both": 71,
+        "first": 75,
+        "changed": 222,
+        "paired": {
+          "[False, True]": [
+            "train-9160106-H4-14",
+            "train-9160104-H4-17"
+          ],
+          "[True, False]": [
+            "train-9160105-H3-22",
+            "train-9160100-H4-20",
+            "train-9160101-H4-07",
+            "train-9160102-H2-10",
+            "train-9160107-H1-07",
+            "train-9160106-H4-11",
+            "train-9160100-H3-21",
+            "train-9160106-H1-12",
+            "train-9160105-H2-18",
+            "train-9160103-H2-14",
+            "train-9160102-H2-24",
+            "train-9160104-H1-08"
+          ]
+        }
+      },
+      "exact": {
+        "outcomes": {
+          "SUCCESS": 77,
+          "EMPTY": 15,
+          "BROKEN": 4
+        },
+        "both": 80,
+        "first": 88,
+        "changed": 29,
+        "paired": {
+          "[False, True]": [
+            "train-9160106-H1-02"
+          ],
+          "[True, False]": [
+            "train-9160105-H3-22",
+            "train-9160102-H2-10"
+          ]
+        }
+      }
+    },
+    "fitted96": {
+      "control": {
+        "outcomes": {
+          "SUCCESS": 78,
+          "EMPTY": 15,
+          "BROKEN": 3
+        },
+        "both": 82,
+        "first": 88,
+        "changed": 0,
+        "paired": {
+          "[False, True]": [],
+          "[True, False]": []
+        }
+      },
+      "learn0": {
+        "outcomes": {
+          "SUCCESS": 74,
+          "EMPTY": 16,
+          "BROKEN": 6
+        },
+        "both": 77,
+        "first": 81,
+        "changed": 314,
+        "paired": {
+          "[False, True]": [
+            "train-9160105-H3-12",
+            "train-9160106-H1-02",
+            "train-9160104-H4-17"
+          ],
+          "[True, False]": [
+            "train-9160105-H3-22",
+            "train-9160107-H3-06",
+            "train-9160101-H2-09",
+            "train-9160100-H4-20",
+            "train-9160102-H1-21",
+            "train-9160101-H2-23",
+            "train-9160101-H4-19"
+          ]
+        }
+      },
+      "learn1": {
+        "outcomes": {
+          "SUCCESS": 78,
+          "EMPTY": 14,
+          "BROKEN": 4
+        },
+        "both": 82,
+        "first": 85,
+        "changed": 129,
+        "paired": {
+          "[False, True]": [
+            "train-9160106-H4-21",
+            "train-9160105-H3-12",
+            "train-9160104-H4-17",
+            "train-9160104-H4-25"
+          ],
+          "[True, False]": [
+            "train-9160105-H3-22",
+            "train-9160107-H3-06",
+            "train-9160100-H4-20",
+            "train-9160102-H2-10"
+          ]
+        }
+      },
+      "learn2": {
+        "outcomes": {
+          "SUCCESS": 78,
+          "EMPTY": 15,
+          "BROKEN": 3
+        },
+        "both": 82,
+        "first": 87,
+        "changed": 75,
+        "paired": {
+          "[False, True]": [
+            "train-9160105-H3-12",
+            "train-9160104-H4-17",
+            "train-9160104-H4-25"
+          ],
+          "[True, False]": [
+            "train-9160107-H3-06",
+            "train-9160100-H4-20",
+            "train-9160106-H4-11"
+          ]
+        }
+      },
+      "learn3": {
+        "outcomes": {
+          "SUCCESS": 78,
+          "EMPTY": 13,
+          "BROKEN": 5
+        },
+        "both": 82,
+        "first": 89,
+        "changed": 56,
+        "paired": {
+          "[False, True]": [
+            "train-9160105-H3-12"
+          ],
+          "[True, False]": [
+            "train-9160101-H4-07"
+          ]
+        }
+      },
+      "learn4": {
+        "outcomes": {
+          "SUCCESS": 78,
+          "EMPTY": 14,
+          "BROKEN": 4
+        },
+        "both": 82,
+        "first": 87,
+        "changed": 79,
+        "paired": {
+          "[False, True]": [
+            "train-9160105-H3-12",
+            "train-9160104-H4-17",
+            "train-9160104-H4-25"
+          ],
+          "[True, False]": [
+            "train-9160107-H3-06",
+            "train-9160100-H4-20",
+            "train-9160100-H3-02"
+          ]
+        }
+      },
+      "learn5": {
+        "outcomes": {
+          "SUCCESS": 78,
+          "EMPTY": 13,
+          "BROKEN": 5
+        },
+        "both": 82,
+        "first": 89,
+        "changed": 53,
+        "paired": {
+          "[False, True]": [
+            "train-9160105-H3-12"
+          ],
+          "[True, False]": [
+            "train-9160101-H4-07"
+          ]
+        }
+      },
+      "learn6": {
+        "outcomes": {
+          "SUCCESS": 78,
+          "EMPTY": 13,
+          "BROKEN": 5
+        },
+        "both": 82,
+        "first": 87,
+        "changed": 48,
+        "paired": {
+          "[False, True]": [
+            "train-9160105-H3-12"
+          ],
+          "[True, False]": [
+            "train-9160107-H3-06"
+          ]
+        }
+      },
+      "learn7": {
+        "outcomes": {
+          "SUCCESS": 78,
+          "EMPTY": 15,
+          "BROKEN": 3
+        },
+        "both": 82,
+        "first": 89,
+        "changed": 32,
+        "paired": {
+          "[False, True]": [
+            "train-9160107-H4-17",
+            "train-9160105-H3-12",
+            "train-9160104-H4-25"
+          ],
+          "[True, False]": [
+            "train-9160107-H3-06",
+            "train-9160100-H4-20",
+            "train-9160102-H2-10"
+          ]
+        }
+      },
+      "credible": {
+        "outcomes": {
+          "SUCCESS": 73,
+          "EMPTY": 17,
+          "BROKEN": 6
+        },
+        "both": 76,
+        "first": 83,
+        "changed": 47,
+        "paired": {
+          "[False, True]": [
+            "train-9160107-H4-17"
+          ],
+          "[True, False]": [
+            "train-9160105-H3-22",
+            "train-9160107-H3-06",
+            "train-9160100-H4-20",
+            "train-9160107-H3-08",
+            "train-9160107-H3-03",
+            "train-9160103-H3-23"
+          ]
+        }
+      },
+      "guidedCert": {
+        "outcomes": {
+          "SUCCESS": 79,
+          "EMPTY": 14,
+          "BROKEN": 3
+        },
+        "both": 82,
+        "first": 88,
+        "changed": 39,
+        "paired": {
+          "[False, True]": [
+            "train-9160107-H4-17",
+            "train-9160105-H3-12",
+            "train-9160106-H1-02",
+            "train-9160104-H4-17"
+          ],
+          "[True, False]": [
+            "train-9160107-H3-06",
+            "train-9160100-H4-20",
+            "train-9160103-H3-23"
+          ]
+        }
+      },
+      "jointSite": {
+        "outcomes": {
+          "SUCCESS": 78,
+          "EMPTY": 16,
+          "BROKEN": 2
+        },
+        "both": 82,
+        "first": 86,
+        "changed": 81,
+        "paired": {
+          "[False, True]": [
+            "train-9160101-H3-07",
+            "train-9160106-H1-02",
+            "train-9160106-H4-14",
+            "train-9160104-H4-17",
+            "train-9160104-H4-25"
+          ],
+          "[True, False]": [
+            "train-9160100-H4-20",
+            "train-9160106-H2-09",
+            "train-9160101-H4-23",
+            "train-9160106-H4-11",
+            "train-9160104-H1-08"
+          ]
+        }
+      },
+      "jointFuel": {
+        "outcomes": {
+          "SUCCESS": 78,
+          "EMPTY": 15,
+          "BROKEN": 3
+        },
+        "both": 82,
+        "first": 88,
+        "changed": 28,
+        "paired": {
+          "[False, True]": [
+            "train-9160106-H1-02",
+            "train-9160104-H4-25"
+          ],
+          "[True, False]": [
+            "train-9160100-H4-20",
+            "train-9160104-H1-08"
+          ]
+        }
+      },
+      "jointPlan": {
+        "outcomes": {
+          "SUCCESS": 80,
+          "EMPTY": 13,
+          "BROKEN": 3
+        },
+        "both": 84,
+        "first": 89,
+        "changed": 40,
+        "paired": {
+          "[False, True]": [
+            "train-9160101-H3-07",
+            "train-9160106-H1-02",
+            "train-9160104-H4-17",
+            "train-9160104-H4-25"
+          ],
+          "[True, False]": [
+            "train-9160100-H4-20",
+            "train-9160101-H4-23"
+          ]
+        }
+      },
+      "jointRepair": {
+        "outcomes": {
+          "SUCCESS": 78,
+          "EMPTY": 16,
+          "BROKEN": 2
+        },
+        "both": 82,
+        "first": 86,
+        "changed": 53,
+        "paired": {
+          "[False, True]": [
+            "train-9160101-H3-07",
+            "train-9160106-H4-14",
+            "train-9160104-H4-17"
+          ],
+          "[True, False]": [
+            "train-9160106-H2-09",
+            "train-9160101-H4-23",
+            "train-9160106-H4-11"
+          ]
+        }
+      }
+    },
+    "sequence-primary100": {
+      "control": {
+        "outcomes": {
+          "SUCCESS": 85,
+          "EMPTY": 15
+        },
+        "both": 89,
+        "first": 93,
+        "changed": 0,
+        "paired": {
+          "[False, True]": [],
+          "[True, False]": []
+        }
+      },
+      "jointPlan": {
+        "outcomes": {
+          "SUCCESS": 88,
+          "EMPTY": 12
+        },
+        "both": 91,
+        "first": 94,
+        "changed": 50,
+        "paired": {
+          "[False, True]": [
+            "sequence-train-9161111-H4-22",
+            "sequence-train-9161100-H4-10",
+            "sequence-train-9161107-H4-13"
+          ],
+          "[True, False]": []
+        }
+      }
+    },
+    "sequence-primary-next100": {
+      "control": {
+        "outcomes": {
+          "SUCCESS": 88,
+          "EMPTY": 12
+        },
+        "both": 91,
+        "first": 96,
+        "changed": 0,
+        "paired": {
+          "[False, True]": [],
+          "[True, False]": []
+        }
+      },
+      "jointPlan": {
+        "outcomes": {
+          "SUCCESS": 89,
+          "EMPTY": 11
+        },
+        "both": 92,
+        "first": 95,
+        "changed": 39,
+        "paired": {
+          "[False, True]": [
+            "sequence-train-9161113-H3-23"
+          ],
+          "[True, False]": []
+        }
+      }
+    },
+    "reserved80": {
+      "control": {
+        "outcomes": {
+          "SUCCESS": 64,
+          "EMPTY": 15,
+          "BROKEN": 1
+        },
+        "both": 63,
+        "first": 73,
+        "changed": 0,
+        "paired": {
+          "[False, True]": [],
+          "[True, False]": []
+        }
+      },
+      "jointPlan": {
+        "outcomes": {
+          "SUCCESS": 65,
+          "EMPTY": 14,
+          "BROKEN": 1
+        },
+        "both": 65,
+        "first": 71,
+        "changed": 26,
+        "paired": {
+          "[False, True]": [
+            "train-9160102-H3-03",
+            "train-9160102-H2-17",
+            "train-9160102-H2-20",
+            "train-9160107-H4-06"
+          ],
+          "[True, False]": [
+            "train-9160105-H3-05",
+            "train-9160100-H4-12",
+            "train-9160105-H2-03"
+          ]
+        }
+      },
+      "familyPlan": {
+        "outcomes": {
+          "SUCCESS": 68,
+          "EMPTY": 11,
+          "BROKEN": 1
+        },
+        "both": 67,
+        "first": 74,
+        "changed": 24,
+        "paired": {
+          "[False, True]": [
+            "train-9160106-H4-02",
+            "train-9160102-H3-03",
+            "train-9160102-H2-17",
+            "train-9160102-H2-20",
+            "train-9160107-H4-06"
+          ],
+          "[True, False]": [
+            "train-9160105-H2-03"
+          ]
+        }
+      },
+      "familyStrong": {
+        "outcomes": {
+          "SUCCESS": 69,
+          "EMPTY": 10,
+          "BROKEN": 1
+        },
+        "both": 68,
+        "first": 75,
+        "changed": 15,
+        "paired": {
+          "[False, True]": [
+            "train-9160106-H4-02",
+            "train-9160102-H3-03",
+            "train-9160102-H2-17",
+            "train-9160102-H2-20",
+            "train-9160107-H4-06"
+          ],
+          "[True, False]": []
+        }
+      },
+      "sitePlan": {
+        "outcomes": {
+          "SUCCESS": 64,
+          "EMPTY": 13,
+          "BROKEN": 3
+        },
+        "both": 63,
+        "first": 71,
+        "changed": 72,
+        "paired": {
+          "[False, True]": [
+            "train-9160102-H2-17",
+            "train-9160102-H2-20",
+            "train-9160107-H4-06"
+          ],
+          "[True, False]": [
+            "train-9160106-H2-05",
+            "train-9160100-H4-12",
+            "train-9160105-H2-03"
+          ]
+        }
+      },
+      "siteWitness": {
+        "outcomes": {
+          "SUCCESS": 66,
+          "EMPTY": 12,
+          "BROKEN": 2
+        },
+        "both": 65,
+        "first": 71,
+        "changed": 65,
+        "paired": {
+          "[False, True]": [
+            "train-9160102-H3-03",
+            "train-9160102-H2-17",
+            "train-9160102-H2-20",
+            "train-9160107-H4-06"
+          ],
+          "[True, False]": [
+            "train-9160100-H4-12",
+            "train-9160105-H2-03"
+          ]
+        }
+      },
+      "siteFuel": {
+        "outcomes": {
+          "SUCCESS": 62,
+          "EMPTY": 14,
+          "BROKEN": 4
+        },
+        "both": 61,
+        "first": 70,
+        "changed": 93,
+        "paired": {
+          "[False, True]": [
+            "train-9160102-H3-03",
+            "train-9160102-H2-20",
+            "train-9160107-H4-06"
+          ],
+          "[True, False]": [
+            "train-9160106-H2-05",
+            "train-9160100-H4-12",
+            "train-9160105-H2-03",
+            "train-9160103-H2-12",
+            "train-9160104-H4-05"
+          ]
+        }
+      },
+      "siteEarly": {
+        "outcomes": {
+          "SUCCESS": 63,
+          "EMPTY": 14,
+          "BROKEN": 3
+        },
+        "both": 62,
+        "first": 71,
+        "changed": 41,
+        "paired": {
+          "[False, True]": [
+            "train-9160102-H2-20",
+            "train-9160107-H4-06"
+          ],
+          "[True, False]": [
+            "train-9160100-H4-12",
+            "train-9160105-H2-03",
+            "train-9160106-H1-16"
+          ]
+        }
+      },
+      "siteStrong": {
+        "outcomes": {
+          "SUCCESS": 63,
+          "EMPTY": 14,
+          "BROKEN": 3
+        },
+        "both": 62,
+        "first": 69,
+        "changed": 78,
+        "paired": {
+          "[False, True]": [
+            "train-9160102-H2-17",
+            "train-9160107-H4-06"
+          ],
+          "[True, False]": [
+            "train-9160100-H4-12",
+            "train-9160105-H2-03",
+            "train-9160106-H4-09"
+          ]
+        }
+      },
+      "probeBase": {
+        "outcomes": {
+          "SUCCESS": 60,
+          "EMPTY": 14,
+          "BROKEN": 6
+        },
+        "both": 59,
+        "first": 69,
+        "changed": 112,
+        "paired": {
+          "[False, True]": [
+            "train-9160105-H2-25",
+            "train-9160102-H3-03",
+            "train-9160102-H2-20",
+            "train-9160107-H4-06"
+          ],
+          "[True, False]": [
+            "train-9160101-H4-10",
+            "train-9160106-H2-05",
+            "train-9160102-H3-24",
+            "train-9160100-H4-12",
+            "train-9160105-H2-03",
+            "train-9160106-H4-09",
+            "train-9160103-H2-12",
+            "train-9160104-H4-05"
+          ]
+        }
+      },
+      "probeRisk": {
+        "outcomes": {
+          "SUCCESS": 65,
+          "EMPTY": 15
+        },
+        "both": 64,
+        "first": 73,
+        "changed": 47,
+        "paired": {
+          "[False, True]": [
+            "train-9160105-H2-25",
+            "train-9160102-H3-03",
+            "train-9160102-H2-20",
+            "train-9160107-H4-06"
+          ],
+          "[True, False]": [
+            "train-9160100-H4-12",
+            "train-9160105-H2-03",
+            "train-9160106-H4-09"
+          ]
+        }
+      },
+      "probeAdapt": {
+        "outcomes": {
+          "SUCCESS": 65,
+          "EMPTY": 15
+        },
+        "both": 65,
+        "first": 73,
+        "changed": 55,
+        "paired": {
+          "[False, True]": [
+            "train-9160105-H2-25",
+            "train-9160102-H3-03",
+            "train-9160102-H2-20",
+            "train-9160107-H4-06"
+          ],
+          "[True, False]": [
+            "train-9160105-H3-05",
+            "train-9160100-H4-12",
+            "train-9160105-H2-03"
+          ]
+        }
+      },
+      "probePlan": {
+        "outcomes": {
+          "SUCCESS": 68,
+          "EMPTY": 11,
+          "BROKEN": 1
+        },
+        "both": 67,
+        "first": 74,
+        "changed": 24,
+        "paired": {
+          "[False, True]": [
+            "train-9160106-H4-02",
+            "train-9160102-H3-03",
+            "train-9160102-H2-17",
+            "train-9160102-H2-20",
+            "train-9160107-H4-06"
+          ],
+          "[True, False]": [
+            "train-9160105-H2-03"
+          ]
+        }
+      },
+      "probePlanRisk": {
+        "outcomes": {
+          "SUCCESS": 68,
+          "EMPTY": 11,
+          "BROKEN": 1
+        },
+        "both": 67,
+        "first": 74,
+        "changed": 24,
+        "paired": {
+          "[False, True]": [
+            "train-9160106-H4-02",
+            "train-9160102-H3-03",
+            "train-9160102-H2-17",
+            "train-9160102-H2-20",
+            "train-9160107-H4-06"
+          ],
+          "[True, False]": [
+            "train-9160105-H2-03"
+          ]
+        }
+      },
+      "probePlanAdapt": {
+        "outcomes": {
+          "SUCCESS": 66,
+          "EMPTY": 13,
+          "BROKEN": 1
+        },
+        "both": 66,
+        "first": 72,
+        "changed": 31,
+        "paired": {
+          "[False, True]": [
+            "train-9160106-H4-02",
+            "train-9160102-H3-03",
+            "train-9160102-H2-17",
+            "train-9160102-H2-20",
+            "train-9160107-H4-06"
+          ],
+          "[True, False]": [
+            "train-9160105-H3-05",
+            "train-9160100-H4-12",
+            "train-9160105-H2-03"
+          ]
+        }
+      }
+    },
+    "sequence-select100": {
+      "control": {
+        "outcomes": {
+          "SUCCESS": 80,
+          "EMPTY": 17,
+          "BROKEN": 3
+        },
+        "both": 85,
+        "first": 97,
+        "changed": 0,
+        "paired": {
+          "[False, True]": [],
+          "[True, False]": []
+        }
+      },
+      "jointPlan": {
+        "outcomes": {
+          "SUCCESS": 83,
+          "EMPTY": 14,
+          "BROKEN": 3
+        },
+        "both": 87,
+        "first": 97,
+        "changed": 42,
+        "paired": {
+          "[False, True]": [
+            "sequence-train-9161111-H3-19",
+            "sequence-train-9161113-H4-21",
+            "sequence-train-9161109-H2-06",
+            "sequence-train-9161101-H4-04",
+            "sequence-train-9161110-H4-15"
+          ],
+          "[True, False]": [
+            "sequence-train-9161110-H3-25",
+            "sequence-train-9161104-H3-21"
+          ]
+        }
+      },
+      "familyStrong": {
+        "outcomes": {
+          "SUCCESS": 84,
+          "EMPTY": 13,
+          "BROKEN": 3
+        },
+        "both": 88,
+        "first": 97,
+        "changed": 31,
+        "paired": {
+          "[False, True]": [
+            "sequence-train-9161111-H3-19",
+            "sequence-train-9161112-H3-24",
+            "sequence-train-9161109-H2-06",
+            "sequence-train-9161101-H4-04",
+            "sequence-train-9161110-H4-15"
+          ],
+          "[True, False]": [
+            "sequence-train-9161111-H4-23"
+          ]
+        }
+      },
+      "siteWitness": {
+        "outcomes": {
+          "SUCCESS": 82,
+          "EMPTY": 14,
+          "BROKEN": 4
+        },
+        "both": 85,
+        "first": 97,
+        "changed": 94,
+        "paired": {
+          "[False, True]": [
+            "sequence-train-9161111-H3-19",
+            "sequence-train-9161109-H4-20",
+            "sequence-train-9161109-H2-06",
+            "sequence-train-9161101-H4-04",
+            "sequence-train-9161110-H4-15"
+          ],
+          "[True, False]": [
+            "sequence-train-9161106-H3-05",
+            "sequence-train-9161111-H4-23",
+            "sequence-train-9161100-H1-09"
+          ]
+        }
+      },
+      "probePlanRisk": {
+        "outcomes": {
+          "SUCCESS": 85,
+          "EMPTY": 12,
+          "BROKEN": 3
+        },
+        "both": 89,
+        "first": 97,
+        "changed": 35,
+        "paired": {
+          "[False, True]": [
+            "sequence-train-9161111-H3-19",
+            "sequence-train-9161114-H2-23",
+            "sequence-train-9161112-H3-24",
+            "sequence-train-9161109-H2-06",
+            "sequence-train-9161101-H4-04",
+            "sequence-train-9161110-H4-15"
+          ],
+          "[True, False]": [
+            "sequence-train-9161111-H4-23"
+          ]
+        }
+      }
+    },
+    "dev-final": {
+      "control": {
+        "outcomes": {
+          "SUCCESS": 89,
+          "BROKEN": 2,
+          "EMPTY": 9
+        },
+        "both": 91,
+        "first": 95,
+        "changed": 0,
+        "paired": {
+          "[False, True]": [],
+          "[True, False]": []
+        }
+      },
+      "jointPlan": {
+        "outcomes": {
+          "SUCCESS": 90,
+          "BROKEN": 1,
+          "EMPTY": 9
+        },
+        "both": 91,
+        "first": 95,
+        "changed": 45,
+        "paired": {
+          "[False, True]": [
+            "dev-9160200-H4-25"
+          ],
+          "[True, False]": []
+        }
+      },
+      "probePlanRisk": {
+        "outcomes": {
+          "SUCCESS": 88,
+          "BROKEN": 2,
+          "EMPTY": 10
+        },
+        "both": 90,
+        "first": 94,
+        "changed": 51,
+        "paired": {
+          "[False, True]": [],
+          "[True, False]": [
+            "dev-9160200-H4-09"
+          ]
+        }
+      }
+    },
+    "loop48": {
+      "control": {
+        "outcomes": {
+          "SUCCESS": 41,
+          "EMPTY": 6,
+          "BROKEN": 1
+        },
+        "first": 45,
+        "both": 43,
+        "changed": 0,
+        "paired": {
+          "[False, True]": [],
+          "[True, False]": []
+        }
+      },
+      "familyPlan": {
+        "outcomes": {
+          "SUCCESS": 39,
+          "EMPTY": 7,
+          "BROKEN": 2
+        },
+        "first": 44,
+        "both": 41,
+        "changed": 22,
+        "paired": {
+          "[False, True]": [],
+          "[True, False]": [
+            "train-9160103-H3-07",
+            "train-9160106-H4-08"
+          ]
+        }
+      },
+      "loopPlan": {
+        "outcomes": {
+          "SUCCESS": 40,
+          "EMPTY": 6,
+          "BROKEN": 2
+        },
+        "first": 44,
+        "both": 42,
+        "changed": 16,
+        "paired": {
+          "[False, True]": [],
+          "[True, False]": [
+            "train-9160106-H4-08"
+          ]
+        }
+      },
+      "probePlanRisk": {
+        "outcomes": {
+          "SUCCESS": 40,
+          "EMPTY": 6,
+          "BROKEN": 2
+        },
+        "first": 44,
+        "both": 42,
+        "changed": 21,
+        "paired": {
+          "[False, True]": [],
+          "[True, False]": [
+            "train-9160106-H4-08"
+          ]
+        }
+      },
+      "loopProbeRisk": {
+        "outcomes": {
+          "SUCCESS": 40,
+          "EMPTY": 6,
+          "BROKEN": 2
+        },
+        "first": 44,
+        "both": 42,
+        "changed": 16,
+        "paired": {
+          "[False, True]": [],
+          "[True, False]": [
+            "train-9160106-H4-08"
+          ]
+        }
+      }
+    }
+  },
+  "probe_pairwise": {
+    "probeRisk": {
+      "cases": 80,
+      "policies": [
+        "probeBase",
+        "probeRisk"
+      ],
+      "summary": {
+        "probeBase": {
+          "success": 60,
+          "both": 59,
+          "first": 69,
+          "changes": 112,
+          "actions": 38219
+        },
+        "probeRisk": {
+          "success": 65,
+          "both": 64,
+          "first": 73,
+          "changes": 47,
+          "actions": 45275
+        }
+      },
+      "rescued": [
+        "train-9160101-H4-10",
+        "train-9160106-H2-05",
+        "train-9160102-H3-24",
+        "train-9160103-H2-12",
+        "train-9160104-H4-05"
+      ],
+      "lost": [],
+      "changed_trajectories": [
+        "train-9160101-H4-10",
+        "train-9160107-H4-22",
+        "train-9160106-H2-05",
+        "train-9160100-H3-08",
+        "train-9160102-H2-17",
+        "train-9160102-H3-24",
+        "train-9160101-H4-05",
+        "train-9160103-H2-12",
+        "train-9160104-H4-05",
+        "train-9160101-H4-01"
+      ]
+    },
+    "probeAdapt": {
+      "cases": 80,
+      "policies": [
+        "probeBase",
+        "probeAdapt"
+      ],
+      "summary": {
+        "probeBase": {
+          "success": 60,
+          "both": 59,
+          "first": 69,
+          "changes": 112,
+          "actions": 38219
+        },
+        "probeAdapt": {
+          "success": 65,
+          "both": 65,
+          "first": 73,
+          "changes": 55,
+          "actions": 46309
+        }
+      },
+      "rescued": [
+        "train-9160101-H4-10",
+        "train-9160106-H2-05",
+        "train-9160102-H3-24",
+        "train-9160106-H4-09",
+        "train-9160103-H2-12",
+        "train-9160104-H4-05"
+      ],
+      "lost": [
+        "train-9160105-H3-05"
+      ],
+      "changed_trajectories": [
+        "train-9160106-H4-02",
+        "train-9160105-H3-05",
+        "train-9160101-H4-10",
+        "train-9160107-H4-22",
+        "train-9160106-H2-05",
+        "train-9160100-H3-08",
+        "train-9160102-H2-17",
+        "train-9160102-H3-24",
+        "train-9160101-H4-05",
+        "train-9160100-H4-12",
+        "train-9160106-H4-09",
+        "train-9160103-H2-12",
+        "train-9160104-H4-05",
+        "train-9160101-H4-01"
+      ]
+    },
+    "probePlanRisk": {
+      "cases": 80,
+      "policies": [
+        "probePlan",
+        "probePlanRisk"
+      ],
+      "summary": {
+        "probePlan": {
+          "success": 68,
+          "both": 67,
+          "first": 74,
+          "changes": 24,
+          "actions": 47656
+        },
+        "probePlanRisk": {
+          "success": 68,
+          "both": 67,
+          "first": 74,
+          "changes": 24,
+          "actions": 47656
+        }
+      },
+      "rescued": [],
+      "lost": [],
+      "changed_trajectories": []
+    },
+    "probePlanAdapt": {
+      "cases": 80,
+      "policies": [
+        "probePlan",
+        "probePlanAdapt"
+      ],
+      "summary": {
+        "probePlan": {
+          "success": 68,
+          "both": 67,
+          "first": 74,
+          "changes": 24,
+          "actions": 47656
+        },
+        "probePlanAdapt": {
+          "success": 66,
+          "both": 66,
+          "first": 72,
+          "changes": 31,
+          "actions": 47466
+        }
+      },
+      "rescued": [],
+      "lost": [
+        "train-9160105-H3-05",
+        "train-9160100-H4-12"
+      ],
+      "changed_trajectories": [
+        "train-9160105-H2-25",
+        "train-9160105-H3-05",
+        "train-9160101-H4-05",
+        "train-9160100-H4-12",
+        "train-9160105-H2-03",
+        "train-9160106-H4-09"
+      ]
+    }
+  },
+  "fixed_loops_pairwise": {
+    "loopPlan": {
+      "cases": 48,
+      "policies": [
+        "familyPlan",
+        "loopPlan"
+      ],
+      "summary": {
+        "familyPlan": {
+          "success": 39,
+          "both": 41,
+          "first": 44,
+          "changes": 22,
+          "actions": 43372
+        },
+        "loopPlan": {
+          "success": 40,
+          "both": 42,
+          "first": 44,
+          "changes": 16,
+          "actions": 43354
+        }
+      },
+      "rescued": [
+        "train-9160103-H3-07"
+      ],
+      "lost": [],
+      "changed_trajectories": [
+        "train-9160107-H2-09",
+        "train-9160105-H1-25",
+        "train-9160103-H3-07",
+        "train-9160102-H3-04",
+        "train-9160104-H2-12",
+        "train-9160102-H3-01",
+        "train-9160103-H1-23"
+      ]
+    },
+    "loopProbeRisk": {
+      "cases": 48,
+      "policies": [
+        "probePlanRisk",
+        "loopProbeRisk"
+      ],
+      "summary": {
+        "probePlanRisk": {
+          "success": 40,
+          "both": 42,
+          "first": 44,
+          "changes": 21,
+          "actions": 43403
+        },
+        "loopProbeRisk": {
+          "success": 40,
+          "both": 42,
+          "first": 44,
+          "changes": 16,
+          "actions": 43354
+        }
+      },
+      "rescued": [],
+      "lost": [],
+      "changed_trajectories": [
+        "train-9160107-H2-09",
+        "train-9160105-H1-25",
+        "train-9160103-H3-07",
+        "train-9160102-H3-04",
+        "train-9160104-H2-12",
+        "train-9160102-H3-01",
+        "train-9160103-H1-23"
+      ]
+    }
+  },
+  "frozen_secondary_choice": {
+    "ids": [
+      "control",
+      "jointPlan",
+      "familyStrong",
+      "siteWitness",
+      "probePlanRisk"
+    ],
+    "original_results": {
+      "control": [
+        64,
+        63,
+        0,
+        "control"
+      ],
+      "jointPlan": [
+        65,
+        65,
+        -26,
+        "jointPlan"
+      ],
+      "familyStrong": [
+        69,
+        68,
+        -15,
+        "familyStrong"
+      ],
+      "siteWitness": [
+        66,
+        65,
+        -65,
+        "siteWitness"
+      ],
+      "probePlanRisk": [
+        68,
+        67,
+        -24,
+        "probePlanRisk"
+      ]
+    },
+    "input": "8292823c70ad2dcdc6184285cc44f2a57344d1fbac9c0c045ef5ca48f611f74d"
+  },
+  "partial_terminal": {
+    "planned": 320,
+    "completed": 62,
+    "physical_forced_first": 92,
+    "rescues": 3,
+    "regressions": 6,
+    "reason": "Collection intentionally stopped after the current completed files to prioritize prespecified independent transfer. The 62 completed cases and every executed continuation are retained. This diagnostic does not enter candidate selection."
+  },
+  "predecessor_geometry_crossings": {
+    "sequence-primary100": {
+      "overlap": 38,
+      "strata": {
+        "outside_path_head": {
+          "maps": 62,
+          "baseline": 51,
+          "jointPlan": 53,
+          "rescued": [
+            "sequence-train-9161111-H4-22",
+            "sequence-train-9161107-H4-13"
+          ],
+          "lost": []
+        },
+        "in_path_head": {
+          "maps": 38,
+          "baseline": 34,
+          "jointPlan": 35,
+          "rescued": [
+            "sequence-train-9161100-H4-10"
+          ],
+          "lost": []
+        }
+      }
+    },
+    "sequence-primary-next100": {
+      "overlap": 40,
+      "strata": {
+        "outside_path_head": {
+          "maps": 60,
+          "baseline": 53,
+          "jointPlan": 53,
+          "rescued": [],
+          "lost": []
+        },
+        "in_path_head": {
+          "maps": 40,
+          "baseline": 35,
+          "jointPlan": 36,
+          "rescued": [
+            "sequence-train-9161113-H3-23"
+          ],
+          "lost": []
+        }
+      }
+    },
+    "sequence-select100": {
+      "overlap": 46,
+      "strata": {
+        "outside_path_head": {
+          "maps": 54,
+          "baseline": 46,
+          "jointPlan": 45,
+          "rescued": [],
+          "lost": [
+            "sequence-train-9161104-H3-21"
+          ]
+        },
+        "in_path_head": {
+          "maps": 46,
+          "baseline": 34,
+          "jointPlan": 38,
+          "rescued": [
+            "sequence-train-9161111-H3-19",
+            "sequence-train-9161113-H4-21",
+            "sequence-train-9161109-H2-06",
+            "sequence-train-9161101-H4-04",
+            "sequence-train-9161110-H4-15"
+          ],
+          "lost": [
+            "sequence-train-9161110-H3-25"
+          ]
+        }
+      }
+    }
+  },
+  "simulation_checks": {
+    "maps": 878,
+    "trips": 4906,
+    "actions": 2817255
+  },
+  "policy_api": {
+    "maps": 200,
+    "explicit_pair": 2662,
+    "stateful": 214,
+    "seal": "e4ca1a72ef56b2c395f9c3848d4faba12b81591cb33125b122c058eab33d1080",
+    "published_path": "C:\\Users\\David\\University\\Diplom\\results\\RL90-2steps\\transfer\\topology\\primary"
+  },
+  "teacher_checked": {
+    "maps": 52,
+    "observations": 274,
+    "source": "Independent period-two Teacher.legs and Teacher.remaining in results/RL-2steps/shared/teacher.py matched every first-service and direct route distance and all nearest readings",
+    "seed": 928724
+  },
+  "banks": {
+    "large": 8000,
+    "original": 800,
+    "sequence": 1600,
+    "overlaps": {
+      "large/original": 0,
+      "large/sequence": 0,
+      "original/sequence": 0
+    }
+  },
+  "head": {
+    "features": 105,
+    "states": 4093,
+    "maps": 799,
+    "danger": 107,
+    "groups": [
+      3619,
+      433,
+      96,
+      749
+    ],
+    "validation": {
+      "states": 474,
+      "wave4_best": 420,
+      "student_best": 401,
+      "wave4_viable": 463,
+      "student_viable": 465
+    },
+    "seed": 720189,
+    "steps": 500,
+    "loss": [
+      [
+        75,
+        1.1520419120788574
+      ],
+      [
+        150,
+        0.8789883255958557
+      ],
+      [
+        225,
+        0.7629801034927368
+      ],
+      [
+        300,
+        0.712058961391449
+      ],
+      [
+        375,
+        0.6155006289482117
+      ],
+      [
+        450,
+        0.4696580469608307
+      ]
+    ],
+    "hash": "7c1f19d3565fa465f4fa0e5fb53fd7517e0f24fd5aab09ca527d3e6e77b90903",
+    "input": "teacher800",
+    "limit": null
+  },
+  "specific_head": {
+    "samples": 39143,
+    "maps": 8000,
+    "geometry_holdout": {
+      "all": [
+        4854,
+        [
+          0.9219200611114502,
+          0.9336629509925842,
+          0.896580159664154,
+          0.8191182613372803,
+          0.8371564745903015
+        ]
+      ],
+      "start": [
+        989,
+        [
+          0.9079878926277161,
+          0.9211324453353882,
+          0.8776541948318481,
+          0.8149645924568176,
+          0.8179979920387268
+        ]
+      ],
+      "later": [
+        3865,
+        [
+          0.9254851341247559,
+          0.9368693232536316,
+          0.9014230370521545,
+          0.820181131362915,
+          0.8427065014839172
+        ]
+      ]
+    },
+    "columns": [
+      "closer fuel",
+      "closer repair",
+      "first witness",
+      "second witness",
+      "optimal first contact"
+    ],
+    "seed": 4319827,
+    "steps": 1150,
+    "loss": [
+      [
+        150,
+        1.2488465309143066
+      ],
+      [
+        300,
+        1.048612117767334
+      ],
+      [
+        450,
+        0.8725767135620117
+      ],
+      [
+        600,
+        1.074488639831543
+      ],
+      [
+        750,
+        0.9150184392929077
+      ],
+      [
+        900,
+        0.9441061615943909
+      ],
+      [
+        1050,
+        0.8735039234161377
+      ]
+    ],
+    "weights": "ee963314f9d34868b8aa4d5b0f02c551a8d76918831eacabf60a8555b1cf1efd"
+  },
+  "station_stock": {
+    "stock": {
+      "all": {
+        "states": 4836,
+        "first_kind": 1.0,
+        "first_site": 0.8961952026468155,
+        "site_given_correct_kind": 0.8961952026468155,
+        "conditional_brier": 0.07038316152189764,
+        "true_site_given_kind_probability": 0.8665804862976074
+      },
+      "initial": {
+        "states": 985,
+        "first_kind": 1.0,
+        "first_site": 0.8771573604060914,
+        "site_given_correct_kind": 0.8771573604060914,
+        "conditional_brier": 0.07730543033236827,
+        "true_site_given_kind_probability": 0.8564401268959045
+      },
+      "later": {
+        "states": 3851,
+        "first_kind": 1.0,
+        "first_site": 0.9010646585302519,
+        "site_given_correct_kind": 0.9010646585302519,
+        "conditional_brier": 0.06861259938782503,
+        "true_site_given_kind_probability": 0.8691741228103638
+      }
+    },
+    "no_stock": {
+      "all": {
+        "states": 4836,
+        "first_kind": 0.695822994210091,
+        "first_site": 0.6112489660876758,
+        "site_given_correct_kind": 0.8482216708023159,
+        "conditional_brier": 0.09956627686110037,
+        "true_site_given_kind_probability": 0.7993305921554565
+      },
+      "initial": {
+        "states": 985,
+        "first_kind": 0.6893401015228426,
+        "first_site": 0.583756345177665,
+        "site_given_correct_kind": 0.8233502538071066,
+        "conditional_brier": 0.11399581510466097,
+        "true_site_given_kind_probability": 0.7756819128990173
+      },
+      "later": {
+        "states": 3851,
+        "first_kind": 0.6974811737211114,
+        "first_site": 0.6182809659828616,
+        "site_given_correct_kind": 0.8545832251363282,
+        "conditional_brier": 0.09587552246746048,
+        "true_site_given_kind_probability": 0.8053793907165527
+      }
+    },
+    "examples": [
+      {
+        "map": "spatial-large-9163156-H2-18",
+        "t": 7,
+        "fuel_witness": true,
+        "truth_cond_prob_full": 0.999388575553894,
+        "truth_cond_prob_missing": 0.012165636755526066
+      },
+      {
+        "map": "spatial-large-9163135-H4-14",
+        "t": 11,
+        "fuel_witness": true,
+        "truth_cond_prob_full": 0.06593241542577744,
+        "truth_cond_prob_missing": 0.9379884600639343
+      }
+    ],
+    "maps": 989,
+    "method": "Identical training groups, architecture, updates and seed. Remove only current F/H, reconstructed initial stocks, resource-only margins and their specific-site interactions. Conditional results compare only the two sites of the true type, among unambiguous witnessed cases."
+  },
+  "static_directed_proposals": {
+    "topo.dll": {
+      "states": 292,
+      "exact_states": 109,
+      "median_minimum_error": 1.0,
+      "avg_exact": 4.4965753424657535,
+      "distinct_exact_prior_on_eligible": 0.0,
+      "oracle_gradient_pick_and_brier": {
+        "0": [
+          0.7191780821917808,
+          0.21560528012505864
+        ],
+        "1": [
+          0.7226027397260274,
+          0.23159385557652554
+        ],
+        "2": [
+          0.714041095890411,
+          0.2465739147438232
+        ]
+      }
+    },
+    "guided.dll": {
+      "states": 292,
+      "exact_states": 263,
+      "median_minimum_error": 0.0,
+      "avg_exact": 15.558219178082192,
+      "distinct_exact_prior_on_eligible": 2.9809885931558937,
+      "oracle_gradient_pick_and_brier": {
+        "0": [
+          0.7585616438356164,
+          0.1599001025841953
+        ],
+        "1": [
+          0.7636986301369864,
+          0.16882938174013395
+        ],
+        "2": [
+          0.7825342465753424,
+          0.18253714925627051
+        ]
+      }
+    }
+  },
+  "stock_conditioned": {
+    "connected.dll": {
+      "states": 218,
+      "exact": 198,
+      "scores_F_R_specific_then_Brier": {
+        "0": [
+          0.7798165137614679,
+          0.7431192660550459,
+          0.7568807339449541,
+          0.1527316385204479,
+          0.15990199652192344,
+          0.14899984150019613
+        ],
+        "1": [
+          0.7752293577981652,
+          0.7522935779816514,
+          0.7706422018348624,
+          0.16107358524846702,
+          0.17040964395974137,
+          0.15934423945363016
+        ],
+        "2": [
+          0.7844036697247706,
+          0.7568807339449541,
+          0.7706422018348624,
+          0.17607123960803472,
+          0.18461950765752708,
+          0.17567323710000018
+        ]
+      }
+    },
+    "joint.dll": {
+      "states": 218,
+      "exact": 189,
+      "scores_F_R_specific_then_Brier": {
+        "0": [
+          0.7614678899082569,
+          0.7614678899082569,
+          0.7889908256880734,
+          0.15866986684984383,
+          0.15540035783276981,
+          0.14888133650030833
+        ],
+        "1": [
+          0.7752293577981652,
+          0.7431192660550459,
+          0.7798165137614679,
+          0.1796620103454513,
+          0.17588565281202245,
+          0.16557115351415833
+        ],
+        "2": [
+          0.7752293577981652,
+          0.7339449541284404,
+          0.7660550458715596,
+          0.1878758299997563,
+          0.18726416210760718,
+          0.1770535871485598
+        ]
+      }
+    }
+  },
+  "family_prior": {
+    "family.dll": {
+      "states": 218,
+      "exact": 184,
+      "scores_F_R_specific_then_Brier": {
+        "0": [
+          0.7981651376146789,
+          0.7981651376146789,
+          0.7844036697247706,
+          0.1295973250587384,
+          0.13300305927511935,
+          0.13061789075705826
+        ],
+        "1": [
+          0.8073394495412844,
+          0.7981651376146789,
+          0.8027522935779816,
+          0.13445424383594023,
+          0.14779976002313655,
+          0.13963270364861813
+        ],
+        "2": [
+          0.7889908256880734,
+          0.7798165137614679,
+          0.7844036697247706,
+          0.14524159493928643,
+          0.16245405306247043,
+          0.15537795426022807
+        ]
+      }
+    }
+  },
+  "examples": {
+    "posterior-examples": {
+      "count": {
+        "eligible": 308,
+        "exact_states": 267,
+        "joint_states": 222,
+        "verified_worlds": 783,
+        "verified_distinct_ancestor_pairs": 222
+      },
+      "family": {
+        "loops": {
+          "states": 77,
+          "exact": 65,
+          "worlds": 185
+        },
+        "rooms": {
+          "states": 91,
+          "exact": 66,
+          "worlds": 154
+        },
+        "corridors": {
+          "states": 70,
+          "exact": 66,
+          "worlds": 208
+        },
+        "branching": {
+          "states": 70,
+          "exact": 70,
+          "worlds": 236
+        }
+      },
+      "seed": 2184322,
+      "training_partition": "large[6400:8000]",
+      "reference": "separate maze.grid.wave over each exported completion, compare observed cells and all roads connected",
+      "unique_full_grid_hashes": 776
+    },
+    "family-examples": {
+      "count": {
+        "eligible": 308,
+        "exact_states": 259,
+        "joint_states": 195,
+        "verified_worlds": 690,
+        "verified_distinct_ancestor_pairs": 195
+      },
+      "family": {
+        "loops": {
+          "states": 77,
+          "exact": 62,
+          "worlds": 165
+        },
+        "rooms": {
+          "states": 91,
+          "exact": 61,
+          "worlds": 131
+        },
+        "corridors": {
+          "states": 70,
+          "exact": 66,
+          "worlds": 191
+        },
+        "branching": {
+          "states": 70,
+          "exact": 70,
+          "worlds": 203
+        }
+      },
+      "seed": 2184322,
+      "training_partition": "large[6400:8000]",
+      "reference": "separate maze.grid.wave over each exported completion, compare observed cells and all roads connected",
+      "unique_full_grid_hashes": 685
+    },
+    "loop-examples": {
+      "count": {
+        "eligible": 308,
+        "exact_states": 253,
+        "joint_states": 193,
+        "verified_distinct_ancestor_pairs": 193,
+        "verified_worlds": 689
+      },
+      "family": {
+        "loops": {
+          "states": 77,
+          "exact": 63,
+          "worlds": 170
+        },
+        "rooms": {
+          "states": 91,
+          "exact": 60,
+          "worlds": 125
+        },
+        "corridors": {
+          "states": 70,
+          "exact": 64,
+          "worlds": 187
+        },
+        "branching": {
+          "states": 70,
+          "exact": 66,
+          "worlds": 207
+        }
+      },
+      "seed": 2184322,
+      "training_partition": "large[6400:8000]",
+      "reference": "separate maze.grid.wave over each exported completion, compare observed cells and all roads connected",
+      "unique_full_grid_hashes": 686
+    }
+  },
+  "family_audit": {
+    "counts": {
+      "worlds_2": 303,
+      "loop_opposite_support": 173,
+      "loop_exact_size": 81,
+      "worlds_3": 120,
+      "valid_room_blocks": 120,
+      "worlds_1": 181,
+      "exact_tree_size": 267,
+      "worlds_0": 86
+    },
+    "examples": {
+      "loop": {
+        "name": "spatial-large-9163171-H3-13",
+        "sha256": "d5fac83e8684cae4135abe042cc20818e3aeee90f694f295e997e15c524fc3d4",
+        "size": 583,
+        "generated_size": 581,
+        "opposites": true
+      }
+    }
+  },
+  "loop_audit": {
+    "counts": {
+      "worlds_2": 293,
+      "loop_opposite_support": 293,
+      "loop_exact_size": 293,
+      "worlds_3": 122,
+      "valid_room_blocks": 122,
+      "worlds_0": 96,
+      "exact_tree_size": 274,
+      "worlds_1": 178
+    },
+    "examples": {}
+  },
+  "risk": {
+    "maps": 240,
+    "decisions": 793,
+    "actions": 1966,
+    "heldout_maps": 74,
+    "wrong": {
+      "descent": {
+        "n": 596,
+        "positives": 315,
+        "brier": 0.16231474989423902,
+        "auc": 0.8551093035078801
+      },
+      "descent_plan_stock": {
+        "n": 596,
+        "positives": 315,
+        "brier": 0.13701675701269564,
+        "auc": 0.8811161949951987
+      },
+      "plus_probe": {
+        "n": 596,
+        "positives": 315,
+        "brier": 0.13902593270593022,
+        "auc": 0.8708806416991469
+      }
+    },
+    "fatal": {
+      "descent": {
+        "n": 596,
+        "positives": 50,
+        "brier": 0.0744758170989485,
+        "auc": 0.6573809523809524
+      },
+      "descent_plan_stock": {
+        "n": 596,
+        "positives": 50,
+        "brier": 0.05950632763038173,
+        "auc": 0.8957509157509158
+      },
+      "plus_probe": {
+        "n": 596,
+        "positives": 50,
+        "brier": 0.03652260019268358,
+        "auc": 0.939010989010989
+      }
+    },
+    "reverse": {
+      "descent": {
+        "n": 596,
+        "positives": 238,
+        "brier": 0.19271286529220483,
+        "auc": 0.7929909393925167
+      },
+      "descent_plan_stock": {
+        "n": 596,
+        "positives": 238,
+        "brier": 0.17302682126027938,
+        "auc": 0.8251490540350218
+      },
+      "plus_probe": {
+        "n": 596,
+        "positives": 238,
+        "brier": 0.13871002349688402,
+        "auc": 0.884571146894512
+      }
+    }
+  }
+}

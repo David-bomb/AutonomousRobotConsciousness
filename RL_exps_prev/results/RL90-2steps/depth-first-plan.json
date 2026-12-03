@@ -1,0 +1,6 @@
+{
+  "hypothesis": "An undirected depth-first maze tree must have a possible root from which every non-tree lattice edge links an ancestor and descendant. Ordinary partial memory can rule out a pure depth-first prior, while contraction-based completions need not preserve this property.",
+  "training_check": "Compare optimized root counts with independent explicit DFS ancestry checks on small grids. On the first 1200 spatial training mazes report checks by actual family; on the ordinary states from the fixed 368-snapshot diagnostic report the partial exclusion rates and how often sampled compatible complete trees satisfy the property. True family never enters ordinary inference.",
+  "constraint": "A partial witness must allow a separate entry vertex into every connected component of revealed required tree edges. Known-open even-even tiles or cycles rule out both pure tree types. Non-tree families can still match the memory. This is not a hard constraint on mixed controls.",
+  "sampling": "Benchmark uncontracted, constrained DFS with genuine lattice backtracking, restricted entries into required-edge components and explicit rejection of missing edges. Count valid distinct complete samples, gauge agreement and per-action labels. No fitting to historical controls."
+}

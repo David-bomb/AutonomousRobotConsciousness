@@ -1,0 +1,6 @@
+{
+  "baseline":"Registered wave9, ordinary observations and two preceding service gauges.",
+  "hypothesis":"For a fixed service gauge, order each vertex by the tuple of target gauge, other gauge, geometric distance and coordinates. An attempted move that increases this tuple can be reversed. On a return, the incoming edge identifies the next element of a fixed cyclic list at this vertex. No visit counter is needed. The mathematical descent guarantee concerns a fixed target with unlimited resources, not switches or finite-budget scored episodes.",
+  "fit":"Learn the static cyclic order on junctions of large[0:2400] with true next service readings as train-only labels; hold out every thirteenth geometry. Train the order using only the 3x3 window, fixed public landmark offsets, position and the two current readings, so the order is stable on revisits. Choose among the 12 combinations of limited reversals and extended local probing in survey/rotor_policy.py on the standard 80 fit then 100 pick physical starts. Baseline minus one for fit shortlist (top three), at least baseline on pick (one finalist). Tie by pick, fit, lower index.",
+  "confirmation":"For the frozen choice, use large[10700:10800] and large[11600:11700], four net extra actual finishes versus wave9 and no block below baseline for advancement. Historical banks remain separate."
+}
