@@ -6,6 +6,7 @@ from .frontier_reserve import ReserveFrontier, _lengths, _optimistic
 from .grid import cell, destination, locations
 from .interface import Move
 from .pilot_automaton import Mode
+from .planning_resources import planning_period
 
 
 @lru_cache(maxsize=128)
@@ -56,7 +57,8 @@ def excursion(view, goal, stops, maximize_range=False, outer_rank=None, extra_lo
     final_trips = {}
     outside = outer_rank(grid,goal,stops,min(_paths(grid,origin))) if outer_rank else None
     finish = best = None
-    for traveled, f, h, first, roads in _service_states(grid, origin, view.fuel, view.health, stops):
+    period = planning_period(view)
+    for traveled, f, h, first, roads in _service_states(grid, origin, view.fuel, view.health, stops, period):
         if goal in roads:
             length, move = roads[goal]
             if length and _arrive("B", length, f, h):
@@ -73,7 +75,7 @@ def excursion(view, goal, stops, maximize_range=False, outer_rank=None, extra_lo
             length, move = roads[point]
             # Если точка обзора сама является сервисом, учесть пополнение
             # и при первом прибытии, и при подходе через другой сервис.
-            after = (f, h) if not length else _arrive(cell(grid, *point), length, f, h)
+            after = (f, h) if not length else _arrive(cell(grid, *point), length, f, h, period)
             if after is None:
                 continue
             safe = False
@@ -81,7 +83,7 @@ def excursion(view, goal, stops, maximize_range=False, outer_rank=None, extra_lo
                 back = _paths(grid, site).get(point)
                 if back is None:
                     continue
-                upon = _arrive(kind, back[0], *after)
+                upon = _arrive(kind, back[0], *after, period)
                 if upon and upon[1 if kind == "F" else 0] >= shuttle:
                     safe = True
                     break

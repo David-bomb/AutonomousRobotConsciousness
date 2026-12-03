@@ -1,0 +1,940 @@
+{
+  "name": "e20-t01-train-terraces-630",
+  "family": "terraces",
+  "index": 7583,
+  "role": "fit",
+  "W": {
+    "episode": {
+      "arm": "W",
+      "moves": "222222233000000000033332222222222233333",
+      "origins": "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+      "quarter": 0,
+      "steps": 39,
+      "status": "SUCCESS",
+      "refuels": 3,
+      "repairs": 4,
+      "unique": 39,
+      "steps_to_success": 39
+    },
+    "frames": [
+      {
+        "step": 0,
+        "view": {
+          "memory": [
+            "?????????????",
+            "?????????????",
+            "?????RF??????",
+            "?????????R?R?",
+            "R????R????#.#",
+            "R????R????#.#",
+            "R????F????#.#",
+            "?????????????",
+            "?????????F???",
+            "?????????????",
+            "?????????????",
+            "?????????????",
+            "R????????????",
+            "?????????????",
+            "?????????????",
+            "?????????????"
+          ],
+          "window": [
+            "#.#",
+            "#.#",
+            "#.#"
+          ],
+          "position": [
+            11,
+            5
+          ],
+          "dx": -11,
+          "dy": 8,
+          "fuel_distance": 13,
+          "repair_distance": 2,
+          "last_move": null,
+          "moved": null
+        },
+        "sites": [
+          169,
+          32,
+          83,
+          113,
+          31,
+          48,
+          50,
+          52,
+          57,
+          65,
+          70,
+          78,
+          156
+        ],
+        "public": [
+          2,
+          0,
+          2,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          2
+        ],
+        "base": 0,
+        "weights": [
+          0.1253378689289093,
+          0.11959605664014816,
+          0.10462526977062225,
+          0.24817050993442535,
+          0.06194297969341278,
+          0.1369987428188324,
+          0.03826170414686203,
+          0.013830919750034809,
+          0.06592752039432526,
+          0.011698074638843536,
+          0.05999524146318436,
+          0.010229704901576042,
+          0.0033854583743959665
+        ],
+        "legal": [
+          true,
+          false,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "finish": -1,
+        "reasons": [
+          "reachable",
+          "reachable",
+          "reachable",
+          "reachable",
+          "reachable",
+          "reachable",
+          "reachable",
+          "unreachable-before-goal",
+          "reachable",
+          "unreachable-before-goal",
+          "reachable",
+          "unreachable-before-goal",
+          "unreachable-before-goal"
+        ],
+        "excluded": []
+      },
+      {
+        "step": 13,
+        "view": {
+          "memory": [
+            "?????????????",
+            "?????????????",
+            "?????RF??????",
+            "?????????R?R?",
+            "R????R????#.#",
+            "R????R????#.#",
+            "R????F????#.#",
+            "????????#.#.#",
+            "????????#F#.#",
+            "????????#.#.#",
+            "????????#.#.#",
+            "????????#.#.#",
+            "R???????#...#",
+            "????????#####",
+            "?????????????",
+            "?????????????"
+          ],
+          "window": [
+            "#.#",
+            "#F#",
+            "#.#"
+          ],
+          "position": [
+            9,
+            8
+          ],
+          "dx": -9,
+          "dy": 5,
+          "fuel_distance": 0,
+          "repair_distance": 5,
+          "last_move": "NORTH",
+          "moved": true
+        },
+        "sites": [
+          169,
+          32,
+          83,
+          31,
+          48,
+          50,
+          52,
+          57,
+          65,
+          70,
+          78,
+          156
+        ],
+        "public": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "base": 0,
+        "weights": [
+          0.49956759810447693,
+          0.007836615666747093,
+          0.02744026482105255,
+          0.05621373653411865,
+          0.07362040132284164,
+          0.005899242125451565,
+          0.020977472886443138,
+          0.10741596668958664,
+          0.023651421070098877,
+          0.14350958168506622,
+          0.02631528489291668,
+          0.007552372291684151
+        ],
+        "legal": [
+          true,
+          false,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "finish": -1,
+        "reasons": [
+          "reachable",
+          "reachable",
+          "reachable",
+          "reachable",
+          "reachable",
+          "reachable",
+          "unreachable-before-goal",
+          "reachable",
+          "unreachable-before-goal",
+          "reachable",
+          "unreachable-before-goal",
+          "unreachable-before-goal"
+        ],
+        "excluded": [
+          {
+            "site": 113,
+            "kind": "F",
+            "reason": "at-address"
+          }
+        ]
+      },
+      {
+        "step": 25,
+        "view": {
+          "memory": [
+            "?????????????",
+            "????#######??",
+            "????#RF...#??",
+            "????#.###R#R?",
+            "R???#R#?#.#.#",
+            "R???#R#?#.#.#",
+            "R????F??#.#.#",
+            "????????#.#.#",
+            "????????#F#.#",
+            "????????#.#.#",
+            "????????#.#.#",
+            "????????#.#.#",
+            "R???????#...#",
+            "????????#####",
+            "?????????????",
+            "?????????????"
+          ],
+          "window": [
+            "#.#",
+            "#R#",
+            "#R#"
+          ],
+          "position": [
+            5,
+            4
+          ],
+          "dx": -5,
+          "dy": 9,
+          "fuel_distance": 2,
+          "repair_distance": 0,
+          "last_move": "SOUTH",
+          "moved": true
+        },
+        "sites": [
+          169,
+          32,
+          83,
+          113,
+          31,
+          48,
+          50,
+          52,
+          65,
+          70,
+          78,
+          156
+        ],
+        "public": [
+          2,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "base": 2,
+        "weights": [
+          0.8778765201568604,
+          0.00029113402706570923,
+          0.09820818901062012,
+          6.289661541813985e-05,
+          6.750963075319305e-05,
+          1.0897236279561184e-05,
+          1.0510317224543542e-05,
+          0.00299563049338758,
+          0.003584356512874365,
+          0.011505929753184319,
+          0.004199726972728968,
+          0.0011866226559504867
+        ],
+        "legal": [
+          true,
+          false,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "finish": -1,
+        "reasons": [
+          "reachable",
+          "reachable",
+          "reachable",
+          "reachable",
+          "reachable",
+          "reachable",
+          "reachable",
+          "unreachable-before-goal",
+          "unreachable-before-goal",
+          "reachable",
+          "unreachable-before-goal",
+          "unreachable-before-goal"
+        ],
+        "excluded": [
+          {
+            "site": 57,
+            "kind": "R",
+            "reason": "at-address"
+          }
+        ]
+      },
+      {
+        "step": 38,
+        "view": {
+          "memory": [
+            "?????????????",
+            "????#######??",
+            "????#RF...#??",
+            "????#.###R#R?",
+            "R???#R#?#.#.#",
+            "R???#R#?#.#.#",
+            "R???#F#?#.#.#",
+            "????#.#?#.#.#",
+            "????#.#?#F#.#",
+            "????#.#?#.#.#",
+            "????#.#?#.#.#",
+            "????#.#?#.#.#",
+            "R####.#?#...#",
+            "B.....#?#####",
+            "#####.#??????",
+            "?????????????"
+          ],
+          "window": [
+            "R##",
+            "B..",
+            "###"
+          ],
+          "position": [
+            1,
+            13
+          ],
+          "dx": -1,
+          "dy": 0,
+          "fuel_distance": 11,
+          "repair_distance": 2,
+          "last_move": "WEST",
+          "moved": true
+        },
+        "sites": [
+          169,
+          32,
+          83,
+          113,
+          31,
+          48,
+          50,
+          52,
+          57,
+          65,
+          70,
+          78,
+          156
+        ],
+        "public": [
+          3,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          3,
+          1,
+          3,
+          1,
+          3,
+          3
+        ],
+        "base": 3,
+        "weights": [
+          0.9993762373924255,
+          2.6611510861584975e-07,
+          2.309791398147354e-07,
+          1.1879178885010333e-07,
+          7.477621011275914e-08,
+          3.973956097524933e-08,
+          2.704388748497877e-07,
+          6.171503628138453e-05,
+          9.601052397556487e-08,
+          6.867170304758474e-05,
+          1.0890006052477474e-07,
+          7.618973177159205e-05,
+          0.0004158967640250921
+        ],
+        "legal": [
+          false,
+          true,
+          false,
+          true,
+          false,
+          false,
+          false,
+          false
+        ],
+        "finish": 3,
+        "reasons": [
+          "reachable",
+          "reachable",
+          "reachable",
+          "reachable",
+          "reachable",
+          "reachable",
+          "reachable",
+          "unreachable-before-goal",
+          "reachable",
+          "unreachable-before-goal",
+          "reachable",
+          "unreachable-before-goal",
+          "unreachable-before-goal"
+        ],
+        "excluded": []
+      }
+    ],
+    "distinct_frames": 4,
+    "reasons": {
+      "reachable": 34,
+      "unreachable-before-goal": 16
+    }
+  },
+  "L": {
+    "episode": {
+      "arm": "L",
+      "moves": "200202202002020022222222233000000000033332222222222233333",
+      "origins": "OPPOPOOPOPPOPOPPOOPOOOOPOPPPOOPPOPOPPPOOPPOPOPOPPPOOOPOOP",
+      "quarter": 2,
+      "steps": 57,
+      "status": "SUCCESS",
+      "refuels": 3,
+      "repairs": 5,
+      "unique": 48,
+      "steps_to_success": 57
+    },
+    "frames": [
+      {
+        "step": 0,
+        "view": {
+          "memory": [
+            "?????????????",
+            "?????????????",
+            "?????RF??????",
+            "?????????R?R?",
+            "R????R????#.#",
+            "R????R????#.#",
+            "R????F????#.#",
+            "?????????????",
+            "?????????F???",
+            "?????????????",
+            "?????????????",
+            "?????????????",
+            "R????????????",
+            "?????????????",
+            "?????????????",
+            "?????????????"
+          ],
+          "window": [
+            "#.#",
+            "#.#",
+            "#.#"
+          ],
+          "position": [
+            11,
+            5
+          ],
+          "dx": -11,
+          "dy": 8,
+          "fuel_distance": 13,
+          "repair_distance": 2,
+          "last_move": null,
+          "moved": null
+        },
+        "sites": [
+          169,
+          32,
+          83,
+          113,
+          31,
+          48,
+          50,
+          52,
+          57,
+          65,
+          70,
+          78,
+          156
+        ],
+        "public": [
+          2,
+          0,
+          2,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          2
+        ],
+        "base": 0,
+        "weights": [
+          0.1253378689289093,
+          0.11959605664014816,
+          0.10462526977062225,
+          0.24817050993442535,
+          0.06194297969341278,
+          0.1369987428188324,
+          0.03826170414686203,
+          0.013830919750034809,
+          0.06592752039432526,
+          0.011698074638843536,
+          0.05999524146318436,
+          0.010229704901576042,
+          0.0033854583743959665
+        ],
+        "legal": [
+          true,
+          false,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "finish": -1,
+        "reasons": [
+          "reachable",
+          "reachable",
+          "reachable",
+          "reachable",
+          "reachable",
+          "reachable",
+          "reachable",
+          "unreachable-before-goal",
+          "reachable",
+          "unreachable-before-goal",
+          "reachable",
+          "unreachable-before-goal",
+          "unreachable-before-goal"
+        ],
+        "excluded": []
+      },
+      {
+        "step": 19,
+        "view": {
+          "memory": [
+            "?????????????",
+            "?????????????",
+            "?????RF???#.#",
+            "?????????R#R#",
+            "R????R????#.#",
+            "R????R????#.#",
+            "R????F????#.#",
+            "??????????#.#",
+            "?????????F???",
+            "?????????????",
+            "?????????????",
+            "?????????????",
+            "R????????????",
+            "?????????????",
+            "?????????????",
+            "?????????????"
+          ],
+          "window": [
+            "#.#",
+            "#.#",
+            "#.#"
+          ],
+          "position": [
+            11,
+            6
+          ],
+          "dx": -11,
+          "dy": 7,
+          "fuel_distance": 12,
+          "repair_distance": 3,
+          "last_move": "SOUTH",
+          "moved": true
+        },
+        "sites": [
+          169,
+          32,
+          83,
+          113,
+          31,
+          48,
+          50,
+          52,
+          57,
+          65,
+          70,
+          78,
+          156
+        ],
+        "public": [
+          2,
+          0,
+          2,
+          2,
+          0,
+          0,
+          0,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "base": 2,
+        "weights": [
+          0.3110302686691284,
+          0.11321301758289337,
+          0.15376850962638855,
+          0.40887707471847534,
+          0.0018521365709602833,
+          0.0017187732737511396,
+          9.413709449290764e-06,
+          0.001033472828567028,
+          0.0025664903223514557,
+          0.001105360221117735,
+          0.002941872924566269,
+          0.0011678894516080618,
+          0.0007158097578212619
+        ],
+        "legal": [
+          true,
+          false,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "finish": -1,
+        "reasons": [
+          "reachable",
+          "reachable",
+          "reachable",
+          "reachable",
+          "reachable",
+          "reachable",
+          "reachable",
+          "unreachable-before-goal",
+          "reachable",
+          "unreachable-before-goal",
+          "reachable",
+          "unreachable-before-goal",
+          "unreachable-before-goal"
+        ],
+        "excluded": []
+      },
+      {
+        "step": 37,
+        "view": {
+          "memory": [
+            "?????????????",
+            "????????###??",
+            "?????RF?..#.#",
+            "????????#R#R#",
+            "R????R??#.#.#",
+            "R????R??#.#.#",
+            "R????F??#.#.#",
+            "????????#.#.#",
+            "????????#F#.#",
+            "????????#.#.#",
+            "????????#.#.#",
+            "????????#.#.#",
+            "R???????#...#",
+            "????????#####",
+            "?????????????",
+            "?????????????"
+          ],
+          "window": [
+            "###",
+            "..#",
+            "#R#"
+          ],
+          "position": [
+            9,
+            2
+          ],
+          "dx": -9,
+          "dy": 11,
+          "fuel_distance": 3,
+          "repair_distance": 1,
+          "last_move": "NORTH",
+          "moved": true
+        },
+        "sites": [
+          169,
+          32,
+          83,
+          113,
+          31,
+          48,
+          50,
+          52,
+          57,
+          65,
+          70,
+          78,
+          156
+        ],
+        "public": [
+          3,
+          3,
+          3,
+          2,
+          3,
+          2,
+          2,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        "base": 3,
+        "weights": [
+          0.6829159259796143,
+          0.13254240155220032,
+          0.10353527963161469,
+          0.0007493703160434961,
+          0.022857099771499634,
+          9.773663623491302e-05,
+          4.336753590905573e-06,
+          0.005839824210852385,
+          0.02210390754044056,
+          0.004960464313626289,
+          0.01938284933567047,
+          0.004147766623646021,
+          0.0008629675721749663
+        ],
+        "legal": [
+          false,
+          false,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false
+        ],
+        "finish": -1,
+        "reasons": [
+          "reachable",
+          "reachable",
+          "reachable",
+          "reachable",
+          "reachable",
+          "reachable",
+          "reachable",
+          "unreachable-before-goal",
+          "reachable",
+          "unreachable-before-goal",
+          "reachable",
+          "unreachable-before-goal",
+          "unreachable-before-goal"
+        ],
+        "excluded": []
+      },
+      {
+        "step": 56,
+        "view": {
+          "memory": [
+            "?????????????",
+            "????#######??",
+            "????#RF...#.#",
+            "????#.###R#R#",
+            "R???#R#?#.#.#",
+            "R???#R#?#.#.#",
+            "R???#F#?#.#.#",
+            "????#.#?#.#.#",
+            "????#.#?#F#.#",
+            "????#.#?#.#.#",
+            "????#.#?#.#.#",
+            "????#.#?#.#.#",
+            "R####.#?#...#",
+            "B.....#?#####",
+            "#####.#??????",
+            "?????????????"
+          ],
+          "window": [
+            "R##",
+            "B..",
+            "###"
+          ],
+          "position": [
+            1,
+            13
+          ],
+          "dx": -1,
+          "dy": 0,
+          "fuel_distance": 11,
+          "repair_distance": 2,
+          "last_move": "WEST",
+          "moved": true
+        },
+        "sites": [
+          169,
+          32,
+          83,
+          113,
+          31,
+          48,
+          50,
+          52,
+          57,
+          65,
+          70,
+          78,
+          156
+        ],
+        "public": [
+          3,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          3,
+          1,
+          3,
+          1,
+          3,
+          3
+        ],
+        "base": 3,
+        "weights": [
+          0.9993985891342163,
+          2.552414741785469e-07,
+          2.2236753238757956e-07,
+          1.1332213745163244e-07,
+          7.068749852123801e-08,
+          3.688946037527785e-08,
+          2.298387080656994e-08,
+          5.859258453710936e-05,
+          9.096923037077431e-08,
+          6.506249337689951e-05,
+          1.0330681021741839e-07,
+          7.20309471944347e-05,
+          0.00040478998562321067
+        ],
+        "legal": [
+          false,
+          true,
+          false,
+          true,
+          false,
+          false,
+          false,
+          false
+        ],
+        "finish": 3,
+        "reasons": [
+          "reachable",
+          "reachable",
+          "reachable",
+          "reachable",
+          "reachable",
+          "reachable",
+          "reachable",
+          "unreachable-before-goal",
+          "reachable",
+          "unreachable-before-goal",
+          "reachable",
+          "unreachable-before-goal",
+          "unreachable-before-goal"
+        ],
+        "excluded": []
+      }
+    ],
+    "distinct_frames": 4,
+    "reasons": {
+      "reachable": 36,
+      "unreachable-before-goal": 16
+    }
+  }
+}

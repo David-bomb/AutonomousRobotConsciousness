@@ -1,0 +1,2793 @@
+{
+  "math": {
+    "masks": 512,
+    "states_modes": 32944,
+    "physical_successors": 51064,
+    "example": {
+      "directed": [
+        6,
+        5,
+        4
+      ],
+      "cell": [
+        4,
+        5,
+        4
+      ],
+      "north": [
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "south": [
+        false,
+        false,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "sources": 2236,
+    "unreachable": 21744,
+    "live": 8964,
+    "fixed_sensors": true,
+    "all_exact": true
+  },
+  "training": {
+    "pairs": 400,
+    "unique_maps": 400,
+    "first": {
+      "update": 1,
+      "success": 4,
+      "gradient": 1.8707541227340698,
+      "weight_delta": 0.003000000026077032,
+      "changed_prob": 155,
+      "max_probability_delta": 0.015063047409057617,
+      "peak": 23068672,
+      "decisions": 293,
+      "cpu_cuda_error": 1.60051037201292e-07,
+      "weights": "e8a9a53350358eb821c869325bf6eeb3e63e14839a781e8382e0b6191882a3da"
+    },
+    "updates": 40,
+    "positive_gradients": 40,
+    "changed_probability_updates": 40,
+    "peak": 23068672,
+    "max_error": 3.0736714917711794e-07,
+    "decisions": 9262,
+    "sampled": {
+      "n": 400,
+      "success": 237,
+      "steps": 28220,
+      "early": 52,
+      "terminals": {
+        "EMPTY": 98,
+        "SUCCESS": 237,
+        "BROKEN": 65
+      },
+      "refuels": 843,
+      "repairs": 836,
+      "diagnostics": {
+        "repeat_state": 0,
+        "repeat_cell": 22,
+        "exception": 0,
+        "singleton": 18958,
+        "different_g05": 4051,
+        "equal_rank_candidates": 16869,
+        "hit": 0,
+        "goal_steps": 237,
+        "openings": 23334,
+        "strict_descent": 4871,
+        "departures_after_service": 326,
+        "baseline_kept_after_service_D": 289,
+        "baseline_kept_after_service_C": 290,
+        "service_return": 22
+      },
+      "maps_with": {
+        "repeat_state": 0,
+        "repeat_cell": 18,
+        "service_return": 18,
+        "exception": 0,
+        "hit": 0,
+        "different_g05": 360
+      },
+      "min_strict_drop": 1
+    },
+    "control": {
+      "n": 400,
+      "success": 235,
+      "steps": 33321,
+      "early": 45,
+      "terminals": {
+        "EMPTY": 99,
+        "SUCCESS": 235,
+        "BROKEN": 65,
+        "LIMIT": 1
+      },
+      "refuels": 2181,
+      "repairs": 3040,
+      "diagnostics": {
+        "repeat_state": 8765,
+        "repeat_cell": 8830,
+        "exception": 0,
+        "singleton": 430,
+        "different_g05": 0,
+        "equal_rank_candidates": 16020,
+        "hit": 0,
+        "goal_steps": 235,
+        "openings": 20542,
+        "strict_descent": 8645,
+        "without_descent": 4115,
+        "departures_after_service": 3955,
+        "baseline_kept_after_service_D": 3625,
+        "baseline_kept_after_service_C": 3626,
+        "service_return": 1656
+      },
+      "maps_with": {
+        "repeat_state": 35,
+        "repeat_cell": 42,
+        "service_return": 38,
+        "exception": 0,
+        "hit": 0,
+        "different_g05": 0
+      },
+      "min_strict_drop": 1
+    }
+  },
+  "dev": {
+    "DP01U": {
+      "n": 100,
+      "success": 63,
+      "steps": 8812,
+      "early": 8,
+      "terminals": {
+        "SUCCESS": 63,
+        "BROKEN": 13,
+        "EMPTY": 23,
+        "LIMIT": 1
+      },
+      "refuels": 1043,
+      "repairs": 635,
+      "diagnostics": {
+        "repeat_state": 2605,
+        "repeat_cell": 2618,
+        "exception": 0,
+        "singleton": 129,
+        "different_g05": 0,
+        "equal_rank_candidates": 3659,
+        "hit": 0,
+        "goal_steps": 63,
+        "openings": 5185,
+        "without_descent": 1074,
+        "strict_descent": 2550,
+        "departures_after_service": 1341,
+        "baseline_kept_after_service_D": 1329,
+        "baseline_kept_after_service_C": 1329,
+        "service_return": 454
+      },
+      "maps_with": {
+        "repeat_state": 4,
+        "repeat_cell": 7,
+        "service_return": 6,
+        "exception": 0,
+        "hit": 0,
+        "different_g05": 0
+      },
+      "min_strict_drop": 1,
+      "families": {
+        "baffles": {
+          "n": 10,
+          "success": 6,
+          "steps": 593,
+          "early": 1,
+          "terminals": {
+            "SUCCESS": 6,
+            "EMPTY": 3,
+            "BROKEN": 1
+          },
+          "refuels": 13,
+          "repairs": 17,
+          "diagnostics": {
+            "repeat_state": 0,
+            "repeat_cell": 0,
+            "exception": 0,
+            "singleton": 0,
+            "different_g05": 0,
+            "equal_rank_candidates": 1288,
+            "hit": 0,
+            "goal_steps": 6,
+            "openings": 530,
+            "without_descent": 35,
+            "strict_descent": 27,
+            "departures_after_service": 2,
+            "baseline_kept_after_service_D": 1,
+            "baseline_kept_after_service_C": 1
+          },
+          "maps_with": {
+            "repeat_state": 0,
+            "repeat_cell": 0,
+            "service_return": 0,
+            "exception": 0,
+            "hit": 0,
+            "different_g05": 0
+          },
+          "min_strict_drop": 1
+        },
+        "caverns": {
+          "n": 10,
+          "success": 10,
+          "steps": 578,
+          "early": 0,
+          "terminals": {
+            "SUCCESS": 10
+          },
+          "refuels": 22,
+          "repairs": 17,
+          "diagnostics": {
+            "repeat_state": 0,
+            "repeat_cell": 1,
+            "exception": 0,
+            "singleton": 16,
+            "different_g05": 0,
+            "equal_rank_candidates": 809,
+            "hit": 0,
+            "goal_steps": 10,
+            "openings": 515,
+            "strict_descent": 39,
+            "departures_after_service": 4,
+            "baseline_kept_after_service_D": 3,
+            "baseline_kept_after_service_C": 3,
+            "without_descent": 24,
+            "service_return": 1
+          },
+          "maps_with": {
+            "repeat_state": 0,
+            "repeat_cell": 1,
+            "service_return": 1,
+            "exception": 0,
+            "hit": 0,
+            "different_g05": 0
+          },
+          "min_strict_drop": 1
+        },
+        "chambers": {
+          "n": 10,
+          "success": 6,
+          "steps": 414,
+          "early": 2,
+          "terminals": {
+            "BROKEN": 1,
+            "SUCCESS": 6,
+            "EMPTY": 3
+          },
+          "refuels": 16,
+          "repairs": 18,
+          "diagnostics": {
+            "repeat_state": 0,
+            "repeat_cell": 0,
+            "exception": 0,
+            "singleton": 0,
+            "different_g05": 0,
+            "equal_rank_candidates": 741,
+            "hit": 0,
+            "goal_steps": 6,
+            "openings": 378,
+            "strict_descent": 22,
+            "departures_after_service": 3,
+            "baseline_kept_after_service_D": 3,
+            "baseline_kept_after_service_C": 3,
+            "without_descent": 14
+          },
+          "maps_with": {
+            "repeat_state": 0,
+            "repeat_cell": 0,
+            "service_return": 0,
+            "exception": 0,
+            "hit": 0,
+            "different_g05": 0
+          },
+          "min_strict_drop": 1
+        },
+        "estuaries": {
+          "n": 10,
+          "success": 8,
+          "steps": 433,
+          "early": 0,
+          "terminals": {
+            "SUCCESS": 8,
+            "EMPTY": 1,
+            "BROKEN": 1
+          },
+          "refuels": 20,
+          "repairs": 33,
+          "diagnostics": {
+            "repeat_state": 49,
+            "repeat_cell": 50,
+            "exception": 0,
+            "singleton": 0,
+            "different_g05": 0,
+            "equal_rank_candidates": 164,
+            "hit": 0,
+            "goal_steps": 8,
+            "openings": 359,
+            "strict_descent": 52,
+            "departures_after_service": 16,
+            "baseline_kept_after_service_D": 15,
+            "baseline_kept_after_service_C": 15,
+            "without_descent": 21,
+            "service_return": 13
+          },
+          "maps_with": {
+            "repeat_state": 1,
+            "repeat_cell": 1,
+            "service_return": 1,
+            "exception": 0,
+            "hit": 0,
+            "different_g05": 0
+          },
+          "min_strict_drop": 1
+        },
+        "hubs": {
+          "n": 10,
+          "success": 7,
+          "steps": 376,
+          "early": 3,
+          "terminals": {
+            "SUCCESS": 7,
+            "BROKEN": 2,
+            "EMPTY": 1
+          },
+          "refuels": 16,
+          "repairs": 14,
+          "diagnostics": {
+            "repeat_state": 0,
+            "repeat_cell": 0,
+            "exception": 0,
+            "singleton": 4,
+            "different_g05": 0,
+            "equal_rank_candidates": 91,
+            "hit": 0,
+            "goal_steps": 7,
+            "openings": 326,
+            "without_descent": 22,
+            "strict_descent": 28,
+            "departures_after_service": 2,
+            "baseline_kept_after_service_D": 2,
+            "baseline_kept_after_service_C": 2
+          },
+          "maps_with": {
+            "repeat_state": 0,
+            "repeat_cell": 0,
+            "service_return": 0,
+            "exception": 0,
+            "hit": 0,
+            "different_g05": 0
+          },
+          "min_strict_drop": 1
+        },
+        "islands": {
+          "n": 10,
+          "success": 6,
+          "steps": 522,
+          "early": 2,
+          "terminals": {
+            "SUCCESS": 6,
+            "BROKEN": 2,
+            "EMPTY": 2
+          },
+          "refuels": 24,
+          "repairs": 25,
+          "diagnostics": {
+            "repeat_state": 0,
+            "repeat_cell": 1,
+            "exception": 0,
+            "singleton": 24,
+            "different_g05": 0,
+            "equal_rank_candidates": 263,
+            "hit": 0,
+            "goal_steps": 6,
+            "openings": 441,
+            "strict_descent": 61,
+            "departures_after_service": 12,
+            "baseline_kept_after_service_D": 10,
+            "baseline_kept_after_service_C": 10,
+            "without_descent": 20,
+            "service_return": 1
+          },
+          "maps_with": {
+            "repeat_state": 0,
+            "repeat_cell": 1,
+            "service_return": 1,
+            "exception": 0,
+            "hit": 0,
+            "different_g05": 0
+          },
+          "min_strict_drop": 1
+        },
+        "mazes": {
+          "n": 10,
+          "success": 4,
+          "steps": 1037,
+          "early": 0,
+          "terminals": {
+            "EMPTY": 6,
+            "SUCCESS": 4
+          },
+          "refuels": 21,
+          "repairs": 22,
+          "diagnostics": {
+            "repeat_state": 0,
+            "repeat_cell": 0,
+            "exception": 0,
+            "singleton": 26,
+            "different_g05": 0,
+            "equal_rank_candidates": 84,
+            "hit": 0,
+            "goal_steps": 4,
+            "openings": 800,
+            "strict_descent": 207,
+            "without_descent": 30,
+            "departures_after_service": 12,
+            "baseline_kept_after_service_D": 11,
+            "baseline_kept_after_service_C": 11
+          },
+          "maps_with": {
+            "repeat_state": 0,
+            "repeat_cell": 0,
+            "service_return": 0,
+            "exception": 0,
+            "hit": 0,
+            "different_g05": 0
+          },
+          "min_strict_drop": 1
+        },
+        "rings": {
+          "n": 10,
+          "success": 6,
+          "steps": 562,
+          "early": 0,
+          "terminals": {
+            "BROKEN": 3,
+            "SUCCESS": 6,
+            "EMPTY": 1
+          },
+          "refuels": 12,
+          "repairs": 12,
+          "diagnostics": {
+            "repeat_state": 0,
+            "repeat_cell": 0,
+            "exception": 0,
+            "singleton": 0,
+            "different_g05": 0,
+            "equal_rank_candidates": 55,
+            "hit": 0,
+            "goal_steps": 6,
+            "openings": 544,
+            "without_descent": 5,
+            "strict_descent": 12,
+            "departures_after_service": 1,
+            "baseline_kept_after_service_D": 0,
+            "baseline_kept_after_service_C": 0
+          },
+          "maps_with": {
+            "repeat_state": 0,
+            "repeat_cell": 0,
+            "service_return": 0,
+            "exception": 0,
+            "hit": 0,
+            "different_g05": 0
+          },
+          "min_strict_drop": 1
+        },
+        "terraces": {
+          "n": 10,
+          "success": 6,
+          "steps": 880,
+          "early": 0,
+          "terminals": {
+            "SUCCESS": 6,
+            "BROKEN": 1,
+            "EMPTY": 3
+          },
+          "refuels": 31,
+          "repairs": 31,
+          "diagnostics": {
+            "repeat_state": 0,
+            "repeat_cell": 0,
+            "exception": 0,
+            "singleton": 15,
+            "different_g05": 0,
+            "equal_rank_candidates": 37,
+            "hit": 0,
+            "goal_steps": 6,
+            "openings": 760,
+            "without_descent": 15,
+            "strict_descent": 105,
+            "departures_after_service": 9,
+            "baseline_kept_after_service_D": 9,
+            "baseline_kept_after_service_C": 9
+          },
+          "maps_with": {
+            "repeat_state": 0,
+            "repeat_cell": 0,
+            "service_return": 0,
+            "exception": 0,
+            "hit": 0,
+            "different_g05": 0
+          },
+          "min_strict_drop": 1
+        },
+        "trees": {
+          "n": 10,
+          "success": 4,
+          "steps": 3417,
+          "early": 0,
+          "terminals": {
+            "EMPTY": 3,
+            "SUCCESS": 4,
+            "BROKEN": 2,
+            "LIMIT": 1
+          },
+          "refuels": 868,
+          "repairs": 446,
+          "diagnostics": {
+            "repeat_state": 2556,
+            "repeat_cell": 2566,
+            "exception": 0,
+            "singleton": 44,
+            "different_g05": 0,
+            "equal_rank_candidates": 127,
+            "hit": 0,
+            "goal_steps": 4,
+            "openings": 532,
+            "strict_descent": 1997,
+            "without_descent": 888,
+            "departures_after_service": 1280,
+            "baseline_kept_after_service_D": 1275,
+            "baseline_kept_after_service_C": 1275,
+            "service_return": 439
+          },
+          "maps_with": {
+            "repeat_state": 3,
+            "repeat_cell": 4,
+            "service_return": 3,
+            "exception": 0,
+            "hit": 0,
+            "different_g05": 0
+          },
+          "min_strict_drop": 1
+        }
+      },
+      "sha256": "8cd65b3f1dcc6121f06d8c7363df176a8d8748c00740c708189c768a33082853"
+    },
+    "DP01C": {
+      "n": 100,
+      "success": 64,
+      "steps": 6330,
+      "early": 8,
+      "terminals": {
+        "SUCCESS": 64,
+        "BROKEN": 13,
+        "EMPTY": 23
+      },
+      "refuels": 199,
+      "repairs": 200,
+      "diagnostics": {
+        "repeat_state": 0,
+        "repeat_cell": 0,
+        "exception": 0,
+        "singleton": 4286,
+        "different_g05": 229,
+        "equal_rank_candidates": 3938,
+        "hit": 0,
+        "goal_steps": 64,
+        "openings": 5352,
+        "strict_descent": 975,
+        "departures_after_service": 61,
+        "baseline_kept_after_service_D": 56,
+        "baseline_kept_after_service_C": 56
+      },
+      "maps_with": {
+        "repeat_state": 0,
+        "repeat_cell": 0,
+        "service_return": 0,
+        "exception": 0,
+        "hit": 0,
+        "different_g05": 42
+      },
+      "min_strict_drop": 1,
+      "families": {
+        "baffles": {
+          "n": 10,
+          "success": 6,
+          "steps": 620,
+          "early": 1,
+          "terminals": {
+            "SUCCESS": 6,
+            "EMPTY": 2,
+            "BROKEN": 2
+          },
+          "refuels": 17,
+          "repairs": 14,
+          "diagnostics": {
+            "repeat_state": 0,
+            "repeat_cell": 0,
+            "exception": 0,
+            "singleton": 39,
+            "different_g05": 28,
+            "equal_rank_candidates": 1430,
+            "hit": 0,
+            "goal_steps": 6,
+            "openings": 588,
+            "strict_descent": 32,
+            "departures_after_service": 1,
+            "baseline_kept_after_service_D": 1,
+            "baseline_kept_after_service_C": 1
+          },
+          "maps_with": {
+            "repeat_state": 0,
+            "repeat_cell": 0,
+            "service_return": 0,
+            "exception": 0,
+            "hit": 0,
+            "different_g05": 6
+          },
+          "min_strict_drop": 1
+        },
+        "caverns": {
+          "n": 10,
+          "success": 9,
+          "steps": 568,
+          "early": 0,
+          "terminals": {
+            "SUCCESS": 9,
+            "EMPTY": 1
+          },
+          "refuels": 20,
+          "repairs": 19,
+          "diagnostics": {
+            "repeat_state": 0,
+            "repeat_cell": 0,
+            "exception": 0,
+            "singleton": 177,
+            "different_g05": 53,
+            "equal_rank_candidates": 855,
+            "hit": 0,
+            "goal_steps": 9,
+            "openings": 493,
+            "strict_descent": 75,
+            "departures_after_service": 6,
+            "baseline_kept_after_service_D": 4,
+            "baseline_kept_after_service_C": 4
+          },
+          "maps_with": {
+            "repeat_state": 0,
+            "repeat_cell": 0,
+            "service_return": 0,
+            "exception": 0,
+            "hit": 0,
+            "different_g05": 4
+          },
+          "min_strict_drop": 1
+        },
+        "chambers": {
+          "n": 10,
+          "success": 7,
+          "steps": 435,
+          "early": 1,
+          "terminals": {
+            "BROKEN": 1,
+            "SUCCESS": 7,
+            "EMPTY": 2
+          },
+          "refuels": 18,
+          "repairs": 16,
+          "diagnostics": {
+            "repeat_state": 0,
+            "repeat_cell": 0,
+            "exception": 0,
+            "singleton": 73,
+            "different_g05": 11,
+            "equal_rank_candidates": 794,
+            "hit": 0,
+            "goal_steps": 7,
+            "openings": 404,
+            "strict_descent": 31,
+            "departures_after_service": 2,
+            "baseline_kept_after_service_D": 2,
+            "baseline_kept_after_service_C": 2
+          },
+          "maps_with": {
+            "repeat_state": 0,
+            "repeat_cell": 0,
+            "service_return": 0,
+            "exception": 0,
+            "hit": 0,
+            "different_g05": 5
+          },
+          "min_strict_drop": 1
+        },
+        "estuaries": {
+          "n": 10,
+          "success": 7,
+          "steps": 424,
+          "early": 1,
+          "terminals": {
+            "SUCCESS": 7,
+            "EMPTY": 2,
+            "BROKEN": 1
+          },
+          "refuels": 16,
+          "repairs": 18,
+          "diagnostics": {
+            "repeat_state": 0,
+            "repeat_cell": 0,
+            "exception": 0,
+            "singleton": 312,
+            "different_g05": 6,
+            "equal_rank_candidates": 180,
+            "hit": 0,
+            "goal_steps": 7,
+            "openings": 416,
+            "strict_descent": 7,
+            "departures_after_service": 2,
+            "baseline_kept_after_service_D": 2,
+            "baseline_kept_after_service_C": 2
+          },
+          "maps_with": {
+            "repeat_state": 0,
+            "repeat_cell": 0,
+            "service_return": 0,
+            "exception": 0,
+            "hit": 0,
+            "different_g05": 4
+          },
+          "min_strict_drop": 1
+        },
+        "hubs": {
+          "n": 10,
+          "success": 7,
+          "steps": 380,
+          "early": 3,
+          "terminals": {
+            "SUCCESS": 7,
+            "BROKEN": 2,
+            "EMPTY": 1
+          },
+          "refuels": 16,
+          "repairs": 14,
+          "diagnostics": {
+            "repeat_state": 0,
+            "repeat_cell": 0,
+            "exception": 0,
+            "singleton": 313,
+            "different_g05": 3,
+            "equal_rank_candidates": 101,
+            "hit": 0,
+            "goal_steps": 7,
+            "openings": 329,
+            "strict_descent": 51,
+            "departures_after_service": 2,
+            "baseline_kept_after_service_D": 2,
+            "baseline_kept_after_service_C": 2
+          },
+          "maps_with": {
+            "repeat_state": 0,
+            "repeat_cell": 0,
+            "service_return": 0,
+            "exception": 0,
+            "hit": 0,
+            "different_g05": 1
+          },
+          "min_strict_drop": 1
+        },
+        "islands": {
+          "n": 10,
+          "success": 6,
+          "steps": 502,
+          "early": 2,
+          "terminals": {
+            "SUCCESS": 6,
+            "BROKEN": 2,
+            "EMPTY": 2
+          },
+          "refuels": 23,
+          "repairs": 23,
+          "diagnostics": {
+            "repeat_state": 0,
+            "repeat_cell": 0,
+            "exception": 0,
+            "singleton": 339,
+            "different_g05": 19,
+            "equal_rank_candidates": 270,
+            "hit": 0,
+            "goal_steps": 6,
+            "openings": 434,
+            "strict_descent": 68,
+            "departures_after_service": 8,
+            "baseline_kept_after_service_D": 6,
+            "baseline_kept_after_service_C": 6
+          },
+          "maps_with": {
+            "repeat_state": 0,
+            "repeat_cell": 0,
+            "service_return": 0,
+            "exception": 0,
+            "hit": 0,
+            "different_g05": 4
+          },
+          "min_strict_drop": 1
+        },
+        "mazes": {
+          "n": 10,
+          "success": 4,
+          "steps": 989,
+          "early": 0,
+          "terminals": {
+            "EMPTY": 5,
+            "SUCCESS": 4,
+            "BROKEN": 1
+          },
+          "refuels": 25,
+          "repairs": 22,
+          "diagnostics": {
+            "repeat_state": 0,
+            "repeat_cell": 0,
+            "exception": 0,
+            "singleton": 884,
+            "different_g05": 30,
+            "equal_rank_candidates": 76,
+            "hit": 0,
+            "goal_steps": 4,
+            "openings": 737,
+            "strict_descent": 252,
+            "departures_after_service": 14,
+            "baseline_kept_after_service_D": 14,
+            "baseline_kept_after_service_C": 14
+          },
+          "maps_with": {
+            "repeat_state": 0,
+            "repeat_cell": 0,
+            "service_return": 0,
+            "exception": 0,
+            "hit": 0,
+            "different_g05": 5
+          },
+          "min_strict_drop": 1
+        },
+        "rings": {
+          "n": 10,
+          "success": 7,
+          "steps": 561,
+          "early": 0,
+          "terminals": {
+            "BROKEN": 2,
+            "SUCCESS": 7,
+            "EMPTY": 1
+          },
+          "refuels": 11,
+          "repairs": 12,
+          "diagnostics": {
+            "repeat_state": 0,
+            "repeat_cell": 0,
+            "exception": 0,
+            "singleton": 504,
+            "different_g05": 8,
+            "equal_rank_candidates": 59,
+            "hit": 0,
+            "goal_steps": 7,
+            "openings": 552,
+            "strict_descent": 8
+          },
+          "maps_with": {
+            "repeat_state": 0,
+            "repeat_cell": 0,
+            "service_return": 0,
+            "exception": 0,
+            "hit": 0,
+            "different_g05": 2
+          },
+          "min_strict_drop": 1
+        },
+        "terraces": {
+          "n": 10,
+          "success": 6,
+          "steps": 880,
+          "early": 0,
+          "terminals": {
+            "SUCCESS": 6,
+            "BROKEN": 1,
+            "EMPTY": 3
+          },
+          "refuels": 33,
+          "repairs": 31,
+          "diagnostics": {
+            "repeat_state": 0,
+            "repeat_cell": 0,
+            "exception": 0,
+            "singleton": 836,
+            "different_g05": 9,
+            "equal_rank_candidates": 38,
+            "hit": 0,
+            "goal_steps": 6,
+            "openings": 778,
+            "strict_descent": 102,
+            "departures_after_service": 9,
+            "baseline_kept_after_service_D": 9,
+            "baseline_kept_after_service_C": 9
+          },
+          "maps_with": {
+            "repeat_state": 0,
+            "repeat_cell": 0,
+            "service_return": 0,
+            "exception": 0,
+            "hit": 0,
+            "different_g05": 3
+          },
+          "min_strict_drop": 1
+        },
+        "trees": {
+          "n": 10,
+          "success": 5,
+          "steps": 971,
+          "early": 0,
+          "terminals": {
+            "EMPTY": 4,
+            "SUCCESS": 5,
+            "BROKEN": 1
+          },
+          "refuels": 20,
+          "repairs": 31,
+          "diagnostics": {
+            "repeat_state": 0,
+            "repeat_cell": 0,
+            "exception": 0,
+            "singleton": 809,
+            "different_g05": 62,
+            "equal_rank_candidates": 135,
+            "hit": 0,
+            "goal_steps": 5,
+            "openings": 621,
+            "strict_descent": 349,
+            "departures_after_service": 17,
+            "baseline_kept_after_service_D": 16,
+            "baseline_kept_after_service_C": 16
+          },
+          "maps_with": {
+            "repeat_state": 0,
+            "repeat_cell": 0,
+            "service_return": 0,
+            "exception": 0,
+            "hit": 0,
+            "different_g05": 8
+          },
+          "min_strict_drop": 1
+        }
+      },
+      "sha256": "8fe9fd67508de2d26d107124aba2a2ad27fb116ec55fa7b009760b3fc686b1fc"
+    },
+    "DP01D": {
+      "n": 100,
+      "success": 65,
+      "steps": 6424,
+      "early": 7,
+      "terminals": {
+        "SUCCESS": 65,
+        "BROKEN": 12,
+        "EMPTY": 23
+      },
+      "refuels": 206,
+      "repairs": 213,
+      "diagnostics": {
+        "repeat_state": 0,
+        "repeat_cell": 1,
+        "exception": 0,
+        "singleton": 4301,
+        "different_g05": 239,
+        "equal_rank_candidates": 3930,
+        "hit": 0,
+        "goal_steps": 65,
+        "openings": 5421,
+        "strict_descent": 999,
+        "departures_after_service": 67,
+        "baseline_kept_after_service_D": 59,
+        "baseline_kept_after_service_C": 60,
+        "service_return": 1
+      },
+      "maps_with": {
+        "repeat_state": 0,
+        "repeat_cell": 1,
+        "service_return": 1,
+        "exception": 0,
+        "hit": 0,
+        "different_g05": 43
+      },
+      "min_strict_drop": 1,
+      "families": {
+        "baffles": {
+          "n": 10,
+          "success": 7,
+          "steps": 682,
+          "early": 1,
+          "terminals": {
+            "SUCCESS": 7,
+            "EMPTY": 2,
+            "BROKEN": 1
+          },
+          "refuels": 18,
+          "repairs": 17,
+          "diagnostics": {
+            "repeat_state": 0,
+            "repeat_cell": 0,
+            "exception": 0,
+            "singleton": 38,
+            "different_g05": 30,
+            "equal_rank_candidates": 1521,
+            "hit": 0,
+            "goal_steps": 7,
+            "openings": 638,
+            "strict_descent": 43,
+            "departures_after_service": 2,
+            "baseline_kept_after_service_D": 1,
+            "baseline_kept_after_service_C": 1
+          },
+          "maps_with": {
+            "repeat_state": 0,
+            "repeat_cell": 0,
+            "service_return": 0,
+            "exception": 0,
+            "hit": 0,
+            "different_g05": 6
+          },
+          "min_strict_drop": 1
+        },
+        "caverns": {
+          "n": 10,
+          "success": 8,
+          "steps": 583,
+          "early": 0,
+          "terminals": {
+            "SUCCESS": 8,
+            "EMPTY": 2
+          },
+          "refuels": 22,
+          "repairs": 23,
+          "diagnostics": {
+            "repeat_state": 0,
+            "repeat_cell": 0,
+            "exception": 0,
+            "singleton": 193,
+            "different_g05": 58,
+            "equal_rank_candidates": 831,
+            "hit": 0,
+            "goal_steps": 8,
+            "openings": 497,
+            "strict_descent": 86,
+            "departures_after_service": 6,
+            "baseline_kept_after_service_D": 3,
+            "baseline_kept_after_service_C": 4
+          },
+          "maps_with": {
+            "repeat_state": 0,
+            "repeat_cell": 0,
+            "service_return": 0,
+            "exception": 0,
+            "hit": 0,
+            "different_g05": 4
+          },
+          "min_strict_drop": 1
+        },
+        "chambers": {
+          "n": 10,
+          "success": 7,
+          "steps": 433,
+          "early": 1,
+          "terminals": {
+            "BROKEN": 1,
+            "SUCCESS": 7,
+            "EMPTY": 2
+          },
+          "refuels": 18,
+          "repairs": 18,
+          "diagnostics": {
+            "repeat_state": 0,
+            "repeat_cell": 0,
+            "exception": 0,
+            "singleton": 77,
+            "different_g05": 10,
+            "equal_rank_candidates": 747,
+            "hit": 0,
+            "goal_steps": 7,
+            "openings": 404,
+            "strict_descent": 29,
+            "departures_after_service": 3,
+            "baseline_kept_after_service_D": 3,
+            "baseline_kept_after_service_C": 3
+          },
+          "maps_with": {
+            "repeat_state": 0,
+            "repeat_cell": 0,
+            "service_return": 0,
+            "exception": 0,
+            "hit": 0,
+            "different_g05": 5
+          },
+          "min_strict_drop": 1
+        },
+        "estuaries": {
+          "n": 10,
+          "success": 8,
+          "steps": 447,
+          "early": 0,
+          "terminals": {
+            "SUCCESS": 8,
+            "EMPTY": 1,
+            "BROKEN": 1
+          },
+          "refuels": 20,
+          "repairs": 21,
+          "diagnostics": {
+            "repeat_state": 0,
+            "repeat_cell": 0,
+            "exception": 0,
+            "singleton": 320,
+            "different_g05": 13,
+            "equal_rank_candidates": 196,
+            "hit": 0,
+            "goal_steps": 8,
+            "openings": 433,
+            "strict_descent": 13,
+            "departures_after_service": 5,
+            "baseline_kept_after_service_D": 4,
+            "baseline_kept_after_service_C": 4
+          },
+          "maps_with": {
+            "repeat_state": 0,
+            "repeat_cell": 0,
+            "service_return": 0,
+            "exception": 0,
+            "hit": 0,
+            "different_g05": 5
+          },
+          "min_strict_drop": 1
+        },
+        "hubs": {
+          "n": 10,
+          "success": 7,
+          "steps": 380,
+          "early": 3,
+          "terminals": {
+            "SUCCESS": 7,
+            "BROKEN": 2,
+            "EMPTY": 1
+          },
+          "refuels": 16,
+          "repairs": 14,
+          "diagnostics": {
+            "repeat_state": 0,
+            "repeat_cell": 0,
+            "exception": 0,
+            "singleton": 313,
+            "different_g05": 3,
+            "equal_rank_candidates": 94,
+            "hit": 0,
+            "goal_steps": 7,
+            "openings": 329,
+            "strict_descent": 51,
+            "departures_after_service": 2,
+            "baseline_kept_after_service_D": 2,
+            "baseline_kept_after_service_C": 2
+          },
+          "maps_with": {
+            "repeat_state": 0,
+            "repeat_cell": 0,
+            "service_return": 0,
+            "exception": 0,
+            "hit": 0,
+            "different_g05": 1
+          },
+          "min_strict_drop": 1
+        },
+        "islands": {
+          "n": 10,
+          "success": 6,
+          "steps": 502,
+          "early": 2,
+          "terminals": {
+            "SUCCESS": 6,
+            "BROKEN": 2,
+            "EMPTY": 2
+          },
+          "refuels": 23,
+          "repairs": 23,
+          "diagnostics": {
+            "repeat_state": 0,
+            "repeat_cell": 0,
+            "exception": 0,
+            "singleton": 342,
+            "different_g05": 19,
+            "equal_rank_candidates": 247,
+            "hit": 0,
+            "goal_steps": 6,
+            "openings": 434,
+            "strict_descent": 68,
+            "departures_after_service": 8,
+            "baseline_kept_after_service_D": 6,
+            "baseline_kept_after_service_C": 6
+          },
+          "maps_with": {
+            "repeat_state": 0,
+            "repeat_cell": 0,
+            "service_return": 0,
+            "exception": 0,
+            "hit": 0,
+            "different_g05": 4
+          },
+          "min_strict_drop": 1
+        },
+        "mazes": {
+          "n": 10,
+          "success": 4,
+          "steps": 989,
+          "early": 0,
+          "terminals": {
+            "EMPTY": 5,
+            "SUCCESS": 4,
+            "BROKEN": 1
+          },
+          "refuels": 25,
+          "repairs": 22,
+          "diagnostics": {
+            "repeat_state": 0,
+            "repeat_cell": 0,
+            "exception": 0,
+            "singleton": 880,
+            "different_g05": 30,
+            "equal_rank_candidates": 75,
+            "hit": 0,
+            "goal_steps": 4,
+            "openings": 737,
+            "strict_descent": 252,
+            "departures_after_service": 14,
+            "baseline_kept_after_service_D": 14,
+            "baseline_kept_after_service_C": 14
+          },
+          "maps_with": {
+            "repeat_state": 0,
+            "repeat_cell": 0,
+            "service_return": 0,
+            "exception": 0,
+            "hit": 0,
+            "different_g05": 5
+          },
+          "min_strict_drop": 1
+        },
+        "rings": {
+          "n": 10,
+          "success": 7,
+          "steps": 561,
+          "early": 0,
+          "terminals": {
+            "BROKEN": 2,
+            "SUCCESS": 7,
+            "EMPTY": 1
+          },
+          "refuels": 11,
+          "repairs": 12,
+          "diagnostics": {
+            "repeat_state": 0,
+            "repeat_cell": 0,
+            "exception": 0,
+            "singleton": 504,
+            "different_g05": 8,
+            "equal_rank_candidates": 56,
+            "hit": 0,
+            "goal_steps": 7,
+            "openings": 552,
+            "strict_descent": 8
+          },
+          "maps_with": {
+            "repeat_state": 0,
+            "repeat_cell": 0,
+            "service_return": 0,
+            "exception": 0,
+            "hit": 0,
+            "different_g05": 2
+          },
+          "min_strict_drop": 1
+        },
+        "terraces": {
+          "n": 10,
+          "success": 6,
+          "steps": 880,
+          "early": 0,
+          "terminals": {
+            "SUCCESS": 6,
+            "BROKEN": 1,
+            "EMPTY": 3
+          },
+          "refuels": 33,
+          "repairs": 31,
+          "diagnostics": {
+            "repeat_state": 0,
+            "repeat_cell": 0,
+            "exception": 0,
+            "singleton": 835,
+            "different_g05": 9,
+            "equal_rank_candidates": 34,
+            "hit": 0,
+            "goal_steps": 6,
+            "openings": 778,
+            "strict_descent": 102,
+            "departures_after_service": 9,
+            "baseline_kept_after_service_D": 9,
+            "baseline_kept_after_service_C": 9
+          },
+          "maps_with": {
+            "repeat_state": 0,
+            "repeat_cell": 0,
+            "service_return": 0,
+            "exception": 0,
+            "hit": 0,
+            "different_g05": 3
+          },
+          "min_strict_drop": 1
+        },
+        "trees": {
+          "n": 10,
+          "success": 5,
+          "steps": 967,
+          "early": 0,
+          "terminals": {
+            "EMPTY": 4,
+            "SUCCESS": 5,
+            "BROKEN": 1
+          },
+          "refuels": 20,
+          "repairs": 32,
+          "diagnostics": {
+            "repeat_state": 0,
+            "repeat_cell": 1,
+            "exception": 0,
+            "singleton": 799,
+            "different_g05": 59,
+            "equal_rank_candidates": 129,
+            "hit": 0,
+            "goal_steps": 5,
+            "openings": 619,
+            "strict_descent": 347,
+            "departures_after_service": 18,
+            "baseline_kept_after_service_D": 17,
+            "baseline_kept_after_service_C": 17,
+            "service_return": 1
+          },
+          "maps_with": {
+            "repeat_state": 0,
+            "repeat_cell": 1,
+            "service_return": 1,
+            "exception": 0,
+            "hit": 0,
+            "different_g05": 8
+          },
+          "min_strict_drop": 1
+        }
+      },
+      "sha256": "3fe1116bede5e9917d8a5484086563dae0638ee9d6c9e618e3af584ccf974f76"
+    },
+    "DP03D": {
+      "n": 100,
+      "success": 62,
+      "steps": 6186,
+      "early": 8,
+      "terminals": {
+        "SUCCESS": 62,
+        "BROKEN": 13,
+        "EMPTY": 25
+      },
+      "refuels": 200,
+      "repairs": 208,
+      "diagnostics": {
+        "repeat_state": 0,
+        "repeat_cell": 1,
+        "exception": 0,
+        "singleton": 4098,
+        "different_g05": 374,
+        "equal_rank_candidates": 4014,
+        "hit": 0,
+        "goal_steps": 62,
+        "openings": 5187,
+        "strict_descent": 994,
+        "departures_after_service": 68,
+        "baseline_kept_after_service_D": 59,
+        "baseline_kept_after_service_C": 60,
+        "service_return": 1
+      },
+      "maps_with": {
+        "repeat_state": 0,
+        "repeat_cell": 1,
+        "service_return": 1,
+        "exception": 0,
+        "hit": 0,
+        "different_g05": 65
+      },
+      "min_strict_drop": 1,
+      "families": {
+        "baffles": {
+          "n": 10,
+          "success": 6,
+          "steps": 680,
+          "early": 1,
+          "terminals": {
+            "SUCCESS": 6,
+            "EMPTY": 3,
+            "BROKEN": 1
+          },
+          "refuels": 18,
+          "repairs": 16,
+          "diagnostics": {
+            "repeat_state": 0,
+            "repeat_cell": 0,
+            "exception": 0,
+            "singleton": 42,
+            "different_g05": 108,
+            "equal_rank_candidates": 1611,
+            "hit": 0,
+            "goal_steps": 6,
+            "openings": 645,
+            "strict_descent": 33,
+            "departures_after_service": 1,
+            "baseline_kept_after_service_D": 0,
+            "baseline_kept_after_service_C": 0
+          },
+          "maps_with": {
+            "repeat_state": 0,
+            "repeat_cell": 0,
+            "service_return": 0,
+            "exception": 0,
+            "hit": 0,
+            "different_g05": 10
+          },
+          "min_strict_drop": 1
+        },
+        "caverns": {
+          "n": 10,
+          "success": 8,
+          "steps": 580,
+          "early": 0,
+          "terminals": {
+            "SUCCESS": 8,
+            "EMPTY": 2
+          },
+          "refuels": 20,
+          "repairs": 25,
+          "diagnostics": {
+            "repeat_state": 0,
+            "repeat_cell": 0,
+            "exception": 0,
+            "singleton": 180,
+            "different_g05": 94,
+            "equal_rank_candidates": 859,
+            "hit": 0,
+            "goal_steps": 8,
+            "openings": 505,
+            "strict_descent": 75,
+            "departures_after_service": 7,
+            "baseline_kept_after_service_D": 2,
+            "baseline_kept_after_service_C": 3
+          },
+          "maps_with": {
+            "repeat_state": 0,
+            "repeat_cell": 0,
+            "service_return": 0,
+            "exception": 0,
+            "hit": 0,
+            "different_g05": 9
+          },
+          "min_strict_drop": 1
+        },
+        "chambers": {
+          "n": 10,
+          "success": 7,
+          "steps": 434,
+          "early": 1,
+          "terminals": {
+            "BROKEN": 1,
+            "SUCCESS": 7,
+            "EMPTY": 2
+          },
+          "refuels": 18,
+          "repairs": 18,
+          "diagnostics": {
+            "repeat_state": 0,
+            "repeat_cell": 0,
+            "exception": 0,
+            "singleton": 78,
+            "different_g05": 24,
+            "equal_rank_candidates": 751,
+            "hit": 0,
+            "goal_steps": 7,
+            "openings": 405,
+            "strict_descent": 29,
+            "departures_after_service": 3,
+            "baseline_kept_after_service_D": 3,
+            "baseline_kept_after_service_C": 3
+          },
+          "maps_with": {
+            "repeat_state": 0,
+            "repeat_cell": 0,
+            "service_return": 0,
+            "exception": 0,
+            "hit": 0,
+            "different_g05": 9
+          },
+          "min_strict_drop": 1
+        },
+        "estuaries": {
+          "n": 10,
+          "success": 8,
+          "steps": 448,
+          "early": 0,
+          "terminals": {
+            "SUCCESS": 8,
+            "EMPTY": 1,
+            "BROKEN": 1
+          },
+          "refuels": 20,
+          "repairs": 21,
+          "diagnostics": {
+            "repeat_state": 0,
+            "repeat_cell": 0,
+            "exception": 0,
+            "singleton": 320,
+            "different_g05": 15,
+            "equal_rank_candidates": 198,
+            "hit": 0,
+            "goal_steps": 8,
+            "openings": 434,
+            "strict_descent": 13,
+            "departures_after_service": 5,
+            "baseline_kept_after_service_D": 4,
+            "baseline_kept_after_service_C": 4
+          },
+          "maps_with": {
+            "repeat_state": 0,
+            "repeat_cell": 0,
+            "service_return": 0,
+            "exception": 0,
+            "hit": 0,
+            "different_g05": 5
+          },
+          "min_strict_drop": 1
+        },
+        "hubs": {
+          "n": 10,
+          "success": 7,
+          "steps": 413,
+          "early": 3,
+          "terminals": {
+            "SUCCESS": 7,
+            "BROKEN": 2,
+            "EMPTY": 1
+          },
+          "refuels": 18,
+          "repairs": 14,
+          "diagnostics": {
+            "repeat_state": 0,
+            "repeat_cell": 0,
+            "exception": 0,
+            "singleton": 344,
+            "different_g05": 5,
+            "equal_rank_candidates": 94,
+            "hit": 0,
+            "goal_steps": 7,
+            "openings": 345,
+            "strict_descent": 68,
+            "departures_after_service": 3,
+            "baseline_kept_after_service_D": 3,
+            "baseline_kept_after_service_C": 3
+          },
+          "maps_with": {
+            "repeat_state": 0,
+            "repeat_cell": 0,
+            "service_return": 0,
+            "exception": 0,
+            "hit": 0,
+            "different_g05": 3
+          },
+          "min_strict_drop": 1
+        },
+        "islands": {
+          "n": 10,
+          "success": 6,
+          "steps": 502,
+          "early": 2,
+          "terminals": {
+            "SUCCESS": 6,
+            "BROKEN": 2,
+            "EMPTY": 2
+          },
+          "refuels": 23,
+          "repairs": 23,
+          "diagnostics": {
+            "repeat_state": 0,
+            "repeat_cell": 0,
+            "exception": 0,
+            "singleton": 342,
+            "different_g05": 20,
+            "equal_rank_candidates": 247,
+            "hit": 0,
+            "goal_steps": 6,
+            "openings": 434,
+            "strict_descent": 68,
+            "departures_after_service": 8,
+            "baseline_kept_after_service_D": 6,
+            "baseline_kept_after_service_C": 6
+          },
+          "maps_with": {
+            "repeat_state": 0,
+            "repeat_cell": 0,
+            "service_return": 0,
+            "exception": 0,
+            "hit": 0,
+            "different_g05": 5
+          },
+          "min_strict_drop": 1
+        },
+        "mazes": {
+          "n": 10,
+          "success": 4,
+          "steps": 916,
+          "early": 0,
+          "terminals": {
+            "EMPTY": 6,
+            "SUCCESS": 4
+          },
+          "refuels": 20,
+          "repairs": 22,
+          "diagnostics": {
+            "repeat_state": 0,
+            "repeat_cell": 0,
+            "exception": 0,
+            "singleton": 824,
+            "different_g05": 29,
+            "equal_rank_candidates": 66,
+            "hit": 0,
+            "goal_steps": 4,
+            "openings": 654,
+            "strict_descent": 262,
+            "departures_after_service": 13,
+            "baseline_kept_after_service_D": 13,
+            "baseline_kept_after_service_C": 13
+          },
+          "maps_with": {
+            "repeat_state": 0,
+            "repeat_cell": 0,
+            "service_return": 0,
+            "exception": 0,
+            "hit": 0,
+            "different_g05": 7
+          },
+          "min_strict_drop": 1
+        },
+        "rings": {
+          "n": 10,
+          "success": 7,
+          "steps": 558,
+          "early": 1,
+          "terminals": {
+            "BROKEN": 3,
+            "SUCCESS": 7
+          },
+          "refuels": 11,
+          "repairs": 12,
+          "diagnostics": {
+            "repeat_state": 0,
+            "repeat_cell": 0,
+            "exception": 0,
+            "singleton": 503,
+            "different_g05": 10,
+            "equal_rank_candidates": 46,
+            "hit": 0,
+            "goal_steps": 7,
+            "openings": 550,
+            "strict_descent": 7
+          },
+          "maps_with": {
+            "repeat_state": 0,
+            "repeat_cell": 0,
+            "service_return": 0,
+            "exception": 0,
+            "hit": 0,
+            "different_g05": 4
+          },
+          "min_strict_drop": 1
+        },
+        "terraces": {
+          "n": 10,
+          "success": 5,
+          "steps": 827,
+          "early": 0,
+          "terminals": {
+            "SUCCESS": 5,
+            "BROKEN": 1,
+            "EMPTY": 4
+          },
+          "refuels": 32,
+          "repairs": 31,
+          "diagnostics": {
+            "repeat_state": 0,
+            "repeat_cell": 0,
+            "exception": 0,
+            "singleton": 786,
+            "different_g05": 9,
+            "equal_rank_candidates": 32,
+            "hit": 0,
+            "goal_steps": 5,
+            "openings": 683,
+            "strict_descent": 144,
+            "departures_after_service": 11,
+            "baseline_kept_after_service_D": 11,
+            "baseline_kept_after_service_C": 11
+          },
+          "maps_with": {
+            "repeat_state": 0,
+            "repeat_cell": 0,
+            "service_return": 0,
+            "exception": 0,
+            "hit": 0,
+            "different_g05": 4
+          },
+          "min_strict_drop": 1
+        },
+        "trees": {
+          "n": 10,
+          "success": 4,
+          "steps": 828,
+          "early": 0,
+          "terminals": {
+            "EMPTY": 4,
+            "SUCCESS": 4,
+            "BROKEN": 2
+          },
+          "refuels": 20,
+          "repairs": 26,
+          "diagnostics": {
+            "repeat_state": 0,
+            "repeat_cell": 1,
+            "exception": 0,
+            "singleton": 679,
+            "different_g05": 60,
+            "equal_rank_candidates": 110,
+            "hit": 0,
+            "goal_steps": 4,
+            "openings": 532,
+            "strict_descent": 295,
+            "departures_after_service": 17,
+            "baseline_kept_after_service_D": 17,
+            "baseline_kept_after_service_C": 17,
+            "service_return": 1
+          },
+          "maps_with": {
+            "repeat_state": 0,
+            "repeat_cell": 1,
+            "service_return": 1,
+            "exception": 0,
+            "hit": 0,
+            "different_g05": 9
+          },
+          "min_strict_drop": 1
+        }
+      },
+      "sha256": "70725b3128ca49fde79ef7b75468d7e85e77213321dabb3b401c764b104f5d2b"
+    },
+    "DP03C": {
+      "n": 100,
+      "success": 61,
+      "steps": 6106,
+      "early": 9,
+      "terminals": {
+        "SUCCESS": 61,
+        "BROKEN": 14,
+        "EMPTY": 25
+      },
+      "refuels": 195,
+      "repairs": 196,
+      "diagnostics": {
+        "repeat_state": 0,
+        "repeat_cell": 0,
+        "exception": 0,
+        "singleton": 4080,
+        "different_g05": 364,
+        "equal_rank_candidates": 4075,
+        "hit": 0,
+        "goal_steps": 61,
+        "openings": 5117,
+        "strict_descent": 985,
+        "departures_after_service": 60,
+        "baseline_kept_after_service_D": 55,
+        "baseline_kept_after_service_C": 55
+      },
+      "maps_with": {
+        "repeat_state": 0,
+        "repeat_cell": 0,
+        "service_return": 0,
+        "exception": 0,
+        "hit": 0,
+        "different_g05": 64
+      },
+      "min_strict_drop": 1,
+      "families": {
+        "baffles": {
+          "n": 10,
+          "success": 5,
+          "steps": 635,
+          "early": 1,
+          "terminals": {
+            "SUCCESS": 5,
+            "EMPTY": 3,
+            "BROKEN": 2
+          },
+          "refuels": 17,
+          "repairs": 15,
+          "diagnostics": {
+            "repeat_state": 0,
+            "repeat_cell": 0,
+            "exception": 0,
+            "singleton": 40,
+            "different_g05": 118,
+            "equal_rank_candidates": 1550,
+            "hit": 0,
+            "goal_steps": 5,
+            "openings": 597,
+            "strict_descent": 37
+          },
+          "maps_with": {
+            "repeat_state": 0,
+            "repeat_cell": 0,
+            "service_return": 0,
+            "exception": 0,
+            "hit": 0,
+            "different_g05": 10
+          },
+          "min_strict_drop": 1
+        },
+        "caverns": {
+          "n": 10,
+          "success": 9,
+          "steps": 567,
+          "early": 0,
+          "terminals": {
+            "SUCCESS": 9,
+            "EMPTY": 1
+          },
+          "refuels": 20,
+          "repairs": 20,
+          "diagnostics": {
+            "repeat_state": 0,
+            "repeat_cell": 0,
+            "exception": 0,
+            "singleton": 171,
+            "different_g05": 79,
+            "equal_rank_candidates": 895,
+            "hit": 0,
+            "goal_steps": 9,
+            "openings": 501,
+            "strict_descent": 66,
+            "departures_after_service": 5,
+            "baseline_kept_after_service_D": 2,
+            "baseline_kept_after_service_C": 2
+          },
+          "maps_with": {
+            "repeat_state": 0,
+            "repeat_cell": 0,
+            "service_return": 0,
+            "exception": 0,
+            "hit": 0,
+            "different_g05": 9
+          },
+          "min_strict_drop": 1
+        },
+        "chambers": {
+          "n": 10,
+          "success": 7,
+          "steps": 436,
+          "early": 1,
+          "terminals": {
+            "BROKEN": 1,
+            "SUCCESS": 7,
+            "EMPTY": 2
+          },
+          "refuels": 18,
+          "repairs": 16,
+          "diagnostics": {
+            "repeat_state": 0,
+            "repeat_cell": 0,
+            "exception": 0,
+            "singleton": 74,
+            "different_g05": 25,
+            "equal_rank_candidates": 807,
+            "hit": 0,
+            "goal_steps": 7,
+            "openings": 405,
+            "strict_descent": 31,
+            "departures_after_service": 2,
+            "baseline_kept_after_service_D": 2,
+            "baseline_kept_after_service_C": 2
+          },
+          "maps_with": {
+            "repeat_state": 0,
+            "repeat_cell": 0,
+            "service_return": 0,
+            "exception": 0,
+            "hit": 0,
+            "different_g05": 9
+          },
+          "min_strict_drop": 1
+        },
+        "estuaries": {
+          "n": 10,
+          "success": 7,
+          "steps": 424,
+          "early": 1,
+          "terminals": {
+            "SUCCESS": 7,
+            "EMPTY": 2,
+            "BROKEN": 1
+          },
+          "refuels": 16,
+          "repairs": 18,
+          "diagnostics": {
+            "repeat_state": 0,
+            "repeat_cell": 0,
+            "exception": 0,
+            "singleton": 311,
+            "different_g05": 8,
+            "equal_rank_candidates": 183,
+            "hit": 0,
+            "goal_steps": 7,
+            "openings": 416,
+            "strict_descent": 7,
+            "departures_after_service": 2,
+            "baseline_kept_after_service_D": 2,
+            "baseline_kept_after_service_C": 2
+          },
+          "maps_with": {
+            "repeat_state": 0,
+            "repeat_cell": 0,
+            "service_return": 0,
+            "exception": 0,
+            "hit": 0,
+            "different_g05": 4
+          },
+          "min_strict_drop": 1
+        },
+        "hubs": {
+          "n": 10,
+          "success": 7,
+          "steps": 413,
+          "early": 3,
+          "terminals": {
+            "SUCCESS": 7,
+            "BROKEN": 2,
+            "EMPTY": 1
+          },
+          "refuels": 18,
+          "repairs": 14,
+          "diagnostics": {
+            "repeat_state": 0,
+            "repeat_cell": 0,
+            "exception": 0,
+            "singleton": 344,
+            "different_g05": 5,
+            "equal_rank_candidates": 101,
+            "hit": 0,
+            "goal_steps": 7,
+            "openings": 345,
+            "strict_descent": 68,
+            "departures_after_service": 3,
+            "baseline_kept_after_service_D": 3,
+            "baseline_kept_after_service_C": 3
+          },
+          "maps_with": {
+            "repeat_state": 0,
+            "repeat_cell": 0,
+            "service_return": 0,
+            "exception": 0,
+            "hit": 0,
+            "different_g05": 3
+          },
+          "min_strict_drop": 1
+        },
+        "islands": {
+          "n": 10,
+          "success": 6,
+          "steps": 502,
+          "early": 2,
+          "terminals": {
+            "SUCCESS": 6,
+            "BROKEN": 2,
+            "EMPTY": 2
+          },
+          "refuels": 23,
+          "repairs": 23,
+          "diagnostics": {
+            "repeat_state": 0,
+            "repeat_cell": 0,
+            "exception": 0,
+            "singleton": 339,
+            "different_g05": 20,
+            "equal_rank_candidates": 270,
+            "hit": 0,
+            "goal_steps": 6,
+            "openings": 434,
+            "strict_descent": 68,
+            "departures_after_service": 8,
+            "baseline_kept_after_service_D": 6,
+            "baseline_kept_after_service_C": 6
+          },
+          "maps_with": {
+            "repeat_state": 0,
+            "repeat_cell": 0,
+            "service_return": 0,
+            "exception": 0,
+            "hit": 0,
+            "different_g05": 5
+          },
+          "min_strict_drop": 1
+        },
+        "mazes": {
+          "n": 10,
+          "success": 4,
+          "steps": 916,
+          "early": 0,
+          "terminals": {
+            "EMPTY": 6,
+            "SUCCESS": 4
+          },
+          "refuels": 20,
+          "repairs": 22,
+          "diagnostics": {
+            "repeat_state": 0,
+            "repeat_cell": 0,
+            "exception": 0,
+            "singleton": 827,
+            "different_g05": 29,
+            "equal_rank_candidates": 67,
+            "hit": 0,
+            "goal_steps": 4,
+            "openings": 654,
+            "strict_descent": 262,
+            "departures_after_service": 13,
+            "baseline_kept_after_service_D": 13,
+            "baseline_kept_after_service_C": 13
+          },
+          "maps_with": {
+            "repeat_state": 0,
+            "repeat_cell": 0,
+            "service_return": 0,
+            "exception": 0,
+            "hit": 0,
+            "different_g05": 7
+          },
+          "min_strict_drop": 1
+        },
+        "rings": {
+          "n": 10,
+          "success": 7,
+          "steps": 558,
+          "early": 1,
+          "terminals": {
+            "BROKEN": 3,
+            "SUCCESS": 7
+          },
+          "refuels": 11,
+          "repairs": 12,
+          "diagnostics": {
+            "repeat_state": 0,
+            "repeat_cell": 0,
+            "exception": 0,
+            "singleton": 503,
+            "different_g05": 10,
+            "equal_rank_candidates": 49,
+            "hit": 0,
+            "goal_steps": 7,
+            "openings": 550,
+            "strict_descent": 7
+          },
+          "maps_with": {
+            "repeat_state": 0,
+            "repeat_cell": 0,
+            "service_return": 0,
+            "exception": 0,
+            "hit": 0,
+            "different_g05": 4
+          },
+          "min_strict_drop": 1
+        },
+        "terraces": {
+          "n": 10,
+          "success": 5,
+          "steps": 827,
+          "early": 0,
+          "terminals": {
+            "SUCCESS": 5,
+            "BROKEN": 1,
+            "EMPTY": 4
+          },
+          "refuels": 32,
+          "repairs": 31,
+          "diagnostics": {
+            "repeat_state": 0,
+            "repeat_cell": 0,
+            "exception": 0,
+            "singleton": 787,
+            "different_g05": 9,
+            "equal_rank_candidates": 36,
+            "hit": 0,
+            "goal_steps": 5,
+            "openings": 683,
+            "strict_descent": 144,
+            "departures_after_service": 11,
+            "baseline_kept_after_service_D": 11,
+            "baseline_kept_after_service_C": 11
+          },
+          "maps_with": {
+            "repeat_state": 0,
+            "repeat_cell": 0,
+            "service_return": 0,
+            "exception": 0,
+            "hit": 0,
+            "different_g05": 4
+          },
+          "min_strict_drop": 1
+        },
+        "trees": {
+          "n": 10,
+          "success": 4,
+          "steps": 828,
+          "early": 0,
+          "terminals": {
+            "EMPTY": 4,
+            "SUCCESS": 4,
+            "BROKEN": 2
+          },
+          "refuels": 20,
+          "repairs": 25,
+          "diagnostics": {
+            "repeat_state": 0,
+            "repeat_cell": 0,
+            "exception": 0,
+            "singleton": 684,
+            "different_g05": 61,
+            "equal_rank_candidates": 117,
+            "hit": 0,
+            "goal_steps": 4,
+            "openings": 532,
+            "strict_descent": 295,
+            "departures_after_service": 16,
+            "baseline_kept_after_service_D": 16,
+            "baseline_kept_after_service_C": 16
+          },
+          "maps_with": {
+            "repeat_state": 0,
+            "repeat_cell": 0,
+            "service_return": 0,
+            "exception": 0,
+            "hit": 0,
+            "different_g05": 9
+          },
+          "min_strict_drop": 1
+        }
+      },
+      "sha256": "9efb0fdb3d06603526020685dd06974a68773fe8066cb6158894a4453f8df1c2"
+    },
+    "DP03U": {
+      "n": 100,
+      "success": 62,
+      "steps": 8574,
+      "early": 10,
+      "terminals": {
+        "SUCCESS": 62,
+        "BROKEN": 15,
+        "EMPTY": 22,
+        "LIMIT": 1
+      },
+      "refuels": 1013,
+      "repairs": 621,
+      "diagnostics": {
+        "repeat_state": 2519,
+        "repeat_cell": 2530,
+        "exception": 0,
+        "singleton": 122,
+        "different_g05": 125,
+        "equal_rank_candidates": 3791,
+        "hit": 0,
+        "goal_steps": 62,
+        "openings": 5105,
+        "without_descent": 1043,
+        "strict_descent": 2422,
+        "departures_after_service": 1309,
+        "baseline_kept_after_service_D": 1299,
+        "baseline_kept_after_service_C": 1299,
+        "service_return": 431
+      },
+      "maps_with": {
+        "repeat_state": 4,
+        "repeat_cell": 5,
+        "service_return": 5,
+        "exception": 0,
+        "hit": 0,
+        "different_g05": 48
+      },
+      "min_strict_drop": 1,
+      "families": {
+        "baffles": {
+          "n": 10,
+          "success": 7,
+          "steps": 660,
+          "early": 1,
+          "terminals": {
+            "SUCCESS": 7,
+            "EMPTY": 2,
+            "BROKEN": 1
+          },
+          "refuels": 19,
+          "repairs": 16,
+          "diagnostics": {
+            "repeat_state": 0,
+            "repeat_cell": 0,
+            "exception": 0,
+            "singleton": 0,
+            "different_g05": 50,
+            "equal_rank_candidates": 1450,
+            "hit": 0,
+            "goal_steps": 7,
+            "openings": 581,
+            "strict_descent": 29,
+            "without_descent": 48,
+            "departures_after_service": 1,
+            "baseline_kept_after_service_D": 0,
+            "baseline_kept_after_service_C": 0
+          },
+          "maps_with": {
+            "repeat_state": 0,
+            "repeat_cell": 0,
+            "service_return": 0,
+            "exception": 0,
+            "hit": 0,
+            "different_g05": 9
+          },
+          "min_strict_drop": 1
+        },
+        "caverns": {
+          "n": 10,
+          "success": 10,
+          "steps": 548,
+          "early": 0,
+          "terminals": {
+            "SUCCESS": 10
+          },
+          "refuels": 20,
+          "repairs": 17,
+          "diagnostics": {
+            "repeat_state": 0,
+            "repeat_cell": 1,
+            "exception": 0,
+            "singleton": 12,
+            "different_g05": 31,
+            "equal_rank_candidates": 806,
+            "hit": 0,
+            "goal_steps": 10,
+            "openings": 497,
+            "strict_descent": 30,
+            "departures_after_service": 4,
+            "baseline_kept_after_service_D": 3,
+            "baseline_kept_after_service_C": 3,
+            "without_descent": 21,
+            "service_return": 1
+          },
+          "maps_with": {
+            "repeat_state": 0,
+            "repeat_cell": 1,
+            "service_return": 1,
+            "exception": 0,
+            "hit": 0,
+            "different_g05": 9
+          },
+          "min_strict_drop": 1
+        },
+        "chambers": {
+          "n": 10,
+          "success": 6,
+          "steps": 417,
+          "early": 2,
+          "terminals": {
+            "BROKEN": 1,
+            "SUCCESS": 6,
+            "EMPTY": 3
+          },
+          "refuels": 16,
+          "repairs": 17,
+          "diagnostics": {
+            "repeat_state": 0,
+            "repeat_cell": 0,
+            "exception": 0,
+            "singleton": 0,
+            "different_g05": 14,
+            "equal_rank_candidates": 754,
+            "hit": 0,
+            "goal_steps": 6,
+            "openings": 384,
+            "strict_descent": 20,
+            "departures_after_service": 2,
+            "baseline_kept_after_service_D": 2,
+            "baseline_kept_after_service_C": 2,
+            "without_descent": 13
+          },
+          "maps_with": {
+            "repeat_state": 0,
+            "repeat_cell": 0,
+            "service_return": 0,
+            "exception": 0,
+            "hit": 0,
+            "different_g05": 8
+          },
+          "min_strict_drop": 1
+        },
+        "estuaries": {
+          "n": 10,
+          "success": 7,
+          "steps": 385,
+          "early": 1,
+          "terminals": {
+            "SUCCESS": 7,
+            "EMPTY": 1,
+            "BROKEN": 2
+          },
+          "refuels": 17,
+          "repairs": 28,
+          "diagnostics": {
+            "repeat_state": 49,
+            "repeat_cell": 50,
+            "exception": 0,
+            "singleton": 0,
+            "different_g05": 2,
+            "equal_rank_candidates": 155,
+            "hit": 0,
+            "goal_steps": 7,
+            "openings": 319,
+            "strict_descent": 47,
+            "departures_after_service": 15,
+            "baseline_kept_after_service_D": 15,
+            "baseline_kept_after_service_C": 15,
+            "without_descent": 18,
+            "service_return": 13
+          },
+          "maps_with": {
+            "repeat_state": 1,
+            "repeat_cell": 1,
+            "service_return": 1,
+            "exception": 0,
+            "hit": 0,
+            "different_g05": 2
+          },
+          "min_strict_drop": 1
+        },
+        "hubs": {
+          "n": 10,
+          "success": 7,
+          "steps": 409,
+          "early": 3,
+          "terminals": {
+            "SUCCESS": 7,
+            "BROKEN": 2,
+            "EMPTY": 1
+          },
+          "refuels": 18,
+          "repairs": 14,
+          "diagnostics": {
+            "repeat_state": 0,
+            "repeat_cell": 0,
+            "exception": 0,
+            "singleton": 4,
+            "different_g05": 3,
+            "equal_rank_candidates": 93,
+            "hit": 0,
+            "goal_steps": 7,
+            "openings": 343,
+            "without_descent": 28,
+            "strict_descent": 38,
+            "departures_after_service": 3,
+            "baseline_kept_after_service_D": 3,
+            "baseline_kept_after_service_C": 3
+          },
+          "maps_with": {
+            "repeat_state": 0,
+            "repeat_cell": 0,
+            "service_return": 0,
+            "exception": 0,
+            "hit": 0,
+            "different_g05": 3
+          },
+          "min_strict_drop": 1
+        },
+        "islands": {
+          "n": 10,
+          "success": 6,
+          "steps": 516,
+          "early": 2,
+          "terminals": {
+            "SUCCESS": 6,
+            "BROKEN": 2,
+            "EMPTY": 2
+          },
+          "refuels": 23,
+          "repairs": 24,
+          "diagnostics": {
+            "repeat_state": 0,
+            "repeat_cell": 0,
+            "exception": 0,
+            "singleton": 24,
+            "different_g05": 2,
+            "equal_rank_candidates": 259,
+            "hit": 0,
+            "goal_steps": 6,
+            "openings": 441,
+            "strict_descent": 56,
+            "departures_after_service": 10,
+            "baseline_kept_after_service_D": 8,
+            "baseline_kept_after_service_C": 8,
+            "without_descent": 19
+          },
+          "maps_with": {
+            "repeat_state": 0,
+            "repeat_cell": 0,
+            "service_return": 0,
+            "exception": 0,
+            "hit": 0,
+            "different_g05": 2
+          },
+          "min_strict_drop": 1
+        },
+        "mazes": {
+          "n": 10,
+          "success": 3,
+          "steps": 966,
+          "early": 0,
+          "terminals": {
+            "EMPTY": 7,
+            "SUCCESS": 3
+          },
+          "refuels": 16,
+          "repairs": 19,
+          "diagnostics": {
+            "repeat_state": 0,
+            "repeat_cell": 0,
+            "exception": 0,
+            "singleton": 27,
+            "different_g05": 11,
+            "equal_rank_candidates": 68,
+            "hit": 0,
+            "goal_steps": 3,
+            "openings": 739,
+            "strict_descent": 212,
+            "without_descent": 15,
+            "departures_after_service": 12,
+            "baseline_kept_after_service_D": 11,
+            "baseline_kept_after_service_C": 11
+          },
+          "maps_with": {
+            "repeat_state": 0,
+            "repeat_cell": 0,
+            "service_return": 0,
+            "exception": 0,
+            "hit": 0,
+            "different_g05": 6
+          },
+          "min_strict_drop": 1
+        },
+        "rings": {
+          "n": 10,
+          "success": 6,
+          "steps": 559,
+          "early": 1,
+          "terminals": {
+            "BROKEN": 4,
+            "SUCCESS": 6
+          },
+          "refuels": 12,
+          "repairs": 12,
+          "diagnostics": {
+            "repeat_state": 0,
+            "repeat_cell": 0,
+            "exception": 0,
+            "singleton": 0,
+            "different_g05": 2,
+            "equal_rank_candidates": 45,
+            "hit": 0,
+            "goal_steps": 6,
+            "openings": 542,
+            "without_descent": 5,
+            "strict_descent": 11,
+            "departures_after_service": 1,
+            "baseline_kept_after_service_D": 0,
+            "baseline_kept_after_service_C": 0
+          },
+          "maps_with": {
+            "repeat_state": 0,
+            "repeat_cell": 0,
+            "service_return": 0,
+            "exception": 0,
+            "hit": 0,
+            "different_g05": 2
+          },
+          "min_strict_drop": 1
+        },
+        "terraces": {
+          "n": 10,
+          "success": 6,
+          "steps": 860,
+          "early": 0,
+          "terminals": {
+            "SUCCESS": 6,
+            "BROKEN": 1,
+            "EMPTY": 3
+          },
+          "refuels": 31,
+          "repairs": 29,
+          "diagnostics": {
+            "repeat_state": 0,
+            "repeat_cell": 0,
+            "exception": 0,
+            "singleton": 14,
+            "different_g05": 2,
+            "equal_rank_candidates": 36,
+            "hit": 0,
+            "goal_steps": 6,
+            "openings": 768,
+            "without_descent": 8,
+            "strict_descent": 84,
+            "departures_after_service": 7,
+            "baseline_kept_after_service_D": 7,
+            "baseline_kept_after_service_C": 7
+          },
+          "maps_with": {
+            "repeat_state": 0,
+            "repeat_cell": 0,
+            "service_return": 0,
+            "exception": 0,
+            "hit": 0,
+            "different_g05": 2
+          },
+          "min_strict_drop": 1
+        },
+        "trees": {
+          "n": 10,
+          "success": 4,
+          "steps": 3254,
+          "early": 0,
+          "terminals": {
+            "EMPTY": 3,
+            "SUCCESS": 4,
+            "BROKEN": 2,
+            "LIMIT": 1
+          },
+          "refuels": 841,
+          "repairs": 445,
+          "diagnostics": {
+            "repeat_state": 2470,
+            "repeat_cell": 2479,
+            "exception": 0,
+            "singleton": 41,
+            "different_g05": 8,
+            "equal_rank_candidates": 125,
+            "hit": 0,
+            "goal_steps": 4,
+            "openings": 491,
+            "strict_descent": 1895,
+            "without_descent": 868,
+            "departures_after_service": 1254,
+            "baseline_kept_after_service_D": 1250,
+            "baseline_kept_after_service_C": 1250,
+            "service_return": 417
+          },
+          "maps_with": {
+            "repeat_state": 3,
+            "repeat_cell": 3,
+            "service_return": 3,
+            "exception": 0,
+            "hit": 0,
+            "different_g05": 5
+          },
+          "min_strict_drop": 1
+        }
+      },
+      "sha256": "cffd086ce408dd7395d84207432c730ab35083e233e6de9a498260f1d5e30891"
+    }
+  },
+  "paired": {
+    "DP01U_DP01C": {
+      "gained": [
+        "e18-dev-baffles-001",
+        "e18-dev-chambers-009",
+        "e18-dev-rings-004",
+        "e18-dev-mazes-010",
+        "e18-dev-trees-010"
+      ],
+      "lost": [
+        "e18-dev-estuaries-002",
+        "e18-dev-mazes-003",
+        "e18-dev-caverns-001",
+        "e18-dev-baffles-002"
+      ],
+      "identical": 58,
+      "resolved_repeat": [
+        "e18-dev-trees-007",
+        "e18-dev-estuaries-008",
+        "e18-dev-trees-002",
+        "e18-dev-trees-010"
+      ]
+    },
+    "DP01U_DP01D": {
+      "gained": [
+        "e18-dev-baffles-001",
+        "e18-dev-chambers-009",
+        "e18-dev-rings-004",
+        "e18-dev-mazes-010",
+        "e18-dev-trees-010"
+      ],
+      "lost": [
+        "e18-dev-caverns-002",
+        "e18-dev-mazes-003",
+        "e18-dev-caverns-001"
+      ],
+      "identical": 57,
+      "resolved_repeat": [
+        "e18-dev-trees-007",
+        "e18-dev-estuaries-008",
+        "e18-dev-trees-002",
+        "e18-dev-trees-010"
+      ]
+    },
+    "DP01C_DP01D": {
+      "gained": [
+        "e18-dev-estuaries-002",
+        "e18-dev-baffles-002"
+      ],
+      "lost": [
+        "e18-dev-caverns-002"
+      ],
+      "identical": 86,
+      "resolved_repeat": []
+    },
+    "DP01D_DP03D": {
+      "gained": [
+        "e18-dev-rings-003"
+      ],
+      "lost": [
+        "e18-dev-baffles-007",
+        "e18-dev-trees-009",
+        "e18-dev-terraces-010",
+        "e18-dev-rings-002"
+      ],
+      "identical": 54,
+      "resolved_repeat": []
+    },
+    "DP03C_DP03D": {
+      "gained": [
+        "e18-dev-estuaries-002",
+        "e18-dev-baffles-002"
+      ],
+      "lost": [
+        "e18-dev-caverns-002"
+      ],
+      "identical": 88,
+      "resolved_repeat": []
+    },
+    "DP03U_DP03D": {
+      "gained": [
+        "e18-dev-chambers-009",
+        "e18-dev-rings-004",
+        "e18-dev-mazes-010",
+        "e18-dev-mazes-001",
+        "e18-dev-estuaries-007",
+        "e18-dev-trees-010"
+      ],
+      "lost": [
+        "e18-dev-caverns-002",
+        "e18-dev-trees-007",
+        "e18-dev-baffles-007",
+        "e18-dev-terraces-010",
+        "e18-dev-mazes-003",
+        "e18-dev-caverns-001"
+      ],
+      "identical": 58,
+      "resolved_repeat": [
+        "e18-dev-estuaries-008",
+        "e18-dev-trees-002",
+        "e18-dev-trees-003",
+        "e18-dev-trees-010"
+      ]
+    },
+    "DP01U_DP03D": {
+      "gained": [
+        "e18-dev-baffles-001",
+        "e18-dev-chambers-009",
+        "e18-dev-rings-004",
+        "e18-dev-mazes-010",
+        "e18-dev-rings-003",
+        "e18-dev-trees-010"
+      ],
+      "lost": [
+        "e18-dev-caverns-002",
+        "e18-dev-baffles-007",
+        "e18-dev-trees-009",
+        "e18-dev-terraces-010",
+        "e18-dev-rings-002",
+        "e18-dev-mazes-003",
+        "e18-dev-caverns-001"
+      ],
+      "identical": 35,
+      "resolved_repeat": [
+        "e18-dev-trees-007",
+        "e18-dev-estuaries-008",
+        "e18-dev-trees-002",
+        "e18-dev-trees-010"
+      ]
+    },
+    "DP01C_DP03C": {
+      "gained": [
+        "e18-dev-rings-003"
+      ],
+      "lost": [
+        "e18-dev-baffles-007",
+        "e18-dev-trees-009",
+        "e18-dev-terraces-010",
+        "e18-dev-rings-002"
+      ],
+      "identical": 54,
+      "resolved_repeat": []
+    },
+    "DP01U_DP03U": {
+      "gained": [
+        "e18-dev-baffles-001",
+        "e18-dev-trees-007",
+        "e18-dev-rings-003"
+      ],
+      "lost": [
+        "e18-dev-trees-009",
+        "e18-dev-mazes-001",
+        "e18-dev-estuaries-007",
+        "e18-dev-rings-002"
+      ],
+      "identical": 52,
+      "resolved_repeat": [
+        "e18-dev-trees-007"
+      ]
+    }
+  },
+  "freeze": {
+    "phase": "DP03D",
+    "mode": "D",
+    "actor": "C:\\Users\\David\\University\\Diplom\\results\\E-0070\\policy_impl.py",
+    "weights": "C:\\Users\\David\\University\\Diplom\\results\\E-0070\\runs\\DP02T\\model.pt",
+    "weights_sha256": "6d4767567d4c99491108956aac8a80791c298a790fd8f6f975acf165b30397f5",
+    "dev": "c4dc05ceba00c75b70904efadc36bfd6a0fbb7fc3574ae751117041fe33c3537",
+    "trace": "C:\\Users\\David\\University\\Diplom\\results\\E-0070\\runs\\DP03D\\episodes.jsonl",
+    "trace_sha256": "70725b3128ca49fde79ef7b75468d7e85e77213321dabb3b401c764b104f5d2b",
+    "lock": "c61913507ca68dca92ba5e92d3b73dde3b7acd482ae709a65b3b077abf46db5d",
+    "success": 62,
+    "steps": 6186
+  },
+  "banks": {
+    "train": "ad9d1224b63f5cef2d674e0a52b15f618a8e87be525b3a998e97d79e721ad0c3",
+    "dev": "c4dc05ceba00c75b70904efadc36bfd6a0fbb7fc3574ae751117041fe33c3537"
+  }
+}

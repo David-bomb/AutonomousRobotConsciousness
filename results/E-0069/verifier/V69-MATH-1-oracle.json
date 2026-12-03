@@ -1,0 +1,1267 @@
+{
+  "cases": {
+    "other_service_tie": {
+      "tape": ".FB",
+      "maximum": [
+        "SUCCESS",
+        3
+      ],
+      "lower": [
+        2,
+        2
+      ],
+      "statuses": [
+        {
+          "status": "BROKEN",
+          "at": 2,
+          "starts": 99
+        },
+        {
+          "status": "EMPTY",
+          "at": 1,
+          "starts": 100
+        },
+        {
+          "status": "SUCCESS",
+          "at": 3,
+          "starts": 9801
+        }
+      ],
+      "disagreements": []
+    },
+    "both_depleted_at_goal": {
+      "tape": ".B",
+      "maximum": [
+        "SUCCESS",
+        2
+      ],
+      "lower": [
+        2,
+        1
+      ],
+      "statuses": [
+        {
+          "status": "EMPTY",
+          "at": 1,
+          "starts": 100
+        },
+        {
+          "status": "SUCCESS",
+          "at": 2,
+          "starts": 9900
+        }
+      ],
+      "disagreements": []
+    },
+    "repair_at_tie": {
+      "tape": ".R.B",
+      "maximum": [
+        "SUCCESS",
+        4
+      ],
+      "lower": [
+        4,
+        1
+      ],
+      "statuses": [
+        {
+          "status": "EMPTY",
+          "at": 1,
+          "starts": 100
+        },
+        {
+          "status": "EMPTY",
+          "at": 2,
+          "starts": 100
+        },
+        {
+          "status": "EMPTY",
+          "at": 3,
+          "starts": 100
+        },
+        {
+          "status": "SUCCESS",
+          "at": 4,
+          "starts": 9700
+        }
+      ],
+      "disagreements": []
+    },
+    "odd_repair": {
+      "tape": "..R..B",
+      "maximum": [
+        "SUCCESS",
+        6
+      ],
+      "lower": [
+        6,
+        2
+      ],
+      "statuses": [
+        {
+          "status": "BROKEN",
+          "at": 2,
+          "starts": 98
+        },
+        {
+          "status": "EMPTY",
+          "at": 1,
+          "starts": 100
+        },
+        {
+          "status": "EMPTY",
+          "at": 2,
+          "starts": 100
+        },
+        {
+          "status": "EMPTY",
+          "at": 3,
+          "starts": 99
+        },
+        {
+          "status": "EMPTY",
+          "at": 4,
+          "starts": 99
+        },
+        {
+          "status": "EMPTY",
+          "at": 5,
+          "starts": 99
+        },
+        {
+          "status": "SUCCESS",
+          "at": 6,
+          "starts": 9405
+        }
+      ],
+      "disagreements": []
+    },
+    "odd_repair_phase_after": {
+      "tape": "FFRFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFB",
+      "maximum": [
+        "BROKEN",
+        202
+      ],
+      "lower": null,
+      "statuses": [
+        {
+          "status": "BROKEN",
+          "at": 2,
+          "starts": 100
+        },
+        {
+          "status": "BROKEN",
+          "at": 202,
+          "starts": 9900
+        }
+      ],
+      "disagreements": []
+    },
+    "station_bump_no_reset": {
+      "tape": "F####################################################################################################B",
+      "maximum": [
+        "EMPTY",
+        101
+      ],
+      "lower": null,
+      "statuses": [
+        {
+          "status": "BROKEN",
+          "at": 2,
+          "starts": 100
+        },
+        {
+          "status": "BROKEN",
+          "at": 4,
+          "starts": 100
+        },
+        {
+          "status": "BROKEN",
+          "at": 6,
+          "starts": 100
+        },
+        {
+          "status": "BROKEN",
+          "at": 8,
+          "starts": 100
+        },
+        {
+          "status": "BROKEN",
+          "at": 10,
+          "starts": 100
+        },
+        {
+          "status": "BROKEN",
+          "at": 12,
+          "starts": 100
+        },
+        {
+          "status": "BROKEN",
+          "at": 14,
+          "starts": 100
+        },
+        {
+          "status": "BROKEN",
+          "at": 16,
+          "starts": 100
+        },
+        {
+          "status": "BROKEN",
+          "at": 18,
+          "starts": 100
+        },
+        {
+          "status": "BROKEN",
+          "at": 20,
+          "starts": 100
+        },
+        {
+          "status": "BROKEN",
+          "at": 22,
+          "starts": 100
+        },
+        {
+          "status": "BROKEN",
+          "at": 24,
+          "starts": 100
+        },
+        {
+          "status": "BROKEN",
+          "at": 26,
+          "starts": 100
+        },
+        {
+          "status": "BROKEN",
+          "at": 28,
+          "starts": 100
+        },
+        {
+          "status": "BROKEN",
+          "at": 30,
+          "starts": 100
+        },
+        {
+          "status": "BROKEN",
+          "at": 32,
+          "starts": 100
+        },
+        {
+          "status": "BROKEN",
+          "at": 34,
+          "starts": 100
+        },
+        {
+          "status": "BROKEN",
+          "at": 36,
+          "starts": 100
+        },
+        {
+          "status": "BROKEN",
+          "at": 38,
+          "starts": 100
+        },
+        {
+          "status": "BROKEN",
+          "at": 40,
+          "starts": 100
+        },
+        {
+          "status": "BROKEN",
+          "at": 42,
+          "starts": 100
+        },
+        {
+          "status": "BROKEN",
+          "at": 44,
+          "starts": 100
+        },
+        {
+          "status": "BROKEN",
+          "at": 46,
+          "starts": 100
+        },
+        {
+          "status": "BROKEN",
+          "at": 48,
+          "starts": 100
+        },
+        {
+          "status": "BROKEN",
+          "at": 50,
+          "starts": 100
+        },
+        {
+          "status": "BROKEN",
+          "at": 52,
+          "starts": 100
+        },
+        {
+          "status": "BROKEN",
+          "at": 54,
+          "starts": 100
+        },
+        {
+          "status": "BROKEN",
+          "at": 56,
+          "starts": 100
+        },
+        {
+          "status": "BROKEN",
+          "at": 58,
+          "starts": 100
+        },
+        {
+          "status": "BROKEN",
+          "at": 60,
+          "starts": 100
+        },
+        {
+          "status": "BROKEN",
+          "at": 62,
+          "starts": 100
+        },
+        {
+          "status": "BROKEN",
+          "at": 64,
+          "starts": 100
+        },
+        {
+          "status": "BROKEN",
+          "at": 66,
+          "starts": 100
+        },
+        {
+          "status": "BROKEN",
+          "at": 68,
+          "starts": 100
+        },
+        {
+          "status": "BROKEN",
+          "at": 70,
+          "starts": 100
+        },
+        {
+          "status": "BROKEN",
+          "at": 72,
+          "starts": 100
+        },
+        {
+          "status": "BROKEN",
+          "at": 74,
+          "starts": 100
+        },
+        {
+          "status": "BROKEN",
+          "at": 76,
+          "starts": 100
+        },
+        {
+          "status": "BROKEN",
+          "at": 78,
+          "starts": 100
+        },
+        {
+          "status": "BROKEN",
+          "at": 80,
+          "starts": 100
+        },
+        {
+          "status": "BROKEN",
+          "at": 82,
+          "starts": 100
+        },
+        {
+          "status": "BROKEN",
+          "at": 84,
+          "starts": 100
+        },
+        {
+          "status": "BROKEN",
+          "at": 86,
+          "starts": 100
+        },
+        {
+          "status": "BROKEN",
+          "at": 88,
+          "starts": 100
+        },
+        {
+          "status": "BROKEN",
+          "at": 90,
+          "starts": 100
+        },
+        {
+          "status": "BROKEN",
+          "at": 92,
+          "starts": 100
+        },
+        {
+          "status": "BROKEN",
+          "at": 94,
+          "starts": 100
+        },
+        {
+          "status": "BROKEN",
+          "at": 96,
+          "starts": 100
+        },
+        {
+          "status": "BROKEN",
+          "at": 98,
+          "starts": 100
+        },
+        {
+          "status": "BROKEN",
+          "at": 100,
+          "starts": 100
+        },
+        {
+          "status": "EMPTY",
+          "at": 101,
+          "starts": 5000
+        }
+      ],
+      "disagreements": []
+    },
+    "limit": {
+      "tape": "..R.F",
+      "maximum": [
+        "LIMIT",
+        5
+      ],
+      "lower": null,
+      "statuses": [
+        {
+          "status": "BROKEN",
+          "at": 2,
+          "starts": 98
+        },
+        {
+          "status": "EMPTY",
+          "at": 1,
+          "starts": 100
+        },
+        {
+          "status": "EMPTY",
+          "at": 2,
+          "starts": 100
+        },
+        {
+          "status": "EMPTY",
+          "at": 3,
+          "starts": 99
+        },
+        {
+          "status": "EMPTY",
+          "at": 4,
+          "starts": 99
+        },
+        {
+          "status": "LIMIT",
+          "at": 5,
+          "starts": 9504
+        }
+      ],
+      "disagreements": []
+    },
+    "max_fails_after_refuel": {
+      "tape": "F....................................................................................................B",
+      "maximum": [
+        "EMPTY",
+        101
+      ],
+      "lower": null,
+      "statuses": [
+        {
+          "status": "BROKEN",
+          "at": 2,
+          "starts": 100
+        },
+        {
+          "status": "BROKEN",
+          "at": 4,
+          "starts": 100
+        },
+        {
+          "status": "BROKEN",
+          "at": 6,
+          "starts": 100
+        },
+        {
+          "status": "BROKEN",
+          "at": 8,
+          "starts": 100
+        },
+        {
+          "status": "BROKEN",
+          "at": 10,
+          "starts": 100
+        },
+        {
+          "status": "BROKEN",
+          "at": 12,
+          "starts": 100
+        },
+        {
+          "status": "BROKEN",
+          "at": 14,
+          "starts": 100
+        },
+        {
+          "status": "BROKEN",
+          "at": 16,
+          "starts": 100
+        },
+        {
+          "status": "BROKEN",
+          "at": 18,
+          "starts": 100
+        },
+        {
+          "status": "BROKEN",
+          "at": 20,
+          "starts": 100
+        },
+        {
+          "status": "BROKEN",
+          "at": 22,
+          "starts": 100
+        },
+        {
+          "status": "BROKEN",
+          "at": 24,
+          "starts": 100
+        },
+        {
+          "status": "BROKEN",
+          "at": 26,
+          "starts": 100
+        },
+        {
+          "status": "BROKEN",
+          "at": 28,
+          "starts": 100
+        },
+        {
+          "status": "BROKEN",
+          "at": 30,
+          "starts": 100
+        },
+        {
+          "status": "BROKEN",
+          "at": 32,
+          "starts": 100
+        },
+        {
+          "status": "BROKEN",
+          "at": 34,
+          "starts": 100
+        },
+        {
+          "status": "BROKEN",
+          "at": 36,
+          "starts": 100
+        },
+        {
+          "status": "BROKEN",
+          "at": 38,
+          "starts": 100
+        },
+        {
+          "status": "BROKEN",
+          "at": 40,
+          "starts": 100
+        },
+        {
+          "status": "BROKEN",
+          "at": 42,
+          "starts": 100
+        },
+        {
+          "status": "BROKEN",
+          "at": 44,
+          "starts": 100
+        },
+        {
+          "status": "BROKEN",
+          "at": 46,
+          "starts": 100
+        },
+        {
+          "status": "BROKEN",
+          "at": 48,
+          "starts": 100
+        },
+        {
+          "status": "BROKEN",
+          "at": 50,
+          "starts": 100
+        },
+        {
+          "status": "BROKEN",
+          "at": 52,
+          "starts": 100
+        },
+        {
+          "status": "BROKEN",
+          "at": 54,
+          "starts": 100
+        },
+        {
+          "status": "BROKEN",
+          "at": 56,
+          "starts": 100
+        },
+        {
+          "status": "BROKEN",
+          "at": 58,
+          "starts": 100
+        },
+        {
+          "status": "BROKEN",
+          "at": 60,
+          "starts": 100
+        },
+        {
+          "status": "BROKEN",
+          "at": 62,
+          "starts": 100
+        },
+        {
+          "status": "BROKEN",
+          "at": 64,
+          "starts": 100
+        },
+        {
+          "status": "BROKEN",
+          "at": 66,
+          "starts": 100
+        },
+        {
+          "status": "BROKEN",
+          "at": 68,
+          "starts": 100
+        },
+        {
+          "status": "BROKEN",
+          "at": 70,
+          "starts": 100
+        },
+        {
+          "status": "BROKEN",
+          "at": 72,
+          "starts": 100
+        },
+        {
+          "status": "BROKEN",
+          "at": 74,
+          "starts": 100
+        },
+        {
+          "status": "BROKEN",
+          "at": 76,
+          "starts": 100
+        },
+        {
+          "status": "BROKEN",
+          "at": 78,
+          "starts": 100
+        },
+        {
+          "status": "BROKEN",
+          "at": 80,
+          "starts": 100
+        },
+        {
+          "status": "BROKEN",
+          "at": 82,
+          "starts": 100
+        },
+        {
+          "status": "BROKEN",
+          "at": 84,
+          "starts": 100
+        },
+        {
+          "status": "BROKEN",
+          "at": 86,
+          "starts": 100
+        },
+        {
+          "status": "BROKEN",
+          "at": 88,
+          "starts": 100
+        },
+        {
+          "status": "BROKEN",
+          "at": 90,
+          "starts": 100
+        },
+        {
+          "status": "BROKEN",
+          "at": 92,
+          "starts": 100
+        },
+        {
+          "status": "BROKEN",
+          "at": 94,
+          "starts": 100
+        },
+        {
+          "status": "BROKEN",
+          "at": 96,
+          "starts": 100
+        },
+        {
+          "status": "BROKEN",
+          "at": 98,
+          "starts": 100
+        },
+        {
+          "status": "BROKEN",
+          "at": 100,
+          "starts": 100
+        },
+        {
+          "status": "EMPTY",
+          "at": 101,
+          "starts": 5000
+        }
+      ],
+      "disagreements": []
+    },
+    "both_types": {
+      "tape": "F.R.B",
+      "maximum": [
+        "SUCCESS",
+        5
+      ],
+      "lower": [
+        1,
+        2
+      ],
+      "statuses": [
+        {
+          "status": "BROKEN",
+          "at": 2,
+          "starts": 100
+        },
+        {
+          "status": "SUCCESS",
+          "at": 5,
+          "starts": 9900
+        }
+      ],
+      "disagreements": []
+    },
+    "no_sites": {
+      "tape": ".................................................................B",
+      "maximum": [
+        "SUCCESS",
+        66
+      ],
+      "lower": [
+        66,
+        33
+      ],
+      "statuses": [
+        {
+          "status": "BROKEN",
+          "at": 2,
+          "starts": 98
+        },
+        {
+          "status": "BROKEN",
+          "at": 4,
+          "starts": 96
+        },
+        {
+          "status": "BROKEN",
+          "at": 6,
+          "starts": 94
+        },
+        {
+          "status": "BROKEN",
+          "at": 8,
+          "starts": 92
+        },
+        {
+          "status": "BROKEN",
+          "at": 10,
+          "starts": 90
+        },
+        {
+          "status": "BROKEN",
+          "at": 12,
+          "starts": 88
+        },
+        {
+          "status": "BROKEN",
+          "at": 14,
+          "starts": 86
+        },
+        {
+          "status": "BROKEN",
+          "at": 16,
+          "starts": 84
+        },
+        {
+          "status": "BROKEN",
+          "at": 18,
+          "starts": 82
+        },
+        {
+          "status": "BROKEN",
+          "at": 20,
+          "starts": 80
+        },
+        {
+          "status": "BROKEN",
+          "at": 22,
+          "starts": 78
+        },
+        {
+          "status": "BROKEN",
+          "at": 24,
+          "starts": 76
+        },
+        {
+          "status": "BROKEN",
+          "at": 26,
+          "starts": 74
+        },
+        {
+          "status": "BROKEN",
+          "at": 28,
+          "starts": 72
+        },
+        {
+          "status": "BROKEN",
+          "at": 30,
+          "starts": 70
+        },
+        {
+          "status": "BROKEN",
+          "at": 32,
+          "starts": 68
+        },
+        {
+          "status": "BROKEN",
+          "at": 34,
+          "starts": 66
+        },
+        {
+          "status": "BROKEN",
+          "at": 36,
+          "starts": 64
+        },
+        {
+          "status": "BROKEN",
+          "at": 38,
+          "starts": 62
+        },
+        {
+          "status": "BROKEN",
+          "at": 40,
+          "starts": 60
+        },
+        {
+          "status": "BROKEN",
+          "at": 42,
+          "starts": 58
+        },
+        {
+          "status": "BROKEN",
+          "at": 44,
+          "starts": 56
+        },
+        {
+          "status": "BROKEN",
+          "at": 46,
+          "starts": 54
+        },
+        {
+          "status": "BROKEN",
+          "at": 48,
+          "starts": 52
+        },
+        {
+          "status": "BROKEN",
+          "at": 50,
+          "starts": 50
+        },
+        {
+          "status": "BROKEN",
+          "at": 52,
+          "starts": 48
+        },
+        {
+          "status": "BROKEN",
+          "at": 54,
+          "starts": 46
+        },
+        {
+          "status": "BROKEN",
+          "at": 56,
+          "starts": 44
+        },
+        {
+          "status": "BROKEN",
+          "at": 58,
+          "starts": 42
+        },
+        {
+          "status": "BROKEN",
+          "at": 60,
+          "starts": 40
+        },
+        {
+          "status": "BROKEN",
+          "at": 62,
+          "starts": 38
+        },
+        {
+          "status": "BROKEN",
+          "at": 64,
+          "starts": 36
+        },
+        {
+          "status": "EMPTY",
+          "at": 1,
+          "starts": 100
+        },
+        {
+          "status": "EMPTY",
+          "at": 2,
+          "starts": 100
+        },
+        {
+          "status": "EMPTY",
+          "at": 3,
+          "starts": 99
+        },
+        {
+          "status": "EMPTY",
+          "at": 4,
+          "starts": 99
+        },
+        {
+          "status": "EMPTY",
+          "at": 5,
+          "starts": 98
+        },
+        {
+          "status": "EMPTY",
+          "at": 6,
+          "starts": 98
+        },
+        {
+          "status": "EMPTY",
+          "at": 7,
+          "starts": 97
+        },
+        {
+          "status": "EMPTY",
+          "at": 8,
+          "starts": 97
+        },
+        {
+          "status": "EMPTY",
+          "at": 9,
+          "starts": 96
+        },
+        {
+          "status": "EMPTY",
+          "at": 10,
+          "starts": 96
+        },
+        {
+          "status": "EMPTY",
+          "at": 11,
+          "starts": 95
+        },
+        {
+          "status": "EMPTY",
+          "at": 12,
+          "starts": 95
+        },
+        {
+          "status": "EMPTY",
+          "at": 13,
+          "starts": 94
+        },
+        {
+          "status": "EMPTY",
+          "at": 14,
+          "starts": 94
+        },
+        {
+          "status": "EMPTY",
+          "at": 15,
+          "starts": 93
+        },
+        {
+          "status": "EMPTY",
+          "at": 16,
+          "starts": 93
+        },
+        {
+          "status": "EMPTY",
+          "at": 17,
+          "starts": 92
+        },
+        {
+          "status": "EMPTY",
+          "at": 18,
+          "starts": 92
+        },
+        {
+          "status": "EMPTY",
+          "at": 19,
+          "starts": 91
+        },
+        {
+          "status": "EMPTY",
+          "at": 20,
+          "starts": 91
+        },
+        {
+          "status": "EMPTY",
+          "at": 21,
+          "starts": 90
+        },
+        {
+          "status": "EMPTY",
+          "at": 22,
+          "starts": 90
+        },
+        {
+          "status": "EMPTY",
+          "at": 23,
+          "starts": 89
+        },
+        {
+          "status": "EMPTY",
+          "at": 24,
+          "starts": 89
+        },
+        {
+          "status": "EMPTY",
+          "at": 25,
+          "starts": 88
+        },
+        {
+          "status": "EMPTY",
+          "at": 26,
+          "starts": 88
+        },
+        {
+          "status": "EMPTY",
+          "at": 27,
+          "starts": 87
+        },
+        {
+          "status": "EMPTY",
+          "at": 28,
+          "starts": 87
+        },
+        {
+          "status": "EMPTY",
+          "at": 29,
+          "starts": 86
+        },
+        {
+          "status": "EMPTY",
+          "at": 30,
+          "starts": 86
+        },
+        {
+          "status": "EMPTY",
+          "at": 31,
+          "starts": 85
+        },
+        {
+          "status": "EMPTY",
+          "at": 32,
+          "starts": 85
+        },
+        {
+          "status": "EMPTY",
+          "at": 33,
+          "starts": 84
+        },
+        {
+          "status": "EMPTY",
+          "at": 34,
+          "starts": 84
+        },
+        {
+          "status": "EMPTY",
+          "at": 35,
+          "starts": 83
+        },
+        {
+          "status": "EMPTY",
+          "at": 36,
+          "starts": 83
+        },
+        {
+          "status": "EMPTY",
+          "at": 37,
+          "starts": 82
+        },
+        {
+          "status": "EMPTY",
+          "at": 38,
+          "starts": 82
+        },
+        {
+          "status": "EMPTY",
+          "at": 39,
+          "starts": 81
+        },
+        {
+          "status": "EMPTY",
+          "at": 40,
+          "starts": 81
+        },
+        {
+          "status": "EMPTY",
+          "at": 41,
+          "starts": 80
+        },
+        {
+          "status": "EMPTY",
+          "at": 42,
+          "starts": 80
+        },
+        {
+          "status": "EMPTY",
+          "at": 43,
+          "starts": 79
+        },
+        {
+          "status": "EMPTY",
+          "at": 44,
+          "starts": 79
+        },
+        {
+          "status": "EMPTY",
+          "at": 45,
+          "starts": 78
+        },
+        {
+          "status": "EMPTY",
+          "at": 46,
+          "starts": 78
+        },
+        {
+          "status": "EMPTY",
+          "at": 47,
+          "starts": 77
+        },
+        {
+          "status": "EMPTY",
+          "at": 48,
+          "starts": 77
+        },
+        {
+          "status": "EMPTY",
+          "at": 49,
+          "starts": 76
+        },
+        {
+          "status": "EMPTY",
+          "at": 50,
+          "starts": 76
+        },
+        {
+          "status": "EMPTY",
+          "at": 51,
+          "starts": 75
+        },
+        {
+          "status": "EMPTY",
+          "at": 52,
+          "starts": 75
+        },
+        {
+          "status": "EMPTY",
+          "at": 53,
+          "starts": 74
+        },
+        {
+          "status": "EMPTY",
+          "at": 54,
+          "starts": 74
+        },
+        {
+          "status": "EMPTY",
+          "at": 55,
+          "starts": 73
+        },
+        {
+          "status": "EMPTY",
+          "at": 56,
+          "starts": 73
+        },
+        {
+          "status": "EMPTY",
+          "at": 57,
+          "starts": 72
+        },
+        {
+          "status": "EMPTY",
+          "at": 58,
+          "starts": 72
+        },
+        {
+          "status": "EMPTY",
+          "at": 59,
+          "starts": 71
+        },
+        {
+          "status": "EMPTY",
+          "at": 60,
+          "starts": 71
+        },
+        {
+          "status": "EMPTY",
+          "at": 61,
+          "starts": 70
+        },
+        {
+          "status": "EMPTY",
+          "at": 62,
+          "starts": 70
+        },
+        {
+          "status": "EMPTY",
+          "at": 63,
+          "starts": 69
+        },
+        {
+          "status": "EMPTY",
+          "at": 64,
+          "starts": 69
+        },
+        {
+          "status": "EMPTY",
+          "at": 65,
+          "starts": 68
+        },
+        {
+          "status": "SUCCESS",
+          "at": 66,
+          "starts": 2380
+        }
+      ],
+      "disagreements": []
+    }
+  },
+  "correlated": {
+    "same": 0.5,
+    "opposite": 0.0
+  },
+  "pass_all": true
+}

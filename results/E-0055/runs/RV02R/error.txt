@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "C:\Users\David\University\Diplom\results\E-0055\fit.py", line 132, in run
+    save(out/"latest.json",dict(update=u,finished=u==n,metrics=m))
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\David\University\Diplom\results\E-0039\common.py", line 31, in save
+    tmp.replace(path)
+    ~~~~~~~~~~~^^^^^^
+  File "C:\Python313\Lib\pathlib\_local.py", line 780, in replace
+    os.replace(self, target)
+    ~~~~~~~~~~^^^^^^^^^^^^^^
+PermissionError: [WinError 5] Отказано в доступе: 'C:\\Users\\David\\University\\Diplom\\results\\E-0055\\runs\\RV02R\\latest.json.tmp' -> 'C:\\Users\\David\\University\\Diplom\\results\\E-0055\\runs\\RV02R\\latest.json'

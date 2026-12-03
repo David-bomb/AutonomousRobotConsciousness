@@ -38,6 +38,16 @@ def load_split(split: str) -> list[Case]:
     return cases
 
 
+def diverse_levels() -> dict[str, Level]:
+    path = DATA / "diverse-100.jsonl"
+    levels = {}
+    for line in path.read_text(encoding="utf-8").splitlines():
+        item = json.loads(line)
+        name = item["name"]
+        levels[name] = Level.parse("\n".join([name, f'{item["fuel"]} {item["health"]}', *item["grid"]]))
+    return levels
+
+
 def development_sets() -> tuple[list[Case], list[Case]]:
     manifest = json.loads((DATA / "test-manifest.json").read_text(encoding="utf-8"))
     seen = {item["geometry"] for item in manifest.values()}

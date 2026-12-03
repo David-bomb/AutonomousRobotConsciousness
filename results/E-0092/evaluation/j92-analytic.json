@@ -1,0 +1,90 @@
+{
+  "repeat_first_H3": {
+    "values": {
+      "detour": "3/5",
+      "direct": "2/5"
+    },
+    "expected": {
+      "direct": "2/5",
+      "detour": "3/5"
+    },
+    "ok": true
+  },
+  "repeat_visits_H3": {
+    "values": {
+      "detour": "3/5",
+      "direct": "4/5"
+    },
+    "expected": {
+      "direct": "4/5",
+      "detour": "3/5"
+    },
+    "ok": true
+  },
+  "repeat_conditional_all_visits": {
+    "values": {
+      "detour": "3/7",
+      "direct": "4/7"
+    },
+    "expected": {
+      "direct": "4/7",
+      "detour": "3/7"
+    },
+    "ok": true
+  },
+  "short_H2": {
+    "values": {
+      "direct": "2/5"
+    },
+    "expected": {
+      "direct": "2/5"
+    },
+    "ok": true
+  },
+  "spur_return_H3": {
+    "values": {
+      "direct": "1/2",
+      "spur": "1/4"
+    },
+    "expected": {
+      "direct": "1/2",
+      "spur": "1/4"
+    },
+    "ok": true
+  },
+  "spur_trap_H3": {
+    "values": {
+      "direct": "1/2"
+    },
+    "expected": {
+      "direct": "1/2"
+    },
+    "ok": true
+  },
+  "discount_half": {
+    "values": {
+      "detour": "3/40",
+      "direct": "1/5"
+    },
+    "expected": {
+      "direct": "1/5",
+      "detour": "3/40"
+    },
+    "ok": true
+  },
+  "already_at_goal": {
+    "values": {},
+    "expected": {},
+    "ok": true
+  },
+  "unreachable": {
+    "values": {},
+    "expected": {},
+    "ok": true
+  },
+  "zero_horizon": {
+    "values": {},
+    "expected": {},
+    "ok": true
+  }
+}

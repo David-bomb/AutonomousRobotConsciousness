@@ -1,0 +1,32 @@
+{
+  "study": "E-0020",
+  "runs": [
+    "D-T01",
+    "T01-geom",
+    "T01-witness"
+  ],
+  "utc": "2026-12-02T23:13:55.978803+00:00",
+  "seed": 20361205,
+  "split": "train",
+  "maps": 8000,
+  "families": {
+    "rings": 800,
+    "estuaries": 800,
+    "chambers": 800,
+    "trees": 800,
+    "terraces": 800,
+    "mazes": 800,
+    "islands": 800,
+    "caverns": 800,
+    "hubs": 800,
+    "baffles": 800
+  },
+  "generator": "results/E-0018/data/generate.py",
+  "generator_sha256": "8e7c4822f82d3f9b2624a6a806cf007a9fc6cbcd9a1e47f1dc84507b4edc8eb5",
+  "t00_manifest_sha256": "ce37a7e247c3ee34aa4de72bde9c3c001cfe688cf0a2cd32535f156b7d6ea30b",
+  "v00_manifest_sha256": "d051b4d2649b498bd6659f4e3904a167e5bc9f6d950faa9d09540e3293a5d0fa",
+  "slots": "seed/train/family/i (SHA-256 first 8 bytes, big endian), original train station counts, e20-t01-train-{family}-{i+1:03}, shuffle from seed/train/order",
+  "reject": "Continue the same slot RNG on a generator refusal, prior-bank collision or within-T01 collision. Record all rejections. After 1000 tries fail the batch.",
+  "geometry": "Prior registry of T00 and T00 itself, plus all located older map banks and archives with comparable roads or static fingerprints. Ignore ABFR, crop outer all-wall rows and columns, D4 min, standardized one-wall frame, SHA-256. Require unique T01 fingerprints, zero overlap with every bank and no unresolved geometry source before any simulation.",
+  "witness": "Exactly one native route certificate per admitted T01 row. Each step must move and reach expected position, end at B with SUCCESS. No simulator for any previous maps. Release train.jsonl only after all 8000 succeed."
+}

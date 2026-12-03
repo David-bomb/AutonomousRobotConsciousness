@@ -7,6 +7,7 @@ from .frontier_reserve import _lengths, _optimistic
 from .last_mission import mission_fields, trip_length
 from .leg_automaton import toward_service
 from .pilot_automaton import Mode
+from .planning_resources import full_health_moves, planning_period
 from .resource_automaton import Service, service_order
 from .room_roads import RoomPassages, room_predicts_memory
 from .street_trunk import StreetTrunk
@@ -49,12 +50,13 @@ def first_stop_models(view, goal, old):
 
 @lru_cache(maxsize=128)
 def order_support(view, goal, old):
-    arrivals=[_arrive(kind,d,view.fuel,view.health) if d is not None else None
+    period = planning_period(view)
+    arrivals=[_arrive(kind,d,view.fuel,view.health,period) if d is not None else None
               for kind,d in zip("FR",(view.fuel_distance,view.repair_distance))]
     votes=[0.,0.]
     for weight,fields,sites,nearest in first_stop_models(view,goal,old):
         for k,points in enumerate(nearest):
-            if arrivals[k] and any(isfinite(trip_length(q,arrivals[k],sites,fields,{})) for q in points):
+            if arrivals[k] and any(isfinite(trip_length(q,arrivals[k],sites,fields,{},period=period)) for q in points):
                 votes[k]+=weight
     return votes
 
@@ -66,7 +68,7 @@ class MissionOrder(StreetTrunk):
         default = super()._fallback_move(view, goal, stops)
         lengths = view.fuel_distance, view.repair_distance
         if parent_service is None or "несовместимого" in self.activity or any(
-                d is None or d <= 0 or _arrive(k,d,view.fuel,view.health) is None
+                d is None or d <= 0 or _arrive(k,d,view.fuel,view.health,planning_period(view)) is None
                 for k,d in zip("FR", lengths)):
             return default
         modes = (Mode.FUEL, Mode.REPAIR)
@@ -77,7 +79,8 @@ class MissionOrder(StreetTrunk):
         if votes[k] <= votes[parent]:
             return default
         stock = (view.fuel, view.health)[k]
-        if 100-stock <= lengths[k]:
+        capacity = full_health_moves(stock - lengths[k], planning_period(view)) if k else 100
+        if capacity - stock <= lengths[k]:
             return default
         roads = _lengths(_optimistic(view.memory), view.position)
         sites = tuple(p for p,s in stops if s == "FR"[k] and roads.get(p,inf) <= lengths[k])

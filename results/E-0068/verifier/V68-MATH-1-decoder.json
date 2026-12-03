@@ -1,0 +1,84 @@
+{
+  "checks": {
+    "endpoint_exact": true,
+    "removed_group": true,
+    "retained_group": true,
+    "both_services": true,
+    "minimum": true,
+    "age": true
+  },
+  "endpoint": {
+    "reason": "ok",
+    "nodes": 7,
+    "core": 5,
+    "broad": [
+      0
+    ],
+    "fixed_start": {
+      "s": [
+        2,
+        2
+      ],
+      "length": 6,
+      "edges": 5,
+      "order": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "unordered": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "age": null,
+      "unordered_age": null
+    }
+  },
+  "middle": {
+    "reason": "disconnected-group",
+    "cell": [
+      3,
+      1
+    ],
+    "observers": [
+      [
+        2,
+        2
+      ],
+      [
+        4,
+        2
+      ]
+    ]
+  },
+  "arms": {
+    "reason": "ok",
+    "nodes": 6,
+    "core": 4,
+    "broad": [
+      1,
+      2
+    ],
+    "fixed_start": {
+      "s": [
+        3,
+        3
+      ],
+      "length": 9,
+      "edges": 4,
+      "order": [
+        0.0,
+        0.5,
+        0.5
+      ],
+      "unordered": [
+        0.0,
+        0.5,
+        0.5
+      ],
+      "age": 3.0,
+      "unordered_age": 3.0
+    }
+  }
+}

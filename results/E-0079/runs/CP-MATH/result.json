@@ -1,0 +1,90 @@
+{
+  "terms": [
+    {
+      "pair": [
+        0,
+        0
+      ],
+      "prob": 0.27999999999999997,
+      "success": 0,
+      "joint_A": 0.15,
+      "joint_B": 0.3,
+      "own_A": 0.15,
+      "own_B": 0.3
+    },
+    {
+      "pair": [
+        0,
+        1
+      ],
+      "prob": 0.42,
+      "success": 1,
+      "joint_A": 0.0,
+      "joint_B": 0.2,
+      "own_A": 0.15,
+      "own_B": 0.2
+    },
+    {
+      "pair": [
+        1,
+        0
+      ],
+      "prob": 0.12,
+      "success": 1,
+      "joint_A": 0.35,
+      "joint_B": 0.0,
+      "own_A": 0.35,
+      "own_B": 0.3
+    },
+    {
+      "pair": [
+        1,
+        1
+      ],
+      "prob": 0.18,
+      "success": 1,
+      "joint_A": 0.0,
+      "joint_B": 0.0,
+      "own_A": 0.35,
+      "own_B": 0.2
+    }
+  ],
+  "means": {
+    "success": 0.72,
+    "joint_A": 0.08399999999999999,
+    "joint_B": 0.16799999999999998,
+    "own_A": 0.21,
+    "own_B": 0.24
+  },
+  "analytic": [
+    0.72,
+    0.084,
+    0.16799999999999998,
+    0.21,
+    0.24
+  ],
+  "same_noise_coverage": 0.6,
+  "common_noise_actual_gradient": [
+    0.0,
+    0.24
+  ],
+  "common_noise_wrong_estimator": [
+    0.06,
+    0.18
+  ],
+  "invariant_feature_cases": 3,
+  "identical_selector_features": {
+    "outcomes": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "oracle": 1.0,
+    "one_member": 0.5
+  }
+}

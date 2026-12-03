@@ -11,13 +11,14 @@ from .frontier_reserve import _lengths, _optimistic
 from .grid import locations
 from .known_landing import continuations
 from .nearest_station import NearestStation
+from .planning_resources import goal_requirements, planning_period
 from .remote_station import can_rejoin
 from .simple_exit_paths import SimpleExitPaths
 
 
 @lru_cache(maxsize=64)
-def continuation_needs(memory, goal, position, readings, excluded=()):
-    sites, models = continuations(memory, goal)
+def continuation_needs(memory, goal, position, readings, excluded=(), phase=None):
+    sites, models = continuations(memory, goal, two_step=phase is not None)
     width = len(memory[0])
     origin = position[1] * width + position[0]
     groups = [[j for j, (kind, _) in enumerate(sites) if kind == k] for k in "FR"]
@@ -33,8 +34,11 @@ def continuation_needs(memory, goal, position, readings, excluded=()):
         weight = 1 / (1 + error) ** 2
         weight_sum += weight
         if excluded:
-            needs = required_after_stop(onward, fields[retained])
+            requirements = required_after_stop if phase is None else goal_requirements
+            needs = requirements(onward, fields[retained])
         for (_, i), need in zip(onward, needs):
+            if phase is not None:
+                need = need[phase]
             if isfinite(need):
                 by_site[i][max(1, int(need))] += weight
     return {(i % width, i // width): [(need, w / weight_sum) for need, w in votes.items()]
@@ -45,6 +49,21 @@ def interval_mass(curve, lower, upper):
     if upper < lower:
         return 0.
     return max(0., curve[upper] - (curve[lower - 1] if lower else 0.))
+
+
+def service_score(curve, floor, own, other, health, distributions):
+    if len(distributions) == 1:
+        return sum(w * interval_mass(curve, floor, min(own, other - need))
+                   for need, w in distributions[0])
+    # Длина скрытого участка неизвестна. В каждую сумму включаем только
+    # длины, при которых прибытие на станцию имеет указанную фазу.
+    score = 0.
+    for phase, needs in enumerate(distributions):
+        first = floor + (health - phase - floor) % 2
+        for need, weight in needs:
+            upper = min(own, other - need)
+            score += weight * sum(interval_mass(curve, d, d) for d in range(first, upper + 1, 2))
+    return score
 
 
 class ServiceExitPaths(SimpleExitPaths):
@@ -66,10 +85,13 @@ class ServiceExitPaths(SimpleExitPaths):
         scores = [direct[a.point][min(a.fuel, a.health)] for a in choices]
         readings = view.fuel_distance, view.repair_distance
         excluded = tuple(p for p, _ in stops if p in roads) if self.independent_outpost else ()
-        needs = continuation_needs(view.memory, goal, view.position, readings, excluded)
+        phases = (0, 1) if planning_period(view) == 2 else (None,)
+        needs = [continuation_needs(view.memory, goal, view.position, readings, excluded, phase)
+                 for phase in phases]
         for site, kind in remote:
             k = "FR".index(kind)
-            if readings[k] is None or not needs[site]:
+            distributions = [table[site] for table in needs]
+            if readings[k] is None or not any(distributions):
                 continue
             lower = _lengths(_optimistic(view.memory), site)
             if not any(lower.get(a.point, 101) <= min(a.fuel, a.health) for a in choices):
@@ -78,8 +100,7 @@ class ServiceExitPaths(SimpleExitPaths):
             for i, a in enumerate(choices):
                 own, other = (a.fuel, a.health) if k == 0 else (a.health, a.fuel)
                 floor = max(0, readings[k] - a.length)
-                score = sum(w * interval_mass(curves[a.point], floor, min(own, other - need))
-                            for need, w in needs[site])
+                score = service_score(curves[a.point], floor, own, other, a.health, distributions)
                 scores[i] = max(scores[i], score)
         best = max(scores)
         return MarginWindow.pick(self, view, goal, [a for a, score in zip(choices, scores) if score == best])

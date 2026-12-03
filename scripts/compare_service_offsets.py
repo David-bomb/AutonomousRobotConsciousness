@@ -10,7 +10,7 @@ from scripts.audit_automaton import independent_cases
 
 
 def episode(case, controller, offset, keep_trace):
-    env = Environment(case.level)
+    env = Environment(case.level, health_period=1)
     robot = controller(service_offset=offset)
     trace = []
     while env.status == Status.RUNNING:

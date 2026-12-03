@@ -1,0 +1,40 @@
+{
+  "scope": "single synthetic BlindView, separate process",
+  "probe_action": "EAST",
+  "observation_fields": [
+    "memory",
+    "window",
+    "position",
+    "dx",
+    "dy",
+    "fuel_distance",
+    "repair_distance",
+    "last_move",
+    "moved"
+  ],
+  "data_reads": {
+    "E-0046\\runs\\Q04\\frozen.pt": {
+      "count": 1,
+      "hash": "1110edbb71ab5bcb37906d218261517126ec10988c98650ba56ea9170f998a6f"
+    },
+    "E-0032\\runs\\Z01T\\update-3000.pt": {
+      "count": 2,
+      "hash": "dd8d2a570ca69211db5b1661b45f34e4c47ee01b150ff512f55b1ee01a8aaccc"
+    },
+    "E-0020\\itinerary\\runs\\I02\\frozen.pt": {
+      "count": 2,
+      "hash": "2af54dc966afba669530c439c99c49d401a46135a79ec8ceb58b01f6f01df695"
+    }
+  },
+  "native_loads": {
+    "E-0021\\learned-frontier\\learned.dll": {
+      "count": 1,
+      "hash": "0868688758234c35ac2af71fe049936c3c68f92b3d3ba8c1e1827b85dd1ebe5c"
+    }
+  },
+  "include_sources": {
+    "E-0021/learned-frontier/learned.cpp": "d37ad1f19537af0d5e46527d2b625daedd48f6d9fdd0bccc77e6dcf5a76c3700",
+    "E-0021/frontier/frontier.cpp": "38539a08b47eb298fcdd27eafb45ab7a1cc9e7230cf670c7734c24ccf9269b20",
+    "E-0020/spatial/spatial.cpp": "902da354a2129bfbf30b7c7b9c0e2cd3e81b436cde40c6a619a09468402c7753"
+  }
+}

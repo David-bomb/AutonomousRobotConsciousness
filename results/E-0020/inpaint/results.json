@@ -1,0 +1,447 @@
+{
+  "ordered_stages": [
+    "initial",
+    "geometry",
+    "rl"
+  ],
+  "by_family": {
+    "baffles": [
+      4,
+      4,
+      4
+    ],
+    "caverns": [
+      10,
+      10,
+      10
+    ],
+    "chambers": [
+      7,
+      7,
+      7
+    ],
+    "estuaries": [
+      8,
+      8,
+      8
+    ],
+    "hubs": [
+      7,
+      6,
+      6
+    ],
+    "islands": [
+      5,
+      6,
+      6
+    ],
+    "mazes": [
+      1,
+      1,
+      1
+    ],
+    "rings": [
+      7,
+      4,
+      4
+    ],
+    "terraces": [
+      5,
+      4,
+      4
+    ],
+    "trees": [
+      5,
+      3,
+      3
+    ]
+  },
+  "comparisons": {
+    "initial_to_geometry": {
+      "counts": {
+        "fail_fail": 39,
+        "fail_success": 2,
+        "success_fail": 8,
+        "success_success": 51
+      },
+      "different_traces": 61,
+      "discordant": [
+        {
+          "name": "e18-dev-hubs-009",
+          "family": "hubs",
+          "from_status": "SUCCESS",
+          "to_status": "EMPTY",
+          "first_divergence": 88
+        },
+        {
+          "name": "e18-dev-islands-002",
+          "family": "islands",
+          "from_status": "BROKEN",
+          "to_status": "SUCCESS",
+          "first_divergence": 3
+        },
+        {
+          "name": "e18-dev-islands-003",
+          "family": "islands",
+          "from_status": "EMPTY",
+          "to_status": "SUCCESS",
+          "first_divergence": 30
+        },
+        {
+          "name": "e18-dev-islands-005",
+          "family": "islands",
+          "from_status": "SUCCESS",
+          "to_status": "EMPTY",
+          "first_divergence": 1
+        },
+        {
+          "name": "e18-dev-rings-002",
+          "family": "rings",
+          "from_status": "SUCCESS",
+          "to_status": "BROKEN",
+          "first_divergence": 1
+        },
+        {
+          "name": "e18-dev-rings-006",
+          "family": "rings",
+          "from_status": "SUCCESS",
+          "to_status": "EMPTY",
+          "first_divergence": 40
+        },
+        {
+          "name": "e18-dev-rings-007",
+          "family": "rings",
+          "from_status": "SUCCESS",
+          "to_status": "EMPTY",
+          "first_divergence": 33
+        },
+        {
+          "name": "e18-dev-terraces-008",
+          "family": "terraces",
+          "from_status": "SUCCESS",
+          "to_status": "EMPTY",
+          "first_divergence": 31
+        },
+        {
+          "name": "e18-dev-trees-007",
+          "family": "trees",
+          "from_status": "SUCCESS",
+          "to_status": "BROKEN",
+          "first_divergence": 130
+        },
+        {
+          "name": "e18-dev-trees-009",
+          "family": "trees",
+          "from_status": "SUCCESS",
+          "to_status": "BROKEN",
+          "first_divergence": 5
+        }
+      ]
+    },
+    "geometry_to_rl": {
+      "counts": {
+        "fail_fail": 47,
+        "fail_success": 0,
+        "success_fail": 0,
+        "success_success": 53
+      },
+      "different_traces": 4,
+      "discordant": []
+    },
+    "initial_to_rl": {
+      "counts": {
+        "fail_fail": 39,
+        "fail_success": 2,
+        "success_fail": 8,
+        "success_success": 51
+      },
+      "different_traces": 60,
+      "discordant": [
+        {
+          "name": "e18-dev-hubs-009",
+          "family": "hubs",
+          "from_status": "SUCCESS",
+          "to_status": "EMPTY",
+          "first_divergence": 88
+        },
+        {
+          "name": "e18-dev-islands-002",
+          "family": "islands",
+          "from_status": "BROKEN",
+          "to_status": "SUCCESS",
+          "first_divergence": 3
+        },
+        {
+          "name": "e18-dev-islands-003",
+          "family": "islands",
+          "from_status": "EMPTY",
+          "to_status": "SUCCESS",
+          "first_divergence": 30
+        },
+        {
+          "name": "e18-dev-islands-005",
+          "family": "islands",
+          "from_status": "SUCCESS",
+          "to_status": "EMPTY",
+          "first_divergence": 1
+        },
+        {
+          "name": "e18-dev-rings-002",
+          "family": "rings",
+          "from_status": "SUCCESS",
+          "to_status": "BROKEN",
+          "first_divergence": 1
+        },
+        {
+          "name": "e18-dev-rings-006",
+          "family": "rings",
+          "from_status": "SUCCESS",
+          "to_status": "EMPTY",
+          "first_divergence": 40
+        },
+        {
+          "name": "e18-dev-rings-007",
+          "family": "rings",
+          "from_status": "SUCCESS",
+          "to_status": "EMPTY",
+          "first_divergence": 33
+        },
+        {
+          "name": "e18-dev-terraces-008",
+          "family": "terraces",
+          "from_status": "SUCCESS",
+          "to_status": "EMPTY",
+          "first_divergence": 31
+        },
+        {
+          "name": "e18-dev-trees-007",
+          "family": "trees",
+          "from_status": "SUCCESS",
+          "to_status": "BROKEN",
+          "first_divergence": 130
+        },
+        {
+          "name": "e18-dev-trees-009",
+          "family": "trees",
+          "from_status": "SUCCESS",
+          "to_status": "BROKEN",
+          "first_divergence": 5
+        }
+      ]
+    }
+  },
+  "selected_rl": {
+    "step": 12,
+    "rank": [
+      53,
+      -2992
+    ],
+    "weights": "1bb7e77fed2900d7b017b3485e524a713962381f3a82b71e1eebe001444acf25",
+    "start_weights": "fc450beef0d57b644c4ddc87bc4dc3a33ce1180fa9e545fa2c1bd1986e7903d7"
+  },
+  "dev_rl_scores": [
+    {
+      "tag": "rl-04",
+      "success": 51,
+      "n": 100,
+      "by_family": {
+        "baffles": 4,
+        "caverns": 9,
+        "chambers": 7,
+        "estuaries": 8,
+        "hubs": 6,
+        "islands": 5,
+        "mazes": 1,
+        "rings": 4,
+        "terraces": 4,
+        "trees": 3
+      },
+      "success_steps": 2805,
+      "reasons": {
+        "SUCCESS": 51,
+        "BROKEN": 21,
+        "EMPTY": 27,
+        "LIMIT": 1
+      }
+    },
+    {
+      "tag": "rl-08",
+      "success": 51,
+      "n": 100,
+      "by_family": {
+        "baffles": 4,
+        "caverns": 9,
+        "chambers": 7,
+        "estuaries": 8,
+        "hubs": 6,
+        "islands": 5,
+        "mazes": 1,
+        "rings": 4,
+        "terraces": 4,
+        "trees": 3
+      },
+      "success_steps": 2805,
+      "reasons": {
+        "SUCCESS": 51,
+        "BROKEN": 20,
+        "EMPTY": 28,
+        "LIMIT": 1
+      }
+    },
+    {
+      "tag": "rl-12",
+      "success": 53,
+      "n": 100,
+      "by_family": {
+        "baffles": 4,
+        "caverns": 10,
+        "chambers": 7,
+        "estuaries": 8,
+        "hubs": 6,
+        "islands": 6,
+        "mazes": 1,
+        "rings": 4,
+        "terraces": 4,
+        "trees": 3
+      },
+      "success_steps": 2992,
+      "reasons": {
+        "SUCCESS": 53,
+        "BROKEN": 19,
+        "EMPTY": 27,
+        "LIMIT": 1
+      }
+    }
+  ],
+  "selected_geometry": {
+    "step": 1800,
+    "brier": 0.2248853814305353,
+    "weights": "fc450beef0d57b644c4ddc87bc4dc3a33ce1180fa9e545fa2c1bd1986e7903d7"
+  },
+  "brier_panel": {
+    "step": 1800,
+    "all": {
+      "brier": 0.2248853814305353,
+      "cells": 256070,
+      "false_free": 270,
+      "false_wall": 3316,
+      "walls": 154490,
+      "roads": 101580,
+      "confident_free": 2351
+    },
+    "by_family": {
+      "terraces": {
+        "brier": 0.18107230862957627,
+        "cells": 16694,
+        "false_free": 33,
+        "false_wall": 193,
+        "walls": 12523,
+        "roads": 4171,
+        "confident_free": 258
+      },
+      "chambers": {
+        "brier": 0.26263695424239175,
+        "cells": 25333,
+        "false_free": 8,
+        "false_wall": 287,
+        "walls": 11036,
+        "roads": 14297,
+        "confident_free": 124
+      },
+      "trees": {
+        "brier": 0.24143786366895986,
+        "cells": 26448,
+        "false_free": 22,
+        "false_wall": 349,
+        "walls": 13322,
+        "roads": 13126,
+        "confident_free": 475
+      },
+      "caverns": {
+        "brier": 0.21862970141238028,
+        "cells": 29885,
+        "false_free": 23,
+        "false_wall": 298,
+        "walls": 18984,
+        "roads": 10901,
+        "confident_free": 156
+      },
+      "hubs": {
+        "brier": 0.1755912415941832,
+        "cells": 29968,
+        "false_free": 32,
+        "false_wall": 292,
+        "walls": 24910,
+        "roads": 5058,
+        "confident_free": 81
+      },
+      "estuaries": {
+        "brier": 0.1848971308194674,
+        "cells": 22100,
+        "false_free": 39,
+        "false_wall": 235,
+        "walls": 17654,
+        "roads": 4446,
+        "confident_free": 79
+      },
+      "rings": {
+        "brier": 0.21638339265522205,
+        "cells": 23750,
+        "false_free": 25,
+        "false_wall": 542,
+        "walls": 15651,
+        "roads": 8099,
+        "confident_free": 293
+      },
+      "baffles": {
+        "brier": 0.3291291176663598,
+        "cells": 31407,
+        "false_free": 7,
+        "false_wall": 545,
+        "walls": 6010,
+        "roads": 25397,
+        "confident_free": 144
+      },
+      "islands": {
+        "brier": 0.16813945986617357,
+        "cells": 29974,
+        "false_free": 49,
+        "false_wall": 89,
+        "walls": 24682,
+        "roads": 5292,
+        "confident_free": 221
+      },
+      "mazes": {
+        "brier": 0.24994775644603381,
+        "cells": 20511,
+        "false_free": 32,
+        "false_wall": 486,
+        "walls": 9718,
+        "roads": 10793,
+        "confident_free": 520
+      }
+    }
+  },
+  "gpu": [
+    {
+      "stage": "N00",
+      "allocated": 29749248,
+      "reserved": 41943040
+    },
+    {
+      "stage": "N01",
+      "allocated": 16833536,
+      "reserved": 35651584
+    },
+    {
+      "stage": "N02",
+      "allocated": 0,
+      "reserved": 0
+    },
+    {
+      "stage": "N03",
+      "allocated": 19055616,
+      "reserved": 25165824
+    }
+  ]
+}

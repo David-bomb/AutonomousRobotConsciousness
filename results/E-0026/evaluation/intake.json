@@ -1,0 +1,40 @@
+{
+  "arm": "E-0026",
+  "run": "MX06-dev-replay",
+  "actor": "E-0026/policy_impl.py",
+  "weights": "E-0026/runs/MX02T/step-12.pt",
+  "reference": "E-0026/runs/MX03/episodes.jsonl",
+  "selected": {
+    "fixed_update": 12,
+    "components": {
+      "I": "E-0020/itinerary/runs/I02/frozen.pt",
+      "H": "E-0021/barriers/runs/H01/imitation.pt",
+      "L": "E-0024/runs/L02/frozen.pt",
+      "C": "E-0020/completion/runs/before.pt",
+      "G": "E-0021/gating/runs/H11-r1/teacher.pt"
+    }
+  },
+  "registration_sha256": "5915c92cb20a8684a28795bb7dc253402f25f3e66ca15393ffe6076dbf328e0b",
+  "inputs": {
+    "E-0026/run.py": "371b3c67561508313a236258a84c4de623da933bc204994492cdc65152392e34",
+    "E-0026/policy_impl.py": "0740bed39a368600c7a64332a2ed68ef78d52e62a0541827103558e8f67efbc6",
+    "E-0026/protocol.md": "85fd060d4f13b5a7d497b5270e3aff6f877c9958201562244cdf5877bb87c711",
+    "E-0018/policy.py": "7ba3f58990515b438311ffe8f4e29a269bb67523e71633712cd5ffa7adedaa2e",
+    "E-0020/itinerary/policy_impl.py": "699f538527294dee81890fc216d015c5416c05f82b37a20a89cc079d35ad31bf",
+    "E-0020/completion/policy_impl.py": "fa660a303a06a52b87bf89395fdc0c980d1f80268da63f50405927f379edd89c",
+    "E-0021/barriers/policy_impl.py": "17c055fad06ba8936a6fdaafc5d10c47cae741a9a90e41c8d4ff1e3ca40c4173",
+    "E-0021/barriers/structures.py": "f13902f7af5d0b8a5d7a9f8c2489d6449244929be081276e97c16adb4da3c22a",
+    "E-0021/gating/policy_impl.py": "635d7622919677148954e384855c6e909ef79e94c5c88c5a367130fcd6d521b2",
+    "E-0024/policy_impl.py": "22c20b0350690892899d737cfe7c60e4ef9ca15d4181a6e93845ee1ad0e8407c",
+    "E-0024/route_base.py": "5ba8578c5382e425d5068a6c57364ec3c7bb3a99c7bdfa8242a96c6de9cf0fcd",
+    "E-0024/corridors.cpp": "f54ff8a8baeb248ff0b98ef160e197959e31e091153a42ab9ff0b1d56eb41671",
+    "E-0024/corridors.dll": "3b5628efa338918498c191861e757df0a483abb0a8f5722e85199633fb390971",
+    "E-0020/itinerary/runs/I02/frozen.pt": "2af54dc966afba669530c439c99c49d401a46135a79ec8ceb58b01f6f01df695",
+    "E-0021/barriers/runs/H01/imitation.pt": "d8f790f6782abf22b5a711711a8142343f75bf5d8f068ada000999e2739a290c",
+    "E-0024/runs/L02/frozen.pt": "507043cec4a4ec466222f34d7ff66ef6c0463eb97e9c2793c61ccf80bb917475",
+    "E-0020/completion/runs/before.pt": "9e03993887f03048fcb7e6267e7be2e5ddd8cc8e96c477003da4abfeb67be41b",
+    "E-0021/gating/runs/H11-r1/teacher.pt": "05b2c8d2fd6ebf51b390eb74c21ffdbc4bd4584b4969ece4865cdc41a5485194",
+    "E-0026/runs/MX02T/step-12.pt": "ad4da188ba8e5bac8338484a6cf47bccab214df919c8d374c82da04d9a3e244c",
+    "E-0026/runs/MX03/episodes.jsonl": "dda3623b13bf7001a38d2b53766c3338508d290769d992adcfcbf08074943644"
+  }
+}

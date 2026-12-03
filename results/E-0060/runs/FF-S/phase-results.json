@@ -1,0 +1,418 @@
+{
+  "FF00": {
+    "pair": {
+      "n": 100,
+      "base": 63,
+      "score": 63,
+      "gains": [],
+      "losses": [],
+      "changed": 0,
+      "changed_original_success": 0,
+      "by_family": {
+        "baffles": 6,
+        "caverns": 10,
+        "chambers": 6,
+        "estuaries": 8,
+        "hubs": 7,
+        "islands": 6,
+        "mazes": 4,
+        "rings": 6,
+        "terraces": 6,
+        "trees": 4
+      }
+    },
+    "exact": 100,
+    "steps": 8812,
+    "archive_sha": "ef9d3d3046a3ebc2628180e794311c6ddeb2aa00da92d6ecdb1599418c0b5e44",
+    "seconds": 38.72099280357361
+  },
+  "FF-P": {
+    "requested": 100,
+    "n": 100,
+    "base": 60,
+    "single": 0,
+    "double": 5,
+    "seconds": 33.14522647857666
+  },
+  "FF-A": {
+    "requested": 2300,
+    "n": 2300,
+    "base": 1359,
+    "single": 119,
+    "double": 125,
+    "seconds": 934.809378862381
+  },
+  "FF-EX": {
+    "n": 20,
+    "breakdown": {
+      "earlier-single": 11,
+      "at-least-two": 9
+    },
+    "seconds": 55.18080425262451
+  },
+  "FF-IP": {
+    "focus": {
+      "examples": 12000,
+      "positive": 603,
+      "updates": 1,
+      "weights_sha": "6be4e67b7ab1f09f64d6340abde4a5cb1150a2f0f3d5b9cbf2dc3fd6d5b4003d",
+      "peak_reserved": 25165824
+    },
+    "uniform": {
+      "examples": 12000,
+      "positive": 370,
+      "updates": 1,
+      "weights_sha": "ef97c2adfb2ce584f77fea6330dce744cca793b7a6f7536bcb10de5a088cb295",
+      "peak_reserved": 25165824
+    },
+    "seconds": 91.22391963005066
+  },
+  "FF-IT": {
+    "focus": {
+      "examples": 12000,
+      "positive": 603,
+      "updates": 1600,
+      "weights_sha": "6c2a6348a52010cf3bdaf46aaeebaab3e784d10cb49b51e977092cc0940eddbf",
+      "peak_reserved": 27262976
+    },
+    "uniform": {
+      "examples": 12000,
+      "positive": 370,
+      "updates": 1600,
+      "weights_sha": "a4e7f4770a4b9edf65d51382143334125fbb4e997bf23ff1da40ecfe4fb2589c",
+      "peak_reserved": 27262976
+    },
+    "seconds": 69.26929712295532
+  },
+  "FF-C": {
+    "focus": {
+      "maps": 150,
+      "wins": 76,
+      "quota": 1,
+      "changed": [
+        "e20-t01-train-chambers-183"
+      ],
+      "threshold": 7.46750020980835,
+      "sha": "173d2e149421bf842bcb9be70c9cf92ee1ff0cc59063aa4cdd154e81ad4cbe65"
+    },
+    "uniform": {
+      "maps": 150,
+      "wins": 76,
+      "quota": 1,
+      "changed": [
+        "e20-t01-train-trees-117"
+      ],
+      "threshold": 8.607454299926758,
+      "sha": "4a58ada9aa793a0460cf16bb1c79b96ef68de3a158dc8d9b03a338b02f7f9b36"
+    },
+    "seconds": 91.77164578437805
+  },
+  "FF-D": {
+    "focus": {
+      "weights_sha": "173d2e149421bf842bcb9be70c9cf92ee1ff0cc59063aa4cdd154e81ad4cbe65",
+      "episodes_sha": "f4afab4db3bc1b10258ff7dc97f83f5b960697d320e2c030ff3285e7c1b7df54",
+      "n": 100,
+      "base": 63,
+      "score": 62,
+      "gains": [],
+      "losses": [
+        "e18-dev-mazes-001"
+      ],
+      "changed": 6,
+      "changed_original_success": 3,
+      "by_family": {
+        "baffles": 6,
+        "caverns": 10,
+        "chambers": 6,
+        "estuaries": 8,
+        "hubs": 7,
+        "islands": 6,
+        "mazes": 3,
+        "rings": 6,
+        "terraces": 6,
+        "trees": 4
+      }
+    },
+    "uniform": {
+      "weights_sha": "4a58ada9aa793a0460cf16bb1c79b96ef68de3a158dc8d9b03a338b02f7f9b36",
+      "episodes_sha": "687711c95f705582fe80c74f27bab7ab10bb7b730c47ffd88ec8132c3aa96daf",
+      "n": 100,
+      "base": 63,
+      "score": 62,
+      "gains": [
+        "e18-dev-islands-006"
+      ],
+      "losses": [
+        "e18-dev-hubs-004",
+        "e18-dev-mazes-003"
+      ],
+      "changed": 11,
+      "changed_original_success": 6,
+      "by_family": {
+        "baffles": 6,
+        "caverns": 10,
+        "chambers": 6,
+        "estuaries": 8,
+        "hubs": 6,
+        "islands": 7,
+        "mazes": 3,
+        "rings": 6,
+        "terraces": 6,
+        "trees": 4
+      }
+    },
+    "paired_focus_vs_uniform": {
+      "n": 100,
+      "base": 62,
+      "score": 62,
+      "gains": [
+        "e18-dev-hubs-004",
+        "e18-dev-mazes-003"
+      ],
+      "losses": [
+        "e18-dev-islands-006",
+        "e18-dev-mazes-001"
+      ],
+      "changed": 16,
+      "changed_original_success": 8,
+      "by_family": {
+        "baffles": 6,
+        "caverns": 10,
+        "chambers": 6,
+        "estuaries": 8,
+        "hubs": 7,
+        "islands": 6,
+        "mazes": 3,
+        "rings": 6,
+        "terraces": 6,
+        "trees": 4
+      }
+    },
+    "seconds": 127.70370650291443
+  },
+  "FF-RP": {
+    "packets": [
+      {
+        "packet": 1,
+        "maps": 10,
+        "steps": 5077,
+        "finishes": 5,
+        "average_reward": 0.2091,
+        "peak_reserved": 25165824
+      }
+    ],
+    "sha": "b90848a9dab97f85b6dc08ddc4d901f605bcbb31792de84392dff65344d9758b",
+    "seconds": 53.28294610977173
+  },
+  "FF-RT": {
+    "packets": [
+      {
+        "packet": 2,
+        "maps": 10,
+        "steps": 646,
+        "finishes": 6,
+        "average_reward": 0.36800000000000005,
+        "peak_reserved": 25165824
+      },
+      {
+        "packet": 3,
+        "maps": 10,
+        "steps": 4545,
+        "finishes": 3,
+        "average_reward": -0.08194999999999993,
+        "peak_reserved": 25165824
+      },
+      {
+        "packet": 4,
+        "maps": 10,
+        "steps": 734,
+        "finishes": 6,
+        "average_reward": 0.36480000000000007,
+        "peak_reserved": 25165824
+      },
+      {
+        "packet": 5,
+        "maps": 10,
+        "steps": 433,
+        "finishes": 4,
+        "average_reward": 0.0783500000000001,
+        "peak_reserved": 25165824
+      },
+      {
+        "packet": 6,
+        "maps": 10,
+        "steps": 934,
+        "finishes": 7,
+        "average_reward": 0.5101,
+        "peak_reserved": 25165824
+      },
+      {
+        "packet": 7,
+        "maps": 10,
+        "steps": 5704,
+        "finishes": 7,
+        "average_reward": 0.5213000000000001,
+        "peak_reserved": 27262976
+      },
+      {
+        "packet": 8,
+        "maps": 10,
+        "steps": 489,
+        "finishes": 6,
+        "average_reward": 0.3755500000000001,
+        "peak_reserved": 27262976
+      },
+      {
+        "packet": 9,
+        "maps": 10,
+        "steps": 490,
+        "finishes": 6,
+        "average_reward": 0.37550000000000006,
+        "peak_reserved": 27262976
+      },
+      {
+        "packet": 10,
+        "maps": 10,
+        "steps": 594,
+        "finishes": 5,
+        "average_reward": 0.2237000000000001,
+        "peak_reserved": 27262976
+      },
+      {
+        "packet": 11,
+        "maps": 10,
+        "steps": 470,
+        "finishes": 4,
+        "average_reward": 0.07650000000000004,
+        "peak_reserved": 27262976
+      },
+      {
+        "packet": 12,
+        "maps": 10,
+        "steps": 802,
+        "finishes": 8,
+        "average_reward": 0.6599000000000002,
+        "peak_reserved": 27262976
+      },
+      {
+        "packet": 13,
+        "maps": 10,
+        "steps": 754,
+        "finishes": 7,
+        "average_reward": 0.5188,
+        "peak_reserved": 27262976
+      },
+      {
+        "packet": 14,
+        "maps": 10,
+        "steps": 720,
+        "finishes": 3,
+        "average_reward": -0.08499999999999998,
+        "peak_reserved": 27262976
+      },
+      {
+        "packet": 15,
+        "maps": 10,
+        "steps": 762,
+        "finishes": 5,
+        "average_reward": 0.21580000000000005,
+        "peak_reserved": 27262976
+      },
+      {
+        "packet": 16,
+        "maps": 10,
+        "steps": 7962,
+        "finishes": 6,
+        "average_reward": 0.3555000000000001,
+        "peak_reserved": 27262976
+      },
+      {
+        "packet": 17,
+        "maps": 10,
+        "steps": 485,
+        "finishes": 4,
+        "average_reward": 0.07575000000000007,
+        "peak_reserved": 27262976
+      },
+      {
+        "packet": 18,
+        "maps": 10,
+        "steps": 644,
+        "finishes": 5,
+        "average_reward": 0.2185500000000001,
+        "peak_reserved": 27262976
+      },
+      {
+        "packet": 19,
+        "maps": 10,
+        "steps": 783,
+        "finishes": 5,
+        "average_reward": 0.21415000000000006,
+        "peak_reserved": 27262976
+      },
+      {
+        "packet": 20,
+        "maps": 10,
+        "steps": 435,
+        "finishes": 7,
+        "average_reward": 0.5282500000000001,
+        "peak_reserved": 27262976
+      }
+    ],
+    "sha": "f2d509d61e9841ead5b2513b9b2c8963004a176773e508b704eb8dc8ed2cf5a8",
+    "seconds": 144.86990571022034
+  },
+  "FF-F": {
+    "ppo": {
+      "weights_sha": "f2d509d61e9841ead5b2513b9b2c8963004a176773e508b704eb8dc8ed2cf5a8",
+      "episodes_sha": "581cef971ad6f526c9ed7f247d97d85d9c77ef1a68ee5cc2fdc9823076772312",
+      "n": 100,
+      "base": 63,
+      "score": 63,
+      "gains": [
+        "e18-dev-hubs-006"
+      ],
+      "losses": [
+        "e18-dev-mazes-001"
+      ],
+      "changed": 17,
+      "changed_original_success": 6,
+      "by_family": {
+        "baffles": 6,
+        "caverns": 10,
+        "chambers": 6,
+        "estuaries": 8,
+        "hubs": 8,
+        "islands": 6,
+        "mazes": 3,
+        "rings": 6,
+        "terraces": 6,
+        "trees": 4
+      }
+    },
+    "paired_ppo_vs_focus": {
+      "n": 100,
+      "base": 62,
+      "score": 63,
+      "gains": [
+        "e18-dev-hubs-006"
+      ],
+      "losses": [],
+      "changed": 16,
+      "changed_original_success": 5,
+      "by_family": {
+        "baffles": 6,
+        "caverns": 10,
+        "chambers": 6,
+        "estuaries": 8,
+        "hubs": 8,
+        "islands": 6,
+        "mazes": 3,
+        "rings": 6,
+        "terraces": 6,
+        "trees": 4
+      }
+    },
+    "seconds": 62.08870577812195
+  }
+}

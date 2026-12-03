@@ -1,0 +1,67 @@
+{
+  "run": "E-0020/T01-geom",
+  "utc": "2026-12-02T23:24:26.845483+00:00",
+  "admitted": 8000,
+  "seed": 20361205,
+  "families": {
+    "estuaries": 800,
+    "mazes": 800,
+    "hubs": 800,
+    "islands": 800,
+    "trees": 800,
+    "terraces": 800,
+    "rings": 800,
+    "caverns": 800,
+    "baffles": 800,
+    "chambers": 800
+  },
+  "maps_per_station_pair": 80,
+  "internal_duplicates": 0,
+  "overlaps": {
+    "diverse_v2": 0,
+    "historical_I": 0,
+    "historical_II": 0,
+    "historical_III": 0,
+    "old_train": 0,
+    "old_val": 0,
+    "old_dev_E0017": 0,
+    "e18_train": 0,
+    "e18_dev": 0,
+    "e19_holdout": 0,
+    "catalog": 0,
+    "E0002_first": 0,
+    "E0002_confirmation": 0,
+    "E0003": 0,
+    "E0004": 0,
+    "E0005": 0,
+    "E0006": 0,
+    "e20_validation": 0,
+    "e20_t00": 0,
+    "historical_archive": 0
+  },
+  "controls": {
+    "equivalent_variants": 384,
+    "different_road_count_distinguished": true
+  },
+  "algorithm": "Ignore A/B/F/R, crop outer all-wall rows and columns, add a one-wall border, D4 min, SHA-256",
+  "prior_unique_fingerprints": 182707,
+  "retries_by_reason": {
+    "initial stock cannot realize intended class": 769,
+    "stock between services unverified": 176,
+    "short route": 7
+  },
+  "sha256": {
+    "custodian/candidate.jsonl": "ad9d1224b63f5cef2d674e0a52b15f618a8e87be525b3a998e97d79e721ad0c3",
+    "custodian/routes.jsonl": "c82cbdbb2b87bb74a72fc130afb4b23abab852e05fc03187c890417542dd34c9",
+    "custodian/rejections.jsonl": "858d2165c181af19eb557910b59d4e9061b0b17eee43c66f02e6799d9e2b03e6",
+    "train-fingerprints.txt": "a590f0fedfb063236ea8619f057c452b382bb06cea05cb3d028f768d56d0ba14",
+    "registration.json": "82f732bcc1eb8cd92ae10c775c986d902396e4164d3f40cc55458c961e59b813",
+    "bank-registry.json": "e70c37762eabb47132094adbb5f0374d3e5c12b6b9c10ced0b1bec762c7bcd80",
+    "custodian/archive-registry.json": "64d4839f8c770c45af26e843df1783c836bc2640d9419b3c330b3205bbd61d54",
+    "custodian/checked-archive-fingerprints.txt": "eb4b87460a4f0e03a429748311f177eeed4fba4c8af9aa3fdfe1c4d03f168f58",
+    "custodian/archive-compatibility.json": "3e23a65237b40bf97ce15195468af6e5e099ec1dffa534f9c6f62b0ee93071ec",
+    "archive_banks.py": "832a2379d3c16c585ad6e0db3491e40b3e84b875e64339d18b677cfc4ae53c60",
+    "check_archive.py": "a5d1f532952fae518a7e0296b24f3cca41edee7daad2e9960cf585ac40f024fa",
+    "prepare_t01.py": "8e8ff2fd10a4468eb06857d7fb97b86527fe99f3723f09f7f15c4a5028301178"
+  }
+}

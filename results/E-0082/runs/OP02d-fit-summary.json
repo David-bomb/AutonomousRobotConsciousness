@@ -1,0 +1,384 @@
+{
+  "maps": 360,
+  "maps_with_coverage": 333,
+  "totals": {
+    "scheduled": 14163,
+    "unique": 12463,
+    "covered": 8698,
+    "long_short": 2233,
+    "selected": 507,
+    "long_open": 134
+  },
+  "rates": {
+    "long_open": {
+      "pooled": 0.015405840423085767,
+      "macro": 0.012731745074523812
+    },
+    "long_short": {
+      "pooled": 0.2567256840653024,
+      "macro": 0.2491793851318288
+    }
+  },
+  "pairs": {
+    "first-long-open": {
+      "maps": 60,
+      "states": 60,
+      "wins": [
+        {
+          "name": "e20-t01-train-caverns-590",
+          "step": 2,
+          "lhs": "SUCCESS",
+          "rhs": "BROKEN",
+          "return_delta": 1.0325000000000002
+        },
+        {
+          "name": "e20-t01-train-chambers-249",
+          "step": 9,
+          "lhs": "SUCCESS",
+          "rhs": "EMPTY",
+          "return_delta": 1.031
+        }
+      ],
+      "losses": [],
+      "map_mean": [
+        0.03333333333333333,
+        0.03514999999999999
+      ],
+      "all_maps": [
+        0.005555555555555556,
+        0.005858333333333331
+      ]
+    },
+    "first-long-short": {
+      "maps": 297,
+      "states": 333,
+      "wins": [
+        {
+          "name": "e20-t01-train-terraces-781",
+          "step": 7,
+          "lhs": "SUCCESS",
+          "rhs": "EMPTY",
+          "return_delta": 1.0
+        },
+        {
+          "name": "e20-t01-train-trees-224",
+          "step": 11,
+          "lhs": "SUCCESS",
+          "rhs": "EMPTY",
+          "return_delta": 1.0275
+        },
+        {
+          "name": "e20-t01-train-hubs-776",
+          "step": 0,
+          "lhs": "SUCCESS",
+          "rhs": "BROKEN",
+          "return_delta": 1.0865
+        },
+        {
+          "name": "e20-t01-train-baffles-681",
+          "step": 3,
+          "lhs": "SUCCESS",
+          "rhs": "EMPTY",
+          "return_delta": 1.034
+        },
+        {
+          "name": "e20-t01-train-estuaries-738",
+          "step": 0,
+          "lhs": "SUCCESS",
+          "rhs": "BROKEN",
+          "return_delta": 1.0735000000000001
+        },
+        {
+          "name": "e20-t01-train-mazes-323",
+          "step": 0,
+          "lhs": "SUCCESS",
+          "rhs": "BROKEN",
+          "return_delta": 1.063
+        },
+        {
+          "name": "e20-t01-train-islands-719",
+          "step": 12,
+          "lhs": "SUCCESS",
+          "rhs": "BROKEN",
+          "return_delta": 1.0495
+        },
+        {
+          "name": "e20-t01-train-baffles-684",
+          "step": 0,
+          "lhs": "SUCCESS",
+          "rhs": "BROKEN",
+          "return_delta": 1.062
+        },
+        {
+          "name": "e20-t01-train-caverns-582",
+          "step": 5,
+          "lhs": "SUCCESS",
+          "rhs": "EMPTY",
+          "return_delta": 1.0005
+        }
+      ],
+      "losses": [
+        {
+          "name": "e20-t01-train-hubs-542",
+          "step": 0,
+          "lhs": "BROKEN",
+          "rhs": "SUCCESS",
+          "return_delta": -1.0745
+        },
+        {
+          "name": "e20-t01-train-baffles-059",
+          "step": 0,
+          "lhs": "EMPTY",
+          "rhs": "SUCCESS",
+          "return_delta": -1.0
+        },
+        {
+          "name": "e20-t01-train-islands-415",
+          "step": 7,
+          "lhs": "BROKEN",
+          "rhs": "SUCCESS",
+          "return_delta": -1.0275
+        },
+        {
+          "name": "e20-t01-train-caverns-055",
+          "step": 0,
+          "lhs": "EMPTY",
+          "rhs": "SUCCESS",
+          "return_delta": -1.0015
+        },
+        {
+          "name": "e20-t01-train-chambers-584",
+          "step": 2,
+          "lhs": "EMPTY",
+          "rhs": "SUCCESS",
+          "return_delta": -0.9955
+        },
+        {
+          "name": "e20-t01-train-trees-541",
+          "step": 20,
+          "lhs": "EMPTY",
+          "rhs": "SUCCESS",
+          "return_delta": -1.05
+        },
+        {
+          "name": "e20-t01-train-hubs-724",
+          "step": 6,
+          "lhs": "BROKEN",
+          "rhs": "SUCCESS",
+          "return_delta": -1.071
+        },
+        {
+          "name": "e20-t01-train-trees-014",
+          "step": 15,
+          "lhs": "LIMIT",
+          "rhs": "SUCCESS",
+          "return_delta": -1.1640000000000001
+        },
+        {
+          "name": "e20-t01-train-islands-746",
+          "step": 3,
+          "lhs": "BROKEN",
+          "rhs": "SUCCESS",
+          "return_delta": -1.0345
+        }
+      ],
+      "map_mean": [
+        -0.0016835016835016834,
+        0.0001792929292929316
+      ],
+      "all_maps": [
+        -0.001388888888888889,
+        0.00014791666666666856
+      ]
+    },
+    "first-long-base": {
+      "maps": 257,
+      "states": 373,
+      "wins": [
+        {
+          "name": "e20-t01-train-caverns-354",
+          "step": 1,
+          "lhs": "SUCCESS",
+          "rhs": "LIMIT",
+          "return_delta": 1.1750000000000003
+        },
+        {
+          "name": "e20-t01-train-hubs-776",
+          "step": 0,
+          "lhs": "SUCCESS",
+          "rhs": "BROKEN",
+          "return_delta": 1.0865
+        },
+        {
+          "name": "e20-t01-train-hubs-761",
+          "step": 0,
+          "lhs": "SUCCESS",
+          "rhs": "EMPTY",
+          "return_delta": 1.0
+        },
+        {
+          "name": "e20-t01-train-mazes-757",
+          "step": 0,
+          "lhs": "SUCCESS",
+          "rhs": "BROKEN",
+          "return_delta": 1.0365
+        },
+        {
+          "name": "e20-t01-train-chambers-196",
+          "step": 0,
+          "lhs": "SUCCESS",
+          "rhs": "EMPTY",
+          "return_delta": 1.0005
+        },
+        {
+          "name": "e20-t01-train-hubs-293",
+          "step": 6,
+          "lhs": "SUCCESS",
+          "rhs": "BROKEN",
+          "return_delta": 0.9795
+        },
+        {
+          "name": "e20-t01-train-baffles-684",
+          "step": 0,
+          "lhs": "SUCCESS",
+          "rhs": "BROKEN",
+          "return_delta": 1.062
+        },
+        {
+          "name": "e20-t01-train-caverns-178",
+          "step": 9,
+          "lhs": "SUCCESS",
+          "rhs": "BROKEN",
+          "return_delta": 1.038
+        },
+        {
+          "name": "e20-t01-train-caverns-582",
+          "step": 5,
+          "lhs": "SUCCESS",
+          "rhs": "EMPTY",
+          "return_delta": 1.0005
+        }
+      ],
+      "losses": [
+        {
+          "name": "e20-t01-train-hubs-542",
+          "step": 0,
+          "lhs": "BROKEN",
+          "rhs": "SUCCESS",
+          "return_delta": -1.0745
+        },
+        {
+          "name": "e20-t01-train-caverns-684",
+          "step": 0,
+          "lhs": "BROKEN",
+          "rhs": "SUCCESS",
+          "return_delta": -1.0290000000000001
+        },
+        {
+          "name": "e20-t01-train-estuaries-037",
+          "step": 0,
+          "lhs": "EMPTY",
+          "rhs": "SUCCESS",
+          "return_delta": -1.068
+        },
+        {
+          "name": "e20-t01-train-estuaries-675",
+          "step": 0,
+          "lhs": "EMPTY",
+          "rhs": "SUCCESS",
+          "return_delta": -1.0305
+        },
+        {
+          "name": "e20-t01-train-terraces-546",
+          "step": 0,
+          "lhs": "EMPTY",
+          "rhs": "SUCCESS",
+          "return_delta": -1.0355
+        },
+        {
+          "name": "e20-t01-train-islands-719",
+          "step": 11,
+          "lhs": "BROKEN",
+          "rhs": "SUCCESS",
+          "return_delta": -1.0495
+        },
+        {
+          "name": "e20-t01-train-islands-528",
+          "step": 7,
+          "lhs": "LIMIT",
+          "rhs": "SUCCESS",
+          "return_delta": -1.1765
+        },
+        {
+          "name": "e20-t01-train-islands-415",
+          "step": 6,
+          "lhs": "LIMIT",
+          "rhs": "SUCCESS",
+          "return_delta": -1.1845
+        },
+        {
+          "name": "e20-t01-train-islands-415",
+          "step": 7,
+          "lhs": "BROKEN",
+          "rhs": "SUCCESS",
+          "return_delta": -1.0275
+        },
+        {
+          "name": "e20-t01-train-chambers-584",
+          "step": 1,
+          "lhs": "EMPTY",
+          "rhs": "SUCCESS",
+          "return_delta": -1.0345000000000002
+        },
+        {
+          "name": "e20-t01-train-chambers-584",
+          "step": 2,
+          "lhs": "EMPTY",
+          "rhs": "SUCCESS",
+          "return_delta": -0.996
+        },
+        {
+          "name": "e20-t01-train-trees-541",
+          "step": 20,
+          "lhs": "EMPTY",
+          "rhs": "SUCCESS",
+          "return_delta": -1.051
+        },
+        {
+          "name": "e20-t01-train-hubs-724",
+          "step": 6,
+          "lhs": "BROKEN",
+          "rhs": "SUCCESS",
+          "return_delta": -1.071
+        },
+        {
+          "name": "e20-t01-train-islands-117",
+          "step": 0,
+          "lhs": "EMPTY",
+          "rhs": "SUCCESS",
+          "return_delta": -1.026
+        },
+        {
+          "name": "e20-t01-train-islands-746",
+          "step": 3,
+          "lhs": "BROKEN",
+          "rhs": "SUCCESS",
+          "return_delta": -1.0345
+        }
+      ],
+      "map_mean": [
+        -0.01686121919584955,
+        -0.01871887159533074
+      ],
+      "all_maps": [
+        -0.012037037037037039,
+        -0.013363194444444447
+      ]
+    }
+  },
+  "macro_support": {
+    "long": {},
+    "open": {},
+    "short": {}
+  }
+}

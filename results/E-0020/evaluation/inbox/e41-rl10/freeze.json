@@ -1,0 +1,16 @@
+{
+  "weights": "frozen.pt",
+  "files": {
+    "policy_impl.py": "4c029952bc8d325a1783110439bfa8de91225818e8187def63940e90c2364037",
+    "guard_base.py": "b39c81692f1b8dfeaa0b6e44706900ff12da2b575e29dade0d3d6c4e238c89c9",
+    "direction_base.py": "d3b03df32a7997ac8f5c56dc60cf50bc413bf0a7a53ae1db1285e40379d324d3",
+    "route_base.py": "5ba8578c5382e425d5068a6c57364ec3c7bb3a99c7bdfa8242a96c6de9cf0fcd",
+    "frozen.pt": "a1317dfd93dbd5bedc4402d676724a02170244384c425cec638f39e7c859ec9a"
+  },
+  "validation_sha256": "a68db774fa4cc01b436c745358880e1a13b2a58a70645e20645dd6742c8e929b",
+  "manifest_sha256": "d051b4d2649b498bd6659f4e3904a167e5bc9f6d950faa9d09540e3293a5d0fa",
+  "reviewer": "blind-navigation-planning/third-validation",
+  "contract_review": "Прочитаны четыре исходника Y06. Ranker рассчитывает признаки конкретного B/F/R по текущему BlindView, восстановленная точка отсчёта определяется заново из геометрии памяти. Encoder.mode постоянен rank, threshold загружается из весов, маршрутные кэши зависят только от содержимого наблюдения или текущих карты и цели. Guard и маршрутный модуль получают те же поля. Разрешены только официальный BlindView, MOVES/OFFSETS и edges. Проверены диагональные опоры, обоим датчикам соответствует текущая позиция. Единственное чтение при загрузке — frozen.pt с weights_only=True на CPU.",
+  "decision_rule": "Жадный первый максимальный физический логит в порядке Move, float32 CPU, eval и inference_mode, детерминированные алгоритмы, один поток. Новые процесс, политика и Environment на карту.",
+  "journal_run": "E-0020 V03p/V03, E-0041 Y05/rl-10, независимый Y06"
+}

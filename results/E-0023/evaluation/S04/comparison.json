@@ -1,0 +1,1763 @@
+{
+  "run": "S04",
+  "source_sha256": {
+    "S01/input.pt": "bf3b0d4da4fb5cd186acda8f96dfdc28f60aa0ce2795664ea454759ca720e1e9",
+    "S02T/step-24.pt": "002cfcf6f298021ee0e97b9891732d1cb3bb14a93a572271a0f02ebae77f66a1",
+    "S03-24/input.pt": "f3c0b1ab3035c1207143863da545c26c3ee4132aa0b0456bd8378bfe0fb55ddc",
+    "S00/episodes.jsonl": "0cc0ae495ab03cbf03a913f9ddb1b49258fe896d8cfc8f2856cd5c943e32e7e7",
+    "S01/episodes.jsonl": "31074fbb253c4fb0dab216cac1227a881678912a03426618a74357b8848d712c"
+  },
+  "train_bank_sha256": {
+    "E-0020/train-extra/train.jsonl": "def95e5a3ab53a8dacf551cd67bcdbda319e6cc96178accf54c803eb730e06ea"
+  },
+  "train_episodes_or_rollins": 240,
+  "distinct_train_maps": 233,
+  "dev_name_overlap": 0,
+  "train_dev_identical_grids": 0,
+  "outcomes": {
+    "SUCCESS": 56,
+    "BROKEN": 20,
+    "EMPTY": 24
+  },
+  "max_abs_tensor_deltas": {
+    "S01/input.pt -> S02T/step-24.pt": {
+      "base.adjust.0.weight": 0.0,
+      "base.adjust.0.bias": 0.0,
+      "base.adjust.2.weight": 0.0,
+      "base.adjust.2.bias": 0.0,
+      "gate.0.weight": 0.10853534936904907,
+      "gate.0.bias": 0.08501049689948559,
+      "gate.2.weight": 0.09714967757463455,
+      "gate.2.bias": 0.0934947207570076,
+      "alternatives.0.weight": 0.10069024562835693,
+      "alternatives.0.bias": 0.10488185286521912,
+      "alternatives.2.weight": 0.0877862200140953,
+      "alternatives.2.bias": 0.03367653861641884
+    },
+    "S02T/step-24.pt -> S03-24/input.pt": {
+      "base.adjust.0.weight": 0.0,
+      "base.adjust.0.bias": 0.0,
+      "base.adjust.2.weight": 0.0,
+      "base.adjust.2.bias": 0.0,
+      "gate.0.weight": 0.0,
+      "gate.0.bias": 0.0,
+      "gate.2.weight": 0.0,
+      "gate.2.bias": 0.0,
+      "alternatives.0.weight": 0.0,
+      "alternatives.0.bias": 0.0,
+      "alternatives.2.weight": 0.0,
+      "alternatives.2.bias": 0.0
+    }
+  },
+  "pairs": {
+    "S00": {
+      "before": 59,
+      "after": 56,
+      "gained": 4,
+      "lost": 7,
+      "changed_moves": 90,
+      "maps": [
+        {
+          "name": "e18-dev-terraces-006",
+          "family": "terraces",
+          "before": "SUCCESS",
+          "after": "SUCCESS",
+          "step_delta": 14,
+          "first_different_step": 18
+        },
+        {
+          "name": "e18-dev-chambers-005",
+          "family": "chambers",
+          "before": "BROKEN",
+          "after": "BROKEN",
+          "step_delta": 0,
+          "first_different_step": 14
+        },
+        {
+          "name": "e18-dev-trees-008",
+          "family": "trees",
+          "before": "EMPTY",
+          "after": "EMPTY",
+          "step_delta": 0,
+          "first_different_step": 2
+        },
+        {
+          "name": "e18-dev-terraces-008",
+          "family": "terraces",
+          "before": "SUCCESS",
+          "after": "SUCCESS",
+          "step_delta": 18,
+          "first_different_step": 2
+        },
+        {
+          "name": "e18-dev-caverns-006",
+          "family": "caverns",
+          "before": "SUCCESS",
+          "after": "SUCCESS",
+          "step_delta": 2,
+          "first_different_step": 18
+        },
+        {
+          "name": "e18-dev-hubs-009",
+          "family": "hubs",
+          "before": "SUCCESS",
+          "after": "SUCCESS",
+          "step_delta": 45,
+          "first_different_step": 2
+        },
+        {
+          "name": "e18-dev-estuaries-005",
+          "family": "estuaries",
+          "before": "SUCCESS",
+          "after": "SUCCESS",
+          "step_delta": 4,
+          "first_different_step": 2
+        },
+        {
+          "name": "e18-dev-rings-008",
+          "family": "rings",
+          "before": "BROKEN",
+          "after": "BROKEN",
+          "step_delta": 0,
+          "first_different_step": 18
+        },
+        {
+          "name": "e18-dev-trees-006",
+          "family": "trees",
+          "before": "SUCCESS",
+          "after": "SUCCESS",
+          "step_delta": 20,
+          "first_different_step": 2
+        },
+        {
+          "name": "e18-dev-caverns-009",
+          "family": "caverns",
+          "before": "SUCCESS",
+          "after": "SUCCESS",
+          "step_delta": 4,
+          "first_different_step": 4
+        },
+        {
+          "name": "e18-dev-terraces-004",
+          "family": "terraces",
+          "before": "BROKEN",
+          "after": "BROKEN",
+          "step_delta": 0,
+          "first_different_step": 18
+        },
+        {
+          "name": "e18-dev-baffles-003",
+          "family": "baffles",
+          "before": "SUCCESS",
+          "after": "SUCCESS",
+          "step_delta": 5,
+          "first_different_step": 2
+        },
+        {
+          "name": "e18-dev-islands-001",
+          "family": "islands",
+          "before": "SUCCESS",
+          "after": "SUCCESS",
+          "step_delta": 0,
+          "first_different_step": null
+        },
+        {
+          "name": "e18-dev-caverns-002",
+          "family": "caverns",
+          "before": "SUCCESS",
+          "after": "SUCCESS",
+          "step_delta": 0,
+          "first_different_step": 5
+        },
+        {
+          "name": "e18-dev-hubs-001",
+          "family": "hubs",
+          "before": "BROKEN",
+          "after": "BROKEN",
+          "step_delta": 0,
+          "first_different_step": 18
+        },
+        {
+          "name": "e18-dev-islands-007",
+          "family": "islands",
+          "before": "SUCCESS",
+          "after": "SUCCESS",
+          "step_delta": 4,
+          "first_different_step": 18
+        },
+        {
+          "name": "e18-dev-hubs-008",
+          "family": "hubs",
+          "before": "EMPTY",
+          "after": "EMPTY",
+          "step_delta": 0,
+          "first_different_step": 2
+        },
+        {
+          "name": "e18-dev-terraces-005",
+          "family": "terraces",
+          "before": "SUCCESS",
+          "after": "SUCCESS",
+          "step_delta": 4,
+          "first_different_step": 18
+        },
+        {
+          "name": "e18-dev-baffles-001",
+          "family": "baffles",
+          "before": "EMPTY",
+          "after": "SUCCESS",
+          "step_delta": 66,
+          "first_different_step": 26
+        },
+        {
+          "name": "e18-dev-chambers-003",
+          "family": "chambers",
+          "before": "SUCCESS",
+          "after": "SUCCESS",
+          "step_delta": 3,
+          "first_different_step": 13
+        },
+        {
+          "name": "e18-dev-chambers-008",
+          "family": "chambers",
+          "before": "SUCCESS",
+          "after": "SUCCESS",
+          "step_delta": 4,
+          "first_different_step": 2
+        },
+        {
+          "name": "e18-dev-hubs-002",
+          "family": "hubs",
+          "before": "SUCCESS",
+          "after": "SUCCESS",
+          "step_delta": 4,
+          "first_different_step": 2
+        },
+        {
+          "name": "e18-dev-mazes-007",
+          "family": "mazes",
+          "before": "EMPTY",
+          "after": "EMPTY",
+          "step_delta": 0,
+          "first_different_step": 18
+        },
+        {
+          "name": "e18-dev-chambers-001",
+          "family": "chambers",
+          "before": "SUCCESS",
+          "after": "SUCCESS",
+          "step_delta": 1,
+          "first_different_step": 18
+        },
+        {
+          "name": "e18-dev-mazes-009",
+          "family": "mazes",
+          "before": "EMPTY",
+          "after": "BROKEN",
+          "step_delta": -65,
+          "first_different_step": 83
+        },
+        {
+          "name": "e18-dev-caverns-005",
+          "family": "caverns",
+          "before": "SUCCESS",
+          "after": "SUCCESS",
+          "step_delta": 3,
+          "first_different_step": 14
+        },
+        {
+          "name": "e18-dev-islands-008",
+          "family": "islands",
+          "before": "BROKEN",
+          "after": "BROKEN",
+          "step_delta": 0,
+          "first_different_step": null
+        },
+        {
+          "name": "e18-dev-trees-007",
+          "family": "trees",
+          "before": "SUCCESS",
+          "after": "SUCCESS",
+          "step_delta": 186,
+          "first_different_step": 2
+        },
+        {
+          "name": "e18-dev-islands-005",
+          "family": "islands",
+          "before": "SUCCESS",
+          "after": "SUCCESS",
+          "step_delta": 16,
+          "first_different_step": 2
+        },
+        {
+          "name": "e18-dev-trees-001",
+          "family": "trees",
+          "before": "SUCCESS",
+          "after": "SUCCESS",
+          "step_delta": 12,
+          "first_different_step": 18
+        },
+        {
+          "name": "e18-dev-rings-005",
+          "family": "rings",
+          "before": "SUCCESS",
+          "after": "SUCCESS",
+          "step_delta": 0,
+          "first_different_step": null
+        },
+        {
+          "name": "e18-dev-islands-006",
+          "family": "islands",
+          "before": "EMPTY",
+          "after": "EMPTY",
+          "step_delta": 0,
+          "first_different_step": null
+        },
+        {
+          "name": "e18-dev-baffles-007",
+          "family": "baffles",
+          "before": "SUCCESS",
+          "after": "SUCCESS",
+          "step_delta": 6,
+          "first_different_step": 2
+        },
+        {
+          "name": "e18-dev-rings-006",
+          "family": "rings",
+          "before": "SUCCESS",
+          "after": "SUCCESS",
+          "step_delta": 2,
+          "first_different_step": 18
+        },
+        {
+          "name": "e18-dev-estuaries-002",
+          "family": "estuaries",
+          "before": "SUCCESS",
+          "after": "SUCCESS",
+          "step_delta": 4,
+          "first_different_step": 2
+        },
+        {
+          "name": "e18-dev-caverns-008",
+          "family": "caverns",
+          "before": "SUCCESS",
+          "after": "SUCCESS",
+          "step_delta": 0,
+          "first_different_step": null
+        },
+        {
+          "name": "e18-dev-islands-010",
+          "family": "islands",
+          "before": "SUCCESS",
+          "after": "SUCCESS",
+          "step_delta": 16,
+          "first_different_step": 25
+        },
+        {
+          "name": "e18-dev-caverns-007",
+          "family": "caverns",
+          "before": "SUCCESS",
+          "after": "SUCCESS",
+          "step_delta": 7,
+          "first_different_step": 18
+        },
+        {
+          "name": "e18-dev-hubs-007",
+          "family": "hubs",
+          "before": "SUCCESS",
+          "after": "SUCCESS",
+          "step_delta": 0,
+          "first_different_step": null
+        },
+        {
+          "name": "e18-dev-caverns-004",
+          "family": "caverns",
+          "before": "SUCCESS",
+          "after": "SUCCESS",
+          "step_delta": 3,
+          "first_different_step": 13
+        },
+        {
+          "name": "e18-dev-trees-009",
+          "family": "trees",
+          "before": "SUCCESS",
+          "after": "BROKEN",
+          "step_delta": -111,
+          "first_different_step": 2
+        },
+        {
+          "name": "e18-dev-rings-007",
+          "family": "rings",
+          "before": "SUCCESS",
+          "after": "SUCCESS",
+          "step_delta": -16,
+          "first_different_step": 51
+        },
+        {
+          "name": "e18-dev-chambers-007",
+          "family": "chambers",
+          "before": "SUCCESS",
+          "after": "SUCCESS",
+          "step_delta": 5,
+          "first_different_step": 2
+        },
+        {
+          "name": "e18-dev-chambers-009",
+          "family": "chambers",
+          "before": "EMPTY",
+          "after": "SUCCESS",
+          "step_delta": 15,
+          "first_different_step": 2
+        },
+        {
+          "name": "e18-dev-estuaries-006",
+          "family": "estuaries",
+          "before": "SUCCESS",
+          "after": "SUCCESS",
+          "step_delta": 3,
+          "first_different_step": 2
+        },
+        {
+          "name": "e18-dev-hubs-003",
+          "family": "hubs",
+          "before": "SUCCESS",
+          "after": "SUCCESS",
+          "step_delta": 4,
+          "first_different_step": 31
+        },
+        {
+          "name": "e18-dev-trees-004",
+          "family": "trees",
+          "before": "BROKEN",
+          "after": "BROKEN",
+          "step_delta": 0,
+          "first_different_step": 47
+        },
+        {
+          "name": "e18-dev-rings-009",
+          "family": "rings",
+          "before": "SUCCESS",
+          "after": "SUCCESS",
+          "step_delta": 8,
+          "first_different_step": 2
+        },
+        {
+          "name": "e18-dev-rings-010",
+          "family": "rings",
+          "before": "BROKEN",
+          "after": "BROKEN",
+          "step_delta": 0,
+          "first_different_step": 47
+        },
+        {
+          "name": "e18-dev-caverns-010",
+          "family": "caverns",
+          "before": "SUCCESS",
+          "after": "SUCCESS",
+          "step_delta": 3,
+          "first_different_step": 14
+        },
+        {
+          "name": "e18-dev-baffles-010",
+          "family": "baffles",
+          "before": "SUCCESS",
+          "after": "SUCCESS",
+          "step_delta": 3,
+          "first_different_step": 2
+        },
+        {
+          "name": "e18-dev-estuaries-008",
+          "family": "estuaries",
+          "before": "EMPTY",
+          "after": "EMPTY",
+          "step_delta": 0,
+          "first_different_step": 2
+        },
+        {
+          "name": "e18-dev-chambers-004",
+          "family": "chambers",
+          "before": "SUCCESS",
+          "after": "SUCCESS",
+          "step_delta": 8,
+          "first_different_step": 18
+        },
+        {
+          "name": "e18-dev-baffles-008",
+          "family": "baffles",
+          "before": "BROKEN",
+          "after": "BROKEN",
+          "step_delta": 0,
+          "first_different_step": 2
+        },
+        {
+          "name": "e18-dev-baffles-004",
+          "family": "baffles",
+          "before": "EMPTY",
+          "after": "EMPTY",
+          "step_delta": 0,
+          "first_different_step": 39
+        },
+        {
+          "name": "e18-dev-chambers-002",
+          "family": "chambers",
+          "before": "SUCCESS",
+          "after": "SUCCESS",
+          "step_delta": 2,
+          "first_different_step": 2
+        },
+        {
+          "name": "e18-dev-hubs-005",
+          "family": "hubs",
+          "before": "SUCCESS",
+          "after": "EMPTY",
+          "step_delta": 11,
+          "first_different_step": 2
+        },
+        {
+          "name": "e18-dev-rings-001",
+          "family": "rings",
+          "before": "SUCCESS",
+          "after": "SUCCESS",
+          "step_delta": 2,
+          "first_different_step": 47
+        },
+        {
+          "name": "e18-dev-islands-002",
+          "family": "islands",
+          "before": "BROKEN",
+          "after": "SUCCESS",
+          "step_delta": 55,
+          "first_different_step": 3
+        },
+        {
+          "name": "e18-dev-estuaries-009",
+          "family": "estuaries",
+          "before": "SUCCESS",
+          "after": "SUCCESS",
+          "step_delta": 0,
+          "first_different_step": null
+        },
+        {
+          "name": "e18-dev-caverns-003",
+          "family": "caverns",
+          "before": "SUCCESS",
+          "after": "SUCCESS",
+          "step_delta": 1,
+          "first_different_step": 18
+        },
+        {
+          "name": "e18-dev-terraces-007",
+          "family": "terraces",
+          "before": "EMPTY",
+          "after": "EMPTY",
+          "step_delta": 0,
+          "first_different_step": 14
+        },
+        {
+          "name": "e18-dev-baffles-005",
+          "family": "baffles",
+          "before": "EMPTY",
+          "after": "EMPTY",
+          "step_delta": 0,
+          "first_different_step": 13
+        },
+        {
+          "name": "e18-dev-hubs-010",
+          "family": "hubs",
+          "before": "SUCCESS",
+          "after": "SUCCESS",
+          "step_delta": 6,
+          "first_different_step": 18
+        },
+        {
+          "name": "e18-dev-terraces-003",
+          "family": "terraces",
+          "before": "SUCCESS",
+          "after": "SUCCESS",
+          "step_delta": 2,
+          "first_different_step": 18
+        },
+        {
+          "name": "e18-dev-rings-004",
+          "family": "rings",
+          "before": "BROKEN",
+          "after": "BROKEN",
+          "step_delta": 0,
+          "first_different_step": 14
+        },
+        {
+          "name": "e18-dev-islands-003",
+          "family": "islands",
+          "before": "EMPTY",
+          "after": "EMPTY",
+          "step_delta": 0,
+          "first_different_step": null
+        },
+        {
+          "name": "e18-dev-chambers-010",
+          "family": "chambers",
+          "before": "SUCCESS",
+          "after": "SUCCESS",
+          "step_delta": 3,
+          "first_different_step": 14
+        },
+        {
+          "name": "e18-dev-mazes-006",
+          "family": "mazes",
+          "before": "EMPTY",
+          "after": "EMPTY",
+          "step_delta": 0,
+          "first_different_step": 51
+        },
+        {
+          "name": "e18-dev-chambers-006",
+          "family": "chambers",
+          "before": "EMPTY",
+          "after": "EMPTY",
+          "step_delta": 0,
+          "first_different_step": 2
+        },
+        {
+          "name": "e18-dev-islands-009",
+          "family": "islands",
+          "before": "SUCCESS",
+          "after": "SUCCESS",
+          "step_delta": 6,
+          "first_different_step": 18
+        },
+        {
+          "name": "e18-dev-mazes-010",
+          "family": "mazes",
+          "before": "EMPTY",
+          "after": "EMPTY",
+          "step_delta": 0,
+          "first_different_step": 9
+        },
+        {
+          "name": "e18-dev-estuaries-010",
+          "family": "estuaries",
+          "before": "SUCCESS",
+          "after": "SUCCESS",
+          "step_delta": 6,
+          "first_different_step": 18
+        },
+        {
+          "name": "e18-dev-estuaries-004",
+          "family": "estuaries",
+          "before": "BROKEN",
+          "after": "BROKEN",
+          "step_delta": 0,
+          "first_different_step": null
+        },
+        {
+          "name": "e18-dev-mazes-001",
+          "family": "mazes",
+          "before": "EMPTY",
+          "after": "EMPTY",
+          "step_delta": 0,
+          "first_different_step": 18
+        },
+        {
+          "name": "e18-dev-estuaries-001",
+          "family": "estuaries",
+          "before": "SUCCESS",
+          "after": "BROKEN",
+          "step_delta": -6,
+          "first_different_step": 2
+        },
+        {
+          "name": "e18-dev-hubs-006",
+          "family": "hubs",
+          "before": "SUCCESS",
+          "after": "BROKEN",
+          "step_delta": -16,
+          "first_different_step": 2
+        },
+        {
+          "name": "e18-dev-trees-002",
+          "family": "trees",
+          "before": "EMPTY",
+          "after": "EMPTY",
+          "step_delta": 0,
+          "first_different_step": 2
+        },
+        {
+          "name": "e18-dev-hubs-004",
+          "family": "hubs",
+          "before": "BROKEN",
+          "after": "BROKEN",
+          "step_delta": 0,
+          "first_different_step": 2
+        },
+        {
+          "name": "e18-dev-estuaries-003",
+          "family": "estuaries",
+          "before": "SUCCESS",
+          "after": "SUCCESS",
+          "step_delta": 0,
+          "first_different_step": null
+        },
+        {
+          "name": "e18-dev-trees-003",
+          "family": "trees",
+          "before": "EMPTY",
+          "after": "EMPTY",
+          "step_delta": 0,
+          "first_different_step": 2
+        },
+        {
+          "name": "e18-dev-islands-004",
+          "family": "islands",
+          "before": "BROKEN",
+          "after": "BROKEN",
+          "step_delta": 0,
+          "first_different_step": 2
+        },
+        {
+          "name": "e18-dev-terraces-010",
+          "family": "terraces",
+          "before": "SUCCESS",
+          "after": "EMPTY",
+          "step_delta": -33,
+          "first_different_step": 14
+        },
+        {
+          "name": "e18-dev-estuaries-007",
+          "family": "estuaries",
+          "before": "SUCCESS",
+          "after": "SUCCESS",
+          "step_delta": 2,
+          "first_different_step": 18
+        },
+        {
+          "name": "e18-dev-rings-002",
+          "family": "rings",
+          "before": "SUCCESS",
+          "after": "BROKEN",
+          "step_delta": -16,
+          "first_different_step": 2
+        },
+        {
+          "name": "e18-dev-terraces-001",
+          "family": "terraces",
+          "before": "BROKEN",
+          "after": "SUCCESS",
+          "step_delta": -141,
+          "first_different_step": 18
+        },
+        {
+          "name": "e18-dev-mazes-005",
+          "family": "mazes",
+          "before": "SUCCESS",
+          "after": "SUCCESS",
+          "step_delta": 4,
+          "first_different_step": 21
+        },
+        {
+          "name": "e18-dev-mazes-003",
+          "family": "mazes",
+          "before": "EMPTY",
+          "after": "EMPTY",
+          "step_delta": 0,
+          "first_different_step": 2
+        },
+        {
+          "name": "e18-dev-mazes-004",
+          "family": "mazes",
+          "before": "EMPTY",
+          "after": "EMPTY",
+          "step_delta": 0,
+          "first_different_step": 31
+        },
+        {
+          "name": "e18-dev-terraces-009",
+          "family": "terraces",
+          "before": "EMPTY",
+          "after": "EMPTY",
+          "step_delta": 0,
+          "first_different_step": 47
+        },
+        {
+          "name": "e18-dev-rings-003",
+          "family": "rings",
+          "before": "SUCCESS",
+          "after": "EMPTY",
+          "step_delta": -13,
+          "first_different_step": 2
+        },
+        {
+          "name": "e18-dev-terraces-002",
+          "family": "terraces",
+          "before": "EMPTY",
+          "after": "EMPTY",
+          "step_delta": 0,
+          "first_different_step": 18
+        },
+        {
+          "name": "e18-dev-trees-010",
+          "family": "trees",
+          "before": "EMPTY",
+          "after": "EMPTY",
+          "step_delta": -4,
+          "first_different_step": 9
+        },
+        {
+          "name": "e18-dev-mazes-002",
+          "family": "mazes",
+          "before": "EMPTY",
+          "after": "EMPTY",
+          "step_delta": 0,
+          "first_different_step": 2
+        },
+        {
+          "name": "e18-dev-caverns-001",
+          "family": "caverns",
+          "before": "SUCCESS",
+          "after": "SUCCESS",
+          "step_delta": 4,
+          "first_different_step": 18
+        },
+        {
+          "name": "e18-dev-trees-005",
+          "family": "trees",
+          "before": "SUCCESS",
+          "after": "SUCCESS",
+          "step_delta": 0,
+          "first_different_step": 18
+        },
+        {
+          "name": "e18-dev-baffles-002",
+          "family": "baffles",
+          "before": "BROKEN",
+          "after": "BROKEN",
+          "step_delta": 0,
+          "first_different_step": 2
+        },
+        {
+          "name": "e18-dev-baffles-006",
+          "family": "baffles",
+          "before": "BROKEN",
+          "after": "BROKEN",
+          "step_delta": 0,
+          "first_different_step": 26
+        },
+        {
+          "name": "e18-dev-baffles-009",
+          "family": "baffles",
+          "before": "SUCCESS",
+          "after": "SUCCESS",
+          "step_delta": 2,
+          "first_different_step": 2
+        },
+        {
+          "name": "e18-dev-mazes-008",
+          "family": "mazes",
+          "before": "BROKEN",
+          "after": "BROKEN",
+          "step_delta": 0,
+          "first_different_step": 18
+        }
+      ]
+    },
+    "S01": {
+      "before": 51,
+      "after": 56,
+      "gained": 5,
+      "lost": 0,
+      "changed_moves": 63,
+      "maps": [
+        {
+          "name": "e18-dev-terraces-006",
+          "family": "terraces",
+          "before": "SUCCESS",
+          "after": "SUCCESS",
+          "step_delta": -4,
+          "first_different_step": 14
+        },
+        {
+          "name": "e18-dev-chambers-005",
+          "family": "chambers",
+          "before": "BROKEN",
+          "after": "BROKEN",
+          "step_delta": 0,
+          "first_different_step": 14
+        },
+        {
+          "name": "e18-dev-trees-008",
+          "family": "trees",
+          "before": "EMPTY",
+          "after": "EMPTY",
+          "step_delta": 0,
+          "first_different_step": 32
+        },
+        {
+          "name": "e18-dev-terraces-008",
+          "family": "terraces",
+          "before": "SUCCESS",
+          "after": "SUCCESS",
+          "step_delta": 0,
+          "first_different_step": null
+        },
+        {
+          "name": "e18-dev-caverns-006",
+          "family": "caverns",
+          "before": "SUCCESS",
+          "after": "SUCCESS",
+          "step_delta": -6,
+          "first_different_step": 31
+        },
+        {
+          "name": "e18-dev-hubs-009",
+          "family": "hubs",
+          "before": "SUCCESS",
+          "after": "SUCCESS",
+          "step_delta": -43,
+          "first_different_step": 82
+        },
+        {
+          "name": "e18-dev-estuaries-005",
+          "family": "estuaries",
+          "before": "SUCCESS",
+          "after": "SUCCESS",
+          "step_delta": 0,
+          "first_different_step": null
+        },
+        {
+          "name": "e18-dev-rings-008",
+          "family": "rings",
+          "before": "BROKEN",
+          "after": "BROKEN",
+          "step_delta": 0,
+          "first_different_step": null
+        },
+        {
+          "name": "e18-dev-trees-006",
+          "family": "trees",
+          "before": "SUCCESS",
+          "after": "SUCCESS",
+          "step_delta": -28,
+          "first_different_step": 40
+        },
+        {
+          "name": "e18-dev-caverns-009",
+          "family": "caverns",
+          "before": "SUCCESS",
+          "after": "SUCCESS",
+          "step_delta": -1,
+          "first_different_step": 91
+        },
+        {
+          "name": "e18-dev-terraces-004",
+          "family": "terraces",
+          "before": "BROKEN",
+          "after": "BROKEN",
+          "step_delta": 0,
+          "first_different_step": 14
+        },
+        {
+          "name": "e18-dev-baffles-003",
+          "family": "baffles",
+          "before": "SUCCESS",
+          "after": "SUCCESS",
+          "step_delta": 1,
+          "first_different_step": 18
+        },
+        {
+          "name": "e18-dev-islands-001",
+          "family": "islands",
+          "before": "SUCCESS",
+          "after": "SUCCESS",
+          "step_delta": -8,
+          "first_different_step": 25
+        },
+        {
+          "name": "e18-dev-caverns-002",
+          "family": "caverns",
+          "before": "SUCCESS",
+          "after": "SUCCESS",
+          "step_delta": 0,
+          "first_different_step": null
+        },
+        {
+          "name": "e18-dev-hubs-001",
+          "family": "hubs",
+          "before": "BROKEN",
+          "after": "BROKEN",
+          "step_delta": 0,
+          "first_different_step": null
+        },
+        {
+          "name": "e18-dev-islands-007",
+          "family": "islands",
+          "before": "SUCCESS",
+          "after": "SUCCESS",
+          "step_delta": -1,
+          "first_different_step": 14
+        },
+        {
+          "name": "e18-dev-hubs-008",
+          "family": "hubs",
+          "before": "EMPTY",
+          "after": "EMPTY",
+          "step_delta": 0,
+          "first_different_step": null
+        },
+        {
+          "name": "e18-dev-terraces-005",
+          "family": "terraces",
+          "before": "SUCCESS",
+          "after": "SUCCESS",
+          "step_delta": 0,
+          "first_different_step": null
+        },
+        {
+          "name": "e18-dev-baffles-001",
+          "family": "baffles",
+          "before": "SUCCESS",
+          "after": "SUCCESS",
+          "step_delta": -3,
+          "first_different_step": 14
+        },
+        {
+          "name": "e18-dev-chambers-003",
+          "family": "chambers",
+          "before": "SUCCESS",
+          "after": "SUCCESS",
+          "step_delta": 1,
+          "first_different_step": 13
+        },
+        {
+          "name": "e18-dev-chambers-008",
+          "family": "chambers",
+          "before": "SUCCESS",
+          "after": "SUCCESS",
+          "step_delta": -1,
+          "first_different_step": 51
+        },
+        {
+          "name": "e18-dev-hubs-002",
+          "family": "hubs",
+          "before": "SUCCESS",
+          "after": "SUCCESS",
+          "step_delta": 0,
+          "first_different_step": null
+        },
+        {
+          "name": "e18-dev-mazes-007",
+          "family": "mazes",
+          "before": "EMPTY",
+          "after": "EMPTY",
+          "step_delta": 0,
+          "first_different_step": 32
+        },
+        {
+          "name": "e18-dev-chambers-001",
+          "family": "chambers",
+          "before": "SUCCESS",
+          "after": "SUCCESS",
+          "step_delta": 0,
+          "first_different_step": null
+        },
+        {
+          "name": "e18-dev-mazes-009",
+          "family": "mazes",
+          "before": "BROKEN",
+          "after": "BROKEN",
+          "step_delta": 0,
+          "first_different_step": 31
+        },
+        {
+          "name": "e18-dev-caverns-005",
+          "family": "caverns",
+          "before": "SUCCESS",
+          "after": "SUCCESS",
+          "step_delta": 0,
+          "first_different_step": null
+        },
+        {
+          "name": "e18-dev-islands-008",
+          "family": "islands",
+          "before": "BROKEN",
+          "after": "BROKEN",
+          "step_delta": 0,
+          "first_different_step": null
+        },
+        {
+          "name": "e18-dev-trees-007",
+          "family": "trees",
+          "before": "SUCCESS",
+          "after": "SUCCESS",
+          "step_delta": 84,
+          "first_different_step": 39
+        },
+        {
+          "name": "e18-dev-islands-005",
+          "family": "islands",
+          "before": "SUCCESS",
+          "after": "SUCCESS",
+          "step_delta": -8,
+          "first_different_step": 50
+        },
+        {
+          "name": "e18-dev-trees-001",
+          "family": "trees",
+          "before": "SUCCESS",
+          "after": "SUCCESS",
+          "step_delta": 0,
+          "first_different_step": null
+        },
+        {
+          "name": "e18-dev-rings-005",
+          "family": "rings",
+          "before": "SUCCESS",
+          "after": "SUCCESS",
+          "step_delta": 0,
+          "first_different_step": null
+        },
+        {
+          "name": "e18-dev-islands-006",
+          "family": "islands",
+          "before": "EMPTY",
+          "after": "EMPTY",
+          "step_delta": 0,
+          "first_different_step": null
+        },
+        {
+          "name": "e18-dev-baffles-007",
+          "family": "baffles",
+          "before": "SUCCESS",
+          "after": "SUCCESS",
+          "step_delta": 1,
+          "first_different_step": 2
+        },
+        {
+          "name": "e18-dev-rings-006",
+          "family": "rings",
+          "before": "SUCCESS",
+          "after": "SUCCESS",
+          "step_delta": -18,
+          "first_different_step": 31
+        },
+        {
+          "name": "e18-dev-estuaries-002",
+          "family": "estuaries",
+          "before": "SUCCESS",
+          "after": "SUCCESS",
+          "step_delta": 0,
+          "first_different_step": null
+        },
+        {
+          "name": "e18-dev-caverns-008",
+          "family": "caverns",
+          "before": "SUCCESS",
+          "after": "SUCCESS",
+          "step_delta": -2,
+          "first_different_step": 2
+        },
+        {
+          "name": "e18-dev-islands-010",
+          "family": "islands",
+          "before": "SUCCESS",
+          "after": "SUCCESS",
+          "step_delta": -6,
+          "first_different_step": 32
+        },
+        {
+          "name": "e18-dev-caverns-007",
+          "family": "caverns",
+          "before": "SUCCESS",
+          "after": "SUCCESS",
+          "step_delta": -1,
+          "first_different_step": 91
+        },
+        {
+          "name": "e18-dev-hubs-007",
+          "family": "hubs",
+          "before": "SUCCESS",
+          "after": "SUCCESS",
+          "step_delta": 0,
+          "first_different_step": 21
+        },
+        {
+          "name": "e18-dev-caverns-004",
+          "family": "caverns",
+          "before": "SUCCESS",
+          "after": "SUCCESS",
+          "step_delta": -1,
+          "first_different_step": 13
+        },
+        {
+          "name": "e18-dev-trees-009",
+          "family": "trees",
+          "before": "BROKEN",
+          "after": "BROKEN",
+          "step_delta": 0,
+          "first_different_step": null
+        },
+        {
+          "name": "e18-dev-rings-007",
+          "family": "rings",
+          "before": "EMPTY",
+          "after": "SUCCESS",
+          "step_delta": 17,
+          "first_different_step": 63
+        },
+        {
+          "name": "e18-dev-chambers-007",
+          "family": "chambers",
+          "before": "EMPTY",
+          "after": "SUCCESS",
+          "step_delta": -2,
+          "first_different_step": 15
+        },
+        {
+          "name": "e18-dev-chambers-009",
+          "family": "chambers",
+          "before": "EMPTY",
+          "after": "SUCCESS",
+          "step_delta": 15,
+          "first_different_step": 2
+        },
+        {
+          "name": "e18-dev-estuaries-006",
+          "family": "estuaries",
+          "before": "SUCCESS",
+          "after": "SUCCESS",
+          "step_delta": 0,
+          "first_different_step": 14
+        },
+        {
+          "name": "e18-dev-hubs-003",
+          "family": "hubs",
+          "before": "SUCCESS",
+          "after": "SUCCESS",
+          "step_delta": 0,
+          "first_different_step": null
+        },
+        {
+          "name": "e18-dev-trees-004",
+          "family": "trees",
+          "before": "BROKEN",
+          "after": "BROKEN",
+          "step_delta": 0,
+          "first_different_step": 36
+        },
+        {
+          "name": "e18-dev-rings-009",
+          "family": "rings",
+          "before": "SUCCESS",
+          "after": "SUCCESS",
+          "step_delta": 0,
+          "first_different_step": null
+        },
+        {
+          "name": "e18-dev-rings-010",
+          "family": "rings",
+          "before": "BROKEN",
+          "after": "BROKEN",
+          "step_delta": 0,
+          "first_different_step": null
+        },
+        {
+          "name": "e18-dev-caverns-010",
+          "family": "caverns",
+          "before": "SUCCESS",
+          "after": "SUCCESS",
+          "step_delta": 1,
+          "first_different_step": 14
+        },
+        {
+          "name": "e18-dev-baffles-010",
+          "family": "baffles",
+          "before": "SUCCESS",
+          "after": "SUCCESS",
+          "step_delta": 2,
+          "first_different_step": 26
+        },
+        {
+          "name": "e18-dev-estuaries-008",
+          "family": "estuaries",
+          "before": "EMPTY",
+          "after": "EMPTY",
+          "step_delta": 0,
+          "first_different_step": null
+        },
+        {
+          "name": "e18-dev-chambers-004",
+          "family": "chambers",
+          "before": "SUCCESS",
+          "after": "SUCCESS",
+          "step_delta": -4,
+          "first_different_step": 2
+        },
+        {
+          "name": "e18-dev-baffles-008",
+          "family": "baffles",
+          "before": "BROKEN",
+          "after": "BROKEN",
+          "step_delta": 0,
+          "first_different_step": 13
+        },
+        {
+          "name": "e18-dev-baffles-004",
+          "family": "baffles",
+          "before": "EMPTY",
+          "after": "EMPTY",
+          "step_delta": 0,
+          "first_different_step": 13
+        },
+        {
+          "name": "e18-dev-chambers-002",
+          "family": "chambers",
+          "before": "SUCCESS",
+          "after": "SUCCESS",
+          "step_delta": -1,
+          "first_different_step": 10
+        },
+        {
+          "name": "e18-dev-hubs-005",
+          "family": "hubs",
+          "before": "EMPTY",
+          "after": "EMPTY",
+          "step_delta": 0,
+          "first_different_step": 105
+        },
+        {
+          "name": "e18-dev-rings-001",
+          "family": "rings",
+          "before": "SUCCESS",
+          "after": "SUCCESS",
+          "step_delta": 0,
+          "first_different_step": null
+        },
+        {
+          "name": "e18-dev-islands-002",
+          "family": "islands",
+          "before": "SUCCESS",
+          "after": "SUCCESS",
+          "step_delta": 0,
+          "first_different_step": null
+        },
+        {
+          "name": "e18-dev-estuaries-009",
+          "family": "estuaries",
+          "before": "SUCCESS",
+          "after": "SUCCESS",
+          "step_delta": 0,
+          "first_different_step": null
+        },
+        {
+          "name": "e18-dev-caverns-003",
+          "family": "caverns",
+          "before": "SUCCESS",
+          "after": "SUCCESS",
+          "step_delta": -1,
+          "first_different_step": 2
+        },
+        {
+          "name": "e18-dev-terraces-007",
+          "family": "terraces",
+          "before": "EMPTY",
+          "after": "EMPTY",
+          "step_delta": 0,
+          "first_different_step": 31
+        },
+        {
+          "name": "e18-dev-baffles-005",
+          "family": "baffles",
+          "before": "EMPTY",
+          "after": "EMPTY",
+          "step_delta": 0,
+          "first_different_step": 2
+        },
+        {
+          "name": "e18-dev-hubs-010",
+          "family": "hubs",
+          "before": "SUCCESS",
+          "after": "SUCCESS",
+          "step_delta": -2,
+          "first_different_step": 32
+        },
+        {
+          "name": "e18-dev-terraces-003",
+          "family": "terraces",
+          "before": "SUCCESS",
+          "after": "SUCCESS",
+          "step_delta": 0,
+          "first_different_step": null
+        },
+        {
+          "name": "e18-dev-rings-004",
+          "family": "rings",
+          "before": "BROKEN",
+          "after": "BROKEN",
+          "step_delta": 0,
+          "first_different_step": 31
+        },
+        {
+          "name": "e18-dev-islands-003",
+          "family": "islands",
+          "before": "EMPTY",
+          "after": "EMPTY",
+          "step_delta": 0,
+          "first_different_step": 39
+        },
+        {
+          "name": "e18-dev-chambers-010",
+          "family": "chambers",
+          "before": "SUCCESS",
+          "after": "SUCCESS",
+          "step_delta": -4,
+          "first_different_step": 13
+        },
+        {
+          "name": "e18-dev-mazes-006",
+          "family": "mazes",
+          "before": "EMPTY",
+          "after": "EMPTY",
+          "step_delta": 0,
+          "first_different_step": null
+        },
+        {
+          "name": "e18-dev-chambers-006",
+          "family": "chambers",
+          "before": "EMPTY",
+          "after": "EMPTY",
+          "step_delta": 0,
+          "first_different_step": 13
+        },
+        {
+          "name": "e18-dev-islands-009",
+          "family": "islands",
+          "before": "SUCCESS",
+          "after": "SUCCESS",
+          "step_delta": 0,
+          "first_different_step": null
+        },
+        {
+          "name": "e18-dev-mazes-010",
+          "family": "mazes",
+          "before": "EMPTY",
+          "after": "EMPTY",
+          "step_delta": 0,
+          "first_different_step": 39
+        },
+        {
+          "name": "e18-dev-estuaries-010",
+          "family": "estuaries",
+          "before": "SUCCESS",
+          "after": "SUCCESS",
+          "step_delta": 0,
+          "first_different_step": null
+        },
+        {
+          "name": "e18-dev-estuaries-004",
+          "family": "estuaries",
+          "before": "BROKEN",
+          "after": "BROKEN",
+          "step_delta": 0,
+          "first_different_step": 14
+        },
+        {
+          "name": "e18-dev-mazes-001",
+          "family": "mazes",
+          "before": "EMPTY",
+          "after": "EMPTY",
+          "step_delta": 0,
+          "first_different_step": 32
+        },
+        {
+          "name": "e18-dev-estuaries-001",
+          "family": "estuaries",
+          "before": "BROKEN",
+          "after": "BROKEN",
+          "step_delta": 0,
+          "first_different_step": null
+        },
+        {
+          "name": "e18-dev-hubs-006",
+          "family": "hubs",
+          "before": "BROKEN",
+          "after": "BROKEN",
+          "step_delta": 0,
+          "first_different_step": null
+        },
+        {
+          "name": "e18-dev-trees-002",
+          "family": "trees",
+          "before": "EMPTY",
+          "after": "EMPTY",
+          "step_delta": 0,
+          "first_different_step": 36
+        },
+        {
+          "name": "e18-dev-hubs-004",
+          "family": "hubs",
+          "before": "BROKEN",
+          "after": "BROKEN",
+          "step_delta": 0,
+          "first_different_step": 26
+        },
+        {
+          "name": "e18-dev-estuaries-003",
+          "family": "estuaries",
+          "before": "SUCCESS",
+          "after": "SUCCESS",
+          "step_delta": 0,
+          "first_different_step": null
+        },
+        {
+          "name": "e18-dev-trees-003",
+          "family": "trees",
+          "before": "EMPTY",
+          "after": "EMPTY",
+          "step_delta": 0,
+          "first_different_step": 31
+        },
+        {
+          "name": "e18-dev-islands-004",
+          "family": "islands",
+          "before": "BROKEN",
+          "after": "BROKEN",
+          "step_delta": 0,
+          "first_different_step": null
+        },
+        {
+          "name": "e18-dev-terraces-010",
+          "family": "terraces",
+          "before": "EMPTY",
+          "after": "EMPTY",
+          "step_delta": 0,
+          "first_different_step": 63
+        },
+        {
+          "name": "e18-dev-estuaries-007",
+          "family": "estuaries",
+          "before": "SUCCESS",
+          "after": "SUCCESS",
+          "step_delta": -14,
+          "first_different_step": 14
+        },
+        {
+          "name": "e18-dev-rings-002",
+          "family": "rings",
+          "before": "BROKEN",
+          "after": "BROKEN",
+          "step_delta": 0,
+          "first_different_step": null
+        },
+        {
+          "name": "e18-dev-terraces-001",
+          "family": "terraces",
+          "before": "SUCCESS",
+          "after": "SUCCESS",
+          "step_delta": 10,
+          "first_different_step": 31
+        },
+        {
+          "name": "e18-dev-mazes-005",
+          "family": "mazes",
+          "before": "EMPTY",
+          "after": "SUCCESS",
+          "step_delta": 74,
+          "first_different_step": 25
+        },
+        {
+          "name": "e18-dev-mazes-003",
+          "family": "mazes",
+          "before": "EMPTY",
+          "after": "EMPTY",
+          "step_delta": 0,
+          "first_different_step": null
+        },
+        {
+          "name": "e18-dev-mazes-004",
+          "family": "mazes",
+          "before": "EMPTY",
+          "after": "EMPTY",
+          "step_delta": 0,
+          "first_different_step": 32
+        },
+        {
+          "name": "e18-dev-terraces-009",
+          "family": "terraces",
+          "before": "EMPTY",
+          "after": "EMPTY",
+          "step_delta": 0,
+          "first_different_step": null
+        },
+        {
+          "name": "e18-dev-rings-003",
+          "family": "rings",
+          "before": "EMPTY",
+          "after": "EMPTY",
+          "step_delta": 0,
+          "first_different_step": null
+        },
+        {
+          "name": "e18-dev-terraces-002",
+          "family": "terraces",
+          "before": "EMPTY",
+          "after": "EMPTY",
+          "step_delta": 0,
+          "first_different_step": null
+        },
+        {
+          "name": "e18-dev-trees-010",
+          "family": "trees",
+          "before": "EMPTY",
+          "after": "EMPTY",
+          "step_delta": 0,
+          "first_different_step": 39
+        },
+        {
+          "name": "e18-dev-mazes-002",
+          "family": "mazes",
+          "before": "EMPTY",
+          "after": "EMPTY",
+          "step_delta": 0,
+          "first_different_step": null
+        },
+        {
+          "name": "e18-dev-caverns-001",
+          "family": "caverns",
+          "before": "EMPTY",
+          "after": "SUCCESS",
+          "step_delta": 44,
+          "first_different_step": 36
+        },
+        {
+          "name": "e18-dev-trees-005",
+          "family": "trees",
+          "before": "SUCCESS",
+          "after": "SUCCESS",
+          "step_delta": -10,
+          "first_different_step": 31
+        },
+        {
+          "name": "e18-dev-baffles-002",
+          "family": "baffles",
+          "before": "BROKEN",
+          "after": "BROKEN",
+          "step_delta": 0,
+          "first_different_step": 2
+        },
+        {
+          "name": "e18-dev-baffles-006",
+          "family": "baffles",
+          "before": "BROKEN",
+          "after": "BROKEN",
+          "step_delta": 0,
+          "first_different_step": 13
+        },
+        {
+          "name": "e18-dev-baffles-009",
+          "family": "baffles",
+          "before": "SUCCESS",
+          "after": "SUCCESS",
+          "step_delta": -2,
+          "first_different_step": 2
+        },
+        {
+          "name": "e18-dev-mazes-008",
+          "family": "mazes",
+          "before": "BROKEN",
+          "after": "BROKEN",
+          "step_delta": 0,
+          "first_different_step": 31
+        }
+      ]
+    }
+  },
+  "four_seed_results": {
+    "S01": {
+      "230301": {
+        "score": 51,
+        "winner_steps": 3481,
+        "terminal_cycles": 0
+      },
+      "230302": {
+        "score": 60,
+        "winner_steps": 4291,
+        "terminal_cycles": 0
+      },
+      "230303": {
+        "score": 56,
+        "winner_steps": 3935,
+        "terminal_cycles": 0
+      },
+      "230304": {
+        "score": 46,
+        "winner_steps": 2648,
+        "terminal_cycles": 0
+      }
+    },
+    "S03-08": {
+      "230301": {
+        "score": 52,
+        "winner_steps": 3399,
+        "terminal_cycles": 0
+      },
+      "230302": {
+        "score": 60,
+        "winner_steps": 4153,
+        "terminal_cycles": 0
+      },
+      "230303": {
+        "score": 56,
+        "winner_steps": 3829,
+        "terminal_cycles": 0
+      },
+      "230304": {
+        "score": 50,
+        "winner_steps": 3168,
+        "terminal_cycles": 0
+      }
+    },
+    "S03-16": {
+      "230301": {
+        "score": 54,
+        "winner_steps": 3960,
+        "terminal_cycles": 0
+      },
+      "230302": {
+        "score": 62,
+        "winner_steps": 4425,
+        "terminal_cycles": 0
+      },
+      "230303": {
+        "score": 56,
+        "winner_steps": 3796,
+        "terminal_cycles": 0
+      },
+      "230304": {
+        "score": 52,
+        "winner_steps": 3418,
+        "terminal_cycles": 0
+      }
+    },
+    "S03-24": {
+      "230301": {
+        "score": 56,
+        "winner_steps": 4028,
+        "terminal_cycles": 0
+      },
+      "230302": {
+        "score": 61,
+        "winner_steps": 4269,
+        "terminal_cycles": 0
+      },
+      "230303": {
+        "score": 56,
+        "winner_steps": 3760,
+        "terminal_cycles": 0
+      },
+      "230304": {
+        "score": 52,
+        "winner_steps": 3402,
+        "terminal_cycles": 0
+      }
+    }
+  },
+  "fresh_revisits": 126
+}

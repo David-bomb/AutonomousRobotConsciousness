@@ -1,0 +1,168 @@
+{
+  "variants": {
+    "init": {
+      "n": 100,
+      "success": 54,
+      "steps": 5293,
+      "status": {
+        "SUCCESS": 54,
+        "BROKEN": 18,
+        "EMPTY": 28
+      },
+      "families": {
+        "baffles": 3,
+        "caverns": 7,
+        "chambers": 6,
+        "estuaries": 8,
+        "hubs": 7,
+        "islands": 7,
+        "mazes": 3,
+        "rings": 6,
+        "terraces": 5,
+        "trees": 2
+      }
+    },
+    "A": {
+      "n": 100,
+      "success": 48,
+      "steps": 5397,
+      "status": {
+        "BROKEN": 26,
+        "EMPTY": 26,
+        "SUCCESS": 48
+      },
+      "families": {
+        "baffles": 3,
+        "caverns": 6,
+        "chambers": 4,
+        "estuaries": 7,
+        "hubs": 7,
+        "islands": 6,
+        "mazes": 3,
+        "rings": 6,
+        "terraces": 2,
+        "trees": 4
+      }
+    },
+    "B": {
+      "n": 100,
+      "success": 46,
+      "steps": 5821,
+      "status": {
+        "BROKEN": 25,
+        "EMPTY": 29,
+        "SUCCESS": 46
+      },
+      "families": {
+        "baffles": 5,
+        "caverns": 7,
+        "chambers": 5,
+        "estuaries": 6,
+        "hubs": 6,
+        "islands": 7,
+        "mazes": 1,
+        "rings": 5,
+        "terraces": 2,
+        "trees": 2
+      }
+    },
+    "RL": {
+      "n": 100,
+      "success": 47,
+      "steps": 5844,
+      "status": {
+        "BROKEN": 25,
+        "EMPTY": 28,
+        "SUCCESS": 47
+      },
+      "families": {
+        "baffles": 5,
+        "caverns": 7,
+        "chambers": 5,
+        "estuaries": 6,
+        "hubs": 6,
+        "islands": 7,
+        "mazes": 1,
+        "rings": 5,
+        "terraces": 2,
+        "trees": 3
+      }
+    }
+  },
+  "paired": {
+    "init-A": {
+      "gains": [
+        "e18-dev-hubs-001",
+        "e18-dev-mazes-009",
+        "e18-dev-trees-003",
+        "e18-dev-trees-010",
+        "e18-dev-baffles-009"
+      ],
+      "losses": [
+        "e18-dev-terraces-006",
+        "e18-dev-caverns-009",
+        "e18-dev-chambers-003",
+        "e18-dev-islands-010",
+        "e18-dev-chambers-007",
+        "e18-dev-hubs-003",
+        "e18-dev-estuaries-004",
+        "e18-dev-terraces-010",
+        "e18-dev-mazes-005",
+        "e18-dev-terraces-002",
+        "e18-dev-baffles-002"
+      ],
+      "different_tapes": 76
+    },
+    "init-B": {
+      "gains": [
+        "e18-dev-baffles-005",
+        "e18-dev-chambers-006",
+        "e18-dev-trees-003",
+        "e18-dev-baffles-009"
+      ],
+      "losses": [
+        "e18-dev-terraces-006",
+        "e18-dev-terraces-008",
+        "e18-dev-chambers-003",
+        "e18-dev-trees-001",
+        "e18-dev-rings-007",
+        "e18-dev-chambers-007",
+        "e18-dev-estuaries-006",
+        "e18-dev-hubs-003",
+        "e18-dev-estuaries-004",
+        "e18-dev-terraces-010",
+        "e18-dev-mazes-005",
+        "e18-dev-mazes-008"
+      ],
+      "different_tapes": 82
+    },
+    "A-B": {
+      "gains": [
+        "e18-dev-caverns-009",
+        "e18-dev-islands-010",
+        "e18-dev-baffles-005",
+        "e18-dev-chambers-006",
+        "e18-dev-terraces-002",
+        "e18-dev-baffles-002"
+      ],
+      "losses": [
+        "e18-dev-terraces-008",
+        "e18-dev-hubs-001",
+        "e18-dev-mazes-009",
+        "e18-dev-trees-001",
+        "e18-dev-rings-007",
+        "e18-dev-estuaries-006",
+        "e18-dev-trees-010",
+        "e18-dev-mazes-008"
+      ],
+      "different_tapes": 59
+    },
+    "B-RL": {
+      "gains": [
+        "e18-dev-trees-006"
+      ],
+      "losses": [],
+      "different_tapes": 18
+    }
+  }
+}

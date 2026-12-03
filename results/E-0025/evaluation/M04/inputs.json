@@ -1,0 +1,59 @@
+{
+  "receipt": {
+    "arm": "E-0025",
+    "run": "M04",
+    "actor": "E-0025/policy_impl.py",
+    "weights": "E-0025/runs/M03/frozen.pt",
+    "reference": "E-0025/runs/M03/rl-04.jsonl",
+    "selected": "rl-04",
+    "score_target_tiebreak": {
+      "rl-04": [
+        54,
+        1,
+        -4
+      ],
+      "rl-08": [
+        54,
+        1,
+        -8
+      ]
+    },
+    "inputs": {
+      "E-0018/policy.py": "7ba3f58990515b438311ffe8f4e29a269bb67523e71633712cd5ffa7adedaa2e",
+      "E-0025/run.py": "7d84a9f261d66178c7e1e5e9dddb0a1e503c82aa1f9155c29c11ba7519851c93",
+      "E-0025/policy_impl.py": "7247e5c72a87264a82ca3782aefa7bba74f4de87c6797ea90b42d634adc5c053",
+      "E-0025/route_base.py": "5ba8578c5382e425d5068a6c57364ec3c7bb3a99c7bdfa8242a96c6de9cf0fcd",
+      "E-0025/lattice.cpp": "c9af9058878e3cfa6a63fc6089f86e6cbe24b466c1027e832f2d3a7e4c8a4eee",
+      "E-0025/lattice.dll": "bc3ad01f6f9508292d995764b9b9d368e7c21c1e0d161ad1c667e18f29d6c38c",
+      "E-0020/itinerary/runs/I02/frozen.pt": "2af54dc966afba669530c439c99c49d401a46135a79ec8ceb58b01f6f01df695",
+      "E-0025/runs/M03/rl-04.jsonl": "e5e2b909e7854ace811ce18d28f9deaed2cf87436525f0a70c3e22dfbdc8bab7",
+      "E-0025/runs/M03/frozen.pt": "d317a5eed2a0e03c62cb4d8138f1b6fcf64b1ed58c2938bda1b7d0f1e34136e5"
+    }
+  },
+  "driver": "e51687fb07b79ea9b80e748e0c27694d0a3153b9bb47e9d731d6780a30e3df75",
+  "python": "3.13.2",
+  "torch": "2.8.0+cu129",
+  "numpy": "2.2.6",
+  "scipy": "1.17.1",
+  "device": "cpu",
+  "threads": 1,
+  "interop_threads": 1,
+  "dev_sha256": "c4dc05ceba00c75b70904efadc36bfd6a0fbb7fc3574ae751117041fe33c3537",
+  "order": [
+    "NORTH",
+    "EAST",
+    "SOUTH",
+    "WEST",
+    "NE",
+    "SE",
+    "SW",
+    "NW"
+  ],
+  "physics": {
+    "levels": "6b100178a475715d90399ca3aa9cf32530981d94af2ceaa0b6467bb6a247a842",
+    "environment": "1c735a6ea91ef7bbcf68f17487974c42a35dc06f2fd53b2a7899bf344712372b",
+    "interface": "71009a026fe9825b31c66f416bd0ae7e8fa21f780d08e42ac5b1ab3d7aab662f",
+    "memory": "026f40914da9f29b687b181884c11dcd1ba521a8b8aa06b4292e90f1bdb67b57",
+    "grid": "e0e0e0a3bc7912a2d08f68210d980cafe78aa810bd7a68bc9d57461d9661d867"
+  }
+}

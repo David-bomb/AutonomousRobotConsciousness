@@ -1,0 +1,59 @@
+{
+  "seed": 180012,
+  "python": "3.13.2 (tags/v3.13.2:4f8bb39, Feb  4 2025, 15:23:48) [MSC v.1942 64 bit (AMD64)]",
+  "unique_geometries": 600,
+  "rejections": {
+    "initial stock cannot realize intended class": 41,
+    "stock between services unverified": 7
+  },
+  "splits": {
+    "train": {
+      "total": 500,
+      "families": {
+        "rings": 50,
+        "estuaries": 50,
+        "chambers": 50,
+        "trees": 50,
+        "terraces": 50,
+        "mazes": 50,
+        "islands": 50,
+        "caverns": 50,
+        "hubs": 50,
+        "baffles": 50
+      },
+      "service_required": {
+        "none": 84,
+        "FR": 156,
+        "F": 132,
+        "R": 128
+      },
+      "station_pairs": 100,
+      "exposed_boundary": 372,
+      "sha256": "e219d33909baff8134ad24dd7023ff5c9e851e8911ed26eef3fed9782b05ee65"
+    },
+    "dev": {
+      "total": 100,
+      "families": {
+        "rings": 10,
+        "estuaries": 10,
+        "chambers": 10,
+        "trees": 10,
+        "terraces": 10,
+        "mazes": 10,
+        "islands": 10,
+        "caverns": 10,
+        "hubs": 10,
+        "baffles": 10
+      },
+      "service_required": {
+        "none": 15,
+        "FR": 32,
+        "F": 33,
+        "R": 20
+      },
+      "station_pairs": 100,
+      "exposed_boundary": 71,
+      "sha256": "c4dc05ceba00c75b70904efadc36bfd6a0fbb7fc3574ae751117041fe33c3537"
+    }
+  }
+}

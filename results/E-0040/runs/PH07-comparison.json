@@ -1,0 +1,610 @@
+{
+  "scores": {
+    "PH07s": {
+      "T00": {
+        "SUCCESS": 14,
+        "EMPTY": 8,
+        "BROKEN": 9,
+        "LIMIT": 1
+      },
+      "T01": {
+        "EMPTY": 10,
+        "SUCCESS": 18,
+        "BROKEN": 4
+      }
+    },
+    "PH07r": {
+      "T00": {
+        "SUCCESS": 15,
+        "BROKEN": 9,
+        "EMPTY": 7,
+        "LIMIT": 1
+      },
+      "T01": {
+        "EMPTY": 10,
+        "SUCCESS": 18,
+        "BROKEN": 4
+      }
+    },
+    "PH07a": {
+      "T00": {
+        "SUCCESS": 15,
+        "BROKEN": 8,
+        "EMPTY": 8,
+        "LIMIT": 1
+      },
+      "T01": {
+        "EMPTY": 9,
+        "SUCCESS": 18,
+        "BROKEN": 5
+      }
+    }
+  },
+  "pairs": {
+    "PH00 -> PH07s": {
+      "T00": {
+        "gain": [
+          "e20-t00-train-baffles-261",
+          "e20-t00-train-estuaries-148"
+        ],
+        "loss": [],
+        "changed": 6,
+        "first": [
+          {
+            "name": "e20-t00-train-mazes-007",
+            "step": 30,
+            "from_move": "1",
+            "to_move": "3",
+            "before": "SUCCESS",
+            "after": "SUCCESS"
+          },
+          {
+            "name": "e20-t00-train-baffles-261",
+            "step": 18,
+            "from_move": "7",
+            "to_move": "4",
+            "before": "EMPTY",
+            "after": "SUCCESS"
+          },
+          {
+            "name": "e20-t00-train-estuaries-148",
+            "step": 4,
+            "from_move": "0",
+            "to_move": "3",
+            "before": "EMPTY",
+            "after": "SUCCESS"
+          },
+          {
+            "name": "e20-t00-train-mazes-143",
+            "step": 29,
+            "from_move": "2",
+            "to_move": "0",
+            "before": "EMPTY",
+            "after": "EMPTY"
+          },
+          {
+            "name": "e20-t00-train-chambers-155",
+            "step": 21,
+            "from_move": "6",
+            "to_move": "2",
+            "before": "LIMIT",
+            "after": "LIMIT"
+          },
+          {
+            "name": "e20-t00-train-mazes-093",
+            "step": 15,
+            "from_move": "1",
+            "to_move": "0",
+            "before": "BROKEN",
+            "after": "BROKEN"
+          }
+        ],
+        "net": 2
+      },
+      "T01": {
+        "gain": [
+          "e20-t01-train-mazes-397"
+        ],
+        "loss": [],
+        "changed": 8,
+        "first": [
+          {
+            "name": "e20-t01-train-mazes-397",
+            "step": 9,
+            "from_move": "0",
+            "to_move": "3",
+            "before": "BROKEN",
+            "after": "SUCCESS"
+          },
+          {
+            "name": "e20-t01-train-caverns-209",
+            "step": 5,
+            "from_move": "5",
+            "to_move": "4",
+            "before": "SUCCESS",
+            "after": "SUCCESS"
+          },
+          {
+            "name": "e20-t01-train-trees-716",
+            "step": 4,
+            "from_move": "2",
+            "to_move": "3",
+            "before": "BROKEN",
+            "after": "EMPTY"
+          },
+          {
+            "name": "e20-t01-train-trees-562",
+            "step": 1,
+            "from_move": "3",
+            "to_move": "0",
+            "before": "SUCCESS",
+            "after": "SUCCESS"
+          },
+          {
+            "name": "e20-t01-train-trees-362",
+            "step": 8,
+            "from_move": "2",
+            "to_move": "3",
+            "before": "SUCCESS",
+            "after": "SUCCESS"
+          },
+          {
+            "name": "e20-t01-train-chambers-672",
+            "step": 0,
+            "from_move": "6",
+            "to_move": "3",
+            "before": "SUCCESS",
+            "after": "SUCCESS"
+          },
+          {
+            "name": "e20-t01-train-trees-054",
+            "step": 113,
+            "from_move": "0",
+            "to_move": "1",
+            "before": "SUCCESS",
+            "after": "SUCCESS"
+          },
+          {
+            "name": "e20-t01-train-chambers-113",
+            "step": 2,
+            "from_move": "4",
+            "to_move": "6",
+            "before": "SUCCESS",
+            "after": "SUCCESS"
+          }
+        ],
+        "net": 1
+      }
+    },
+    "PH07s -> PH07r": {
+      "T00": {
+        "gain": [
+          "e20-t00-train-chambers-208"
+        ],
+        "loss": [],
+        "changed": 8,
+        "first": [
+          {
+            "name": "e20-t00-train-chambers-208",
+            "step": 9,
+            "from_move": "7",
+            "to_move": "0",
+            "before": "EMPTY",
+            "after": "SUCCESS"
+          },
+          {
+            "name": "e20-t00-train-terraces-283",
+            "step": 23,
+            "from_move": "0",
+            "to_move": "2",
+            "before": "BROKEN",
+            "after": "BROKEN"
+          },
+          {
+            "name": "e20-t00-train-trees-027",
+            "step": 45,
+            "from_move": "3",
+            "to_move": "2",
+            "before": "SUCCESS",
+            "after": "SUCCESS"
+          },
+          {
+            "name": "e20-t00-train-mazes-143",
+            "step": 0,
+            "from_move": "1",
+            "to_move": "3",
+            "before": "EMPTY",
+            "after": "EMPTY"
+          },
+          {
+            "name": "e20-t00-train-chambers-155",
+            "step": 43,
+            "from_move": "1",
+            "to_move": "4",
+            "before": "LIMIT",
+            "after": "LIMIT"
+          },
+          {
+            "name": "e20-t00-train-chambers-022",
+            "step": 13,
+            "from_move": "3",
+            "to_move": "7",
+            "before": "SUCCESS",
+            "after": "SUCCESS"
+          },
+          {
+            "name": "e20-t00-train-caverns-051",
+            "step": 11,
+            "from_move": "0",
+            "to_move": "7",
+            "before": "SUCCESS",
+            "after": "SUCCESS"
+          },
+          {
+            "name": "e20-t00-train-mazes-008",
+            "step": 31,
+            "from_move": "0",
+            "to_move": "1",
+            "before": "BROKEN",
+            "after": "BROKEN"
+          }
+        ],
+        "net": 1
+      },
+      "T01": {
+        "gain": [],
+        "loss": [],
+        "changed": 5,
+        "first": [
+          {
+            "name": "e20-t01-train-baffles-573",
+            "step": 43,
+            "from_move": "4",
+            "to_move": "0",
+            "before": "SUCCESS",
+            "after": "SUCCESS"
+          },
+          {
+            "name": "e20-t01-train-chambers-230",
+            "step": 6,
+            "from_move": "3",
+            "to_move": "6",
+            "before": "SUCCESS",
+            "after": "SUCCESS"
+          },
+          {
+            "name": "e20-t01-train-trees-562",
+            "step": 16,
+            "from_move": "1",
+            "to_move": "3",
+            "before": "SUCCESS",
+            "after": "SUCCESS"
+          },
+          {
+            "name": "e20-t01-train-trees-054",
+            "step": 113,
+            "from_move": "1",
+            "to_move": "0",
+            "before": "SUCCESS",
+            "after": "SUCCESS"
+          },
+          {
+            "name": "e20-t01-train-chambers-113",
+            "step": 26,
+            "from_move": "7",
+            "to_move": "4",
+            "before": "SUCCESS",
+            "after": "SUCCESS"
+          }
+        ],
+        "net": 0
+      }
+    },
+    "PH00 -> PH07r": {
+      "T00": {
+        "gain": [
+          "e20-t00-train-chambers-208",
+          "e20-t00-train-baffles-261",
+          "e20-t00-train-estuaries-148"
+        ],
+        "loss": [],
+        "changed": 12,
+        "first": [
+          {
+            "name": "e20-t00-train-mazes-007",
+            "step": 30,
+            "from_move": "1",
+            "to_move": "3",
+            "before": "SUCCESS",
+            "after": "SUCCESS"
+          },
+          {
+            "name": "e20-t00-train-chambers-208",
+            "step": 9,
+            "from_move": "7",
+            "to_move": "0",
+            "before": "EMPTY",
+            "after": "SUCCESS"
+          },
+          {
+            "name": "e20-t00-train-terraces-283",
+            "step": 23,
+            "from_move": "0",
+            "to_move": "2",
+            "before": "BROKEN",
+            "after": "BROKEN"
+          },
+          {
+            "name": "e20-t00-train-trees-027",
+            "step": 45,
+            "from_move": "3",
+            "to_move": "2",
+            "before": "SUCCESS",
+            "after": "SUCCESS"
+          },
+          {
+            "name": "e20-t00-train-baffles-261",
+            "step": 18,
+            "from_move": "7",
+            "to_move": "4",
+            "before": "EMPTY",
+            "after": "SUCCESS"
+          },
+          {
+            "name": "e20-t00-train-estuaries-148",
+            "step": 4,
+            "from_move": "0",
+            "to_move": "3",
+            "before": "EMPTY",
+            "after": "SUCCESS"
+          },
+          {
+            "name": "e20-t00-train-mazes-143",
+            "step": 0,
+            "from_move": "1",
+            "to_move": "3",
+            "before": "EMPTY",
+            "after": "EMPTY"
+          },
+          {
+            "name": "e20-t00-train-chambers-155",
+            "step": 21,
+            "from_move": "6",
+            "to_move": "2",
+            "before": "LIMIT",
+            "after": "LIMIT"
+          },
+          {
+            "name": "e20-t00-train-mazes-093",
+            "step": 15,
+            "from_move": "1",
+            "to_move": "0",
+            "before": "BROKEN",
+            "after": "BROKEN"
+          },
+          {
+            "name": "e20-t00-train-chambers-022",
+            "step": 13,
+            "from_move": "3",
+            "to_move": "7",
+            "before": "SUCCESS",
+            "after": "SUCCESS"
+          },
+          {
+            "name": "e20-t00-train-caverns-051",
+            "step": 11,
+            "from_move": "0",
+            "to_move": "7",
+            "before": "SUCCESS",
+            "after": "SUCCESS"
+          },
+          {
+            "name": "e20-t00-train-mazes-008",
+            "step": 31,
+            "from_move": "0",
+            "to_move": "1",
+            "before": "BROKEN",
+            "after": "BROKEN"
+          }
+        ],
+        "net": 3
+      },
+      "T01": {
+        "gain": [
+          "e20-t01-train-mazes-397"
+        ],
+        "loss": [],
+        "changed": 9,
+        "first": [
+          {
+            "name": "e20-t01-train-baffles-573",
+            "step": 43,
+            "from_move": "4",
+            "to_move": "0",
+            "before": "SUCCESS",
+            "after": "SUCCESS"
+          },
+          {
+            "name": "e20-t01-train-chambers-230",
+            "step": 6,
+            "from_move": "3",
+            "to_move": "6",
+            "before": "SUCCESS",
+            "after": "SUCCESS"
+          },
+          {
+            "name": "e20-t01-train-mazes-397",
+            "step": 9,
+            "from_move": "0",
+            "to_move": "3",
+            "before": "BROKEN",
+            "after": "SUCCESS"
+          },
+          {
+            "name": "e20-t01-train-caverns-209",
+            "step": 5,
+            "from_move": "5",
+            "to_move": "4",
+            "before": "SUCCESS",
+            "after": "SUCCESS"
+          },
+          {
+            "name": "e20-t01-train-trees-716",
+            "step": 4,
+            "from_move": "2",
+            "to_move": "3",
+            "before": "BROKEN",
+            "after": "EMPTY"
+          },
+          {
+            "name": "e20-t01-train-trees-562",
+            "step": 1,
+            "from_move": "3",
+            "to_move": "0",
+            "before": "SUCCESS",
+            "after": "SUCCESS"
+          },
+          {
+            "name": "e20-t01-train-trees-362",
+            "step": 8,
+            "from_move": "2",
+            "to_move": "3",
+            "before": "SUCCESS",
+            "after": "SUCCESS"
+          },
+          {
+            "name": "e20-t01-train-chambers-672",
+            "step": 0,
+            "from_move": "6",
+            "to_move": "3",
+            "before": "SUCCESS",
+            "after": "SUCCESS"
+          },
+          {
+            "name": "e20-t01-train-chambers-113",
+            "step": 2,
+            "from_move": "4",
+            "to_move": "6",
+            "before": "SUCCESS",
+            "after": "SUCCESS"
+          }
+        ],
+        "net": 1
+      }
+    },
+    "PH07a -> PH07r": {
+      "T00": {
+        "gain": [],
+        "loss": [],
+        "changed": 5,
+        "first": [
+          {
+            "name": "e20-t00-train-caverns-156",
+            "step": 2,
+            "from_move": "5",
+            "to_move": "1",
+            "before": "SUCCESS",
+            "after": "SUCCESS"
+          },
+          {
+            "name": "e20-t00-train-mazes-143",
+            "step": 1,
+            "from_move": "3",
+            "to_move": "2",
+            "before": "EMPTY",
+            "after": "EMPTY"
+          },
+          {
+            "name": "e20-t00-train-chambers-155",
+            "step": 21,
+            "from_move": "6",
+            "to_move": "2",
+            "before": "LIMIT",
+            "after": "LIMIT"
+          },
+          {
+            "name": "e20-t00-train-mazes-093",
+            "step": 15,
+            "from_move": "1",
+            "to_move": "0",
+            "before": "BROKEN",
+            "after": "BROKEN"
+          },
+          {
+            "name": "e20-t00-train-mazes-008",
+            "step": 0,
+            "from_move": "3",
+            "to_move": "1",
+            "before": "EMPTY",
+            "after": "BROKEN"
+          }
+        ],
+        "net": 0
+      },
+      "T01": {
+        "gain": [],
+        "loss": [],
+        "changed": 7,
+        "first": [
+          {
+            "name": "e20-t01-train-estuaries-098",
+            "step": 20,
+            "from_move": "0",
+            "to_move": "2",
+            "before": "SUCCESS",
+            "after": "SUCCESS"
+          },
+          {
+            "name": "e20-t01-train-caverns-209",
+            "step": 6,
+            "from_move": "1",
+            "to_move": "5",
+            "before": "SUCCESS",
+            "after": "SUCCESS"
+          },
+          {
+            "name": "e20-t01-train-trees-716",
+            "step": 4,
+            "from_move": "2",
+            "to_move": "3",
+            "before": "BROKEN",
+            "after": "EMPTY"
+          },
+          {
+            "name": "e20-t01-train-trees-562",
+            "step": 1,
+            "from_move": "3",
+            "to_move": "0",
+            "before": "SUCCESS",
+            "after": "SUCCESS"
+          },
+          {
+            "name": "e20-t01-train-chambers-672",
+            "step": 0,
+            "from_move": "6",
+            "to_move": "3",
+            "before": "SUCCESS",
+            "after": "SUCCESS"
+          },
+          {
+            "name": "e20-t01-train-trees-540",
+            "step": 11,
+            "from_move": "2",
+            "to_move": "1",
+            "before": "BROKEN",
+            "after": "BROKEN"
+          },
+          {
+            "name": "e20-t01-train-chambers-113",
+            "step": 24,
+            "from_move": "1",
+            "to_move": "6",
+            "before": "SUCCESS",
+            "after": "SUCCESS"
+          }
+        ],
+        "net": 0
+      }
+    }
+  }
+}

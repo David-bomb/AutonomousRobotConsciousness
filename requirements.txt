@@ -1,0 +1,10 @@
+# -*- coding: utf-8 -*-
+# Версии из рабочего окружения проекта (Python 3.13.2).
+numpy==2.2.6
+scipy==1.17.1
+
+Pillow
+
+# Ограничение загрузки процессора при прогонах E-0010 в Windows.
+psutil ; sys_platform == "win32"
+pywin32 ; sys_platform == "win32"

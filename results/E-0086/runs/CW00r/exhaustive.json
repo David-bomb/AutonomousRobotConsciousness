@@ -1,0 +1,2259 @@
+[
+  {
+    "case": "ring",
+    "address_kind": "B",
+    "address": [
+      4,
+      2
+    ],
+    "obs": {
+      "memory": [
+        "..?..",
+        ".###.",
+        ".###B",
+        ".###.",
+        "..?.."
+      ],
+      "window": [
+        "#.#",
+        "#.#",
+        "#.#"
+      ],
+      "position": [
+        0,
+        2
+      ],
+      "dx": 4,
+      "dy": 0,
+      "fuel_distance": null,
+      "repair_distance": null,
+      "last_move": null,
+      "moved": null
+    },
+    "exact": {
+      "nodes": 4,
+      "boards": 4,
+      "universal_yes": 0,
+      "universal_no": 0,
+      "complete": true,
+      "budget_exhausted": false,
+      "modes": {
+        "both": {
+          "accepted": 4,
+          "unreachable_or_at_address": 1,
+          "distinct_sets": [
+            1,
+            4,
+            5
+          ],
+          "pruned": 0,
+          "kind": "strong",
+          "yes_mask": 5,
+          "no_mask": 255,
+          "pair": [
+            [
+              1,
+              [
+                ".....",
+                ".###.",
+                ".###B",
+                ".###.",
+                "..#.."
+              ],
+              [
+                null,
+                null
+              ]
+            ],
+            [
+              4,
+              [
+                "..#..",
+                ".###.",
+                ".###B",
+                ".###.",
+                "....."
+              ],
+              [
+                null,
+                null
+              ]
+            ]
+          ]
+        },
+        "F": {
+          "accepted": 4,
+          "unreachable_or_at_address": 1,
+          "distinct_sets": [
+            1,
+            4,
+            5
+          ],
+          "pruned": 0,
+          "kind": "strong",
+          "yes_mask": 5,
+          "no_mask": 255,
+          "pair": [
+            [
+              1,
+              [
+                ".....",
+                ".###.",
+                ".###B",
+                ".###.",
+                "..#.."
+              ],
+              [
+                null,
+                null
+              ]
+            ],
+            [
+              4,
+              [
+                "..#..",
+                ".###.",
+                ".###B",
+                ".###.",
+                "....."
+              ],
+              [
+                null,
+                null
+              ]
+            ]
+          ]
+        },
+        "R": {
+          "accepted": 4,
+          "unreachable_or_at_address": 1,
+          "distinct_sets": [
+            1,
+            4,
+            5
+          ],
+          "pruned": 0,
+          "kind": "strong",
+          "yes_mask": 5,
+          "no_mask": 255,
+          "pair": [
+            [
+              1,
+              [
+                ".....",
+                ".###.",
+                ".###B",
+                ".###.",
+                "..#.."
+              ],
+              [
+                null,
+                null
+              ]
+            ],
+            [
+              4,
+              [
+                "..#..",
+                ".###.",
+                ".###B",
+                ".###.",
+                "....."
+              ],
+              [
+                null,
+                null
+              ]
+            ]
+          ]
+        },
+        "none": {
+          "accepted": 4,
+          "unreachable_or_at_address": 1,
+          "distinct_sets": [
+            1,
+            4,
+            5
+          ],
+          "pruned": 0,
+          "kind": "strong",
+          "yes_mask": 5,
+          "no_mask": 255,
+          "pair": [
+            [
+              1,
+              [
+                ".....",
+                ".###.",
+                ".###B",
+                ".###.",
+                "..#.."
+              ],
+              [
+                null,
+                null
+              ]
+            ],
+            [
+              4,
+              [
+                "..#..",
+                ".###.",
+                ".###B",
+                ".###.",
+                "....."
+              ],
+              [
+                null,
+                null
+              ]
+            ]
+          ]
+        }
+      }
+    }
+  },
+  {
+    "case": "tied_diagonals",
+    "address_kind": "B",
+    "address": [
+      4,
+      4
+    ],
+    "obs": {
+      "memory": [
+        "...F?",
+        "....R",
+        "...?.",
+        "...?F",
+        "..?.B"
+      ],
+      "window": [
+        "...",
+        "...",
+        "..."
+      ],
+      "position": [
+        1,
+        1
+      ],
+      "dx": 3,
+      "dy": 3,
+      "fuel_distance": 2,
+      "repair_distance": 3,
+      "last_move": null,
+      "moved": null
+    },
+    "exact": {
+      "nodes": 16,
+      "boards": 16,
+      "universal_yes": 0,
+      "universal_no": 0,
+      "complete": true,
+      "budget_exhausted": false,
+      "modes": {
+        "both": {
+          "accepted": 16,
+          "unreachable_or_at_address": 0,
+          "distinct_sets": [
+            18,
+            32,
+            36,
+            50,
+            100,
+            118
+          ],
+          "pruned": 0,
+          "kind": "strong",
+          "yes_mask": 118,
+          "no_mask": 255,
+          "pair": [
+            [
+              18,
+              [
+                "...F#",
+                "....R",
+                "...#.",
+                "...#F",
+                "..#.B"
+              ],
+              [
+                2,
+                3
+              ]
+            ],
+            [
+              36,
+              [
+                "...F#",
+                "....R",
+                "...#.",
+                "....F",
+                "..#.B"
+              ],
+              [
+                2,
+                3
+              ]
+            ]
+          ]
+        },
+        "F": {
+          "accepted": 16,
+          "unreachable_or_at_address": 0,
+          "distinct_sets": [
+            18,
+            32,
+            36,
+            50,
+            100,
+            118
+          ],
+          "pruned": 0,
+          "kind": "strong",
+          "yes_mask": 118,
+          "no_mask": 255,
+          "pair": [
+            [
+              18,
+              [
+                "...F#",
+                "....R",
+                "...#.",
+                "...#F",
+                "..#.B"
+              ],
+              [
+                2,
+                3
+              ]
+            ],
+            [
+              36,
+              [
+                "...F#",
+                "....R",
+                "...#.",
+                "....F",
+                "..#.B"
+              ],
+              [
+                2,
+                3
+              ]
+            ]
+          ]
+        },
+        "R": {
+          "accepted": 16,
+          "unreachable_or_at_address": 0,
+          "distinct_sets": [
+            18,
+            32,
+            36,
+            50,
+            100,
+            118
+          ],
+          "pruned": 0,
+          "kind": "strong",
+          "yes_mask": 118,
+          "no_mask": 255,
+          "pair": [
+            [
+              18,
+              [
+                "...F#",
+                "....R",
+                "...#.",
+                "...#F",
+                "..#.B"
+              ],
+              [
+                2,
+                3
+              ]
+            ],
+            [
+              36,
+              [
+                "...F#",
+                "....R",
+                "...#.",
+                "....F",
+                "..#.B"
+              ],
+              [
+                2,
+                3
+              ]
+            ]
+          ]
+        },
+        "none": {
+          "accepted": 16,
+          "unreachable_or_at_address": 0,
+          "distinct_sets": [
+            18,
+            32,
+            36,
+            50,
+            100,
+            118
+          ],
+          "pruned": 0,
+          "kind": "strong",
+          "yes_mask": 118,
+          "no_mask": 255,
+          "pair": [
+            [
+              18,
+              [
+                "...F#",
+                "....R",
+                "...#.",
+                "...#F",
+                "..#.B"
+              ],
+              [
+                2,
+                3
+              ]
+            ],
+            [
+              36,
+              [
+                "...F#",
+                "....R",
+                "...#.",
+                "....F",
+                "..#.B"
+              ],
+              [
+                2,
+                3
+              ]
+            ]
+          ]
+        }
+      }
+    }
+  },
+  {
+    "case": "tied_diagonals",
+    "address_kind": "F",
+    "address": [
+      3,
+      0
+    ],
+    "obs": {
+      "memory": [
+        "...F?",
+        "....R",
+        "...?.",
+        "...?F",
+        "..?.B"
+      ],
+      "window": [
+        "...",
+        "...",
+        "..."
+      ],
+      "position": [
+        1,
+        1
+      ],
+      "dx": 3,
+      "dy": 3,
+      "fuel_distance": 2,
+      "repair_distance": 3,
+      "last_move": null,
+      "moved": null
+    },
+    "exact": {
+      "nodes": 16,
+      "boards": 16,
+      "universal_yes": 18,
+      "universal_no": 237,
+      "complete": true,
+      "budget_exhausted": false,
+      "modes": {
+        "both": {
+          "accepted": 16,
+          "unreachable_or_at_address": 0,
+          "distinct_sets": [
+            18
+          ],
+          "pruned": 0,
+          "kind": "no_pair",
+          "yes_mask": 18,
+          "no_mask": 237,
+          "pair": []
+        },
+        "F": {
+          "accepted": 16,
+          "unreachable_or_at_address": 0,
+          "distinct_sets": [
+            18
+          ],
+          "pruned": 0,
+          "kind": "no_pair",
+          "yes_mask": 18,
+          "no_mask": 237,
+          "pair": []
+        },
+        "R": {
+          "accepted": 16,
+          "unreachable_or_at_address": 0,
+          "distinct_sets": [
+            18
+          ],
+          "pruned": 0,
+          "kind": "no_pair",
+          "yes_mask": 18,
+          "no_mask": 237,
+          "pair": []
+        },
+        "none": {
+          "accepted": 16,
+          "unreachable_or_at_address": 0,
+          "distinct_sets": [
+            18
+          ],
+          "pruned": 0,
+          "kind": "no_pair",
+          "yes_mask": 18,
+          "no_mask": 237,
+          "pair": []
+        }
+      }
+    }
+  },
+  {
+    "case": "tied_diagonals",
+    "address_kind": "R",
+    "address": [
+      4,
+      1
+    ],
+    "obs": {
+      "memory": [
+        "...F?",
+        "....R",
+        "...?.",
+        "...?F",
+        "..?.B"
+      ],
+      "window": [
+        "...",
+        "...",
+        "..."
+      ],
+      "position": [
+        1,
+        1
+      ],
+      "dx": 3,
+      "dy": 3,
+      "fuel_distance": 2,
+      "repair_distance": 3,
+      "last_move": null,
+      "moved": null
+    },
+    "exact": {
+      "nodes": 16,
+      "boards": 16,
+      "universal_yes": 18,
+      "universal_no": 205,
+      "complete": true,
+      "budget_exhausted": false,
+      "modes": {
+        "both": {
+          "accepted": 16,
+          "unreachable_or_at_address": 0,
+          "distinct_sets": [
+            18,
+            50
+          ],
+          "pruned": 0,
+          "kind": "weak",
+          "yes_mask": 50,
+          "no_mask": 237,
+          "pair": [
+            [
+              18,
+              [
+                "...F#",
+                "....R",
+                "...#.",
+                "...#F",
+                "..#.B"
+              ],
+              [
+                2,
+                3
+              ]
+            ],
+            [
+              50,
+              [
+                "...F#",
+                "....R",
+                ".....",
+                "...#F",
+                "..#.B"
+              ],
+              [
+                2,
+                3
+              ]
+            ]
+          ]
+        },
+        "F": {
+          "accepted": 16,
+          "unreachable_or_at_address": 0,
+          "distinct_sets": [
+            18,
+            50
+          ],
+          "pruned": 0,
+          "kind": "weak",
+          "yes_mask": 50,
+          "no_mask": 237,
+          "pair": [
+            [
+              18,
+              [
+                "...F#",
+                "....R",
+                "...#.",
+                "...#F",
+                "..#.B"
+              ],
+              [
+                2,
+                3
+              ]
+            ],
+            [
+              50,
+              [
+                "...F#",
+                "....R",
+                ".....",
+                "...#F",
+                "..#.B"
+              ],
+              [
+                2,
+                3
+              ]
+            ]
+          ]
+        },
+        "R": {
+          "accepted": 16,
+          "unreachable_or_at_address": 0,
+          "distinct_sets": [
+            18,
+            50
+          ],
+          "pruned": 0,
+          "kind": "weak",
+          "yes_mask": 50,
+          "no_mask": 237,
+          "pair": [
+            [
+              18,
+              [
+                "...F#",
+                "....R",
+                "...#.",
+                "...#F",
+                "..#.B"
+              ],
+              [
+                2,
+                3
+              ]
+            ],
+            [
+              50,
+              [
+                "...F#",
+                "....R",
+                ".....",
+                "...#F",
+                "..#.B"
+              ],
+              [
+                2,
+                3
+              ]
+            ]
+          ]
+        },
+        "none": {
+          "accepted": 16,
+          "unreachable_or_at_address": 0,
+          "distinct_sets": [
+            18,
+            50
+          ],
+          "pruned": 0,
+          "kind": "weak",
+          "yes_mask": 50,
+          "no_mask": 237,
+          "pair": [
+            [
+              18,
+              [
+                "...F#",
+                "....R",
+                "...#.",
+                "...#F",
+                "..#.B"
+              ],
+              [
+                2,
+                3
+              ]
+            ],
+            [
+              50,
+              [
+                "...F#",
+                "....R",
+                ".....",
+                "...#F",
+                "..#.B"
+              ],
+              [
+                2,
+                3
+              ]
+            ]
+          ]
+        }
+      }
+    }
+  },
+  {
+    "case": "none_blocked",
+    "address_kind": "B",
+    "address": [
+      3,
+      2
+    ],
+    "obs": {
+      "memory": [
+        ".#FR",
+        ".###",
+        "..?B"
+      ],
+      "window": [
+        "###",
+        "#.#",
+        "#.#"
+      ],
+      "position": [
+        0,
+        0
+      ],
+      "dx": 3,
+      "dy": 2,
+      "fuel_distance": null,
+      "repair_distance": null,
+      "last_move": [
+        1,
+        0
+      ],
+      "moved": false
+    },
+    "exact": {
+      "nodes": 2,
+      "boards": 2,
+      "universal_yes": 0,
+      "universal_no": 0,
+      "complete": true,
+      "budget_exhausted": false,
+      "modes": {
+        "both": {
+          "accepted": 2,
+          "unreachable_or_at_address": 1,
+          "distinct_sets": [
+            4
+          ],
+          "pruned": 0,
+          "kind": "no_pair",
+          "yes_mask": 4,
+          "no_mask": 251,
+          "pair": []
+        },
+        "F": {
+          "accepted": 2,
+          "unreachable_or_at_address": 1,
+          "distinct_sets": [
+            4
+          ],
+          "pruned": 0,
+          "kind": "no_pair",
+          "yes_mask": 4,
+          "no_mask": 251,
+          "pair": []
+        },
+        "R": {
+          "accepted": 2,
+          "unreachable_or_at_address": 1,
+          "distinct_sets": [
+            4
+          ],
+          "pruned": 0,
+          "kind": "no_pair",
+          "yes_mask": 4,
+          "no_mask": 251,
+          "pair": []
+        },
+        "none": {
+          "accepted": 2,
+          "unreachable_or_at_address": 1,
+          "distinct_sets": [
+            4
+          ],
+          "pruned": 0,
+          "kind": "no_pair",
+          "yes_mask": 4,
+          "no_mask": 251,
+          "pair": []
+        }
+      }
+    }
+  },
+  {
+    "case": "none_blocked",
+    "address_kind": "F",
+    "address": [
+      2,
+      0
+    ],
+    "obs": {
+      "memory": [
+        ".#FR",
+        ".###",
+        "..?B"
+      ],
+      "window": [
+        "###",
+        "#.#",
+        "#.#"
+      ],
+      "position": [
+        0,
+        0
+      ],
+      "dx": 3,
+      "dy": 2,
+      "fuel_distance": null,
+      "repair_distance": null,
+      "last_move": [
+        1,
+        0
+      ],
+      "moved": false
+    },
+    "exact": {
+      "nodes": 2,
+      "boards": 2,
+      "universal_yes": 0,
+      "universal_no": 0,
+      "complete": true,
+      "budget_exhausted": false,
+      "modes": {
+        "both": {
+          "accepted": 2,
+          "unreachable_or_at_address": 2,
+          "distinct_sets": [],
+          "pruned": 0,
+          "kind": "no_pair",
+          "yes_mask": 0,
+          "no_mask": 0,
+          "pair": []
+        },
+        "F": {
+          "accepted": 2,
+          "unreachable_or_at_address": 2,
+          "distinct_sets": [],
+          "pruned": 0,
+          "kind": "no_pair",
+          "yes_mask": 0,
+          "no_mask": 0,
+          "pair": []
+        },
+        "R": {
+          "accepted": 2,
+          "unreachable_or_at_address": 2,
+          "distinct_sets": [],
+          "pruned": 0,
+          "kind": "no_pair",
+          "yes_mask": 0,
+          "no_mask": 0,
+          "pair": []
+        },
+        "none": {
+          "accepted": 2,
+          "unreachable_or_at_address": 2,
+          "distinct_sets": [],
+          "pruned": 0,
+          "kind": "no_pair",
+          "yes_mask": 0,
+          "no_mask": 0,
+          "pair": []
+        }
+      }
+    }
+  },
+  {
+    "case": "none_blocked",
+    "address_kind": "R",
+    "address": [
+      3,
+      0
+    ],
+    "obs": {
+      "memory": [
+        ".#FR",
+        ".###",
+        "..?B"
+      ],
+      "window": [
+        "###",
+        "#.#",
+        "#.#"
+      ],
+      "position": [
+        0,
+        0
+      ],
+      "dx": 3,
+      "dy": 2,
+      "fuel_distance": null,
+      "repair_distance": null,
+      "last_move": [
+        1,
+        0
+      ],
+      "moved": false
+    },
+    "exact": {
+      "nodes": 2,
+      "boards": 2,
+      "universal_yes": 0,
+      "universal_no": 0,
+      "complete": true,
+      "budget_exhausted": false,
+      "modes": {
+        "both": {
+          "accepted": 2,
+          "unreachable_or_at_address": 2,
+          "distinct_sets": [],
+          "pruned": 0,
+          "kind": "no_pair",
+          "yes_mask": 0,
+          "no_mask": 0,
+          "pair": []
+        },
+        "F": {
+          "accepted": 2,
+          "unreachable_or_at_address": 2,
+          "distinct_sets": [],
+          "pruned": 0,
+          "kind": "no_pair",
+          "yes_mask": 0,
+          "no_mask": 0,
+          "pair": []
+        },
+        "R": {
+          "accepted": 2,
+          "unreachable_or_at_address": 2,
+          "distinct_sets": [],
+          "pruned": 0,
+          "kind": "no_pair",
+          "yes_mask": 0,
+          "no_mask": 0,
+          "pair": []
+        },
+        "none": {
+          "accepted": 2,
+          "unreachable_or_at_address": 2,
+          "distinct_sets": [],
+          "pruned": 0,
+          "kind": "no_pair",
+          "yes_mask": 0,
+          "no_mask": 0,
+          "pair": []
+        }
+      }
+    }
+  },
+  {
+    "case": "zero_and_B_support",
+    "address_kind": "B",
+    "address": [
+      1,
+      1
+    ],
+    "obs": {
+      "memory": [
+        "F.?",
+        ".B.",
+        "..R",
+        "?.F"
+      ],
+      "window": [
+        "###",
+        "#F.",
+        "#.B"
+      ],
+      "position": [
+        0,
+        0
+      ],
+      "dx": 1,
+      "dy": 1,
+      "fuel_distance": 0,
+      "repair_distance": 2,
+      "last_move": null,
+      "moved": null
+    },
+    "exact": {
+      "nodes": 4,
+      "boards": 4,
+      "universal_yes": 32,
+      "universal_no": 223,
+      "complete": true,
+      "budget_exhausted": false,
+      "modes": {
+        "both": {
+          "accepted": 4,
+          "unreachable_or_at_address": 0,
+          "distinct_sets": [
+            32
+          ],
+          "pruned": 0,
+          "kind": "no_pair",
+          "yes_mask": 32,
+          "no_mask": 223,
+          "pair": []
+        },
+        "F": {
+          "accepted": 4,
+          "unreachable_or_at_address": 0,
+          "distinct_sets": [
+            32
+          ],
+          "pruned": 0,
+          "kind": "no_pair",
+          "yes_mask": 32,
+          "no_mask": 223,
+          "pair": []
+        },
+        "R": {
+          "accepted": 4,
+          "unreachable_or_at_address": 0,
+          "distinct_sets": [
+            32
+          ],
+          "pruned": 0,
+          "kind": "no_pair",
+          "yes_mask": 32,
+          "no_mask": 223,
+          "pair": []
+        },
+        "none": {
+          "accepted": 4,
+          "unreachable_or_at_address": 0,
+          "distinct_sets": [
+            32
+          ],
+          "pruned": 0,
+          "kind": "no_pair",
+          "yes_mask": 32,
+          "no_mask": 223,
+          "pair": []
+        }
+      }
+    }
+  },
+  {
+    "case": "zero_and_B_support",
+    "address_kind": "F",
+    "address": [
+      0,
+      0
+    ],
+    "obs": {
+      "memory": [
+        "F.?",
+        ".B.",
+        "..R",
+        "?.F"
+      ],
+      "window": [
+        "###",
+        "#F.",
+        "#.B"
+      ],
+      "position": [
+        0,
+        0
+      ],
+      "dx": 1,
+      "dy": 1,
+      "fuel_distance": 0,
+      "repair_distance": 2,
+      "last_move": null,
+      "moved": null
+    },
+    "exact": {
+      "nodes": 4,
+      "boards": 4,
+      "universal_yes": 0,
+      "universal_no": 0,
+      "complete": true,
+      "budget_exhausted": false,
+      "modes": {
+        "both": {
+          "accepted": 4,
+          "unreachable_or_at_address": 4,
+          "distinct_sets": [],
+          "pruned": 0,
+          "kind": "no_pair",
+          "yes_mask": 0,
+          "no_mask": 0,
+          "pair": []
+        },
+        "F": {
+          "accepted": 4,
+          "unreachable_or_at_address": 4,
+          "distinct_sets": [],
+          "pruned": 0,
+          "kind": "no_pair",
+          "yes_mask": 0,
+          "no_mask": 0,
+          "pair": []
+        },
+        "R": {
+          "accepted": 4,
+          "unreachable_or_at_address": 4,
+          "distinct_sets": [],
+          "pruned": 0,
+          "kind": "no_pair",
+          "yes_mask": 0,
+          "no_mask": 0,
+          "pair": []
+        },
+        "none": {
+          "accepted": 4,
+          "unreachable_or_at_address": 4,
+          "distinct_sets": [],
+          "pruned": 0,
+          "kind": "no_pair",
+          "yes_mask": 0,
+          "no_mask": 0,
+          "pair": []
+        }
+      }
+    }
+  },
+  {
+    "case": "zero_and_B_support",
+    "address_kind": "R",
+    "address": [
+      2,
+      2
+    ],
+    "obs": {
+      "memory": [
+        "F.?",
+        ".B.",
+        "..R",
+        "?.F"
+      ],
+      "window": [
+        "###",
+        "#F.",
+        "#.B"
+      ],
+      "position": [
+        0,
+        0
+      ],
+      "dx": 1,
+      "dy": 1,
+      "fuel_distance": 0,
+      "repair_distance": 2,
+      "last_move": null,
+      "moved": null
+    },
+    "exact": {
+      "nodes": 4,
+      "boards": 4,
+      "universal_yes": 4,
+      "universal_no": 249,
+      "complete": true,
+      "budget_exhausted": false,
+      "modes": {
+        "both": {
+          "accepted": 4,
+          "unreachable_or_at_address": 0,
+          "distinct_sets": [
+            4,
+            6
+          ],
+          "pruned": 0,
+          "kind": "weak",
+          "yes_mask": 6,
+          "no_mask": 251,
+          "pair": [
+            [
+              4,
+              [
+                "F.#",
+                ".B.",
+                "..R",
+                "#.F"
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            [
+              6,
+              [
+                "F..",
+                ".B.",
+                "..R",
+                "#.F"
+              ],
+              [
+                0,
+                2
+              ]
+            ]
+          ]
+        },
+        "F": {
+          "accepted": 4,
+          "unreachable_or_at_address": 0,
+          "distinct_sets": [
+            4,
+            6
+          ],
+          "pruned": 0,
+          "kind": "weak",
+          "yes_mask": 6,
+          "no_mask": 251,
+          "pair": [
+            [
+              4,
+              [
+                "F.#",
+                ".B.",
+                "..R",
+                "#.F"
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            [
+              6,
+              [
+                "F..",
+                ".B.",
+                "..R",
+                "#.F"
+              ],
+              [
+                0,
+                2
+              ]
+            ]
+          ]
+        },
+        "R": {
+          "accepted": 4,
+          "unreachable_or_at_address": 0,
+          "distinct_sets": [
+            4,
+            6
+          ],
+          "pruned": 0,
+          "kind": "weak",
+          "yes_mask": 6,
+          "no_mask": 251,
+          "pair": [
+            [
+              4,
+              [
+                "F.#",
+                ".B.",
+                "..R",
+                "#.F"
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            [
+              6,
+              [
+                "F..",
+                ".B.",
+                "..R",
+                "#.F"
+              ],
+              [
+                0,
+                2
+              ]
+            ]
+          ]
+        },
+        "none": {
+          "accepted": 4,
+          "unreachable_or_at_address": 0,
+          "distinct_sets": [
+            4,
+            6
+          ],
+          "pruned": 0,
+          "kind": "weak",
+          "yes_mask": 6,
+          "no_mask": 251,
+          "pair": [
+            [
+              4,
+              [
+                "F.#",
+                ".B.",
+                "..R",
+                "#.F"
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            [
+              6,
+              [
+                "F..",
+                ".B.",
+                "..R",
+                "#.F"
+              ],
+              [
+                0,
+                2
+              ]
+            ]
+          ]
+        }
+      }
+    }
+  },
+  {
+    "case": "B_terminal",
+    "address_kind": "B",
+    "address": [
+      2,
+      0
+    ],
+    "obs": {
+      "memory": [
+        "..B.F",
+        "###?#",
+        "R...?"
+      ],
+      "window": [
+        "###",
+        "#..",
+        "###"
+      ],
+      "position": [
+        0,
+        0
+      ],
+      "dx": 2,
+      "dy": 0,
+      "fuel_distance": 4,
+      "repair_distance": 8,
+      "last_move": null,
+      "moved": null
+    },
+    "exact": {
+      "nodes": 4,
+      "boards": 4,
+      "universal_yes": 2,
+      "universal_no": 253,
+      "complete": true,
+      "budget_exhausted": false,
+      "modes": {
+        "both": {
+          "accepted": 2,
+          "unreachable_or_at_address": 0,
+          "distinct_sets": [
+            2
+          ],
+          "pruned": 2,
+          "kind": "no_pair",
+          "yes_mask": 2,
+          "no_mask": 253,
+          "pair": []
+        },
+        "F": {
+          "accepted": 4,
+          "unreachable_or_at_address": 0,
+          "distinct_sets": [
+            2
+          ],
+          "pruned": 0,
+          "kind": "no_pair",
+          "yes_mask": 2,
+          "no_mask": 253,
+          "pair": []
+        },
+        "R": {
+          "accepted": 2,
+          "unreachable_or_at_address": 0,
+          "distinct_sets": [
+            2
+          ],
+          "pruned": 2,
+          "kind": "no_pair",
+          "yes_mask": 2,
+          "no_mask": 253,
+          "pair": []
+        },
+        "none": {
+          "accepted": 4,
+          "unreachable_or_at_address": 0,
+          "distinct_sets": [
+            2
+          ],
+          "pruned": 0,
+          "kind": "no_pair",
+          "yes_mask": 2,
+          "no_mask": 253,
+          "pair": []
+        }
+      }
+    }
+  },
+  {
+    "case": "B_terminal",
+    "address_kind": "F",
+    "address": [
+      4,
+      0
+    ],
+    "obs": {
+      "memory": [
+        "..B.F",
+        "###?#",
+        "R...?"
+      ],
+      "window": [
+        "###",
+        "#..",
+        "###"
+      ],
+      "position": [
+        0,
+        0
+      ],
+      "dx": 2,
+      "dy": 0,
+      "fuel_distance": 4,
+      "repair_distance": 8,
+      "last_move": null,
+      "moved": null
+    },
+    "exact": {
+      "nodes": 4,
+      "boards": 4,
+      "universal_yes": 0,
+      "universal_no": 0,
+      "complete": true,
+      "budget_exhausted": false,
+      "modes": {
+        "both": {
+          "accepted": 2,
+          "unreachable_or_at_address": 2,
+          "distinct_sets": [],
+          "pruned": 2,
+          "kind": "no_pair",
+          "yes_mask": 0,
+          "no_mask": 0,
+          "pair": []
+        },
+        "F": {
+          "accepted": 4,
+          "unreachable_or_at_address": 4,
+          "distinct_sets": [],
+          "pruned": 0,
+          "kind": "no_pair",
+          "yes_mask": 0,
+          "no_mask": 0,
+          "pair": []
+        },
+        "R": {
+          "accepted": 2,
+          "unreachable_or_at_address": 2,
+          "distinct_sets": [],
+          "pruned": 2,
+          "kind": "no_pair",
+          "yes_mask": 0,
+          "no_mask": 0,
+          "pair": []
+        },
+        "none": {
+          "accepted": 4,
+          "unreachable_or_at_address": 4,
+          "distinct_sets": [],
+          "pruned": 0,
+          "kind": "no_pair",
+          "yes_mask": 0,
+          "no_mask": 0,
+          "pair": []
+        }
+      }
+    }
+  },
+  {
+    "case": "B_terminal",
+    "address_kind": "R",
+    "address": [
+      0,
+      2
+    ],
+    "obs": {
+      "memory": [
+        "..B.F",
+        "###?#",
+        "R...?"
+      ],
+      "window": [
+        "###",
+        "#..",
+        "###"
+      ],
+      "position": [
+        0,
+        0
+      ],
+      "dx": 2,
+      "dy": 0,
+      "fuel_distance": 4,
+      "repair_distance": 8,
+      "last_move": null,
+      "moved": null
+    },
+    "exact": {
+      "nodes": 4,
+      "boards": 4,
+      "universal_yes": 0,
+      "universal_no": 0,
+      "complete": true,
+      "budget_exhausted": false,
+      "modes": {
+        "both": {
+          "accepted": 2,
+          "unreachable_or_at_address": 2,
+          "distinct_sets": [],
+          "pruned": 2,
+          "kind": "no_pair",
+          "yes_mask": 0,
+          "no_mask": 0,
+          "pair": []
+        },
+        "F": {
+          "accepted": 4,
+          "unreachable_or_at_address": 4,
+          "distinct_sets": [],
+          "pruned": 0,
+          "kind": "no_pair",
+          "yes_mask": 0,
+          "no_mask": 0,
+          "pair": []
+        },
+        "R": {
+          "accepted": 2,
+          "unreachable_or_at_address": 2,
+          "distinct_sets": [],
+          "pruned": 2,
+          "kind": "no_pair",
+          "yes_mask": 0,
+          "no_mask": 0,
+          "pair": []
+        },
+        "none": {
+          "accepted": 4,
+          "unreachable_or_at_address": 4,
+          "distinct_sets": [],
+          "pruned": 0,
+          "kind": "no_pair",
+          "yes_mask": 0,
+          "no_mask": 0,
+          "pair": []
+        }
+      }
+    }
+  },
+  {
+    "case": "previous_window",
+    "address_kind": "B",
+    "address": [
+      5,
+      0
+    ],
+    "obs": {
+      "memory": [
+        "..#.?B",
+        ".....?",
+        "....FR"
+      ],
+      "window": [
+        ".#.",
+        "...",
+        "..."
+      ],
+      "position": [
+        2,
+        1
+      ],
+      "dx": 3,
+      "dy": -1,
+      "fuel_distance": 2,
+      "repair_distance": 3,
+      "last_move": [
+        1,
+        0
+      ],
+      "moved": true
+    },
+    "exact": {
+      "nodes": 4,
+      "boards": 4,
+      "universal_yes": 0,
+      "universal_no": 0,
+      "complete": true,
+      "budget_exhausted": false,
+      "modes": {
+        "both": {
+          "accepted": 4,
+          "unreachable_or_at_address": 1,
+          "distinct_sets": [
+            2,
+            34
+          ],
+          "pruned": 0,
+          "kind": "weak",
+          "yes_mask": 34,
+          "no_mask": 253,
+          "pair": [
+            [
+              2,
+              [
+                "..#..B",
+                ".....#",
+                "....FR"
+              ],
+              [
+                2,
+                3
+              ]
+            ],
+            [
+              34,
+              [
+                "..#.#B",
+                "......",
+                "....FR"
+              ],
+              [
+                2,
+                3
+              ]
+            ]
+          ]
+        },
+        "F": {
+          "accepted": 4,
+          "unreachable_or_at_address": 1,
+          "distinct_sets": [
+            2,
+            34
+          ],
+          "pruned": 0,
+          "kind": "weak",
+          "yes_mask": 34,
+          "no_mask": 253,
+          "pair": [
+            [
+              2,
+              [
+                "..#..B",
+                ".....#",
+                "....FR"
+              ],
+              [
+                2,
+                3
+              ]
+            ],
+            [
+              34,
+              [
+                "..#.#B",
+                "......",
+                "....FR"
+              ],
+              [
+                2,
+                3
+              ]
+            ]
+          ]
+        },
+        "R": {
+          "accepted": 4,
+          "unreachable_or_at_address": 1,
+          "distinct_sets": [
+            2,
+            34
+          ],
+          "pruned": 0,
+          "kind": "weak",
+          "yes_mask": 34,
+          "no_mask": 253,
+          "pair": [
+            [
+              2,
+              [
+                "..#..B",
+                ".....#",
+                "....FR"
+              ],
+              [
+                2,
+                3
+              ]
+            ],
+            [
+              34,
+              [
+                "..#.#B",
+                "......",
+                "....FR"
+              ],
+              [
+                2,
+                3
+              ]
+            ]
+          ]
+        },
+        "none": {
+          "accepted": 4,
+          "unreachable_or_at_address": 1,
+          "distinct_sets": [
+            2,
+            34
+          ],
+          "pruned": 0,
+          "kind": "weak",
+          "yes_mask": 34,
+          "no_mask": 253,
+          "pair": [
+            [
+              2,
+              [
+                "..#..B",
+                ".....#",
+                "....FR"
+              ],
+              [
+                2,
+                3
+              ]
+            ],
+            [
+              34,
+              [
+                "..#.#B",
+                "......",
+                "....FR"
+              ],
+              [
+                2,
+                3
+              ]
+            ]
+          ]
+        }
+      }
+    }
+  },
+  {
+    "case": "previous_window",
+    "address_kind": "F",
+    "address": [
+      4,
+      2
+    ],
+    "obs": {
+      "memory": [
+        "..#.?B",
+        ".....?",
+        "....FR"
+      ],
+      "window": [
+        ".#.",
+        "...",
+        "..."
+      ],
+      "position": [
+        2,
+        1
+      ],
+      "dx": 3,
+      "dy": -1,
+      "fuel_distance": 2,
+      "repair_distance": 3,
+      "last_move": [
+        1,
+        0
+      ],
+      "moved": true
+    },
+    "exact": {
+      "nodes": 4,
+      "boards": 4,
+      "universal_yes": 34,
+      "universal_no": 221,
+      "complete": true,
+      "budget_exhausted": false,
+      "modes": {
+        "both": {
+          "accepted": 4,
+          "unreachable_or_at_address": 0,
+          "distinct_sets": [
+            34
+          ],
+          "pruned": 0,
+          "kind": "no_pair",
+          "yes_mask": 34,
+          "no_mask": 221,
+          "pair": []
+        },
+        "F": {
+          "accepted": 4,
+          "unreachable_or_at_address": 0,
+          "distinct_sets": [
+            34
+          ],
+          "pruned": 0,
+          "kind": "no_pair",
+          "yes_mask": 34,
+          "no_mask": 221,
+          "pair": []
+        },
+        "R": {
+          "accepted": 4,
+          "unreachable_or_at_address": 0,
+          "distinct_sets": [
+            34
+          ],
+          "pruned": 0,
+          "kind": "no_pair",
+          "yes_mask": 34,
+          "no_mask": 221,
+          "pair": []
+        },
+        "none": {
+          "accepted": 4,
+          "unreachable_or_at_address": 0,
+          "distinct_sets": [
+            34
+          ],
+          "pruned": 0,
+          "kind": "no_pair",
+          "yes_mask": 34,
+          "no_mask": 221,
+          "pair": []
+        }
+      }
+    }
+  },
+  {
+    "case": "previous_window",
+    "address_kind": "R",
+    "address": [
+      5,
+      2
+    ],
+    "obs": {
+      "memory": [
+        "..#.?B",
+        ".....?",
+        "....FR"
+      ],
+      "window": [
+        ".#.",
+        "...",
+        "..."
+      ],
+      "position": [
+        2,
+        1
+      ],
+      "dx": 3,
+      "dy": -1,
+      "fuel_distance": 2,
+      "repair_distance": 3,
+      "last_move": [
+        1,
+        0
+      ],
+      "moved": true
+    },
+    "exact": {
+      "nodes": 4,
+      "boards": 4,
+      "universal_yes": 34,
+      "universal_no": 221,
+      "complete": true,
+      "budget_exhausted": false,
+      "modes": {
+        "both": {
+          "accepted": 4,
+          "unreachable_or_at_address": 0,
+          "distinct_sets": [
+            34
+          ],
+          "pruned": 0,
+          "kind": "no_pair",
+          "yes_mask": 34,
+          "no_mask": 221,
+          "pair": []
+        },
+        "F": {
+          "accepted": 4,
+          "unreachable_or_at_address": 0,
+          "distinct_sets": [
+            34
+          ],
+          "pruned": 0,
+          "kind": "no_pair",
+          "yes_mask": 34,
+          "no_mask": 221,
+          "pair": []
+        },
+        "R": {
+          "accepted": 4,
+          "unreachable_or_at_address": 0,
+          "distinct_sets": [
+            34
+          ],
+          "pruned": 0,
+          "kind": "no_pair",
+          "yes_mask": 34,
+          "no_mask": 221,
+          "pair": []
+        },
+        "none": {
+          "accepted": 4,
+          "unreachable_or_at_address": 0,
+          "distinct_sets": [
+            34
+          ],
+          "pruned": 0,
+          "kind": "no_pair",
+          "yes_mask": 34,
+          "no_mask": 221,
+          "pair": []
+        }
+      }
+    }
+  },
+  {
+    "case": "goal_hidden",
+    "address_kind": "B",
+    "address": [
+      5,
+      0
+    ],
+    "obs": {
+      "memory": [
+        "...???",
+        ".#.###",
+        "...F.R"
+      ],
+      "window": [
+        "#..",
+        "#.#",
+        "#.."
+      ],
+      "position": [
+        0,
+        1
+      ],
+      "dx": 5,
+      "dy": -1,
+      "fuel_distance": 4,
+      "repair_distance": 6,
+      "last_move": null,
+      "moved": null
+    },
+    "exact": {
+      "nodes": 4,
+      "boards": 4,
+      "universal_yes": 0,
+      "universal_no": 0,
+      "complete": true,
+      "budget_exhausted": false,
+      "modes": {
+        "both": {
+          "accepted": 4,
+          "unreachable_or_at_address": 3,
+          "distinct_sets": [
+            1
+          ],
+          "pruned": 0,
+          "kind": "no_pair",
+          "yes_mask": 1,
+          "no_mask": 254,
+          "pair": []
+        },
+        "F": {
+          "accepted": 4,
+          "unreachable_or_at_address": 3,
+          "distinct_sets": [
+            1
+          ],
+          "pruned": 0,
+          "kind": "no_pair",
+          "yes_mask": 1,
+          "no_mask": 254,
+          "pair": []
+        },
+        "R": {
+          "accepted": 4,
+          "unreachable_or_at_address": 3,
+          "distinct_sets": [
+            1
+          ],
+          "pruned": 0,
+          "kind": "no_pair",
+          "yes_mask": 1,
+          "no_mask": 254,
+          "pair": []
+        },
+        "none": {
+          "accepted": 4,
+          "unreachable_or_at_address": 3,
+          "distinct_sets": [
+            1
+          ],
+          "pruned": 0,
+          "kind": "no_pair",
+          "yes_mask": 1,
+          "no_mask": 254,
+          "pair": []
+        }
+      }
+    }
+  },
+  {
+    "case": "goal_hidden",
+    "address_kind": "F",
+    "address": [
+      3,
+      2
+    ],
+    "obs": {
+      "memory": [
+        "...???",
+        ".#.###",
+        "...F.R"
+      ],
+      "window": [
+        "#..",
+        "#.#",
+        "#.."
+      ],
+      "position": [
+        0,
+        1
+      ],
+      "dx": 5,
+      "dy": -1,
+      "fuel_distance": 4,
+      "repair_distance": 6,
+      "last_move": null,
+      "moved": null
+    },
+    "exact": {
+      "nodes": 4,
+      "boards": 4,
+      "universal_yes": 4,
+      "universal_no": 251,
+      "complete": true,
+      "budget_exhausted": false,
+      "modes": {
+        "both": {
+          "accepted": 4,
+          "unreachable_or_at_address": 0,
+          "distinct_sets": [
+            4
+          ],
+          "pruned": 0,
+          "kind": "no_pair",
+          "yes_mask": 4,
+          "no_mask": 251,
+          "pair": []
+        },
+        "F": {
+          "accepted": 4,
+          "unreachable_or_at_address": 0,
+          "distinct_sets": [
+            4
+          ],
+          "pruned": 0,
+          "kind": "no_pair",
+          "yes_mask": 4,
+          "no_mask": 251,
+          "pair": []
+        },
+        "R": {
+          "accepted": 4,
+          "unreachable_or_at_address": 0,
+          "distinct_sets": [
+            4
+          ],
+          "pruned": 0,
+          "kind": "no_pair",
+          "yes_mask": 4,
+          "no_mask": 251,
+          "pair": []
+        },
+        "none": {
+          "accepted": 4,
+          "unreachable_or_at_address": 0,
+          "distinct_sets": [
+            4
+          ],
+          "pruned": 0,
+          "kind": "no_pair",
+          "yes_mask": 4,
+          "no_mask": 251,
+          "pair": []
+        }
+      }
+    }
+  },
+  {
+    "case": "goal_hidden",
+    "address_kind": "R",
+    "address": [
+      5,
+      2
+    ],
+    "obs": {
+      "memory": [
+        "...???",
+        ".#.###",
+        "...F.R"
+      ],
+      "window": [
+        "#..",
+        "#.#",
+        "#.."
+      ],
+      "position": [
+        0,
+        1
+      ],
+      "dx": 5,
+      "dy": -1,
+      "fuel_distance": 4,
+      "repair_distance": 6,
+      "last_move": null,
+      "moved": null
+    },
+    "exact": {
+      "nodes": 4,
+      "boards": 4,
+      "universal_yes": 4,
+      "universal_no": 251,
+      "complete": true,
+      "budget_exhausted": false,
+      "modes": {
+        "both": {
+          "accepted": 4,
+          "unreachable_or_at_address": 0,
+          "distinct_sets": [
+            4
+          ],
+          "pruned": 0,
+          "kind": "no_pair",
+          "yes_mask": 4,
+          "no_mask": 251,
+          "pair": []
+        },
+        "F": {
+          "accepted": 4,
+          "unreachable_or_at_address": 0,
+          "distinct_sets": [
+            4
+          ],
+          "pruned": 0,
+          "kind": "no_pair",
+          "yes_mask": 4,
+          "no_mask": 251,
+          "pair": []
+        },
+        "R": {
+          "accepted": 4,
+          "unreachable_or_at_address": 0,
+          "distinct_sets": [
+            4
+          ],
+          "pruned": 0,
+          "kind": "no_pair",
+          "yes_mask": 4,
+          "no_mask": 251,
+          "pair": []
+        },
+        "none": {
+          "accepted": 4,
+          "unreachable_or_at_address": 0,
+          "distinct_sets": [
+            4
+          ],
+          "pruned": 0,
+          "kind": "no_pair",
+          "yes_mask": 4,
+          "no_mask": 251,
+          "pair": []
+        }
+      }
+    }
+  }
+]

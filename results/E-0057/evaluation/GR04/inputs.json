@@ -1,0 +1,60 @@
+{
+  "pin_sha256": "d05c64e5fad0aafb0ec8ab8066bf47d092ad6f0b7012bc5b5b7dde92d7e55a79",
+  "dev_sha256": "c4dc05ceba00c75b70904efadc36bfd6a0fbb7fc3574ae751117041fe33c3537",
+  "physics": {
+    "environment": "1c735a6ea91ef7bbcf68f17487974c42a35dc06f2fd53b2a7899bf344712372b",
+    "levels": "6b100178a475715d90399ca3aa9cf32530981d94af2ceaa0b6467bb6a247a842",
+    "interface": "71009a026fe9825b31c66f416bd0ae7e8fa21f780d08e42ac5b1ab3d7aab662f",
+    "memory": "026f40914da9f29b687b181884c11dcd1ba521a8b8aa06b4292e90f1bdb67b57",
+    "grid": "e0e0e0a3bc7912a2d08f68210d980cafe78aa810bd7a68bc9d57461d9661d867"
+  },
+  "pins": {
+    "experiment": "E-0057",
+    "run": "GR04",
+    "module": "policy_impl.py",
+    "weights": "runs/GR02t/step-08.pt",
+    "reference": "runs/GR03/rl-08.jsonl",
+    "reference_sha256": "3d35ddcbbefc212b675df3af28061fe421737d92a9f8ba189355b456ab8574f7",
+    "runtime": {
+      "results/E-0057/policy_impl.py": "56d5fad217dfd5090bba41826434b08190f63814f42a06a4b24fa75117f07b9f",
+      "results/E-0057/grammar.py": "5e4dc9b775635c0877ad4b54fee548809058ca21ab110baafa00553c4fee91de",
+      "results/E-0057/guard_base.py": "b39c81692f1b8dfeaa0b6e44706900ff12da2b575e29dade0d3d6c4e238c89c9",
+      "results/E-0057/direction_base.py": "d3b03df32a7997ac8f5c56dc60cf50bc413bf0a7a53ae1db1285e40379d324d3",
+      "results/E-0057/route_base.py": "5ba8578c5382e425d5068a6c57364ec3c7bb3a99c7bdfa8242a96c6de9cf0fcd",
+      "results/E-0018/policy.py": "7ba3f58990515b438311ffe8f4e29a269bb67523e71633712cd5ffa7adedaa2e",
+      "results/E-0057/runs/GR02t/step-08.pt": "315ffb68b8240077a3414c6b3277c57e6ff0863c85150dc02b0841c923fd1c6c"
+    },
+    "selection": {
+      "winner": 8,
+      "ranking": [
+        [
+          -64,
+          4179,
+          8,
+          "315ffb68b8240077a3414c6b3277c57e6ff0863c85150dc02b0841c923fd1c6c"
+        ],
+        [
+          -64,
+          4179,
+          16,
+          "d927827d4b91ceb1e918572a403ef1a1ef72d0d95e8e25f100071ea15e73bf46"
+        ],
+        [
+          -64,
+          4179,
+          24,
+          "aae85f54325c5f591ea3c3520ba24074c11193d6d21fe1b66285783651c9ff25"
+        ]
+      ],
+      "vs_initial": {
+        "gained": 0,
+        "lost": 0,
+        "identical_commands": 100
+      }
+    },
+    "runner_sha256": "363c58c43d79617e048f09e6e89438beca8eb872baa28b53db2fc5b336456d4d"
+  },
+  "torch": "2.8.0+cu129",
+  "python": "3.13.2 (tags/v3.13.2:4f8bb39, Feb  4 2025, 15:23:48) [MSC v.1942 64 bit (AMD64)]",
+  "threads": 1
+}

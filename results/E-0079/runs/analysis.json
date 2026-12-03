@@ -1,0 +1,3238 @@
+{
+  "training": {
+    "batches": 192,
+    "arms": {
+      "joint": {
+        "episodes": 3072,
+        "commands": 186697,
+        "A_wins": 831,
+        "B_wins": 907,
+        "union_wins": 986,
+        "both_wins": 752,
+        "member_0_decisions": 8328,
+        "member_0_active_gradient_examples": 517,
+        "member_1_decisions": 9627,
+        "member_1_active_gradient_examples": 593
+      },
+      "own": {
+        "episodes": 3072,
+        "commands": 212190,
+        "A_wins": 924,
+        "B_wins": 914,
+        "union_wins": 982,
+        "both_wins": 856,
+        "member_0_decisions": 17973,
+        "member_0_active_gradient_examples": 1179,
+        "member_1_decisions": 9482,
+        "member_1_active_gradient_examples": 1179
+      }
+    },
+    "cuda_peak": 69206016,
+    "positive_grad_steps": {
+      "joint-0": 185,
+      "joint-1": 190,
+      "own-0": 192,
+      "own-1": 192
+    }
+  },
+  "comparisons": {
+    "held_initial_to_joint": {
+      "gained": [
+        "e20-t01-train-chambers-766",
+        "e20-t01-train-hubs-226",
+        "e20-t01-train-islands-100",
+        "e20-t01-train-islands-260",
+        "e20-t01-train-islands-513",
+        "e20-t01-train-trees-221"
+      ],
+      "lost": [
+        "e20-t01-train-caverns-489",
+        "e20-t01-train-mazes-087"
+      ]
+    },
+    "held_initial_to_own": {
+      "gained": [],
+      "lost": []
+    },
+    "held_own_to_joint_A": {
+      "gained": [
+        "e20-t01-train-chambers-766",
+        "e20-t01-train-hubs-226",
+        "e20-t01-train-islands-100",
+        "e20-t01-train-islands-260",
+        "e20-t01-train-islands-513",
+        "e20-t01-train-rings-207",
+        "e20-t01-train-rings-461",
+        "e20-t01-train-terraces-462",
+        "e20-t01-train-terraces-597",
+        "e20-t01-train-trees-221",
+        "e20-t01-train-trees-698"
+      ],
+      "lost": [
+        "e20-t01-train-baffles-720",
+        "e20-t01-train-caverns-138",
+        "e20-t01-train-caverns-143",
+        "e20-t01-train-caverns-489",
+        "e20-t01-train-caverns-733",
+        "e20-t01-train-chambers-735",
+        "e20-t01-train-estuaries-237",
+        "e20-t01-train-islands-525",
+        "e20-t01-train-mazes-039",
+        "e20-t01-train-mazes-057",
+        "e20-t01-train-mazes-087",
+        "e20-t01-train-mazes-327",
+        "e20-t01-train-rings-053",
+        "e20-t01-train-rings-095",
+        "e20-t01-train-rings-522",
+        "e20-t01-train-terraces-747",
+        "e20-t01-train-trees-529",
+        "e20-t01-train-trees-746"
+      ]
+    },
+    "held_own_to_joint_B": {
+      "gained": [],
+      "lost": []
+    },
+    "held_own_to_joint_union": {
+      "gained": [
+        "e20-t01-train-chambers-766",
+        "e20-t01-train-hubs-226",
+        "e20-t01-train-islands-100",
+        "e20-t01-train-islands-260",
+        "e20-t01-train-islands-513",
+        "e20-t01-train-trees-221"
+      ],
+      "lost": [
+        "e20-t01-train-caverns-489",
+        "e20-t01-train-mazes-087"
+      ]
+    },
+    "held_own_to_joint_routed": {
+      "gained": [
+        "e20-t01-train-trees-221"
+      ],
+      "lost": [
+        "e20-t01-train-baffles-720",
+        "e20-t01-train-mazes-327"
+      ]
+    },
+    "dev_own_to_joint": {
+      "gained": [
+        "e18-dev-terraces-001"
+      ],
+      "lost": [
+        "e18-dev-chambers-008",
+        "e18-dev-rings-006",
+        "e18-dev-baffles-008",
+        "e18-dev-islands-002",
+        "e18-dev-mazes-001",
+        "e18-dev-hubs-004",
+        "e18-dev-trees-010",
+        "e18-dev-mazes-008"
+      ]
+    }
+  },
+  "lost_opportunities": {
+    "joint": [
+      "e20-t01-train-baffles-720",
+      "e20-t01-train-chambers-766",
+      "e20-t01-train-hubs-226",
+      "e20-t01-train-islands-100",
+      "e20-t01-train-islands-260",
+      "e20-t01-train-islands-513",
+      "e20-t01-train-mazes-327"
+    ],
+    "own": [
+      "e20-t01-train-caverns-489",
+      "e20-t01-train-mazes-087"
+    ]
+  },
+  "pair_type_transitions": {
+    "00->00": 34,
+    "11->11": 36,
+    "11->01": 16,
+    "10->00": 2,
+    "01->01": 1,
+    "00->10": 6,
+    "01->11": 5
+  },
+  "physical_member_changes": {
+    "joint": {
+      "A": {
+        "gained": [
+          "e20-t01-train-chambers-766",
+          "e20-t01-train-hubs-226",
+          "e20-t01-train-islands-100",
+          "e20-t01-train-islands-260",
+          "e20-t01-train-islands-513",
+          "e20-t01-train-rings-207",
+          "e20-t01-train-rings-461",
+          "e20-t01-train-terraces-462",
+          "e20-t01-train-terraces-597",
+          "e20-t01-train-trees-221",
+          "e20-t01-train-trees-698"
+        ],
+        "lost": [
+          "e20-t01-train-baffles-720",
+          "e20-t01-train-caverns-138",
+          "e20-t01-train-caverns-143",
+          "e20-t01-train-caverns-489",
+          "e20-t01-train-caverns-733",
+          "e20-t01-train-chambers-735",
+          "e20-t01-train-estuaries-237",
+          "e20-t01-train-islands-525",
+          "e20-t01-train-mazes-039",
+          "e20-t01-train-mazes-057",
+          "e20-t01-train-mazes-087",
+          "e20-t01-train-mazes-327",
+          "e20-t01-train-rings-053",
+          "e20-t01-train-rings-095",
+          "e20-t01-train-rings-522",
+          "e20-t01-train-terraces-747",
+          "e20-t01-train-trees-529",
+          "e20-t01-train-trees-746"
+        ],
+        "different_tapes": 81
+      },
+      "B": {
+        "gained": [],
+        "lost": [],
+        "different_tapes": 0
+      },
+      "selection": {
+        "routed": 57,
+        "best_constant": 58,
+        "over_constant": -1,
+        "correct_on_disagreements": 16,
+        "disagreements": 23
+      }
+    },
+    "own": {
+      "A": {
+        "gained": [],
+        "lost": [],
+        "different_tapes": 0
+      },
+      "B": {
+        "gained": [],
+        "lost": [],
+        "different_tapes": 0
+      },
+      "selection": {
+        "routed": 58,
+        "best_constant": 58,
+        "over_constant": 0,
+        "correct_on_disagreements": 6,
+        "disagreements": 8
+      }
+    }
+  },
+  "held_per_map": {
+    "joint": {
+      "e20-t01-train-baffles-038": {
+        "family": "baffles",
+        "A": 0,
+        "B": 0,
+        "union": 0,
+        "type": "00",
+        "same_tape": false,
+        "member": 1,
+        "routed": 0,
+        "missed": 0
+      },
+      "e20-t01-train-baffles-114": {
+        "family": "baffles",
+        "A": 1,
+        "B": 1,
+        "union": 1,
+        "type": "11",
+        "same_tape": true,
+        "member": 1,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-baffles-162": {
+        "family": "baffles",
+        "A": 0,
+        "B": 0,
+        "union": 0,
+        "type": "00",
+        "same_tape": false,
+        "member": 1,
+        "routed": 0,
+        "missed": 0
+      },
+      "e20-t01-train-baffles-332": {
+        "family": "baffles",
+        "A": 0,
+        "B": 0,
+        "union": 0,
+        "type": "00",
+        "same_tape": true,
+        "member": 1,
+        "routed": 0,
+        "missed": 0
+      },
+      "e20-t01-train-baffles-389": {
+        "family": "baffles",
+        "A": 0,
+        "B": 0,
+        "union": 0,
+        "type": "00",
+        "same_tape": false,
+        "member": 1,
+        "routed": 0,
+        "missed": 0
+      },
+      "e20-t01-train-baffles-632": {
+        "family": "baffles",
+        "A": 1,
+        "B": 1,
+        "union": 1,
+        "type": "11",
+        "same_tape": false,
+        "member": 1,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-baffles-695": {
+        "family": "baffles",
+        "A": 0,
+        "B": 0,
+        "union": 0,
+        "type": "00",
+        "same_tape": false,
+        "member": 1,
+        "routed": 0,
+        "missed": 0
+      },
+      "e20-t01-train-baffles-720": {
+        "family": "baffles",
+        "A": 0,
+        "B": 1,
+        "union": 1,
+        "type": "01",
+        "same_tape": false,
+        "member": 0,
+        "routed": 0,
+        "missed": 1
+      },
+      "e20-t01-train-baffles-729": {
+        "family": "baffles",
+        "A": 1,
+        "B": 1,
+        "union": 1,
+        "type": "11",
+        "same_tape": false,
+        "member": 1,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-baffles-753": {
+        "family": "baffles",
+        "A": 0,
+        "B": 0,
+        "union": 0,
+        "type": "00",
+        "same_tape": false,
+        "member": 1,
+        "routed": 0,
+        "missed": 0
+      },
+      "e20-t01-train-caverns-015": {
+        "family": "caverns",
+        "A": 1,
+        "B": 1,
+        "union": 1,
+        "type": "11",
+        "same_tape": false,
+        "member": 1,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-caverns-058": {
+        "family": "caverns",
+        "A": 0,
+        "B": 0,
+        "union": 0,
+        "type": "00",
+        "same_tape": true,
+        "member": 1,
+        "routed": 0,
+        "missed": 0
+      },
+      "e20-t01-train-caverns-138": {
+        "family": "caverns",
+        "A": 0,
+        "B": 1,
+        "union": 1,
+        "type": "01",
+        "same_tape": false,
+        "member": 1,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-caverns-143": {
+        "family": "caverns",
+        "A": 0,
+        "B": 1,
+        "union": 1,
+        "type": "01",
+        "same_tape": false,
+        "member": 1,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-caverns-425": {
+        "family": "caverns",
+        "A": 1,
+        "B": 1,
+        "union": 1,
+        "type": "11",
+        "same_tape": false,
+        "member": 1,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-caverns-489": {
+        "family": "caverns",
+        "A": 0,
+        "B": 0,
+        "union": 0,
+        "type": "00",
+        "same_tape": false,
+        "member": 0,
+        "routed": 0,
+        "missed": 0
+      },
+      "e20-t01-train-caverns-503": {
+        "family": "caverns",
+        "A": 1,
+        "B": 1,
+        "union": 1,
+        "type": "11",
+        "same_tape": false,
+        "member": 1,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-caverns-630": {
+        "family": "caverns",
+        "A": 1,
+        "B": 1,
+        "union": 1,
+        "type": "11",
+        "same_tape": true,
+        "member": 1,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-caverns-694": {
+        "family": "caverns",
+        "A": 0,
+        "B": 0,
+        "union": 0,
+        "type": "00",
+        "same_tape": true,
+        "member": 1,
+        "routed": 0,
+        "missed": 0
+      },
+      "e20-t01-train-caverns-733": {
+        "family": "caverns",
+        "A": 0,
+        "B": 1,
+        "union": 1,
+        "type": "01",
+        "same_tape": false,
+        "member": 1,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-chambers-001": {
+        "family": "chambers",
+        "A": 0,
+        "B": 0,
+        "union": 0,
+        "type": "00",
+        "same_tape": false,
+        "member": 1,
+        "routed": 0,
+        "missed": 0
+      },
+      "e20-t01-train-chambers-050": {
+        "family": "chambers",
+        "A": 0,
+        "B": 0,
+        "union": 0,
+        "type": "00",
+        "same_tape": false,
+        "member": 0,
+        "routed": 0,
+        "missed": 0
+      },
+      "e20-t01-train-chambers-116": {
+        "family": "chambers",
+        "A": 0,
+        "B": 0,
+        "union": 0,
+        "type": "00",
+        "same_tape": false,
+        "member": 1,
+        "routed": 0,
+        "missed": 0
+      },
+      "e20-t01-train-chambers-124": {
+        "family": "chambers",
+        "A": 0,
+        "B": 0,
+        "union": 0,
+        "type": "00",
+        "same_tape": false,
+        "member": 0,
+        "routed": 0,
+        "missed": 0
+      },
+      "e20-t01-train-chambers-604": {
+        "family": "chambers",
+        "A": 1,
+        "B": 1,
+        "union": 1,
+        "type": "11",
+        "same_tape": true,
+        "member": 1,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-chambers-617": {
+        "family": "chambers",
+        "A": 1,
+        "B": 1,
+        "union": 1,
+        "type": "11",
+        "same_tape": false,
+        "member": 0,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-chambers-628": {
+        "family": "chambers",
+        "A": 0,
+        "B": 1,
+        "union": 1,
+        "type": "01",
+        "same_tape": false,
+        "member": 1,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-chambers-735": {
+        "family": "chambers",
+        "A": 0,
+        "B": 1,
+        "union": 1,
+        "type": "01",
+        "same_tape": false,
+        "member": 1,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-chambers-758": {
+        "family": "chambers",
+        "A": 1,
+        "B": 1,
+        "union": 1,
+        "type": "11",
+        "same_tape": false,
+        "member": 1,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-chambers-766": {
+        "family": "chambers",
+        "A": 1,
+        "B": 0,
+        "union": 1,
+        "type": "10",
+        "same_tape": false,
+        "member": 1,
+        "routed": 0,
+        "missed": 1
+      },
+      "e20-t01-train-estuaries-028": {
+        "family": "estuaries",
+        "A": 1,
+        "B": 1,
+        "union": 1,
+        "type": "11",
+        "same_tape": false,
+        "member": 1,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-estuaries-168": {
+        "family": "estuaries",
+        "A": 1,
+        "B": 1,
+        "union": 1,
+        "type": "11",
+        "same_tape": false,
+        "member": 1,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-estuaries-237": {
+        "family": "estuaries",
+        "A": 0,
+        "B": 1,
+        "union": 1,
+        "type": "01",
+        "same_tape": false,
+        "member": 1,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-estuaries-262": {
+        "family": "estuaries",
+        "A": 0,
+        "B": 0,
+        "union": 0,
+        "type": "00",
+        "same_tape": false,
+        "member": 1,
+        "routed": 0,
+        "missed": 0
+      },
+      "e20-t01-train-estuaries-277": {
+        "family": "estuaries",
+        "A": 1,
+        "B": 1,
+        "union": 1,
+        "type": "11",
+        "same_tape": false,
+        "member": 1,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-estuaries-421": {
+        "family": "estuaries",
+        "A": 1,
+        "B": 1,
+        "union": 1,
+        "type": "11",
+        "same_tape": true,
+        "member": 1,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-estuaries-452": {
+        "family": "estuaries",
+        "A": 1,
+        "B": 1,
+        "union": 1,
+        "type": "11",
+        "same_tape": false,
+        "member": 0,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-estuaries-457": {
+        "family": "estuaries",
+        "A": 1,
+        "B": 1,
+        "union": 1,
+        "type": "11",
+        "same_tape": false,
+        "member": 1,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-estuaries-627": {
+        "family": "estuaries",
+        "A": 1,
+        "B": 1,
+        "union": 1,
+        "type": "11",
+        "same_tape": true,
+        "member": 0,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-estuaries-704": {
+        "family": "estuaries",
+        "A": 1,
+        "B": 1,
+        "union": 1,
+        "type": "11",
+        "same_tape": false,
+        "member": 1,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-hubs-040": {
+        "family": "hubs",
+        "A": 1,
+        "B": 1,
+        "union": 1,
+        "type": "11",
+        "same_tape": true,
+        "member": 1,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-hubs-157": {
+        "family": "hubs",
+        "A": 1,
+        "B": 1,
+        "union": 1,
+        "type": "11",
+        "same_tape": false,
+        "member": 1,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-hubs-225": {
+        "family": "hubs",
+        "A": 0,
+        "B": 0,
+        "union": 0,
+        "type": "00",
+        "same_tape": false,
+        "member": 1,
+        "routed": 0,
+        "missed": 0
+      },
+      "e20-t01-train-hubs-226": {
+        "family": "hubs",
+        "A": 1,
+        "B": 0,
+        "union": 1,
+        "type": "10",
+        "same_tape": false,
+        "member": 1,
+        "routed": 0,
+        "missed": 1
+      },
+      "e20-t01-train-hubs-242": {
+        "family": "hubs",
+        "A": 1,
+        "B": 1,
+        "union": 1,
+        "type": "11",
+        "same_tape": false,
+        "member": 1,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-hubs-255": {
+        "family": "hubs",
+        "A": 0,
+        "B": 0,
+        "union": 0,
+        "type": "00",
+        "same_tape": true,
+        "member": 1,
+        "routed": 0,
+        "missed": 0
+      },
+      "e20-t01-train-hubs-331": {
+        "family": "hubs",
+        "A": 1,
+        "B": 1,
+        "union": 1,
+        "type": "11",
+        "same_tape": false,
+        "member": 1,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-hubs-448": {
+        "family": "hubs",
+        "A": 1,
+        "B": 1,
+        "union": 1,
+        "type": "11",
+        "same_tape": false,
+        "member": 1,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-hubs-566": {
+        "family": "hubs",
+        "A": 1,
+        "B": 1,
+        "union": 1,
+        "type": "11",
+        "same_tape": true,
+        "member": 0,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-hubs-650": {
+        "family": "hubs",
+        "A": 1,
+        "B": 1,
+        "union": 1,
+        "type": "11",
+        "same_tape": true,
+        "member": 1,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-islands-100": {
+        "family": "islands",
+        "A": 1,
+        "B": 0,
+        "union": 1,
+        "type": "10",
+        "same_tape": false,
+        "member": 1,
+        "routed": 0,
+        "missed": 1
+      },
+      "e20-t01-train-islands-121": {
+        "family": "islands",
+        "A": 0,
+        "B": 0,
+        "union": 0,
+        "type": "00",
+        "same_tape": true,
+        "member": 1,
+        "routed": 0,
+        "missed": 0
+      },
+      "e20-t01-train-islands-194": {
+        "family": "islands",
+        "A": 0,
+        "B": 0,
+        "union": 0,
+        "type": "00",
+        "same_tape": false,
+        "member": 1,
+        "routed": 0,
+        "missed": 0
+      },
+      "e20-t01-train-islands-260": {
+        "family": "islands",
+        "A": 1,
+        "B": 0,
+        "union": 1,
+        "type": "10",
+        "same_tape": false,
+        "member": 1,
+        "routed": 0,
+        "missed": 1
+      },
+      "e20-t01-train-islands-513": {
+        "family": "islands",
+        "A": 1,
+        "B": 0,
+        "union": 1,
+        "type": "10",
+        "same_tape": false,
+        "member": 1,
+        "routed": 0,
+        "missed": 1
+      },
+      "e20-t01-train-islands-525": {
+        "family": "islands",
+        "A": 0,
+        "B": 1,
+        "union": 1,
+        "type": "01",
+        "same_tape": false,
+        "member": 1,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-islands-538": {
+        "family": "islands",
+        "A": 0,
+        "B": 0,
+        "union": 0,
+        "type": "00",
+        "same_tape": false,
+        "member": 1,
+        "routed": 0,
+        "missed": 0
+      },
+      "e20-t01-train-islands-541": {
+        "family": "islands",
+        "A": 1,
+        "B": 1,
+        "union": 1,
+        "type": "11",
+        "same_tape": false,
+        "member": 1,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-islands-671": {
+        "family": "islands",
+        "A": 1,
+        "B": 1,
+        "union": 1,
+        "type": "11",
+        "same_tape": false,
+        "member": 1,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-islands-707": {
+        "family": "islands",
+        "A": 1,
+        "B": 1,
+        "union": 1,
+        "type": "11",
+        "same_tape": false,
+        "member": 1,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-mazes-027": {
+        "family": "mazes",
+        "A": 0,
+        "B": 0,
+        "union": 0,
+        "type": "00",
+        "same_tape": false,
+        "member": 0,
+        "routed": 0,
+        "missed": 0
+      },
+      "e20-t01-train-mazes-028": {
+        "family": "mazes",
+        "A": 1,
+        "B": 1,
+        "union": 1,
+        "type": "11",
+        "same_tape": true,
+        "member": 1,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-mazes-039": {
+        "family": "mazes",
+        "A": 0,
+        "B": 1,
+        "union": 1,
+        "type": "01",
+        "same_tape": false,
+        "member": 1,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-mazes-057": {
+        "family": "mazes",
+        "A": 0,
+        "B": 1,
+        "union": 1,
+        "type": "01",
+        "same_tape": false,
+        "member": 1,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-mazes-078": {
+        "family": "mazes",
+        "A": 0,
+        "B": 0,
+        "union": 0,
+        "type": "00",
+        "same_tape": false,
+        "member": 1,
+        "routed": 0,
+        "missed": 0
+      },
+      "e20-t01-train-mazes-087": {
+        "family": "mazes",
+        "A": 0,
+        "B": 0,
+        "union": 0,
+        "type": "00",
+        "same_tape": false,
+        "member": 1,
+        "routed": 0,
+        "missed": 0
+      },
+      "e20-t01-train-mazes-219": {
+        "family": "mazes",
+        "A": 0,
+        "B": 0,
+        "union": 0,
+        "type": "00",
+        "same_tape": false,
+        "member": 0,
+        "routed": 0,
+        "missed": 0
+      },
+      "e20-t01-train-mazes-327": {
+        "family": "mazes",
+        "A": 0,
+        "B": 1,
+        "union": 1,
+        "type": "01",
+        "same_tape": false,
+        "member": 0,
+        "routed": 0,
+        "missed": 1
+      },
+      "e20-t01-train-mazes-635": {
+        "family": "mazes",
+        "A": 0,
+        "B": 0,
+        "union": 0,
+        "type": "00",
+        "same_tape": true,
+        "member": 1,
+        "routed": 0,
+        "missed": 0
+      },
+      "e20-t01-train-mazes-651": {
+        "family": "mazes",
+        "A": 0,
+        "B": 0,
+        "union": 0,
+        "type": "00",
+        "same_tape": true,
+        "member": 1,
+        "routed": 0,
+        "missed": 0
+      },
+      "e20-t01-train-rings-053": {
+        "family": "rings",
+        "A": 0,
+        "B": 1,
+        "union": 1,
+        "type": "01",
+        "same_tape": false,
+        "member": 1,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-rings-057": {
+        "family": "rings",
+        "A": 0,
+        "B": 0,
+        "union": 0,
+        "type": "00",
+        "same_tape": false,
+        "member": 1,
+        "routed": 0,
+        "missed": 0
+      },
+      "e20-t01-train-rings-095": {
+        "family": "rings",
+        "A": 0,
+        "B": 1,
+        "union": 1,
+        "type": "01",
+        "same_tape": false,
+        "member": 1,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-rings-207": {
+        "family": "rings",
+        "A": 1,
+        "B": 1,
+        "union": 1,
+        "type": "11",
+        "same_tape": false,
+        "member": 1,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-rings-378": {
+        "family": "rings",
+        "A": 0,
+        "B": 0,
+        "union": 0,
+        "type": "00",
+        "same_tape": false,
+        "member": 1,
+        "routed": 0,
+        "missed": 0
+      },
+      "e20-t01-train-rings-385": {
+        "family": "rings",
+        "A": 0,
+        "B": 0,
+        "union": 0,
+        "type": "00",
+        "same_tape": false,
+        "member": 1,
+        "routed": 0,
+        "missed": 0
+      },
+      "e20-t01-train-rings-461": {
+        "family": "rings",
+        "A": 1,
+        "B": 1,
+        "union": 1,
+        "type": "11",
+        "same_tape": false,
+        "member": 0,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-rings-522": {
+        "family": "rings",
+        "A": 0,
+        "B": 1,
+        "union": 1,
+        "type": "01",
+        "same_tape": false,
+        "member": 1,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-rings-525": {
+        "family": "rings",
+        "A": 1,
+        "B": 1,
+        "union": 1,
+        "type": "11",
+        "same_tape": true,
+        "member": 0,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-rings-574": {
+        "family": "rings",
+        "A": 0,
+        "B": 0,
+        "union": 0,
+        "type": "00",
+        "same_tape": false,
+        "member": 1,
+        "routed": 0,
+        "missed": 0
+      },
+      "e20-t01-train-terraces-142": {
+        "family": "terraces",
+        "A": 1,
+        "B": 1,
+        "union": 1,
+        "type": "11",
+        "same_tape": false,
+        "member": 1,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-terraces-378": {
+        "family": "terraces",
+        "A": 0,
+        "B": 0,
+        "union": 0,
+        "type": "00",
+        "same_tape": true,
+        "member": 1,
+        "routed": 0,
+        "missed": 0
+      },
+      "e20-t01-train-terraces-443": {
+        "family": "terraces",
+        "A": 1,
+        "B": 1,
+        "union": 1,
+        "type": "11",
+        "same_tape": false,
+        "member": 1,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-terraces-462": {
+        "family": "terraces",
+        "A": 1,
+        "B": 1,
+        "union": 1,
+        "type": "11",
+        "same_tape": false,
+        "member": 1,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-terraces-597": {
+        "family": "terraces",
+        "A": 1,
+        "B": 1,
+        "union": 1,
+        "type": "11",
+        "same_tape": false,
+        "member": 0,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-terraces-706": {
+        "family": "terraces",
+        "A": 1,
+        "B": 1,
+        "union": 1,
+        "type": "11",
+        "same_tape": false,
+        "member": 1,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-terraces-747": {
+        "family": "terraces",
+        "A": 0,
+        "B": 1,
+        "union": 1,
+        "type": "01",
+        "same_tape": false,
+        "member": 1,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-terraces-750": {
+        "family": "terraces",
+        "A": 1,
+        "B": 1,
+        "union": 1,
+        "type": "11",
+        "same_tape": true,
+        "member": 0,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-terraces-762": {
+        "family": "terraces",
+        "A": 1,
+        "B": 1,
+        "union": 1,
+        "type": "11",
+        "same_tape": true,
+        "member": 1,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-terraces-767": {
+        "family": "terraces",
+        "A": 0,
+        "B": 0,
+        "union": 0,
+        "type": "00",
+        "same_tape": false,
+        "member": 1,
+        "routed": 0,
+        "missed": 0
+      },
+      "e20-t01-train-trees-175": {
+        "family": "trees",
+        "A": 0,
+        "B": 0,
+        "union": 0,
+        "type": "00",
+        "same_tape": false,
+        "member": 1,
+        "routed": 0,
+        "missed": 0
+      },
+      "e20-t01-train-trees-221": {
+        "family": "trees",
+        "A": 1,
+        "B": 0,
+        "union": 1,
+        "type": "10",
+        "same_tape": false,
+        "member": 0,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-trees-227": {
+        "family": "trees",
+        "A": 0,
+        "B": 0,
+        "union": 0,
+        "type": "00",
+        "same_tape": false,
+        "member": 1,
+        "routed": 0,
+        "missed": 0
+      },
+      "e20-t01-train-trees-413": {
+        "family": "trees",
+        "A": 1,
+        "B": 1,
+        "union": 1,
+        "type": "11",
+        "same_tape": false,
+        "member": 1,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-trees-529": {
+        "family": "trees",
+        "A": 0,
+        "B": 1,
+        "union": 1,
+        "type": "01",
+        "same_tape": false,
+        "member": 1,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-trees-600": {
+        "family": "trees",
+        "A": 0,
+        "B": 0,
+        "union": 0,
+        "type": "00",
+        "same_tape": false,
+        "member": 1,
+        "routed": 0,
+        "missed": 0
+      },
+      "e20-t01-train-trees-686": {
+        "family": "trees",
+        "A": 0,
+        "B": 0,
+        "union": 0,
+        "type": "00",
+        "same_tape": true,
+        "member": 1,
+        "routed": 0,
+        "missed": 0
+      },
+      "e20-t01-train-trees-688": {
+        "family": "trees",
+        "A": 0,
+        "B": 0,
+        "union": 0,
+        "type": "00",
+        "same_tape": false,
+        "member": 1,
+        "routed": 0,
+        "missed": 0
+      },
+      "e20-t01-train-trees-698": {
+        "family": "trees",
+        "A": 1,
+        "B": 1,
+        "union": 1,
+        "type": "11",
+        "same_tape": false,
+        "member": 1,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-trees-746": {
+        "family": "trees",
+        "A": 0,
+        "B": 1,
+        "union": 1,
+        "type": "01",
+        "same_tape": false,
+        "member": 1,
+        "routed": 1,
+        "missed": 0
+      }
+    },
+    "own": {
+      "e20-t01-train-baffles-038": {
+        "family": "baffles",
+        "A": 0,
+        "B": 0,
+        "union": 0,
+        "type": "00",
+        "same_tape": true,
+        "member": 1,
+        "routed": 0,
+        "missed": 0
+      },
+      "e20-t01-train-baffles-114": {
+        "family": "baffles",
+        "A": 1,
+        "B": 1,
+        "union": 1,
+        "type": "11",
+        "same_tape": true,
+        "member": 1,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-baffles-162": {
+        "family": "baffles",
+        "A": 0,
+        "B": 0,
+        "union": 0,
+        "type": "00",
+        "same_tape": true,
+        "member": 1,
+        "routed": 0,
+        "missed": 0
+      },
+      "e20-t01-train-baffles-332": {
+        "family": "baffles",
+        "A": 0,
+        "B": 0,
+        "union": 0,
+        "type": "00",
+        "same_tape": true,
+        "member": 1,
+        "routed": 0,
+        "missed": 0
+      },
+      "e20-t01-train-baffles-389": {
+        "family": "baffles",
+        "A": 0,
+        "B": 0,
+        "union": 0,
+        "type": "00",
+        "same_tape": true,
+        "member": 1,
+        "routed": 0,
+        "missed": 0
+      },
+      "e20-t01-train-baffles-632": {
+        "family": "baffles",
+        "A": 1,
+        "B": 1,
+        "union": 1,
+        "type": "11",
+        "same_tape": true,
+        "member": 1,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-baffles-695": {
+        "family": "baffles",
+        "A": 0,
+        "B": 0,
+        "union": 0,
+        "type": "00",
+        "same_tape": true,
+        "member": 0,
+        "routed": 0,
+        "missed": 0
+      },
+      "e20-t01-train-baffles-720": {
+        "family": "baffles",
+        "A": 1,
+        "B": 1,
+        "union": 1,
+        "type": "11",
+        "same_tape": true,
+        "member": 1,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-baffles-729": {
+        "family": "baffles",
+        "A": 1,
+        "B": 1,
+        "union": 1,
+        "type": "11",
+        "same_tape": true,
+        "member": 1,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-baffles-753": {
+        "family": "baffles",
+        "A": 0,
+        "B": 0,
+        "union": 0,
+        "type": "00",
+        "same_tape": true,
+        "member": 1,
+        "routed": 0,
+        "missed": 0
+      },
+      "e20-t01-train-caverns-015": {
+        "family": "caverns",
+        "A": 1,
+        "B": 1,
+        "union": 1,
+        "type": "11",
+        "same_tape": true,
+        "member": 1,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-caverns-058": {
+        "family": "caverns",
+        "A": 0,
+        "B": 0,
+        "union": 0,
+        "type": "00",
+        "same_tape": true,
+        "member": 1,
+        "routed": 0,
+        "missed": 0
+      },
+      "e20-t01-train-caverns-138": {
+        "family": "caverns",
+        "A": 1,
+        "B": 1,
+        "union": 1,
+        "type": "11",
+        "same_tape": true,
+        "member": 1,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-caverns-143": {
+        "family": "caverns",
+        "A": 1,
+        "B": 1,
+        "union": 1,
+        "type": "11",
+        "same_tape": true,
+        "member": 1,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-caverns-425": {
+        "family": "caverns",
+        "A": 1,
+        "B": 1,
+        "union": 1,
+        "type": "11",
+        "same_tape": true,
+        "member": 1,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-caverns-489": {
+        "family": "caverns",
+        "A": 1,
+        "B": 0,
+        "union": 1,
+        "type": "10",
+        "same_tape": false,
+        "member": 1,
+        "routed": 0,
+        "missed": 1
+      },
+      "e20-t01-train-caverns-503": {
+        "family": "caverns",
+        "A": 1,
+        "B": 1,
+        "union": 1,
+        "type": "11",
+        "same_tape": true,
+        "member": 1,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-caverns-630": {
+        "family": "caverns",
+        "A": 1,
+        "B": 1,
+        "union": 1,
+        "type": "11",
+        "same_tape": true,
+        "member": 1,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-caverns-694": {
+        "family": "caverns",
+        "A": 0,
+        "B": 0,
+        "union": 0,
+        "type": "00",
+        "same_tape": true,
+        "member": 1,
+        "routed": 0,
+        "missed": 0
+      },
+      "e20-t01-train-caverns-733": {
+        "family": "caverns",
+        "A": 1,
+        "B": 1,
+        "union": 1,
+        "type": "11",
+        "same_tape": true,
+        "member": 1,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-chambers-001": {
+        "family": "chambers",
+        "A": 0,
+        "B": 0,
+        "union": 0,
+        "type": "00",
+        "same_tape": true,
+        "member": 1,
+        "routed": 0,
+        "missed": 0
+      },
+      "e20-t01-train-chambers-050": {
+        "family": "chambers",
+        "A": 0,
+        "B": 0,
+        "union": 0,
+        "type": "00",
+        "same_tape": true,
+        "member": 1,
+        "routed": 0,
+        "missed": 0
+      },
+      "e20-t01-train-chambers-116": {
+        "family": "chambers",
+        "A": 0,
+        "B": 0,
+        "union": 0,
+        "type": "00",
+        "same_tape": true,
+        "member": 1,
+        "routed": 0,
+        "missed": 0
+      },
+      "e20-t01-train-chambers-124": {
+        "family": "chambers",
+        "A": 0,
+        "B": 0,
+        "union": 0,
+        "type": "00",
+        "same_tape": true,
+        "member": 1,
+        "routed": 0,
+        "missed": 0
+      },
+      "e20-t01-train-chambers-604": {
+        "family": "chambers",
+        "A": 1,
+        "B": 1,
+        "union": 1,
+        "type": "11",
+        "same_tape": true,
+        "member": 1,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-chambers-617": {
+        "family": "chambers",
+        "A": 1,
+        "B": 1,
+        "union": 1,
+        "type": "11",
+        "same_tape": false,
+        "member": 1,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-chambers-628": {
+        "family": "chambers",
+        "A": 0,
+        "B": 1,
+        "union": 1,
+        "type": "01",
+        "same_tape": false,
+        "member": 1,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-chambers-735": {
+        "family": "chambers",
+        "A": 1,
+        "B": 1,
+        "union": 1,
+        "type": "11",
+        "same_tape": true,
+        "member": 1,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-chambers-758": {
+        "family": "chambers",
+        "A": 1,
+        "B": 1,
+        "union": 1,
+        "type": "11",
+        "same_tape": false,
+        "member": 1,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-chambers-766": {
+        "family": "chambers",
+        "A": 0,
+        "B": 0,
+        "union": 0,
+        "type": "00",
+        "same_tape": true,
+        "member": 1,
+        "routed": 0,
+        "missed": 0
+      },
+      "e20-t01-train-estuaries-028": {
+        "family": "estuaries",
+        "A": 1,
+        "B": 1,
+        "union": 1,
+        "type": "11",
+        "same_tape": true,
+        "member": 1,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-estuaries-168": {
+        "family": "estuaries",
+        "A": 1,
+        "B": 1,
+        "union": 1,
+        "type": "11",
+        "same_tape": true,
+        "member": 1,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-estuaries-237": {
+        "family": "estuaries",
+        "A": 1,
+        "B": 1,
+        "union": 1,
+        "type": "11",
+        "same_tape": false,
+        "member": 1,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-estuaries-262": {
+        "family": "estuaries",
+        "A": 0,
+        "B": 0,
+        "union": 0,
+        "type": "00",
+        "same_tape": true,
+        "member": 0,
+        "routed": 0,
+        "missed": 0
+      },
+      "e20-t01-train-estuaries-277": {
+        "family": "estuaries",
+        "A": 1,
+        "B": 1,
+        "union": 1,
+        "type": "11",
+        "same_tape": false,
+        "member": 1,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-estuaries-421": {
+        "family": "estuaries",
+        "A": 1,
+        "B": 1,
+        "union": 1,
+        "type": "11",
+        "same_tape": true,
+        "member": 1,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-estuaries-452": {
+        "family": "estuaries",
+        "A": 1,
+        "B": 1,
+        "union": 1,
+        "type": "11",
+        "same_tape": true,
+        "member": 1,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-estuaries-457": {
+        "family": "estuaries",
+        "A": 1,
+        "B": 1,
+        "union": 1,
+        "type": "11",
+        "same_tape": true,
+        "member": 1,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-estuaries-627": {
+        "family": "estuaries",
+        "A": 1,
+        "B": 1,
+        "union": 1,
+        "type": "11",
+        "same_tape": true,
+        "member": 1,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-estuaries-704": {
+        "family": "estuaries",
+        "A": 1,
+        "B": 1,
+        "union": 1,
+        "type": "11",
+        "same_tape": true,
+        "member": 1,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-hubs-040": {
+        "family": "hubs",
+        "A": 1,
+        "B": 1,
+        "union": 1,
+        "type": "11",
+        "same_tape": true,
+        "member": 1,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-hubs-157": {
+        "family": "hubs",
+        "A": 1,
+        "B": 1,
+        "union": 1,
+        "type": "11",
+        "same_tape": true,
+        "member": 1,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-hubs-225": {
+        "family": "hubs",
+        "A": 0,
+        "B": 0,
+        "union": 0,
+        "type": "00",
+        "same_tape": true,
+        "member": 0,
+        "routed": 0,
+        "missed": 0
+      },
+      "e20-t01-train-hubs-226": {
+        "family": "hubs",
+        "A": 0,
+        "B": 0,
+        "union": 0,
+        "type": "00",
+        "same_tape": true,
+        "member": 1,
+        "routed": 0,
+        "missed": 0
+      },
+      "e20-t01-train-hubs-242": {
+        "family": "hubs",
+        "A": 1,
+        "B": 1,
+        "union": 1,
+        "type": "11",
+        "same_tape": false,
+        "member": 1,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-hubs-255": {
+        "family": "hubs",
+        "A": 0,
+        "B": 0,
+        "union": 0,
+        "type": "00",
+        "same_tape": true,
+        "member": 1,
+        "routed": 0,
+        "missed": 0
+      },
+      "e20-t01-train-hubs-331": {
+        "family": "hubs",
+        "A": 1,
+        "B": 1,
+        "union": 1,
+        "type": "11",
+        "same_tape": true,
+        "member": 1,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-hubs-448": {
+        "family": "hubs",
+        "A": 1,
+        "B": 1,
+        "union": 1,
+        "type": "11",
+        "same_tape": true,
+        "member": 1,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-hubs-566": {
+        "family": "hubs",
+        "A": 1,
+        "B": 1,
+        "union": 1,
+        "type": "11",
+        "same_tape": true,
+        "member": 1,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-hubs-650": {
+        "family": "hubs",
+        "A": 1,
+        "B": 1,
+        "union": 1,
+        "type": "11",
+        "same_tape": false,
+        "member": 1,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-islands-100": {
+        "family": "islands",
+        "A": 0,
+        "B": 0,
+        "union": 0,
+        "type": "00",
+        "same_tape": true,
+        "member": 1,
+        "routed": 0,
+        "missed": 0
+      },
+      "e20-t01-train-islands-121": {
+        "family": "islands",
+        "A": 0,
+        "B": 0,
+        "union": 0,
+        "type": "00",
+        "same_tape": true,
+        "member": 0,
+        "routed": 0,
+        "missed": 0
+      },
+      "e20-t01-train-islands-194": {
+        "family": "islands",
+        "A": 0,
+        "B": 0,
+        "union": 0,
+        "type": "00",
+        "same_tape": true,
+        "member": 0,
+        "routed": 0,
+        "missed": 0
+      },
+      "e20-t01-train-islands-260": {
+        "family": "islands",
+        "A": 0,
+        "B": 0,
+        "union": 0,
+        "type": "00",
+        "same_tape": true,
+        "member": 1,
+        "routed": 0,
+        "missed": 0
+      },
+      "e20-t01-train-islands-513": {
+        "family": "islands",
+        "A": 0,
+        "B": 0,
+        "union": 0,
+        "type": "00",
+        "same_tape": true,
+        "member": 1,
+        "routed": 0,
+        "missed": 0
+      },
+      "e20-t01-train-islands-525": {
+        "family": "islands",
+        "A": 1,
+        "B": 1,
+        "union": 1,
+        "type": "11",
+        "same_tape": false,
+        "member": 1,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-islands-538": {
+        "family": "islands",
+        "A": 0,
+        "B": 0,
+        "union": 0,
+        "type": "00",
+        "same_tape": true,
+        "member": 1,
+        "routed": 0,
+        "missed": 0
+      },
+      "e20-t01-train-islands-541": {
+        "family": "islands",
+        "A": 1,
+        "B": 1,
+        "union": 1,
+        "type": "11",
+        "same_tape": true,
+        "member": 1,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-islands-671": {
+        "family": "islands",
+        "A": 1,
+        "B": 1,
+        "union": 1,
+        "type": "11",
+        "same_tape": false,
+        "member": 1,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-islands-707": {
+        "family": "islands",
+        "A": 1,
+        "B": 1,
+        "union": 1,
+        "type": "11",
+        "same_tape": false,
+        "member": 1,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-mazes-027": {
+        "family": "mazes",
+        "A": 0,
+        "B": 0,
+        "union": 0,
+        "type": "00",
+        "same_tape": true,
+        "member": 1,
+        "routed": 0,
+        "missed": 0
+      },
+      "e20-t01-train-mazes-028": {
+        "family": "mazes",
+        "A": 1,
+        "B": 1,
+        "union": 1,
+        "type": "11",
+        "same_tape": true,
+        "member": 1,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-mazes-039": {
+        "family": "mazes",
+        "A": 1,
+        "B": 1,
+        "union": 1,
+        "type": "11",
+        "same_tape": true,
+        "member": 1,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-mazes-057": {
+        "family": "mazes",
+        "A": 1,
+        "B": 1,
+        "union": 1,
+        "type": "11",
+        "same_tape": true,
+        "member": 1,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-mazes-078": {
+        "family": "mazes",
+        "A": 0,
+        "B": 0,
+        "union": 0,
+        "type": "00",
+        "same_tape": true,
+        "member": 1,
+        "routed": 0,
+        "missed": 0
+      },
+      "e20-t01-train-mazes-087": {
+        "family": "mazes",
+        "A": 1,
+        "B": 0,
+        "union": 1,
+        "type": "10",
+        "same_tape": false,
+        "member": 1,
+        "routed": 0,
+        "missed": 1
+      },
+      "e20-t01-train-mazes-219": {
+        "family": "mazes",
+        "A": 0,
+        "B": 0,
+        "union": 0,
+        "type": "00",
+        "same_tape": false,
+        "member": 1,
+        "routed": 0,
+        "missed": 0
+      },
+      "e20-t01-train-mazes-327": {
+        "family": "mazes",
+        "A": 1,
+        "B": 1,
+        "union": 1,
+        "type": "11",
+        "same_tape": true,
+        "member": 1,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-mazes-635": {
+        "family": "mazes",
+        "A": 0,
+        "B": 0,
+        "union": 0,
+        "type": "00",
+        "same_tape": true,
+        "member": 1,
+        "routed": 0,
+        "missed": 0
+      },
+      "e20-t01-train-mazes-651": {
+        "family": "mazes",
+        "A": 0,
+        "B": 0,
+        "union": 0,
+        "type": "00",
+        "same_tape": true,
+        "member": 0,
+        "routed": 0,
+        "missed": 0
+      },
+      "e20-t01-train-rings-053": {
+        "family": "rings",
+        "A": 1,
+        "B": 1,
+        "union": 1,
+        "type": "11",
+        "same_tape": true,
+        "member": 1,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-rings-057": {
+        "family": "rings",
+        "A": 0,
+        "B": 0,
+        "union": 0,
+        "type": "00",
+        "same_tape": true,
+        "member": 1,
+        "routed": 0,
+        "missed": 0
+      },
+      "e20-t01-train-rings-095": {
+        "family": "rings",
+        "A": 1,
+        "B": 1,
+        "union": 1,
+        "type": "11",
+        "same_tape": true,
+        "member": 1,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-rings-207": {
+        "family": "rings",
+        "A": 0,
+        "B": 1,
+        "union": 1,
+        "type": "01",
+        "same_tape": false,
+        "member": 1,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-rings-378": {
+        "family": "rings",
+        "A": 0,
+        "B": 0,
+        "union": 0,
+        "type": "00",
+        "same_tape": true,
+        "member": 1,
+        "routed": 0,
+        "missed": 0
+      },
+      "e20-t01-train-rings-385": {
+        "family": "rings",
+        "A": 0,
+        "B": 0,
+        "union": 0,
+        "type": "00",
+        "same_tape": true,
+        "member": 1,
+        "routed": 0,
+        "missed": 0
+      },
+      "e20-t01-train-rings-461": {
+        "family": "rings",
+        "A": 0,
+        "B": 1,
+        "union": 1,
+        "type": "01",
+        "same_tape": false,
+        "member": 1,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-rings-522": {
+        "family": "rings",
+        "A": 1,
+        "B": 1,
+        "union": 1,
+        "type": "11",
+        "same_tape": false,
+        "member": 1,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-rings-525": {
+        "family": "rings",
+        "A": 1,
+        "B": 1,
+        "union": 1,
+        "type": "11",
+        "same_tape": true,
+        "member": 1,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-rings-574": {
+        "family": "rings",
+        "A": 0,
+        "B": 0,
+        "union": 0,
+        "type": "00",
+        "same_tape": true,
+        "member": 0,
+        "routed": 0,
+        "missed": 0
+      },
+      "e20-t01-train-terraces-142": {
+        "family": "terraces",
+        "A": 1,
+        "B": 1,
+        "union": 1,
+        "type": "11",
+        "same_tape": true,
+        "member": 1,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-terraces-378": {
+        "family": "terraces",
+        "A": 0,
+        "B": 0,
+        "union": 0,
+        "type": "00",
+        "same_tape": true,
+        "member": 1,
+        "routed": 0,
+        "missed": 0
+      },
+      "e20-t01-train-terraces-443": {
+        "family": "terraces",
+        "A": 1,
+        "B": 1,
+        "union": 1,
+        "type": "11",
+        "same_tape": true,
+        "member": 1,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-terraces-462": {
+        "family": "terraces",
+        "A": 0,
+        "B": 1,
+        "union": 1,
+        "type": "01",
+        "same_tape": false,
+        "member": 1,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-terraces-597": {
+        "family": "terraces",
+        "A": 0,
+        "B": 1,
+        "union": 1,
+        "type": "01",
+        "same_tape": false,
+        "member": 1,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-terraces-706": {
+        "family": "terraces",
+        "A": 1,
+        "B": 1,
+        "union": 1,
+        "type": "11",
+        "same_tape": true,
+        "member": 1,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-terraces-747": {
+        "family": "terraces",
+        "A": 1,
+        "B": 1,
+        "union": 1,
+        "type": "11",
+        "same_tape": true,
+        "member": 1,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-terraces-750": {
+        "family": "terraces",
+        "A": 1,
+        "B": 1,
+        "union": 1,
+        "type": "11",
+        "same_tape": true,
+        "member": 1,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-terraces-762": {
+        "family": "terraces",
+        "A": 1,
+        "B": 1,
+        "union": 1,
+        "type": "11",
+        "same_tape": false,
+        "member": 1,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-terraces-767": {
+        "family": "terraces",
+        "A": 0,
+        "B": 0,
+        "union": 0,
+        "type": "00",
+        "same_tape": true,
+        "member": 1,
+        "routed": 0,
+        "missed": 0
+      },
+      "e20-t01-train-trees-175": {
+        "family": "trees",
+        "A": 0,
+        "B": 0,
+        "union": 0,
+        "type": "00",
+        "same_tape": true,
+        "member": 0,
+        "routed": 0,
+        "missed": 0
+      },
+      "e20-t01-train-trees-221": {
+        "family": "trees",
+        "A": 0,
+        "B": 0,
+        "union": 0,
+        "type": "00",
+        "same_tape": true,
+        "member": 1,
+        "routed": 0,
+        "missed": 0
+      },
+      "e20-t01-train-trees-227": {
+        "family": "trees",
+        "A": 0,
+        "B": 0,
+        "union": 0,
+        "type": "00",
+        "same_tape": true,
+        "member": 1,
+        "routed": 0,
+        "missed": 0
+      },
+      "e20-t01-train-trees-413": {
+        "family": "trees",
+        "A": 1,
+        "B": 1,
+        "union": 1,
+        "type": "11",
+        "same_tape": true,
+        "member": 1,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-trees-529": {
+        "family": "trees",
+        "A": 1,
+        "B": 1,
+        "union": 1,
+        "type": "11",
+        "same_tape": true,
+        "member": 1,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-trees-600": {
+        "family": "trees",
+        "A": 0,
+        "B": 0,
+        "union": 0,
+        "type": "00",
+        "same_tape": false,
+        "member": 1,
+        "routed": 0,
+        "missed": 0
+      },
+      "e20-t01-train-trees-686": {
+        "family": "trees",
+        "A": 0,
+        "B": 0,
+        "union": 0,
+        "type": "00",
+        "same_tape": true,
+        "member": 1,
+        "routed": 0,
+        "missed": 0
+      },
+      "e20-t01-train-trees-688": {
+        "family": "trees",
+        "A": 0,
+        "B": 0,
+        "union": 0,
+        "type": "00",
+        "same_tape": true,
+        "member": 1,
+        "routed": 0,
+        "missed": 0
+      },
+      "e20-t01-train-trees-698": {
+        "family": "trees",
+        "A": 0,
+        "B": 1,
+        "union": 1,
+        "type": "01",
+        "same_tape": false,
+        "member": 1,
+        "routed": 1,
+        "missed": 0
+      },
+      "e20-t01-train-trees-746": {
+        "family": "trees",
+        "A": 1,
+        "B": 1,
+        "union": 1,
+        "type": "11",
+        "same_tape": true,
+        "member": 1,
+        "routed": 1,
+        "missed": 0
+      }
+    }
+  },
+  "held_initial": {
+    "e20-t01-train-baffles-038": {
+      "family": "baffles",
+      "A": 0,
+      "B": 0,
+      "union": 0,
+      "type": "00",
+      "same_tape": true
+    },
+    "e20-t01-train-baffles-114": {
+      "family": "baffles",
+      "A": 1,
+      "B": 1,
+      "union": 1,
+      "type": "11",
+      "same_tape": true
+    },
+    "e20-t01-train-baffles-162": {
+      "family": "baffles",
+      "A": 0,
+      "B": 0,
+      "union": 0,
+      "type": "00",
+      "same_tape": true
+    },
+    "e20-t01-train-baffles-332": {
+      "family": "baffles",
+      "A": 0,
+      "B": 0,
+      "union": 0,
+      "type": "00",
+      "same_tape": true
+    },
+    "e20-t01-train-baffles-389": {
+      "family": "baffles",
+      "A": 0,
+      "B": 0,
+      "union": 0,
+      "type": "00",
+      "same_tape": true
+    },
+    "e20-t01-train-baffles-632": {
+      "family": "baffles",
+      "A": 1,
+      "B": 1,
+      "union": 1,
+      "type": "11",
+      "same_tape": true
+    },
+    "e20-t01-train-baffles-695": {
+      "family": "baffles",
+      "A": 0,
+      "B": 0,
+      "union": 0,
+      "type": "00",
+      "same_tape": true
+    },
+    "e20-t01-train-baffles-720": {
+      "family": "baffles",
+      "A": 1,
+      "B": 1,
+      "union": 1,
+      "type": "11",
+      "same_tape": true
+    },
+    "e20-t01-train-baffles-729": {
+      "family": "baffles",
+      "A": 1,
+      "B": 1,
+      "union": 1,
+      "type": "11",
+      "same_tape": true
+    },
+    "e20-t01-train-baffles-753": {
+      "family": "baffles",
+      "A": 0,
+      "B": 0,
+      "union": 0,
+      "type": "00",
+      "same_tape": true
+    },
+    "e20-t01-train-caverns-015": {
+      "family": "caverns",
+      "A": 1,
+      "B": 1,
+      "union": 1,
+      "type": "11",
+      "same_tape": true
+    },
+    "e20-t01-train-caverns-058": {
+      "family": "caverns",
+      "A": 0,
+      "B": 0,
+      "union": 0,
+      "type": "00",
+      "same_tape": true
+    },
+    "e20-t01-train-caverns-138": {
+      "family": "caverns",
+      "A": 1,
+      "B": 1,
+      "union": 1,
+      "type": "11",
+      "same_tape": true
+    },
+    "e20-t01-train-caverns-143": {
+      "family": "caverns",
+      "A": 1,
+      "B": 1,
+      "union": 1,
+      "type": "11",
+      "same_tape": true
+    },
+    "e20-t01-train-caverns-425": {
+      "family": "caverns",
+      "A": 1,
+      "B": 1,
+      "union": 1,
+      "type": "11",
+      "same_tape": true
+    },
+    "e20-t01-train-caverns-489": {
+      "family": "caverns",
+      "A": 1,
+      "B": 0,
+      "union": 1,
+      "type": "10",
+      "same_tape": false
+    },
+    "e20-t01-train-caverns-503": {
+      "family": "caverns",
+      "A": 1,
+      "B": 1,
+      "union": 1,
+      "type": "11",
+      "same_tape": true
+    },
+    "e20-t01-train-caverns-630": {
+      "family": "caverns",
+      "A": 1,
+      "B": 1,
+      "union": 1,
+      "type": "11",
+      "same_tape": true
+    },
+    "e20-t01-train-caverns-694": {
+      "family": "caverns",
+      "A": 0,
+      "B": 0,
+      "union": 0,
+      "type": "00",
+      "same_tape": true
+    },
+    "e20-t01-train-caverns-733": {
+      "family": "caverns",
+      "A": 1,
+      "B": 1,
+      "union": 1,
+      "type": "11",
+      "same_tape": true
+    },
+    "e20-t01-train-chambers-001": {
+      "family": "chambers",
+      "A": 0,
+      "B": 0,
+      "union": 0,
+      "type": "00",
+      "same_tape": true
+    },
+    "e20-t01-train-chambers-050": {
+      "family": "chambers",
+      "A": 0,
+      "B": 0,
+      "union": 0,
+      "type": "00",
+      "same_tape": true
+    },
+    "e20-t01-train-chambers-116": {
+      "family": "chambers",
+      "A": 0,
+      "B": 0,
+      "union": 0,
+      "type": "00",
+      "same_tape": true
+    },
+    "e20-t01-train-chambers-124": {
+      "family": "chambers",
+      "A": 0,
+      "B": 0,
+      "union": 0,
+      "type": "00",
+      "same_tape": true
+    },
+    "e20-t01-train-chambers-604": {
+      "family": "chambers",
+      "A": 1,
+      "B": 1,
+      "union": 1,
+      "type": "11",
+      "same_tape": true
+    },
+    "e20-t01-train-chambers-617": {
+      "family": "chambers",
+      "A": 1,
+      "B": 1,
+      "union": 1,
+      "type": "11",
+      "same_tape": false
+    },
+    "e20-t01-train-chambers-628": {
+      "family": "chambers",
+      "A": 0,
+      "B": 1,
+      "union": 1,
+      "type": "01",
+      "same_tape": false
+    },
+    "e20-t01-train-chambers-735": {
+      "family": "chambers",
+      "A": 1,
+      "B": 1,
+      "union": 1,
+      "type": "11",
+      "same_tape": true
+    },
+    "e20-t01-train-chambers-758": {
+      "family": "chambers",
+      "A": 1,
+      "B": 1,
+      "union": 1,
+      "type": "11",
+      "same_tape": false
+    },
+    "e20-t01-train-chambers-766": {
+      "family": "chambers",
+      "A": 0,
+      "B": 0,
+      "union": 0,
+      "type": "00",
+      "same_tape": true
+    },
+    "e20-t01-train-estuaries-028": {
+      "family": "estuaries",
+      "A": 1,
+      "B": 1,
+      "union": 1,
+      "type": "11",
+      "same_tape": true
+    },
+    "e20-t01-train-estuaries-168": {
+      "family": "estuaries",
+      "A": 1,
+      "B": 1,
+      "union": 1,
+      "type": "11",
+      "same_tape": true
+    },
+    "e20-t01-train-estuaries-237": {
+      "family": "estuaries",
+      "A": 1,
+      "B": 1,
+      "union": 1,
+      "type": "11",
+      "same_tape": false
+    },
+    "e20-t01-train-estuaries-262": {
+      "family": "estuaries",
+      "A": 0,
+      "B": 0,
+      "union": 0,
+      "type": "00",
+      "same_tape": true
+    },
+    "e20-t01-train-estuaries-277": {
+      "family": "estuaries",
+      "A": 1,
+      "B": 1,
+      "union": 1,
+      "type": "11",
+      "same_tape": false
+    },
+    "e20-t01-train-estuaries-421": {
+      "family": "estuaries",
+      "A": 1,
+      "B": 1,
+      "union": 1,
+      "type": "11",
+      "same_tape": true
+    },
+    "e20-t01-train-estuaries-452": {
+      "family": "estuaries",
+      "A": 1,
+      "B": 1,
+      "union": 1,
+      "type": "11",
+      "same_tape": true
+    },
+    "e20-t01-train-estuaries-457": {
+      "family": "estuaries",
+      "A": 1,
+      "B": 1,
+      "union": 1,
+      "type": "11",
+      "same_tape": true
+    },
+    "e20-t01-train-estuaries-627": {
+      "family": "estuaries",
+      "A": 1,
+      "B": 1,
+      "union": 1,
+      "type": "11",
+      "same_tape": true
+    },
+    "e20-t01-train-estuaries-704": {
+      "family": "estuaries",
+      "A": 1,
+      "B": 1,
+      "union": 1,
+      "type": "11",
+      "same_tape": true
+    },
+    "e20-t01-train-hubs-040": {
+      "family": "hubs",
+      "A": 1,
+      "B": 1,
+      "union": 1,
+      "type": "11",
+      "same_tape": true
+    },
+    "e20-t01-train-hubs-157": {
+      "family": "hubs",
+      "A": 1,
+      "B": 1,
+      "union": 1,
+      "type": "11",
+      "same_tape": true
+    },
+    "e20-t01-train-hubs-225": {
+      "family": "hubs",
+      "A": 0,
+      "B": 0,
+      "union": 0,
+      "type": "00",
+      "same_tape": true
+    },
+    "e20-t01-train-hubs-226": {
+      "family": "hubs",
+      "A": 0,
+      "B": 0,
+      "union": 0,
+      "type": "00",
+      "same_tape": true
+    },
+    "e20-t01-train-hubs-242": {
+      "family": "hubs",
+      "A": 1,
+      "B": 1,
+      "union": 1,
+      "type": "11",
+      "same_tape": false
+    },
+    "e20-t01-train-hubs-255": {
+      "family": "hubs",
+      "A": 0,
+      "B": 0,
+      "union": 0,
+      "type": "00",
+      "same_tape": true
+    },
+    "e20-t01-train-hubs-331": {
+      "family": "hubs",
+      "A": 1,
+      "B": 1,
+      "union": 1,
+      "type": "11",
+      "same_tape": true
+    },
+    "e20-t01-train-hubs-448": {
+      "family": "hubs",
+      "A": 1,
+      "B": 1,
+      "union": 1,
+      "type": "11",
+      "same_tape": true
+    },
+    "e20-t01-train-hubs-566": {
+      "family": "hubs",
+      "A": 1,
+      "B": 1,
+      "union": 1,
+      "type": "11",
+      "same_tape": true
+    },
+    "e20-t01-train-hubs-650": {
+      "family": "hubs",
+      "A": 1,
+      "B": 1,
+      "union": 1,
+      "type": "11",
+      "same_tape": false
+    },
+    "e20-t01-train-islands-100": {
+      "family": "islands",
+      "A": 0,
+      "B": 0,
+      "union": 0,
+      "type": "00",
+      "same_tape": true
+    },
+    "e20-t01-train-islands-121": {
+      "family": "islands",
+      "A": 0,
+      "B": 0,
+      "union": 0,
+      "type": "00",
+      "same_tape": true
+    },
+    "e20-t01-train-islands-194": {
+      "family": "islands",
+      "A": 0,
+      "B": 0,
+      "union": 0,
+      "type": "00",
+      "same_tape": true
+    },
+    "e20-t01-train-islands-260": {
+      "family": "islands",
+      "A": 0,
+      "B": 0,
+      "union": 0,
+      "type": "00",
+      "same_tape": true
+    },
+    "e20-t01-train-islands-513": {
+      "family": "islands",
+      "A": 0,
+      "B": 0,
+      "union": 0,
+      "type": "00",
+      "same_tape": true
+    },
+    "e20-t01-train-islands-525": {
+      "family": "islands",
+      "A": 1,
+      "B": 1,
+      "union": 1,
+      "type": "11",
+      "same_tape": false
+    },
+    "e20-t01-train-islands-538": {
+      "family": "islands",
+      "A": 0,
+      "B": 0,
+      "union": 0,
+      "type": "00",
+      "same_tape": true
+    },
+    "e20-t01-train-islands-541": {
+      "family": "islands",
+      "A": 1,
+      "B": 1,
+      "union": 1,
+      "type": "11",
+      "same_tape": true
+    },
+    "e20-t01-train-islands-671": {
+      "family": "islands",
+      "A": 1,
+      "B": 1,
+      "union": 1,
+      "type": "11",
+      "same_tape": false
+    },
+    "e20-t01-train-islands-707": {
+      "family": "islands",
+      "A": 1,
+      "B": 1,
+      "union": 1,
+      "type": "11",
+      "same_tape": false
+    },
+    "e20-t01-train-mazes-027": {
+      "family": "mazes",
+      "A": 0,
+      "B": 0,
+      "union": 0,
+      "type": "00",
+      "same_tape": true
+    },
+    "e20-t01-train-mazes-028": {
+      "family": "mazes",
+      "A": 1,
+      "B": 1,
+      "union": 1,
+      "type": "11",
+      "same_tape": true
+    },
+    "e20-t01-train-mazes-039": {
+      "family": "mazes",
+      "A": 1,
+      "B": 1,
+      "union": 1,
+      "type": "11",
+      "same_tape": true
+    },
+    "e20-t01-train-mazes-057": {
+      "family": "mazes",
+      "A": 1,
+      "B": 1,
+      "union": 1,
+      "type": "11",
+      "same_tape": true
+    },
+    "e20-t01-train-mazes-078": {
+      "family": "mazes",
+      "A": 0,
+      "B": 0,
+      "union": 0,
+      "type": "00",
+      "same_tape": true
+    },
+    "e20-t01-train-mazes-087": {
+      "family": "mazes",
+      "A": 1,
+      "B": 0,
+      "union": 1,
+      "type": "10",
+      "same_tape": false
+    },
+    "e20-t01-train-mazes-219": {
+      "family": "mazes",
+      "A": 0,
+      "B": 0,
+      "union": 0,
+      "type": "00",
+      "same_tape": false
+    },
+    "e20-t01-train-mazes-327": {
+      "family": "mazes",
+      "A": 1,
+      "B": 1,
+      "union": 1,
+      "type": "11",
+      "same_tape": true
+    },
+    "e20-t01-train-mazes-635": {
+      "family": "mazes",
+      "A": 0,
+      "B": 0,
+      "union": 0,
+      "type": "00",
+      "same_tape": true
+    },
+    "e20-t01-train-mazes-651": {
+      "family": "mazes",
+      "A": 0,
+      "B": 0,
+      "union": 0,
+      "type": "00",
+      "same_tape": true
+    },
+    "e20-t01-train-rings-053": {
+      "family": "rings",
+      "A": 1,
+      "B": 1,
+      "union": 1,
+      "type": "11",
+      "same_tape": true
+    },
+    "e20-t01-train-rings-057": {
+      "family": "rings",
+      "A": 0,
+      "B": 0,
+      "union": 0,
+      "type": "00",
+      "same_tape": true
+    },
+    "e20-t01-train-rings-095": {
+      "family": "rings",
+      "A": 1,
+      "B": 1,
+      "union": 1,
+      "type": "11",
+      "same_tape": true
+    },
+    "e20-t01-train-rings-207": {
+      "family": "rings",
+      "A": 0,
+      "B": 1,
+      "union": 1,
+      "type": "01",
+      "same_tape": false
+    },
+    "e20-t01-train-rings-378": {
+      "family": "rings",
+      "A": 0,
+      "B": 0,
+      "union": 0,
+      "type": "00",
+      "same_tape": true
+    },
+    "e20-t01-train-rings-385": {
+      "family": "rings",
+      "A": 0,
+      "B": 0,
+      "union": 0,
+      "type": "00",
+      "same_tape": true
+    },
+    "e20-t01-train-rings-461": {
+      "family": "rings",
+      "A": 0,
+      "B": 1,
+      "union": 1,
+      "type": "01",
+      "same_tape": false
+    },
+    "e20-t01-train-rings-522": {
+      "family": "rings",
+      "A": 1,
+      "B": 1,
+      "union": 1,
+      "type": "11",
+      "same_tape": false
+    },
+    "e20-t01-train-rings-525": {
+      "family": "rings",
+      "A": 1,
+      "B": 1,
+      "union": 1,
+      "type": "11",
+      "same_tape": true
+    },
+    "e20-t01-train-rings-574": {
+      "family": "rings",
+      "A": 0,
+      "B": 0,
+      "union": 0,
+      "type": "00",
+      "same_tape": true
+    },
+    "e20-t01-train-terraces-142": {
+      "family": "terraces",
+      "A": 1,
+      "B": 1,
+      "union": 1,
+      "type": "11",
+      "same_tape": true
+    },
+    "e20-t01-train-terraces-378": {
+      "family": "terraces",
+      "A": 0,
+      "B": 0,
+      "union": 0,
+      "type": "00",
+      "same_tape": true
+    },
+    "e20-t01-train-terraces-443": {
+      "family": "terraces",
+      "A": 1,
+      "B": 1,
+      "union": 1,
+      "type": "11",
+      "same_tape": true
+    },
+    "e20-t01-train-terraces-462": {
+      "family": "terraces",
+      "A": 0,
+      "B": 1,
+      "union": 1,
+      "type": "01",
+      "same_tape": false
+    },
+    "e20-t01-train-terraces-597": {
+      "family": "terraces",
+      "A": 0,
+      "B": 1,
+      "union": 1,
+      "type": "01",
+      "same_tape": false
+    },
+    "e20-t01-train-terraces-706": {
+      "family": "terraces",
+      "A": 1,
+      "B": 1,
+      "union": 1,
+      "type": "11",
+      "same_tape": true
+    },
+    "e20-t01-train-terraces-747": {
+      "family": "terraces",
+      "A": 1,
+      "B": 1,
+      "union": 1,
+      "type": "11",
+      "same_tape": true
+    },
+    "e20-t01-train-terraces-750": {
+      "family": "terraces",
+      "A": 1,
+      "B": 1,
+      "union": 1,
+      "type": "11",
+      "same_tape": true
+    },
+    "e20-t01-train-terraces-762": {
+      "family": "terraces",
+      "A": 1,
+      "B": 1,
+      "union": 1,
+      "type": "11",
+      "same_tape": false
+    },
+    "e20-t01-train-terraces-767": {
+      "family": "terraces",
+      "A": 0,
+      "B": 0,
+      "union": 0,
+      "type": "00",
+      "same_tape": true
+    },
+    "e20-t01-train-trees-175": {
+      "family": "trees",
+      "A": 0,
+      "B": 0,
+      "union": 0,
+      "type": "00",
+      "same_tape": true
+    },
+    "e20-t01-train-trees-221": {
+      "family": "trees",
+      "A": 0,
+      "B": 0,
+      "union": 0,
+      "type": "00",
+      "same_tape": true
+    },
+    "e20-t01-train-trees-227": {
+      "family": "trees",
+      "A": 0,
+      "B": 0,
+      "union": 0,
+      "type": "00",
+      "same_tape": true
+    },
+    "e20-t01-train-trees-413": {
+      "family": "trees",
+      "A": 1,
+      "B": 1,
+      "union": 1,
+      "type": "11",
+      "same_tape": true
+    },
+    "e20-t01-train-trees-529": {
+      "family": "trees",
+      "A": 1,
+      "B": 1,
+      "union": 1,
+      "type": "11",
+      "same_tape": true
+    },
+    "e20-t01-train-trees-600": {
+      "family": "trees",
+      "A": 0,
+      "B": 0,
+      "union": 0,
+      "type": "00",
+      "same_tape": false
+    },
+    "e20-t01-train-trees-686": {
+      "family": "trees",
+      "A": 0,
+      "B": 0,
+      "union": 0,
+      "type": "00",
+      "same_tape": true
+    },
+    "e20-t01-train-trees-688": {
+      "family": "trees",
+      "A": 0,
+      "B": 0,
+      "union": 0,
+      "type": "00",
+      "same_tape": true
+    },
+    "e20-t01-train-trees-698": {
+      "family": "trees",
+      "A": 0,
+      "B": 1,
+      "union": 1,
+      "type": "01",
+      "same_tape": false
+    },
+    "e20-t01-train-trees-746": {
+      "family": "trees",
+      "A": 1,
+      "B": 1,
+      "union": 1,
+      "type": "11",
+      "same_tape": true
+    }
+  }
+}

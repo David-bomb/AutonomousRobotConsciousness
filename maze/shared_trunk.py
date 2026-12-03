@@ -7,6 +7,7 @@ from .bridge_automaton import suffixes,transitions
 from .grid import destination
 from .interface import Move
 from .pilot_automaton import Mode
+from .planning_resources import full_health_moves, planning_period
 from .resource_automaton import Service,possible_directions
 from .road_hypotheses import RangeRoads,field_votes
 
@@ -32,6 +33,12 @@ def trunk_votes(view,readings,old,prior,sites,budget,require_match=False,turn_we
         return None if require_match else field_votes(grid,view.position,readings,old,prior,sites)
     if any(d is None or not 0<d<=s for d,s in zip(readings,stocks)):
         return fallback()
+    # Между станциями свой пополненный ресурс должен остаться положительным
+    # при въезде на станцию другого типа. Второй ресурс можно исчерпать на въезде.
+    repair_capacity = full_health_moves(view.health - readings[1], planning_period(view))
+    leg_limits = (min(99, view.health - readings[0]),
+                  min(repair_capacity - 1, view.fuel - readings[1]))
+    leg_limit = max(leg_limits) if first_kind is None else leg_limits[first_kind]
     services=[Service(mode,stocks[i],readings[i],sites[i]) for i,mode in enumerate((Mode.FUEL,Mode.REPAIR))]
     allowed=[possible_directions(view,s,p) for s,p in zip(services,old)]
     start=view.position[1]*len(grid[0])+view.position[0]
@@ -56,8 +63,8 @@ def trunk_votes(view,readings,old,prior,sites,budget,require_match=False,turn_we
         def can_split(t):
             between=sum(readings)-2*t
             if budget and first_kind is not None:
-                return between < 100 and readings[first_kind] + between <= stocks[1-first_kind]
-            if not budget or any(readings[i]+between<=stocks[1-i] for i in range(2)):
+                return between <= leg_limit
+            if not budget or between <= leg_limit:
                 return 1.
             return cross_links[t] if t < len(cross_links) else 0.
         for t in range(end-1,0,-1):

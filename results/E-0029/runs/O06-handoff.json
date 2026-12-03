@@ -1,0 +1,77 @@
+{
+  "stage": "O06",
+  "selected": {
+    "tag": "O06-u16",
+    "score": 47,
+    "threshold": 0.11999999731779099,
+    "sha256": "480c081690eece0e080a81bc4e8f22d4b528341270c49b5ebb2b265ac09482c3",
+    "switches": 1047
+  },
+  "module": {
+    "path": "C:\\Users\\David\\University\\Diplom\\results\\E-0029\\outcome\\policy_impl.py",
+    "sha256": "668ca05ce8a7fc568fa72602146ad4ff914e263e221df71d365fc6ea8de30a33"
+  },
+  "weights": {
+    "path": "C:\\Users\\David\\University\\Diplom\\results\\E-0029\\runs\\outcome-frozen.pt",
+    "sha256": "480c081690eece0e080a81bc4e8f22d4b528341270c49b5ebb2b265ac09482c3"
+  },
+  "dependencies": [
+    {
+      "path": "C:\\Users\\David\\University\\Diplom\\results\\E-0029\\outcome\\direction_base.py",
+      "sha256": "d3b03df32a7997ac8f5c56dc60cf50bc413bf0a7a53ae1db1285e40379d324d3"
+    },
+    {
+      "path": "C:\\Users\\David\\University\\Diplom\\results\\E-0029\\outcome\\route_base.py",
+      "sha256": "5ba8578c5382e425d5068a6c57364ec3c7bb3a99c7bdfa8242a96c6de9cf0fcd"
+    },
+    {
+      "path": "C:\\Users\\David\\University\\Diplom\\results\\E-0029\\outcome\\joint_base.py",
+      "sha256": "90effa892a551b4c7d60b84d61440b33a233f148757fcf5441cc05db911fb483"
+    },
+    {
+      "path": "C:\\Users\\David\\University\\Diplom\\results\\E-0018\\policy.py",
+      "sha256": "7ba3f58990515b438311ffe8f4e29a269bb67523e71633712cd5ffa7adedaa2e"
+    },
+    {
+      "path": "C:\\Users\\David\\University\\Diplom\\maze\\environment.py",
+      "sha256": "1c735a6ea91ef7bbcf68f17487974c42a35dc06f2fd53b2a7899bf344712372b"
+    },
+    {
+      "path": "C:\\Users\\David\\University\\Diplom\\maze\\grid.py",
+      "sha256": "e0e0e0a3bc7912a2d08f68210d980cafe78aa810bd7a68bc9d57461d9661d867"
+    },
+    {
+      "path": "C:\\Users\\David\\University\\Diplom\\maze\\interface.py",
+      "sha256": "71009a026fe9825b31c66f416bd0ae7e8fa21f780d08e42ac5b1ab3d7aab662f"
+    },
+    {
+      "path": "C:\\Users\\David\\University\\Diplom\\maze\\levels.py",
+      "sha256": "6b100178a475715d90399ca3aa9cf32530981d94af2ceaa0b6467bb6a247a842"
+    },
+    {
+      "path": "C:\\Users\\David\\University\\Diplom\\maze\\memory.py",
+      "sha256": "026f40914da9f29b687b181884c11dcd1ba521a8b8aa06b4292e90f1bdb67b57"
+    }
+  ],
+  "data": {
+    "path": "C:\\Users\\David\\University\\Diplom\\results\\E-0018\\data\\dev.jsonl",
+    "sha256": "c4dc05ceba00c75b70904efadc36bfd6a0fbb7fc3574ae751117041fe33c3537"
+  },
+  "trace": {
+    "path": "C:\\Users\\David\\University\\Diplom\\results\\E-0029\\runs\\O06-u16-dev.jsonl",
+    "sha256": "96797f36378b5f7fca4b272edd3e1cfa55baf0f45043ed59be8bb2ff3d79e665"
+  },
+  "score": {
+    "path": "C:\\Users\\David\\University\\Diplom\\results\\E-0029\\runs\\O06-u16-score.json",
+    "sha256": "fc63fcbdcd5dac1b532cfab2f3ff4b6ae254a36ca3dde717abf1b13ebbf1f7cb"
+  },
+  "import_roots": [
+    "C:\\Users\\David\\University\\Diplom\\results\\E-0029\\outcome",
+    "C:\\Users\\David\\University\\Diplom\\results\\E-0018",
+    "C:\\Users\\David\\University\\Diplom"
+  ],
+  "entry": "policy_impl.load_policy(weights_path)(BlindView.observe(env.view))",
+  "inference": "CPU float32; torch.set_num_threads(1); per-map fresh Environment and policy; deterministic argmax.",
+  "move_order": "enumeration order of maze.interface.Move",
+  "paths_scope": "E-0018 dev/100 only"
+}

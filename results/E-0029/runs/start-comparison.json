@@ -1,0 +1,306 @@
+{
+  "scores": {
+    "O08b": {
+      "success": 63,
+      "statuses": {
+        "SUCCESS": 63,
+        "BROKEN": 13,
+        "EMPTY": 23,
+        "LIMIT": 1
+      },
+      "families": {
+        "terraces": 6,
+        "chambers": 6,
+        "trees": 4,
+        "caverns": 10,
+        "hubs": 7,
+        "estuaries": 8,
+        "rings": 6,
+        "baffles": 6,
+        "islands": 6,
+        "mazes": 4
+      },
+      "switches": 0,
+      "disputes": 58
+    },
+    "O09s": {
+      "success": 63,
+      "statuses": {
+        "SUCCESS": 63,
+        "BROKEN": 13,
+        "EMPTY": 23,
+        "LIMIT": 1
+      },
+      "families": {
+        "terraces": 6,
+        "chambers": 6,
+        "trees": 4,
+        "caverns": 10,
+        "hubs": 7,
+        "estuaries": 8,
+        "rings": 6,
+        "baffles": 6,
+        "islands": 6,
+        "mazes": 4
+      },
+      "switches": 0,
+      "disputes": 58
+    },
+    "O10-u04": {
+      "success": 63,
+      "statuses": {
+        "SUCCESS": 63,
+        "BROKEN": 13,
+        "EMPTY": 23,
+        "LIMIT": 1
+      },
+      "families": {
+        "terraces": 6,
+        "chambers": 6,
+        "trees": 4,
+        "caverns": 10,
+        "hubs": 7,
+        "estuaries": 8,
+        "rings": 6,
+        "baffles": 6,
+        "islands": 6,
+        "mazes": 4
+      },
+      "switches": 0,
+      "disputes": 58
+    },
+    "O10-u08": {
+      "success": 63,
+      "statuses": {
+        "SUCCESS": 63,
+        "BROKEN": 13,
+        "EMPTY": 23,
+        "LIMIT": 1
+      },
+      "families": {
+        "terraces": 6,
+        "chambers": 6,
+        "trees": 4,
+        "caverns": 10,
+        "hubs": 7,
+        "estuaries": 8,
+        "rings": 6,
+        "baffles": 6,
+        "islands": 6,
+        "mazes": 4
+      },
+      "switches": 0,
+      "disputes": 58
+    },
+    "O10-u12": {
+      "success": 63,
+      "statuses": {
+        "SUCCESS": 63,
+        "BROKEN": 13,
+        "EMPTY": 23,
+        "LIMIT": 1
+      },
+      "families": {
+        "terraces": 6,
+        "chambers": 6,
+        "trees": 4,
+        "caverns": 10,
+        "hubs": 7,
+        "estuaries": 8,
+        "rings": 6,
+        "baffles": 6,
+        "islands": 6,
+        "mazes": 4
+      },
+      "switches": 0,
+      "disputes": 58
+    },
+    "O11p": {
+      "success": 63,
+      "statuses": {
+        "SUCCESS": 63,
+        "BROKEN": 13,
+        "EMPTY": 23,
+        "LIMIT": 1
+      },
+      "families": {
+        "terraces": 6,
+        "chambers": 6,
+        "trees": 4,
+        "caverns": 10,
+        "hubs": 7,
+        "estuaries": 8,
+        "rings": 6,
+        "baffles": 6,
+        "islands": 6,
+        "mazes": 4
+      },
+      "switches": 0,
+      "disputes": 58
+    }
+  },
+  "pairs": {
+    "O08b -> O09s": {
+      "gain": [],
+      "loss": [],
+      "equal_commands": 100,
+      "changed_first": 0,
+      "examples": []
+    },
+    "O09s -> O10-u04": {
+      "gain": [],
+      "loss": [],
+      "equal_commands": 100,
+      "changed_first": 0,
+      "examples": []
+    },
+    "O11p -> O10-u04": {
+      "gain": [],
+      "loss": [],
+      "equal_commands": 100,
+      "changed_first": 0,
+      "examples": []
+    },
+    "O08b -> O11p": {
+      "gain": [],
+      "loss": [],
+      "equal_commands": 100,
+      "changed_first": 0,
+      "examples": []
+    }
+  },
+  "labels": {
+    "fit": {
+      "disputes": 1033,
+      "labels": {
+        "0": 876,
+        "1": 65,
+        "-1": 92
+      },
+      "base": 1040,
+      "n": 1800
+    },
+    "cal": {
+      "disputes": 163,
+      "labels": {
+        "0": 140,
+        "-1": 13,
+        "1": 10
+      },
+      "base": 175,
+      "n": 300
+    }
+  },
+  "overlaps": {
+    "fit": {
+      "n": 1800,
+      "prior_J01t": 557,
+      "prior_O02": 31,
+      "prior_O06": 192
+    },
+    "cal": {
+      "n": 300,
+      "prior_J01t": 89,
+      "prior_O02": 0,
+      "prior_O06": 0
+    },
+    "rl": {
+      "n": 384,
+      "prior_J01t": 119,
+      "prior_O02": 0,
+      "prior_O06": 0
+    }
+  },
+  "supervised": {
+    "tag": "O09s",
+    "score": 63,
+    "threshold": 0.8,
+    "calibration_score": 175,
+    "sha256": "3e17e8fcc3735e730e19c0b447a9d748be916149eb54c42b01cc6cfd8bdad666",
+    "switches": 0
+  },
+  "rl": {
+    "tag": "O10-u04",
+    "score": 63,
+    "threshold": 0.800000011920929,
+    "sha256": "418ed132ff5af5403c6ef918d528fc3b428c46e8df6edc3071a2bc72bad7578c",
+    "switches": 0
+  },
+  "supervised_calibration": [
+    {
+      "threshold": 0.0,
+      "success": 173,
+      "switches": 65,
+      "n": 300
+    },
+    {
+      "threshold": 0.1,
+      "success": 173,
+      "switches": 44,
+      "n": 300
+    },
+    {
+      "threshold": 0.2,
+      "success": 173,
+      "switches": 22,
+      "n": 300
+    },
+    {
+      "threshold": 0.35,
+      "success": 173,
+      "switches": 8,
+      "n": 300
+    },
+    {
+      "threshold": 0.55,
+      "success": 175,
+      "switches": 0,
+      "n": 300
+    },
+    {
+      "threshold": 0.8,
+      "success": 175,
+      "switches": 0,
+      "n": 300
+    }
+  ],
+  "first_nonzero_cuda": {
+    "update": 2,
+    "disputes": 19,
+    "nonzero": 1,
+    "norm": 0.053661324083805084,
+    "device": "cuda:0",
+    "weight_l2": 0.013076304458081722,
+    "probability_delta": 0.02238553762435913,
+    "sha_before": "c73f20d51a082aaa28edce21aa7147482f16df0e7d6b498093c341bc64533d01",
+    "sha_after": "183e2fad71e7ebf5a2c80113a17c09953102b9933efb0112a6fb5844c5a56c4d",
+    "peak_bytes": 18296832
+  },
+  "changed_updates": 6,
+  "peak_bytes": 18299904,
+  "train_status": {
+    "SUCCESS": 213,
+    "EMPTY": 106,
+    "LIMIT": 4,
+    "BROKEN": 61
+  },
+  "train_steps": 53433,
+  "train_changes": {
+    "0": 377,
+    "-1": 4,
+    "1": 3
+  },
+  "jsha": {
+    "O08b-dev.jsonl": "f206a182dee6335aa505d74406bd897dfbd8641ff62f84a59a2c446e7fd887f3",
+    "O08d-train.jsonl": "8d5a2155c5555657f9f0ff43cd1d491a2eb24f694296bdab7f34e57cc3b4bcf2",
+    "O09s-cal.jsonl": "7849adfcd54bd9ed5a583dc168200afedfacfc1f4c72c5a43649cdb3fb4adff9",
+    "O09s-dev.jsonl": "de360b2e005465c4f9f0c1e7243a0ef73a93749100b7623291f610964a90ca5b",
+    "O09s-loss.jsonl": "d061c3df73f87c1770dc193ecadbf9e61b17a0aa6648e2b33d83282bd01c5a15",
+    "O10-train.jsonl": "5ce11c81214ec357de8c2aef2b2949ecc723d06357310d9981e21bd90971b454",
+    "O10-u04-dev.jsonl": "e870a1c06da7a68fb2a8eb189da8d47abb6c2d9a7f45ae7a2e34f16129631ffe",
+    "O10-u08-dev.jsonl": "ae61cdd8205d63abbd521a7290f3ec871ebd9b84079b2c1b0b3dcdf89a87ed7c",
+    "O10-u12-dev.jsonl": "da575369e1488afa4be228d8c3de340d5696d888088d289c070a3ca5b5bf8d42",
+    "O10-updates.jsonl": "8decd8abf5508f51e2cb0c3edec46f89df19a7d8f58fbc78f6d684eabbed1021",
+    "O11p-dev.jsonl": "e870a1c06da7a68fb2a8eb189da8d47abb6c2d9a7f45ae7a2e34f16129631ffe"
+  }
+}

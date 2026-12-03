@@ -1,0 +1,273 @@
+{
+  "paired": {
+    "B": {
+      "n": 200,
+      "difference": 0.00625,
+      "interval": [
+        -0.00625,
+        0.0175
+      ],
+      "improved": 14,
+      "worse": 9
+    },
+    "F": {
+      "n": 186,
+      "difference": 0.0001925456562553318,
+      "interval": [
+        -0.006922189686806623,
+        0.007486545805598219
+      ],
+      "improved": 31,
+      "worse": 29
+    },
+    "R": {
+      "n": 174,
+      "difference": 0.007325305601167669,
+      "interval": [
+        -0.0001594428480204356,
+        0.015617844599525633
+      ],
+      "improved": 31,
+      "worse": 22
+    },
+    "all": {
+      "n": 200,
+      "difference": 0.002429270959102347,
+      "interval": [
+        -0.0007480268149185875,
+        0.005517614461860927
+      ],
+      "improved": 98,
+      "worse": 83
+    },
+    "beacons": {
+      "n": 200,
+      "difference": 0.003669090632664549,
+      "interval": [
+        -0.0015043826489235716,
+        0.009248757332896505
+      ],
+      "improved": 49,
+      "worse": 44
+    },
+    "lost_mass": {
+      "n": 200,
+      "difference": 0.0,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "improved": 0,
+      "worse": 0
+    },
+    "multiple": {
+      "n": 132,
+      "difference": 0.004748031489094751,
+      "interval": [
+        -0.0006038689974415996,
+        0.010621554025171898
+      ],
+      "improved": 37,
+      "worse": 24
+    },
+    "ordinary": {
+      "n": 200,
+      "difference": 0.0023796933322338598,
+      "interval": [
+        -0.0009799064055741411,
+        0.005630547357153481
+      ],
+      "improved": 97,
+      "worse": 85
+    },
+    "physical": {
+      "n": 200,
+      "difference": -0.0025,
+      "interval": [
+        -0.015,
+        0.01
+      ],
+      "improved": 11,
+      "worse": 13
+    },
+    "seen": {
+      "n": 200,
+      "difference": -0.00026422318126743174,
+      "interval": [
+        -0.0019775626443262885,
+        0.0013461442448374887
+      ],
+      "improved": 29,
+      "worse": 29
+    },
+    "seen_beacon": {
+      "n": 194,
+      "difference": 0.000711831124202258,
+      "interval": [
+        -0.005154639175257731,
+        0.007475454099165432
+      ],
+      "improved": 4,
+      "worse": 5
+    },
+    "single": {
+      "n": 200,
+      "difference": 0.002421925115803242,
+      "interval": [
+        -0.0011576607446060925,
+        0.006249426460950359
+      ],
+      "improved": 95,
+      "worse": 86
+    },
+    "unseen": {
+      "n": 200,
+      "difference": 0.0029231877046051167,
+      "interval": [
+        -0.0005680005374991655,
+        0.006739750136938567
+      ],
+      "improved": 99,
+      "worse": 87
+    },
+    "unseen_beacon": {
+      "n": 200,
+      "difference": 0.0037541993073146296,
+      "interval": [
+        -0.003279305749719839,
+        0.011214598893592215
+      ],
+      "improved": 49,
+      "worse": 48
+    }
+  },
+  "supervised": {
+    "A": {
+      "updates": 1400,
+      "max_weight_delta": 1.27163827419281
+    },
+    "B": {
+      "updates": 1400,
+      "max_weight_delta": 1.3764246702194214
+    }
+  },
+  "batches_identical": true,
+  "dev": {
+    "init": {
+      "wins": 54,
+      "steps": 5293,
+      "stops": {
+        "SUCCESS": 54,
+        "BROKEN": 18,
+        "EMPTY": 28
+      }
+    },
+    "A": {
+      "wins": 48,
+      "steps": 5397,
+      "stops": {
+        "BROKEN": 26,
+        "EMPTY": 26,
+        "SUCCESS": 48
+      }
+    },
+    "B": {
+      "wins": 46,
+      "steps": 5821,
+      "stops": {
+        "BROKEN": 25,
+        "EMPTY": 29,
+        "SUCCESS": 46
+      }
+    },
+    "RL": {
+      "wins": 47,
+      "steps": 5844,
+      "stops": {
+        "BROKEN": 25,
+        "EMPTY": 28,
+        "SUCCESS": 47
+      }
+    }
+  },
+  "pairs": {
+    "init->A": {
+      "gained": [
+        "e18-dev-hubs-001",
+        "e18-dev-mazes-009",
+        "e18-dev-trees-003",
+        "e18-dev-trees-010",
+        "e18-dev-baffles-009"
+      ],
+      "lost": [
+        "e18-dev-terraces-006",
+        "e18-dev-caverns-009",
+        "e18-dev-chambers-003",
+        "e18-dev-islands-010",
+        "e18-dev-chambers-007",
+        "e18-dev-hubs-003",
+        "e18-dev-estuaries-004",
+        "e18-dev-terraces-010",
+        "e18-dev-mazes-005",
+        "e18-dev-terraces-002",
+        "e18-dev-baffles-002"
+      ],
+      "different": 76
+    },
+    "init->B": {
+      "gained": [
+        "e18-dev-baffles-005",
+        "e18-dev-chambers-006",
+        "e18-dev-trees-003",
+        "e18-dev-baffles-009"
+      ],
+      "lost": [
+        "e18-dev-terraces-006",
+        "e18-dev-terraces-008",
+        "e18-dev-chambers-003",
+        "e18-dev-trees-001",
+        "e18-dev-rings-007",
+        "e18-dev-chambers-007",
+        "e18-dev-estuaries-006",
+        "e18-dev-hubs-003",
+        "e18-dev-estuaries-004",
+        "e18-dev-terraces-010",
+        "e18-dev-mazes-005",
+        "e18-dev-mazes-008"
+      ],
+      "different": 82
+    },
+    "A->B": {
+      "gained": [
+        "e18-dev-caverns-009",
+        "e18-dev-islands-010",
+        "e18-dev-baffles-005",
+        "e18-dev-chambers-006",
+        "e18-dev-terraces-002",
+        "e18-dev-baffles-002"
+      ],
+      "lost": [
+        "e18-dev-terraces-008",
+        "e18-dev-hubs-001",
+        "e18-dev-mazes-009",
+        "e18-dev-trees-001",
+        "e18-dev-rings-007",
+        "e18-dev-estuaries-006",
+        "e18-dev-trees-010",
+        "e18-dev-mazes-008"
+      ],
+      "different": 59
+    },
+    "B->RL": {
+      "gained": [
+        "e18-dev-trees-006"
+      ],
+      "lost": [],
+      "different": 18
+    }
+  },
+  "rl_maps": 128,
+  "rl_wins": 25,
+  "rl_steps": 6896,
+  "retained": 864
+}

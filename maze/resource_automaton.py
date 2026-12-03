@@ -7,6 +7,7 @@ from heapq import heappop, heappush
 from .grid import destination, locations, wave
 from .interface import Grid, Move, Observation, Point
 from .pilot_automaton import Mode, PilotAutomaton, separation
+from .planning_resources import full_health_moves, planning_period
 
 
 @dataclass(frozen=True)
@@ -27,7 +28,8 @@ def service_order(view, active, service_offset: int = 0):
         if distance is None or not 0 < distance <= stock or distance >= other:
             continue
         enough_to_explore = stock-distance > scout_budget
-        small_gain = 100-stock <= distance
+        capacity = full_health_moves(stock - distance, planning_period(view)) if symbol == "R" else 100
+        small_gain = capacity - stock <= distance
         if mode != active and (enough_to_explore or small_gain):
             continue
         # Любая ближайшая станция лежит в пределах измеренной длины даже по прямой сетке.
@@ -104,7 +106,7 @@ def confirmed_route(view, goal, paths):
         length, _, point, fuel, health, first = heappop(queue)
         if point == goal:
             return first
-        stocks = seen.setdefault(point, [])
+        stocks = seen.setdefault((point, health % planning_period(view)), [])
         if any(f >= fuel and h >= health for f, h in stocks):
             continue
         stocks.append((fuel, health))
@@ -114,7 +116,9 @@ def confirmed_route(view, goal, paths):
             if distance == 0 or distance > min(fuel, health):
                 continue
             f = 100 if mode == Mode.FUEL else fuel-distance
-            h = 100 if mode == Mode.REPAIR else health-distance
+            h = health - distance
+            if mode == Mode.REPAIR:
+                h = full_health_moves(h, planning_period(view))
             if mode != Mode.GOAL and min(f, h) == 0:
                 continue
             serial += 1

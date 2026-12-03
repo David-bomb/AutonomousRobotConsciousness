@@ -16,11 +16,14 @@ class Status(Enum):
 
 
 class Environment:
-    def __init__(self, level: Level, limit: int | None = None):
+    def __init__(self, level: Level, limit: int | None = None, *, health_period: int = 2):
         self.level = level
         self.limit = limit if limit is not None else 8 * len(level.grid) * len(level.grid[0])
         if self.limit < 1:
             raise ValueError("Лимит должен быть положительным")
+        if health_period not in (1, 2):
+            raise ValueError("health_period must be 1 or 2")
+        self.health_period = health_period
         self._lengths = {}
         self._services = {}
         for symbol in "FR":
@@ -56,7 +59,8 @@ class Environment:
         self.last_move, self.moved = move, target is not None
         self.steps += 1
         self.fuel -= 1
-        self.health -= 1
+        if self.steps % self.health_period == 0:
+            self.health -= 1
         if target is not None:
             self.position = target
             service = cell(self.level.grid, *target)

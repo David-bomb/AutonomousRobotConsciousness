@@ -1,0 +1,397 @@
+{
+  "budget": {
+    "N": 256,
+    "tA_seconds": 5.522075299995777,
+    "tR_seconds": 2.4392014000040945,
+    "workers_per_arm": 2,
+    "estimated_remaining_minutes": 33.83542597499945,
+    "episodes_per_arm": 4096,
+    "adam_steps_per_arm": 2048
+  },
+  "train": {
+    "A": {
+      "total": {
+        "episodes": 4096,
+        "success": 2315,
+        "prefix": 0,
+        "tail": 509744,
+        "retained": 275293,
+        "physical": 509744,
+        "standard": 4096,
+        "standard_success": 2315,
+        "advanced": 0,
+        "advanced_success": 0,
+        "adam_steps": 2048,
+        "sampled": 262144,
+        "collection_seconds": 1132.2978190000504,
+        "optimization_seconds": 68.53663970000343
+      },
+      "quarters": [
+        {
+          "episodes": 1024,
+          "success": 552,
+          "prefix": 0,
+          "tail": 127177,
+          "retained": 71001,
+          "physical": 127177,
+          "standard": 1024,
+          "standard_success": 552,
+          "advanced": 0,
+          "advanced_success": 0,
+          "adam_steps": 512,
+          "sampled": 65536,
+          "collection_seconds": 279.67106580001564,
+          "optimization_seconds": 17.15951079998922
+        },
+        {
+          "episodes": 1024,
+          "success": 581,
+          "prefix": 0,
+          "tail": 112359,
+          "retained": 66888,
+          "physical": 112359,
+          "standard": 1024,
+          "standard_success": 581,
+          "advanced": 0,
+          "advanced_success": 0,
+          "adam_steps": 512,
+          "sampled": 65536,
+          "collection_seconds": 271.0089829999997,
+          "optimization_seconds": 15.984894000015629
+        },
+        {
+          "episodes": 1024,
+          "success": 583,
+          "prefix": 0,
+          "tail": 121099,
+          "retained": 68471,
+          "physical": 121099,
+          "standard": 1024,
+          "standard_success": 583,
+          "advanced": 0,
+          "advanced_success": 0,
+          "adam_steps": 512,
+          "sampled": 65536,
+          "collection_seconds": 264.5992094000467,
+          "optimization_seconds": 15.356155200002831
+        },
+        {
+          "episodes": 1024,
+          "success": 599,
+          "prefix": 0,
+          "tail": 149109,
+          "retained": 68933,
+          "physical": 149109,
+          "standard": 1024,
+          "standard_success": 599,
+          "advanced": 0,
+          "advanced_success": 0,
+          "adam_steps": 512,
+          "sampled": 65536,
+          "collection_seconds": 317.01856079998834,
+          "optimization_seconds": 20.036079699995753
+        }
+      ],
+      "peak_reserved": 203423744,
+      "max_cpu_cuda_prob": 8.940696716308594e-07
+    },
+    "R": {
+      "total": {
+        "episodes": 4096,
+        "success": 3017,
+        "prefix": 73869,
+        "tail": 352626,
+        "retained": 188131,
+        "physical": 426495,
+        "standard": 1792,
+        "standard_success": 1034,
+        "advanced": 2304,
+        "advanced_success": 1983,
+        "adam_steps": 2048,
+        "sampled": 262144,
+        "collection_seconds": 821.6112512999825,
+        "optimization_seconds": 63.192401300009806
+      },
+      "quarters": [
+        {
+          "episodes": 1024,
+          "success": 905,
+          "prefix": 35161,
+          "tail": 42544,
+          "retained": 23176,
+          "physical": 77705,
+          "standard": 256,
+          "standard_success": 154,
+          "advanced": 768,
+          "advanced_success": 751,
+          "adam_steps": 512,
+          "sampled": 65536,
+          "collection_seconds": 109.73218180002004,
+          "optimization_seconds": 14.901780600004713
+        },
+        {
+          "episodes": 1024,
+          "success": 824,
+          "prefix": 24251,
+          "tail": 75578,
+          "retained": 39898,
+          "physical": 99829,
+          "standard": 256,
+          "standard_success": 147,
+          "advanced": 768,
+          "advanced_success": 677,
+          "adam_steps": 512,
+          "sampled": 65536,
+          "collection_seconds": 165.45559479996882,
+          "optimization_seconds": 14.64448289997381
+        },
+        {
+          "episodes": 1024,
+          "success": 700,
+          "prefix": 14457,
+          "tail": 88965,
+          "retained": 56183,
+          "physical": 103422,
+          "standard": 256,
+          "standard_success": 145,
+          "advanced": 768,
+          "advanced_success": 555,
+          "adam_steps": 512,
+          "sampled": 65536,
+          "collection_seconds": 237.21259689997532,
+          "optimization_seconds": 16.372155900018697
+        },
+        {
+          "episodes": 1024,
+          "success": 588,
+          "prefix": 0,
+          "tail": 145539,
+          "retained": 68874,
+          "physical": 145539,
+          "standard": 1024,
+          "standard_success": 588,
+          "advanced": 0,
+          "advanced_success": 0,
+          "adam_steps": 512,
+          "sampled": 65536,
+          "collection_seconds": 309.21087780001835,
+          "optimization_seconds": 17.273981900012586
+        }
+      ],
+      "peak_reserved": 184549376,
+      "max_cpu_cuda_prob": 7.152557373046875e-07
+    }
+  },
+  "train_pairs": {
+    "Q1-both-A": {
+      "n": 256,
+      "A": 155,
+      "R": 154,
+      "gained": 4,
+      "lost": 5,
+      "A_tail": 36955,
+      "R_tail": 36469,
+      "R_prefix": 0
+    },
+    "Q1-prefix": {
+      "n": 768,
+      "A": 397,
+      "R": 751,
+      "gained": 358,
+      "lost": 4,
+      "A_tail": 90222,
+      "R_tail": 6075,
+      "R_prefix": 35161
+    },
+    "Q2-both-A": {
+      "n": 256,
+      "A": 150,
+      "R": 147,
+      "gained": 8,
+      "lost": 11,
+      "A_tail": 31334,
+      "R_tail": 36454,
+      "R_prefix": 0
+    },
+    "Q2-prefix": {
+      "n": 768,
+      "A": 431,
+      "R": 677,
+      "gained": 258,
+      "lost": 12,
+      "A_tail": 81025,
+      "R_tail": 39124,
+      "R_prefix": 24251
+    },
+    "Q3-both-A": {
+      "n": 256,
+      "A": 147,
+      "R": 145,
+      "gained": 7,
+      "lost": 9,
+      "A_tail": 38814,
+      "R_tail": 33262,
+      "R_prefix": 0
+    },
+    "Q3-prefix": {
+      "n": 768,
+      "A": 436,
+      "R": 555,
+      "gained": 150,
+      "lost": 31,
+      "A_tail": 82285,
+      "R_tail": 55703,
+      "R_prefix": 14457
+    },
+    "Q4-both-A": {
+      "n": 1024,
+      "A": 599,
+      "R": 588,
+      "gained": 19,
+      "lost": 30,
+      "A_tail": 149109,
+      "R_tail": 145539,
+      "R_prefix": 0
+    }
+  },
+  "dev": {
+    "RV00": {
+      "success": 63,
+      "n": 100,
+      "exact_g05": 100,
+      "episodes": "c35c8490ff8b4195229bb1a0427160f9e998252b764473b25b2230643fd6da44",
+      "weights": "4e1b10f57c78b3c8a5551f6821ae95068a77fba289c6ba89c8aeff41cff8ba8c",
+      "families": {
+        "baffles": 6,
+        "caverns": 10,
+        "chambers": 6,
+        "estuaries": 8,
+        "hubs": 7,
+        "islands": 6,
+        "mazes": 4,
+        "rings": 6,
+        "terraces": 6,
+        "trees": 4
+      },
+      "terminal": {
+        "SUCCESS": 63,
+        "BROKEN": 13,
+        "EMPTY": 23,
+        "LIMIT": 1
+      }
+    },
+    "RV03A": {
+      "success": 58,
+      "n": 100,
+      "exact_g05": 33,
+      "episodes": "e829604d764567ba154a8900db76ac5a858a65043e9da74f2f39d5e3c93237f4",
+      "weights": "5555c069debad0a85a5a6f89197326086f840f7394e5eed29ee088c671d3882d",
+      "families": {
+        "baffles": 5,
+        "caverns": 10,
+        "chambers": 7,
+        "estuaries": 9,
+        "hubs": 6,
+        "islands": 5,
+        "mazes": 1,
+        "rings": 6,
+        "terraces": 5,
+        "trees": 4
+      },
+      "terminal": {
+        "SUCCESS": 58,
+        "BROKEN": 19,
+        "EMPTY": 22,
+        "LIMIT": 1
+      }
+    },
+    "RV03R": {
+      "success": 58,
+      "n": 100,
+      "exact_g05": 30,
+      "episodes": "353fc79da452827dcdcdd8dddb14af9224406aca702e3d39de70b4f079fb88b5",
+      "weights": "c67c28f7191824a23cd1ace5686e601800a9abccfd675e450cacfe9476dc9827",
+      "families": {
+        "baffles": 3,
+        "caverns": 10,
+        "chambers": 7,
+        "estuaries": 8,
+        "hubs": 7,
+        "islands": 6,
+        "mazes": 1,
+        "rings": 6,
+        "terraces": 6,
+        "trees": 4
+      },
+      "terminal": {
+        "SUCCESS": 58,
+        "BROKEN": 18,
+        "EMPTY": 23,
+        "LIMIT": 1
+      }
+    }
+  },
+  "paired": {
+    "RV00_RV03A": {
+      "gained": [
+        "e18-dev-chambers-007",
+        "e18-dev-estuaries-008",
+        "e18-dev-rings-003"
+      ],
+      "lost": [
+        "e18-dev-baffles-002",
+        "e18-dev-hubs-004",
+        "e18-dev-islands-002",
+        "e18-dev-mazes-001",
+        "e18-dev-mazes-003",
+        "e18-dev-mazes-008",
+        "e18-dev-rings-002",
+        "e18-dev-terraces-002"
+      ],
+      "identical": 33
+    },
+    "RV00_RV03R": {
+      "gained": [
+        "e18-dev-chambers-007",
+        "e18-dev-hubs-006",
+        "e18-dev-rings-003",
+        "e18-dev-terraces-009"
+      ],
+      "lost": [
+        "e18-dev-baffles-002",
+        "e18-dev-baffles-007",
+        "e18-dev-baffles-008",
+        "e18-dev-hubs-004",
+        "e18-dev-mazes-001",
+        "e18-dev-mazes-003",
+        "e18-dev-mazes-008",
+        "e18-dev-rings-002",
+        "e18-dev-terraces-002"
+      ],
+      "identical": 30
+    },
+    "RV03A_RV03R": {
+      "gained": [
+        "e18-dev-hubs-006",
+        "e18-dev-islands-002",
+        "e18-dev-terraces-009"
+      ],
+      "lost": [
+        "e18-dev-baffles-007",
+        "e18-dev-baffles-008",
+        "e18-dev-estuaries-008"
+      ],
+      "identical": 49
+    }
+  },
+  "chosen": {
+    "phase": "RV03A",
+    "score": 58,
+    "weight": "runs\\RV02A\\u-0256\\actor.pt",
+    "weights_sha256": "5555c069debad0a85a5a6f89197326086f840f7394e5eed29ee088c671d3882d",
+    "reference": "runs\\RV03A\\episodes.jsonl",
+    "reference_sha256": "e829604d764567ba154a8900db76ac5a858a65043e9da74f2f39d5e3c93237f4",
+    "dev": "c4dc05ceba00c75b70904efadc36bfd6a0fbb7fc3574ae751117041fe33c3537",
+    "code_lock": "3e8e1f3ea0ef8cdcf73dfe453b68714b63c3dbb46b4ab79776b64c14a8526bf0"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "E-0093",
+  "seed": 20361207,
+  "paths_relative_to": "Diplom",
+  "families": {
+    "mazes": 100,
+    "rings": 100,
+    "islands": 100,
+    "hubs": 100,
+    "baffles": 100,
+    "estuaries": 100,
+    "trees": 100,
+    "chambers": 100,
+    "caverns": 100,
+    "terraces": 100
+  },
+  "maps_per_station_count_pair": 10,
+  "train": {
+    "path": "results/E-0093/data/train.jsonl",
+    "rows": 1000,
+    "sha256": "d27c18c72bc38056257a63799e0a6e30cb84efc38620d72a0f2f1f3aca01c6e2"
+  },
+  "dev": {
+    "path": "results/E-0018/data/dev.jsonl",
+    "rows": 100,
+    "sha256": "c4dc05ceba00c75b70904efadc36bfd6a0fbb7fc3574ae751117041fe33c3537"
+  },
+  "val": {
+    "path": "results/E-0020/split/validation-100.jsonl",
+    "rows": 100,
+    "sha256": "a68db774fa4cc01b436c745358880e1a13b2a58a70645e20645dd6742c8e929b",
+    "purpose": "frozen candidate evaluation only"
+  },
+  "reward": {
+    "success": 1,
+    "failure": 0,
+    "per_step": 0,
+    "gamma": 1
+  },
+  "hashes": {
+    "audit.json": "f65e0f500f379678f20aa95640667260a46cd471ff130bde45d7af074f6c5042",
+    "new-witnesses.jsonl": "91f5debf5669b3c2fe986beb24759288ee6386bdb5b4146df4f40f3c69b349b4",
+    "rejections.jsonl": "7b83eb14596f45986b58960bb4a460ae15c8ef5405187e7fa34861a38b6a20ce"
+  }
+}

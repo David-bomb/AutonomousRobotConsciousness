@@ -14,10 +14,10 @@ class NavigationTests(unittest.TestCase):
     def setUpClass(cls):
         cls.levels = catalogue()
 
-    def test_progression(self):
+    def test_pilot_progression_on_classic_physics(self):
         for name, level in self.levels.items():
             with self.subTest(name=name):
-                env = Environment(level)
+                env = Environment(level, health_period=1)
                 self.assertEqual(run(env, Automaton()), Status.SUCCESS)
                 self.assertEqual(env.position, level.goal)
                 if name.startswith(("04", "06")):
@@ -71,16 +71,19 @@ class NavigationTests(unittest.TestCase):
         view = env.step(Move.SE)
         self.assertFalse(view.moved)
         self.assertEqual(view.last_move, Move.SE)
-        self.assertEqual((view.position, view.fuel, view.health), ((0, 0), 9, 9))
+        self.assertEqual((view.position, view.fuel, view.health), ((0, 0), 9, 10))
+        view = env.step(Move.SE)
+        self.assertEqual((view.position, view.fuel, view.health), ((0, 0), 8, 9))
 
     def test_last_unit_service_finish_and_failures(self):
-        for row, resources, status in (("AFB", "1 5", Status.RUNNING),
-                                       ("AB", "1 1", Status.SUCCESS),
-                                       ("A.B", "1 5", Status.EMPTY),
-                                       ("A.B", "5 1", Status.BROKEN)):
+        for row, resources, steps, status in (("AFB", "1 5", 1, Status.RUNNING),
+                                              ("A.B", "2 1", 2, Status.SUCCESS),
+                                              ("A.B", "1 5", 1, Status.EMPTY),
+                                              ("A..B", "5 1", 2, Status.BROKEN)):
             with self.subTest(row=row, resources=resources):
                 env = Environment(Level.parse(f"test\n{resources}\n{row}"))
-                env.step(Move.EAST)
+                for _ in range(steps):
+                    env.step(Move.EAST)
                 self.assertEqual(env.status, status)
                 if status == Status.RUNNING:
                     self.assertEqual((env.fuel, env.view.fuel_distance), (100, 0))
@@ -107,7 +110,7 @@ class NavigationTests(unittest.TestCase):
 
     def test_crossroads_explores_dead_ends_before_finding_finish(self):
         level = self.levels["10-crossroads"]
-        env = Environment(level)
+        env = Environment(level, health_period=1)
         robot = Automaton()
         finish_search = []
         while env.status == Status.RUNNING:

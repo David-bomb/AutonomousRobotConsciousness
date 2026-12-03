@@ -1,0 +1,205 @@
+{
+  "selected": {
+    "C02": {
+      "step": 24,
+      "scores_and_successful_steps": {
+        "8": [
+          48,
+          3088
+        ],
+        "16": [
+          49,
+          3052
+        ],
+        "24": [
+          51,
+          3268
+        ]
+      }
+    },
+    "N03": {
+      "step": 12,
+      "scores_and_successful_steps": {
+        "4": [
+          51,
+          2805
+        ],
+        "8": [
+          51,
+          2805
+        ],
+        "12": [
+          53,
+          2992
+        ]
+      }
+    },
+    "B02": {
+      "step": 8,
+      "scores_and_successful_steps": {
+        "4": [
+          57,
+          3390
+        ],
+        "8": [
+          57,
+          3383
+        ],
+        "16": [
+          56,
+          3306
+        ]
+      }
+    },
+    "J01s": {
+      "step": 8,
+      "scores_and_successful_steps": {
+        "4": [
+          47,
+          3325
+        ],
+        "8": [
+          56,
+          3824
+        ],
+        "12": [
+          54,
+          3501
+        ]
+      }
+    },
+    "J02": {
+      "step": 8,
+      "scores_and_successful_steps": {
+        "4": [
+          56,
+          3694
+        ],
+        "8": [
+          57,
+          3894
+        ],
+        "16": [
+          56,
+          3904
+        ]
+      }
+    },
+    "P02": {
+      "step": 8,
+      "scores_and_successful_steps": {
+        "8": [
+          47,
+          2615
+        ],
+        "16": [
+          47,
+          2385
+        ],
+        "24": [
+          46,
+          2299
+        ]
+      }
+    }
+  },
+  "weights": {
+    "C_frozen_selection": true,
+    "N_road_net_frozen": true,
+    "N_frozen_selection": true,
+    "B_frozen_selection": true,
+    "J02_initial_is_selected_J01s": true,
+    "J02_frozen_selection": true,
+    "P02_replay_selection_sha": "64f556b0c3bcc434f14c4bc1136436b4e7157eba5bd7ee3f73b6dfaa846e0705"
+  },
+  "rl": {
+    "C02": {
+      "updates": 24,
+      "devices": [
+        "cuda:0"
+      ],
+      "weight_measure": "physical_head_delta_l2",
+      "minimum": 7.77262685005553e-05,
+      "output_measure": "probe_max_probability_delta",
+      "min_output_change": 0.00128251314163208,
+      "sha256": "a3510d0928be0b87db798cc3cb0ab458bab75d6cb5b89337d7225ee6f26b4b0f"
+    },
+    "N03": {
+      "updates": 12,
+      "devices": [
+        "NVIDIA GeForce RTX 3050 Ti Laptop GPU"
+      ],
+      "weight_measure": "parameters",
+      "minimum": 0.004351556301116943,
+      "output_measure": "logit_delta",
+      "min_output_change": 0.015292167663574219,
+      "sha256": "48c2def5a1c57e52712b84a1f96ec8f3d59d08c2fd92eb318f1e3cd85c8cd47c"
+    },
+    "B01": {
+      "updates": 1,
+      "devices": [
+        "cuda:0"
+      ],
+      "weight_measure": "weights",
+      "minimum": 0.014999999664723873,
+      "output_measure": "logits",
+      "min_output_change": 0.09202170372009277,
+      "sha256": "46cdf3e75dafae06a8440e2c010b747f4e3867af6385b9e3f66fca14a8ce7025"
+    },
+    "B02": {
+      "updates": 16,
+      "devices": [
+        "cuda:0"
+      ],
+      "weight_measure": "weights",
+      "minimum": 0.010462827980518341,
+      "output_measure": "logits",
+      "min_output_change": 0.03687906265258789,
+      "sha256": "8c48ff4e661998f9270d14828f3cae83e3b7a0f5dc95cb3285d897c395d0356f"
+    },
+    "J02": {
+      "updates": 16,
+      "devices": [
+        "NVIDIA GeForce RTX 3050 Ti Laptop GPU"
+      ],
+      "weight_measure": "parameter_max_delta",
+      "minimum": 0.00013393908739089966,
+      "output_measure": "max_logit_delta",
+      "min_output_change": 0.05042743682861328,
+      "sha256": "7ad433047e85aabac3b24df91415734fc8ae52a4d2d009bbd3f4c23ea95cdfb2"
+    },
+    "P01": {
+      "updates": 24,
+      "devices": [
+        "cuda:0"
+      ],
+      "weight_measure": "parameter_delta_l2",
+      "minimum": 0.10795760154724121,
+      "output_measure": "logit_delta_max",
+      "min_output_change": 0.10330390930175781,
+      "sha256": "0db06375cae004ffe96773059f6a87ace14165d6845f574b66325c0973a800d9"
+    }
+  },
+  "restorations": {
+    "C": {
+      "lost_at_imitation": 27,
+      "restored_by_rl": [
+        "e18-dev-baffles-002",
+        "e18-dev-baffles-005",
+        "e18-dev-caverns-006",
+        "e18-dev-chambers-003",
+        "e18-dev-estuaries-009",
+        "e18-dev-islands-007",
+        "e18-dev-islands-009",
+        "e18-dev-mazes-005"
+      ]
+    },
+    "J": {
+      "lost_at_imitation": 8,
+      "restored_by_rl": [
+        "e18-dev-hubs-006",
+        "e18-dev-terraces-008"
+      ]
+    }
+  }
+}

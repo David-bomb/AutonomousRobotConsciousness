@@ -1,0 +1,107 @@
+{
+  "python": "3.13.2",
+  "audit": {
+    "binary_patterns": 574,
+    "equivalence_classes": 85,
+    "public_positive_control": {
+      "shape": "56cb48a16d40b9c77416254b6f9abf6db2f36a89e4a4a31e7250c7f0cde1a6c4",
+      "new": {
+        "train": [
+          {
+            "line": 1,
+            "name": "probe_a"
+          },
+          {
+            "line": 2,
+            "name": "probe_b"
+          }
+        ],
+        "dev": [
+          {
+            "line": 1,
+            "name": "probe_c"
+          }
+        ]
+      },
+      "references": [
+        "old_train"
+      ]
+    },
+    "matched_oracle": true
+  },
+  "alias": {
+    "equal_public_fields": [
+      "memory",
+      "window",
+      "position",
+      "dx",
+      "dy",
+      "fuel_distance",
+      "repair_distance",
+      "last_move",
+      "moved"
+    ],
+    "low_fuel_surviving_first": [
+      "WEST"
+    ],
+    "low_health_after_west": {
+      "NORTH": "BROKEN",
+      "EAST": "BROKEN",
+      "SOUTH": "BROKEN",
+      "WEST": "BROKEN",
+      "NE": "BROKEN",
+      "SE": "BROKEN",
+      "SW": "BROKEN",
+      "NW": "BROKEN"
+    },
+    "witnessed_finishes": {
+      "1/100": "WEEEE",
+      "100/1": "EEE"
+    },
+    "equal_prior_one_episode_blind_upper_bound": 0.5,
+    "scope": "Only the synthetic two-case mixture with a common policy and no case identity."
+  },
+  "regenerated_control_hashes": {
+    "E0002_first": {
+      "seed": 25112026,
+      "regenerated": 100,
+      "published_match": 112
+    },
+    "E0002_confirmation": {
+      "seed": 25112027,
+      "regenerated": 100,
+      "published_match": 112
+    },
+    "E0003": {
+      "same_as": "E0002_confirmation",
+      "published_match": 112
+    },
+    "E0004": {
+      "seed": 91462713,
+      "regenerated": 100,
+      "published_match": 100
+    },
+    "E0005": {
+      "seed": 68319041,
+      "regenerated": 100,
+      "published_match": 100
+    },
+    "E0006": {
+      "seed": 52718463,
+      "regenerated": 100,
+      "published_match": 100
+    }
+  },
+  "sources_sha256": {
+    "maze/environment.py": "1c735a6ea91ef7bbcf68f17487974c42a35dc06f2fd53b2a7899bf344712372b",
+    "maze/interface.py": "71009a026fe9825b31c66f416bd0ae7e8fa21f780d08e42ac5b1ab3d7aab662f",
+    "maze/grid.py": "e0e0e0a3bc7912a2d08f68210d980cafe78aa810bd7a68bc9d57461d9661d867",
+    "maze/memory.py": "026f40914da9f29b687b181884c11dcd1ba521a8b8aa06b4292e90f1bdb67b57",
+    "maze/levels.py": "6b100178a475715d90399ca3aa9cf32530981d94af2ceaa0b6467bb6a247a842",
+    "maze/datasets.py": "7692563a089e0bc84bac623b77d2fd950e09641bb14e6cc95bbaa6d6cc2884a5",
+    "scripts/make_sarsa_maps.py": "759f7041eee0f10051818159ec5d6c9bf5cb2009c3905a0dde564bd80336d9b5",
+    "scripts/audit_automaton.py": "3083274c34b79f403e1b433a6bfa7013366704d13a7036344b5e4baeaee75950",
+    "results/diverse-maps-100/verify.py": "f64fc450bc9024288fae0c0e88adff4a58e3e61a3f6ffbbb3ed844776c8840cc",
+    "docs/decisions/0012-final-navigation-test.md": "1c98188e0561457cfe1d8e5ec962454624a08a5efe361c676ca563310e45e8b8"
+  }
+}

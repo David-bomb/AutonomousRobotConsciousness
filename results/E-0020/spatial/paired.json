@@ -1,0 +1,113 @@
+{
+  "selected": 4,
+  "rl": {
+    "gained": [
+      "e18-dev-baffles-007",
+      "e18-dev-baffles-008",
+      "e18-dev-baffles-009"
+    ],
+    "lost": [
+      "e18-dev-estuaries-002"
+    ],
+    "delta": 2
+  },
+  "proof": {
+    "gained": [
+      "e18-dev-baffles-007",
+      "e18-dev-baffles-008",
+      "e18-dev-baffles-009",
+      "e18-dev-caverns-007",
+      "e18-dev-caverns-009",
+      "e18-dev-chambers-003",
+      "e18-dev-chambers-004",
+      "e18-dev-chambers-007",
+      "e18-dev-estuaries-003",
+      "e18-dev-estuaries-010",
+      "e18-dev-hubs-009",
+      "e18-dev-islands-002",
+      "e18-dev-islands-007",
+      "e18-dev-islands-009",
+      "e18-dev-islands-010",
+      "e18-dev-mazes-005",
+      "e18-dev-mazes-008",
+      "e18-dev-rings-006",
+      "e18-dev-terraces-008",
+      "e18-dev-terraces-010",
+      "e18-dev-trees-005",
+      "e18-dev-trees-007",
+      "e18-dev-trees-009"
+    ],
+    "lost": [],
+    "delta": 23
+  },
+  "rl_required": {
+    "gains": 3,
+    "losses": 0
+  },
+  "train": {
+    "episodes": 160,
+    "steps": 10719,
+    "outcomes": {
+      "BROKEN": 37,
+      "SUCCESS": 92,
+      "EMPTY": 31
+    },
+    "peak_allocated": 24993792,
+    "peak_reserved": 48234496
+  },
+  "failures_with_closed_tail_at_least_three_repetitions": [
+    "e18-dev-baffles-002",
+    "e18-dev-caverns-001",
+    "e18-dev-caverns-006",
+    "e18-dev-trees-003"
+  ],
+  "failures_without_mandatory_service": [
+    "e18-dev-baffles-001",
+    "e18-dev-baffles-005",
+    "e18-dev-baffles-006",
+    "e18-dev-chambers-005",
+    "e18-dev-chambers-006",
+    "e18-dev-chambers-009",
+    "e18-dev-hubs-006",
+    "e18-dev-islands-008",
+    "e18-dev-mazes-001",
+    "e18-dev-mazes-002",
+    "e18-dev-mazes-003",
+    "e18-dev-mazes-004",
+    "e18-dev-mazes-007",
+    "e18-dev-mazes-010",
+    "e18-dev-rings-002",
+    "e18-dev-rings-003",
+    "e18-dev-rings-010",
+    "e18-dev-terraces-001",
+    "e18-dev-terraces-007",
+    "e18-dev-trees-003",
+    "e18-dev-trees-008"
+  ],
+  "overlap_tail_and_unserved": [
+    "e18-dev-trees-003"
+  ],
+  "outcomes_by_mandatory_service": {
+    "": {
+      "n": 15,
+      "success": 7
+    },
+    "F": {
+      "n": 33,
+      "success": 16
+    },
+    "R": {
+      "n": 20,
+      "success": 15
+    },
+    "FR": {
+      "n": 32,
+      "success": 21
+    }
+  },
+  "outcome_hashes": {
+    "runs\\E20-S00\\dev.jsonl": "c91ca2db5a9810959a32cb87c353cfcc1883a65693040fd27c679c0d96f5e1f4",
+    "runs\\E20-S02\\u4.jsonl": "685b0ef28a806f64c16b29c7e6ea3897e10596008a3d64c7da336b2f2483e9ad",
+    "runs\\E20-S03\\dev.jsonl": "9d04cba9d2a36f6ff45e3b2c86d0652333e65bd17afab7e97d7ebbb390940cfd"
+  }
+}

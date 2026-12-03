@@ -1,4 +1,4 @@
-"""Выбор сервиса проверяется по движениям автомата на уровнях 07–10."""
+"""Выбор сервиса на диагностических уровнях 07–10 исходного пилота D-0008."""
 import unittest
 from dataclasses import replace
 from math import dist
@@ -16,7 +16,7 @@ class ServiceChoiceTests(unittest.TestCase):
         cls.levels = catalogue()
 
     def drive(self, level):
-        env = Environment(level)
+        env = Environment(level, health_period=1)
         robot = Automaton()
         stops = []
         while env.status == Status.RUNNING:

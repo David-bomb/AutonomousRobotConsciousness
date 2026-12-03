@@ -1,0 +1,1048 @@
+{
+  "train": {
+    "total": {
+      "steps": 2497204,
+      "success": 14792,
+      "outside": 25296,
+      "collection_seconds": 5076.044377799939,
+      "gpu_stage_seconds": 723.5170533000528,
+      "seconds": 5868.556774299985,
+      "n": 1616675
+    },
+    "updates": 768,
+    "unique": 8000,
+    "terminal": {
+      "EMPTY": 5596,
+      "SUCCESS": 14792,
+      "BROKEN": 4050,
+      "LIMIT": 138
+    },
+    "passes": {
+      "1": {
+        "maps": 8000,
+        "success": 4609,
+        "shared_with_previous": 0,
+        "gained": 0,
+        "lost": 0
+      },
+      "2": {
+        "maps": 8000,
+        "success": 4880,
+        "shared_with_previous": 8000,
+        "gained": 544,
+        "lost": 273
+      },
+      "3": {
+        "maps": 8000,
+        "success": 4962,
+        "shared_with_previous": 8000,
+        "gained": 427,
+        "lost": 345
+      },
+      "4": {
+        "maps": 576,
+        "success": 341,
+        "shared_with_previous": 576,
+        "gained": 30,
+        "lost": 27
+      }
+    },
+    "max_probability_discrepancy": 1.2218952178955078e-06,
+    "max_logp_discrepancy": 3.814697265625e-06,
+    "max_telescope": 7.549516567451064e-15,
+    "peak_bytes": 310378496
+  },
+  "dev": {
+    "P00": {
+      "n": 100,
+      "success": 63,
+      "identical_g05": 100,
+      "common_success_steps": 4159,
+      "terminal": {
+        "SUCCESS": 63,
+        "BROKEN": 13,
+        "EMPTY": 23,
+        "LIMIT": 1
+      },
+      "episodes_sha256": "a370295257cc8a7d8d2985f209575f644aa767c4081bc6e02c98b565a03d6bea",
+      "seconds": 21.75882040000215,
+      "families": {
+        "baffles": 6,
+        "caverns": 10,
+        "chambers": 6,
+        "estuaries": 8,
+        "hubs": 7,
+        "islands": 6,
+        "mazes": 4,
+        "rings": 6,
+        "terraces": 6,
+        "trees": 4
+      },
+      "cyclic": [
+        "e18-dev-trees-007",
+        "e18-dev-estuaries-008",
+        "e18-dev-trees-010"
+      ],
+      "outside": 0,
+      "maps_outside": 0
+    },
+    "P02s": {
+      "n": 100,
+      "success": 62,
+      "identical_g05": 41,
+      "common_success_steps": 3899,
+      "terminal": {
+        "SUCCESS": 62,
+        "BROKEN": 14,
+        "EMPTY": 23,
+        "LIMIT": 1
+      },
+      "episodes_sha256": "da315bbdcf820d9ad5c59e42aa11dea347789c9da6d6be177ead81913539d46d",
+      "seconds": 21.865259300000616,
+      "families": {
+        "baffles": 7,
+        "caverns": 9,
+        "chambers": 6,
+        "estuaries": 8,
+        "hubs": 7,
+        "islands": 6,
+        "mazes": 4,
+        "rings": 6,
+        "terraces": 6,
+        "trees": 3
+      },
+      "cyclic": [
+        "e18-dev-trees-007",
+        "e18-dev-rings-006",
+        "e18-dev-estuaries-008",
+        "e18-dev-trees-010"
+      ],
+      "outside": 0,
+      "maps_outside": 0
+    },
+    "P04a": {
+      "n": 100,
+      "success": 58,
+      "identical_g05": 27,
+      "common_success_steps": 3387,
+      "terminal": {
+        "SUCCESS": 58,
+        "BROKEN": 20,
+        "EMPTY": 21,
+        "LIMIT": 1
+      },
+      "episodes_sha256": "1cace3fb6be326e663e02761d6e2fded2f76bb398eb11d7ebbad69af579f81f0",
+      "seconds": 44.92522250000184,
+      "families": {
+        "baffles": 6,
+        "caverns": 10,
+        "chambers": 7,
+        "estuaries": 8,
+        "hubs": 6,
+        "islands": 5,
+        "mazes": 1,
+        "rings": 6,
+        "terraces": 5,
+        "trees": 4
+      },
+      "cyclic": [
+        "e18-dev-trees-007",
+        "e18-dev-terraces-001",
+        "e18-dev-trees-010"
+      ],
+      "outside": 0,
+      "maps_outside": 0
+    },
+    "P04b": {
+      "n": 100,
+      "success": 58,
+      "identical_g05": 26,
+      "common_success_steps": 3033,
+      "terminal": {
+        "SUCCESS": 58,
+        "BROKEN": 17,
+        "EMPTY": 25
+      },
+      "episodes_sha256": "c82d30211ecd84a5b91dbc5dfa7c9357024ea08d166aac908e75b9f795e7296c",
+      "seconds": 45.18487610000011,
+      "families": {
+        "baffles": 6,
+        "caverns": 8,
+        "chambers": 7,
+        "estuaries": 7,
+        "hubs": 6,
+        "islands": 6,
+        "mazes": 1,
+        "rings": 6,
+        "terraces": 7,
+        "trees": 4
+      },
+      "cyclic": [],
+      "outside": 0,
+      "maps_outside": 0
+    },
+    "P04c": {
+      "n": 100,
+      "success": 58,
+      "identical_g05": 27,
+      "common_success_steps": 3154,
+      "terminal": {
+        "SUCCESS": 58,
+        "BROKEN": 16,
+        "EMPTY": 26
+      },
+      "episodes_sha256": "78d7a682ca8d154b146f24a3cfb2f0f893f47e45b520bf5ad5ce8e26b96bc2ab",
+      "seconds": 45.81794629999786,
+      "families": {
+        "baffles": 5,
+        "caverns": 8,
+        "chambers": 7,
+        "estuaries": 7,
+        "hubs": 6,
+        "islands": 6,
+        "mazes": 1,
+        "rings": 7,
+        "terraces": 6,
+        "trees": 5
+      },
+      "cyclic": [],
+      "outside": 0,
+      "maps_outside": 0
+    },
+    "P05": {
+      "n": 100,
+      "success": 58,
+      "identical_g05": 26,
+      "common_success_steps": 3033,
+      "terminal": {
+        "SUCCESS": 58,
+        "BROKEN": 17,
+        "EMPTY": 25
+      },
+      "episodes_sha256": "c82d30211ecd84a5b91dbc5dfa7c9357024ea08d166aac908e75b9f795e7296c",
+      "seconds": 38.686432700000296,
+      "families": {
+        "baffles": 6,
+        "caverns": 8,
+        "chambers": 7,
+        "estuaries": 7,
+        "hubs": 6,
+        "islands": 6,
+        "mazes": 1,
+        "rings": 6,
+        "terraces": 7,
+        "trees": 4
+      },
+      "cyclic": [],
+      "outside": 0,
+      "maps_outside": 0
+    }
+  },
+  "selection": {
+    "phase": "P04b",
+    "weights": "runs\\P03\\u-0384\\actor.pt",
+    "sha256": "17510cb01875bc7de4ea73a905eebcc559f23d070783f9023af1377379d6e8bc",
+    "score": 58,
+    "all_scores": {
+      "P04a": 58,
+      "P04b": 58,
+      "P04c": 58
+    }
+  },
+  "paired": {
+    "P00_P02s": {
+      "gained": [
+        "e18-dev-baffles-001",
+        "e18-dev-rings-003"
+      ],
+      "lost": [
+        "e18-dev-caverns-005",
+        "e18-dev-rings-006",
+        "e18-dev-trees-009"
+      ],
+      "identical": 41,
+      "first": {
+        "e18-dev-baffles-001": {
+          "step": 15,
+          "source": "2",
+          "new": "6",
+          "outside": false,
+          "status": "SUCCESS"
+        },
+        "e18-dev-rings-003": {
+          "step": 1,
+          "source": "0",
+          "new": "2",
+          "outside": false,
+          "status": "SUCCESS"
+        },
+        "e18-dev-caverns-005": {
+          "step": 4,
+          "source": "3",
+          "new": "7",
+          "outside": false,
+          "status": "EMPTY"
+        },
+        "e18-dev-rings-006": {
+          "step": 40,
+          "source": "1",
+          "new": "3",
+          "outside": false,
+          "status": "EMPTY"
+        },
+        "e18-dev-trees-009": {
+          "step": 17,
+          "source": "1",
+          "new": "2",
+          "outside": false,
+          "status": "BROKEN"
+        }
+      }
+    },
+    "P00_P04a": {
+      "gained": [
+        "e18-dev-baffles-001",
+        "e18-dev-chambers-007",
+        "e18-dev-rings-003"
+      ],
+      "lost": [
+        "e18-dev-baffles-002",
+        "e18-dev-hubs-004",
+        "e18-dev-islands-002",
+        "e18-dev-mazes-001",
+        "e18-dev-mazes-003",
+        "e18-dev-mazes-008",
+        "e18-dev-rings-002",
+        "e18-dev-terraces-002"
+      ],
+      "identical": 27,
+      "first": {
+        "e18-dev-baffles-001": {
+          "step": 2,
+          "source": "4",
+          "new": "0",
+          "outside": false,
+          "status": "SUCCESS"
+        },
+        "e18-dev-chambers-007": {
+          "step": 10,
+          "source": "5",
+          "new": "6",
+          "outside": false,
+          "status": "SUCCESS"
+        },
+        "e18-dev-rings-003": {
+          "step": 1,
+          "source": "0",
+          "new": "2",
+          "outside": false,
+          "status": "SUCCESS"
+        },
+        "e18-dev-baffles-002": {
+          "step": 1,
+          "source": "2",
+          "new": "6",
+          "outside": false,
+          "status": "BROKEN"
+        },
+        "e18-dev-hubs-004": {
+          "step": 1,
+          "source": "0",
+          "new": "3",
+          "outside": false,
+          "status": "BROKEN"
+        },
+        "e18-dev-islands-002": {
+          "step": 3,
+          "source": "3",
+          "new": "1",
+          "outside": false,
+          "status": "BROKEN"
+        },
+        "e18-dev-mazes-001": {
+          "step": 10,
+          "source": "0",
+          "new": "3",
+          "outside": false,
+          "status": "EMPTY"
+        },
+        "e18-dev-mazes-003": {
+          "step": 30,
+          "source": "3",
+          "new": "0",
+          "outside": false,
+          "status": "EMPTY"
+        },
+        "e18-dev-mazes-008": {
+          "step": 7,
+          "source": "3",
+          "new": "1",
+          "outside": false,
+          "status": "BROKEN"
+        },
+        "e18-dev-rings-002": {
+          "step": 1,
+          "source": "2",
+          "new": "3",
+          "outside": false,
+          "status": "BROKEN"
+        },
+        "e18-dev-terraces-002": {
+          "step": 1,
+          "source": "2",
+          "new": "0",
+          "outside": false,
+          "status": "EMPTY"
+        }
+      }
+    },
+    "P00_P04b": {
+      "gained": [
+        "e18-dev-baffles-001",
+        "e18-dev-chambers-007",
+        "e18-dev-rings-003",
+        "e18-dev-terraces-001",
+        "e18-dev-terraces-009",
+        "e18-dev-trees-010"
+      ],
+      "lost": [
+        "e18-dev-baffles-002",
+        "e18-dev-caverns-001",
+        "e18-dev-caverns-005",
+        "e18-dev-estuaries-002",
+        "e18-dev-hubs-004",
+        "e18-dev-mazes-001",
+        "e18-dev-mazes-003",
+        "e18-dev-mazes-008",
+        "e18-dev-rings-002",
+        "e18-dev-terraces-002",
+        "e18-dev-trees-009"
+      ],
+      "identical": 26,
+      "first": {
+        "e18-dev-baffles-001": {
+          "step": 15,
+          "source": "2",
+          "new": "6",
+          "outside": false,
+          "status": "SUCCESS"
+        },
+        "e18-dev-chambers-007": {
+          "step": 10,
+          "source": "5",
+          "new": "6",
+          "outside": false,
+          "status": "SUCCESS"
+        },
+        "e18-dev-rings-003": {
+          "step": 1,
+          "source": "0",
+          "new": "2",
+          "outside": false,
+          "status": "SUCCESS"
+        },
+        "e18-dev-terraces-001": {
+          "step": 1,
+          "source": "3",
+          "new": "1",
+          "outside": false,
+          "status": "SUCCESS"
+        },
+        "e18-dev-terraces-009": {
+          "step": 15,
+          "source": "2",
+          "new": "1",
+          "outside": false,
+          "status": "SUCCESS"
+        },
+        "e18-dev-trees-010": {
+          "step": 8,
+          "source": "0",
+          "new": "1",
+          "outside": false,
+          "status": "SUCCESS"
+        },
+        "e18-dev-baffles-002": {
+          "step": 1,
+          "source": "2",
+          "new": "6",
+          "outside": false,
+          "status": "BROKEN"
+        },
+        "e18-dev-caverns-001": {
+          "step": 1,
+          "source": "5",
+          "new": "6",
+          "outside": false,
+          "status": "EMPTY"
+        },
+        "e18-dev-caverns-005": {
+          "step": 4,
+          "source": "3",
+          "new": "7",
+          "outside": false,
+          "status": "EMPTY"
+        },
+        "e18-dev-estuaries-002": {
+          "step": 8,
+          "source": "4",
+          "new": "3",
+          "outside": false,
+          "status": "EMPTY"
+        },
+        "e18-dev-hubs-004": {
+          "step": 1,
+          "source": "0",
+          "new": "3",
+          "outside": false,
+          "status": "BROKEN"
+        },
+        "e18-dev-mazes-001": {
+          "step": 10,
+          "source": "0",
+          "new": "3",
+          "outside": false,
+          "status": "EMPTY"
+        },
+        "e18-dev-mazes-003": {
+          "step": 30,
+          "source": "3",
+          "new": "0",
+          "outside": false,
+          "status": "EMPTY"
+        },
+        "e18-dev-mazes-008": {
+          "step": 7,
+          "source": "3",
+          "new": "1",
+          "outside": false,
+          "status": "BROKEN"
+        },
+        "e18-dev-rings-002": {
+          "step": 1,
+          "source": "2",
+          "new": "3",
+          "outside": false,
+          "status": "BROKEN"
+        },
+        "e18-dev-terraces-002": {
+          "step": 1,
+          "source": "2",
+          "new": "0",
+          "outside": false,
+          "status": "EMPTY"
+        },
+        "e18-dev-trees-009": {
+          "step": 5,
+          "source": "1",
+          "new": "0",
+          "outside": false,
+          "status": "BROKEN"
+        }
+      }
+    },
+    "P00_P04c": {
+      "gained": [
+        "e18-dev-chambers-007",
+        "e18-dev-rings-003",
+        "e18-dev-terraces-001",
+        "e18-dev-trees-007",
+        "e18-dev-trees-010"
+      ],
+      "lost": [
+        "e18-dev-baffles-002",
+        "e18-dev-caverns-001",
+        "e18-dev-caverns-005",
+        "e18-dev-estuaries-002",
+        "e18-dev-hubs-004",
+        "e18-dev-mazes-001",
+        "e18-dev-mazes-003",
+        "e18-dev-mazes-008",
+        "e18-dev-terraces-002",
+        "e18-dev-trees-009"
+      ],
+      "identical": 27,
+      "first": {
+        "e18-dev-chambers-007": {
+          "step": 16,
+          "source": "6",
+          "new": "5",
+          "outside": false,
+          "status": "SUCCESS"
+        },
+        "e18-dev-rings-003": {
+          "step": 1,
+          "source": "0",
+          "new": "2",
+          "outside": false,
+          "status": "SUCCESS"
+        },
+        "e18-dev-terraces-001": {
+          "step": 1,
+          "source": "3",
+          "new": "1",
+          "outside": false,
+          "status": "SUCCESS"
+        },
+        "e18-dev-trees-007": {
+          "step": 77,
+          "source": "1",
+          "new": "2",
+          "outside": false,
+          "status": "SUCCESS"
+        },
+        "e18-dev-trees-010": {
+          "step": 112,
+          "source": "2",
+          "new": "0",
+          "outside": false,
+          "status": "SUCCESS"
+        },
+        "e18-dev-baffles-002": {
+          "step": 1,
+          "source": "2",
+          "new": "6",
+          "outside": false,
+          "status": "BROKEN"
+        },
+        "e18-dev-caverns-001": {
+          "step": 2,
+          "source": "6",
+          "new": "5",
+          "outside": false,
+          "status": "EMPTY"
+        },
+        "e18-dev-caverns-005": {
+          "step": 4,
+          "source": "3",
+          "new": "7",
+          "outside": false,
+          "status": "EMPTY"
+        },
+        "e18-dev-estuaries-002": {
+          "step": 8,
+          "source": "4",
+          "new": "3",
+          "outside": false,
+          "status": "EMPTY"
+        },
+        "e18-dev-hubs-004": {
+          "step": 1,
+          "source": "0",
+          "new": "3",
+          "outside": false,
+          "status": "BROKEN"
+        },
+        "e18-dev-mazes-001": {
+          "step": 10,
+          "source": "0",
+          "new": "3",
+          "outside": false,
+          "status": "EMPTY"
+        },
+        "e18-dev-mazes-003": {
+          "step": 30,
+          "source": "3",
+          "new": "0",
+          "outside": false,
+          "status": "EMPTY"
+        },
+        "e18-dev-mazes-008": {
+          "step": 7,
+          "source": "3",
+          "new": "1",
+          "outside": false,
+          "status": "BROKEN"
+        },
+        "e18-dev-terraces-002": {
+          "step": 1,
+          "source": "2",
+          "new": "0",
+          "outside": false,
+          "status": "EMPTY"
+        },
+        "e18-dev-trees-009": {
+          "step": 5,
+          "source": "1",
+          "new": "3",
+          "outside": false,
+          "status": "BROKEN"
+        }
+      }
+    },
+    "P02s_P04a": {
+      "gained": [
+        "e18-dev-caverns-005",
+        "e18-dev-chambers-007",
+        "e18-dev-rings-006",
+        "e18-dev-trees-009"
+      ],
+      "lost": [
+        "e18-dev-baffles-002",
+        "e18-dev-hubs-004",
+        "e18-dev-islands-002",
+        "e18-dev-mazes-001",
+        "e18-dev-mazes-003",
+        "e18-dev-mazes-008",
+        "e18-dev-rings-002",
+        "e18-dev-terraces-002"
+      ],
+      "identical": 35,
+      "first": {
+        "e18-dev-caverns-005": {
+          "step": 4,
+          "source": "7",
+          "new": "3",
+          "outside": false,
+          "status": "SUCCESS"
+        },
+        "e18-dev-chambers-007": {
+          "step": 10,
+          "source": "5",
+          "new": "6",
+          "outside": false,
+          "status": "SUCCESS"
+        },
+        "e18-dev-rings-006": {
+          "step": 40,
+          "source": "3",
+          "new": "1",
+          "outside": false,
+          "status": "SUCCESS"
+        },
+        "e18-dev-trees-009": {
+          "step": 5,
+          "source": "1",
+          "new": "3",
+          "outside": false,
+          "status": "SUCCESS"
+        },
+        "e18-dev-baffles-002": {
+          "step": 2,
+          "source": "5",
+          "new": "6",
+          "outside": false,
+          "status": "BROKEN"
+        },
+        "e18-dev-hubs-004": {
+          "step": 1,
+          "source": "0",
+          "new": "3",
+          "outside": false,
+          "status": "BROKEN"
+        },
+        "e18-dev-islands-002": {
+          "step": 3,
+          "source": "3",
+          "new": "1",
+          "outside": false,
+          "status": "BROKEN"
+        },
+        "e18-dev-mazes-001": {
+          "step": 10,
+          "source": "0",
+          "new": "3",
+          "outside": false,
+          "status": "EMPTY"
+        },
+        "e18-dev-mazes-003": {
+          "step": 30,
+          "source": "3",
+          "new": "0",
+          "outside": false,
+          "status": "EMPTY"
+        },
+        "e18-dev-mazes-008": {
+          "step": 10,
+          "source": "1",
+          "new": "0",
+          "outside": false,
+          "status": "BROKEN"
+        },
+        "e18-dev-rings-002": {
+          "step": 1,
+          "source": "2",
+          "new": "3",
+          "outside": false,
+          "status": "BROKEN"
+        },
+        "e18-dev-terraces-002": {
+          "step": 1,
+          "source": "2",
+          "new": "0",
+          "outside": false,
+          "status": "EMPTY"
+        }
+      }
+    },
+    "P02s_P04b": {
+      "gained": [
+        "e18-dev-chambers-007",
+        "e18-dev-rings-006",
+        "e18-dev-terraces-001",
+        "e18-dev-terraces-009",
+        "e18-dev-trees-010"
+      ],
+      "lost": [
+        "e18-dev-baffles-002",
+        "e18-dev-caverns-001",
+        "e18-dev-estuaries-002",
+        "e18-dev-hubs-004",
+        "e18-dev-mazes-001",
+        "e18-dev-mazes-003",
+        "e18-dev-mazes-008",
+        "e18-dev-rings-002",
+        "e18-dev-terraces-002"
+      ],
+      "identical": 29,
+      "first": {
+        "e18-dev-chambers-007": {
+          "step": 10,
+          "source": "5",
+          "new": "6",
+          "outside": false,
+          "status": "SUCCESS"
+        },
+        "e18-dev-rings-006": {
+          "step": 40,
+          "source": "3",
+          "new": "1",
+          "outside": false,
+          "status": "SUCCESS"
+        },
+        "e18-dev-terraces-001": {
+          "step": 1,
+          "source": "3",
+          "new": "1",
+          "outside": false,
+          "status": "SUCCESS"
+        },
+        "e18-dev-terraces-009": {
+          "step": 15,
+          "source": "2",
+          "new": "1",
+          "outside": false,
+          "status": "SUCCESS"
+        },
+        "e18-dev-trees-010": {
+          "step": 8,
+          "source": "0",
+          "new": "1",
+          "outside": false,
+          "status": "SUCCESS"
+        },
+        "e18-dev-baffles-002": {
+          "step": 2,
+          "source": "5",
+          "new": "6",
+          "outside": false,
+          "status": "BROKEN"
+        },
+        "e18-dev-caverns-001": {
+          "step": 1,
+          "source": "5",
+          "new": "6",
+          "outside": false,
+          "status": "EMPTY"
+        },
+        "e18-dev-estuaries-002": {
+          "step": 8,
+          "source": "4",
+          "new": "3",
+          "outside": false,
+          "status": "EMPTY"
+        },
+        "e18-dev-hubs-004": {
+          "step": 1,
+          "source": "0",
+          "new": "3",
+          "outside": false,
+          "status": "BROKEN"
+        },
+        "e18-dev-mazes-001": {
+          "step": 10,
+          "source": "0",
+          "new": "3",
+          "outside": false,
+          "status": "EMPTY"
+        },
+        "e18-dev-mazes-003": {
+          "step": 30,
+          "source": "3",
+          "new": "0",
+          "outside": false,
+          "status": "EMPTY"
+        },
+        "e18-dev-mazes-008": {
+          "step": 10,
+          "source": "1",
+          "new": "0",
+          "outside": false,
+          "status": "BROKEN"
+        },
+        "e18-dev-rings-002": {
+          "step": 1,
+          "source": "2",
+          "new": "3",
+          "outside": false,
+          "status": "BROKEN"
+        },
+        "e18-dev-terraces-002": {
+          "step": 1,
+          "source": "2",
+          "new": "0",
+          "outside": false,
+          "status": "EMPTY"
+        }
+      }
+    },
+    "P02s_P04c": {
+      "gained": [
+        "e18-dev-chambers-007",
+        "e18-dev-rings-006",
+        "e18-dev-terraces-001",
+        "e18-dev-trees-007",
+        "e18-dev-trees-010"
+      ],
+      "lost": [
+        "e18-dev-baffles-001",
+        "e18-dev-baffles-002",
+        "e18-dev-caverns-001",
+        "e18-dev-estuaries-002",
+        "e18-dev-hubs-004",
+        "e18-dev-mazes-001",
+        "e18-dev-mazes-003",
+        "e18-dev-mazes-008",
+        "e18-dev-terraces-002"
+      ],
+      "identical": 25,
+      "first": {
+        "e18-dev-chambers-007": {
+          "step": 16,
+          "source": "6",
+          "new": "5",
+          "outside": false,
+          "status": "SUCCESS"
+        },
+        "e18-dev-rings-006": {
+          "step": 40,
+          "source": "3",
+          "new": "1",
+          "outside": false,
+          "status": "SUCCESS"
+        },
+        "e18-dev-terraces-001": {
+          "step": 1,
+          "source": "3",
+          "new": "1",
+          "outside": false,
+          "status": "SUCCESS"
+        },
+        "e18-dev-trees-007": {
+          "step": 77,
+          "source": "1",
+          "new": "2",
+          "outside": false,
+          "status": "SUCCESS"
+        },
+        "e18-dev-trees-010": {
+          "step": 112,
+          "source": "2",
+          "new": "0",
+          "outside": false,
+          "status": "SUCCESS"
+        },
+        "e18-dev-baffles-001": {
+          "step": 6,
+          "source": "4",
+          "new": "0",
+          "outside": false,
+          "status": "EMPTY"
+        },
+        "e18-dev-baffles-002": {
+          "step": 2,
+          "source": "5",
+          "new": "6",
+          "outside": false,
+          "status": "BROKEN"
+        },
+        "e18-dev-caverns-001": {
+          "step": 2,
+          "source": "6",
+          "new": "5",
+          "outside": false,
+          "status": "EMPTY"
+        },
+        "e18-dev-estuaries-002": {
+          "step": 8,
+          "source": "4",
+          "new": "3",
+          "outside": false,
+          "status": "EMPTY"
+        },
+        "e18-dev-hubs-004": {
+          "step": 1,
+          "source": "0",
+          "new": "3",
+          "outside": false,
+          "status": "BROKEN"
+        },
+        "e18-dev-mazes-001": {
+          "step": 10,
+          "source": "0",
+          "new": "3",
+          "outside": false,
+          "status": "EMPTY"
+        },
+        "e18-dev-mazes-003": {
+          "step": 30,
+          "source": "3",
+          "new": "0",
+          "outside": false,
+          "status": "EMPTY"
+        },
+        "e18-dev-mazes-008": {
+          "step": 10,
+          "source": "1",
+          "new": "0",
+          "outside": false,
+          "status": "BROKEN"
+        },
+        "e18-dev-terraces-002": {
+          "step": 1,
+          "source": "2",
+          "new": "0",
+          "outside": false,
+          "status": "EMPTY"
+        }
+      }
+    },
+    "P05_P04b": {
+      "gained": [],
+      "lost": [],
+      "identical": 100,
+      "first": {}
+    }
+  },
+  "budget": {
+    "N": 768,
+    "short_seconds": [
+      18.341069699999935,
+      5.1637033999977575,
+      5.168037600000389,
+      5.7626214000010805,
+      7.080602900001395,
+      5.492403399999603,
+      9.527574899999308
+    ],
+    "median_seconds": 5.7626214000010805,
+    "predicted_training_minutes": 73.76155392001382,
+    "predicted_remaining_minutes": 72.99320440001368,
+    "episodes": 24576,
+    "checkpoints": [
+      192,
+      384,
+      768
+    ]
+  }
+}

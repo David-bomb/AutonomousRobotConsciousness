@@ -1,0 +1,8 @@
+T02-witness original process, Python exit status 1. Captured 2026-12-03, after witness-started.json and before the first result was written.
+  File "C:\Users\David\University\Diplom\results\E-0020\train-t02\prepare_t02.py", line 134, in witness
+    out,=v00.replay([row],{name:cert})
+  File "C:\Users\David\University\Diplom\results\E-0020\split\prepare_v00.py", line 123, in replay
+    results.append(dict(name=row["name"], **case, status=env.status.name, steps=env.steps))
+TypeError: dict() got multiple values for keyword argument 'name'
+
+The gate-locked caller has exactly one row in the list. Line 122 explicitly raises ValueError on failure of either SUCCESS or steps == len(route)-1. Reaching line 123 therefore establishes the terminal predicates. The output log remained empty. The outer loop did not continue to a second row. The length of the first frozen route is 29 physical moves. No new trip was used to reconstruct it.

@@ -1,0 +1,60 @@
+{
+  "version": "e19-holdout-v1",
+  "evaluator_locator": "C:\\Users\\David\\University\\Diplom\\results\\E-0019\\holdout\\e19-holdout-v1.jsonl",
+  "access": "Custodian and future independent evaluator, by protocol. Check raw file SHA-256 before use.",
+  "holdout_sha256": "c72fb2a75ff26e5183831b370b542c7b2977aae76e12ad11801bd7cacddbc06a",
+  "preregistration_sha256": "b115eebdb381fc576f00650f50bb14bed0b8b9877c83d7f60656404653f0c5e7",
+  "procedure_sha256": "46b5bbe1e20142cdd26d2bb0824e171b4175539cb9c414996f7f94941f2a4ea8",
+  "generator": {
+    "path_relative_to_diplom": "results/E-0018/data/generate.py",
+    "sha256": "8e7c4822f82d3f9b2624a6a806cf007a9fc6cbcd9a1e47f1dc84507b4edc8eb5",
+    "python": "3.13.2 (tags/v3.13.2:4f8bb39, Feb  4 2025, 15:23:48) [MSC v.1942 64 bit (AMD64)]",
+    "train_per_family": 0,
+    "dev_per_family": 10
+  },
+  "maps": 100,
+  "families": {
+    "mazes": 10,
+    "rings": 10,
+    "islands": 10,
+    "hubs": 10,
+    "baffles": 10,
+    "estuaries": 10,
+    "trees": 10,
+    "chambers": 10,
+    "caverns": 10,
+    "terraces": 10
+  },
+  "unique_versioned_ids": 100,
+  "audit": {
+    "native_witness_success": 100,
+    "policy_runs": 0,
+    "training_runs": 0,
+    "method": "Ignore A/B/F/R, crop outer all-wall rows and columns, add a one-wall border, D4 min, SHA-256",
+    "within_batch_duplicates": 0,
+    "e18_train": 500,
+    "e18_dev": 100,
+    "train_dev_intersections_with_holdout": 0,
+    "reference_bank_records": {
+      "diverse_v2": 100,
+      "historical_I": 100,
+      "historical_II": 100,
+      "historical_III": 100,
+      "old_train": 90,
+      "old_val": 36,
+      "old_dev_E0017": 100,
+      "catalog": 10,
+      "E0002_first": 112,
+      "E0002_confirmation": 112,
+      "E0003": 112,
+      "E0004": 100,
+      "E0005": 100,
+      "E0006": 100
+    },
+    "distinct_reference_shapes": 1136,
+    "reference_intersections_with_holdout": 0,
+    "batches_rejected_for_collision": 0,
+    "limits": "Geometry equivalence under the registered normalization and available references. Historical hash-only banks use the E-0018 border convention. Witness success establishes feasibility for the sealed initial stocks."
+  },
+  "future_batches": "Precommit a new version, an independent secret commitment, generator, procedure and exclusions before generation. Include all previously sealed batches as additional geometry exclusions. Preserve rejected batches privately. Release each frozen batch only to the independent evaluator after freezing policy, selection and scoring. Keep test outcomes out of training and model selection."
+}

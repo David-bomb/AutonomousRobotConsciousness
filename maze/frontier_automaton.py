@@ -6,6 +6,7 @@ from itertools import count
 from .grid import cell, destination, locations
 from .interface import Grid, Move, Observation, Point
 from .pilot_automaton import Mode, separation
+from .planning_resources import full_health_moves, planning_period
 from .resource_automaton import Automaton as ResourceAutomaton
 from .resource_automaton import known_paths as _paths
 from .resource_automaton import possible_directions, service_order
@@ -32,21 +33,23 @@ def _escape_lengths(grid: Grid, stops):
     return distances
 
 
-def _arrive(kind, distance, fuel, health):
+def _arrive(kind, distance, fuel, health, period=1):
     if distance > min(fuel, health):
         return None
     f = 100 if kind == "F" else fuel - distance
-    h = 100 if kind == "R" else health - distance
+    h = health - distance
+    if kind == "R":
+        h = full_health_moves(h, period)
     return (f, h) if min(f, h) > 0 or kind == "B" else None
 
 
-def _service_states(grid, origin, f, h, stops):
+def _service_states(grid, origin, f, h, stops, period=1):
     serial = count()
     queue = [(0, next(serial), origin, f, h, None)]
     seen = {}
     while queue:
         length, _, point, f, h, first = heappop(queue)
-        stocks = seen.setdefault(point, [])
+        stocks = seen.setdefault((point, h % period), [])
         if any(old_f >= f and old_h >= h for old_f, old_h in stocks):
             continue
         stocks.append((f, h))
@@ -54,7 +57,7 @@ def _service_states(grid, origin, f, h, stops):
         yield length, f, h, first, roads
         for target, kind in stops:
             distance, move = roads.get(target, (0, None))
-            if not distance or (after := _arrive(kind, distance, f, h)) is None:
+            if not distance or (after := _arrive(kind, distance, f, h, period)) is None:
                 continue
             heappush(queue, (length + distance, next(serial), target, *after, first or move))
 
@@ -62,13 +65,14 @@ def _service_states(grid, origin, f, h, stops):
 @lru_cache(maxsize=128)
 def _survey(view: Observation, goal: Point, stops, stalled: bool = False):
     grid = view.memory
+    period = planning_period(view)
     frontiers = _frontiers(grid)
     escape = _escape_lengths(grid, stops)
     # Кандидаты оцениваются отдельно от физики: путь к подцели и от неё
     # рассчитывается только по открытым дорогам.
     best_goal = best_frontier = None
     for length, fuel, health, first, roads in _service_states(
-            grid, view.position, view.fuel, view.health, stops):
+            grid, view.position, view.fuel, view.health, stops, period):
         d, move = roads.get(goal, (0, None))
         if d and _arrive("B", d, fuel, health) is not None:
             row = (length + d, first or move)
@@ -87,10 +91,10 @@ def _survey(view: Observation, goal: Point, stops, stalled: bool = False):
             # переход к сервису второго типа. Иначе можно заправиться и встать.
             safe = False
             for site, kind, back in escape.get(point, ()):
-                service_stocks = _arrive(kind, back, *after)
+                service_stocks = _arrive(kind, back, *after, period)
                 if service_stocks is None:
                     continue
-                if any(other != kind and _arrive(other, onward, *service_stocks)
+                if any(other != kind and _arrive(other, onward, *service_stocks, period)
                        for _, other, onward in escape.get(site, ())):
                     safe = True
                     break
@@ -98,7 +102,7 @@ def _survey(view: Observation, goal: Point, stops, stalled: bool = False):
             if not safe and stalled:
                 # Запасной короткий выход в сторону близкого финиша: после
                 # возврата к известному сервису ещё остаётся резерв на обход.
-                safe = any(_arrive(kind, back, *after) and min(after) > 2 * (back + remaining)
+                safe = any(_arrive(kind, back, *after, period) and min(after) > 2 * (back + remaining)
                            for _, kind, back in escape.get(point, ()))
             if not safe:
                 continue

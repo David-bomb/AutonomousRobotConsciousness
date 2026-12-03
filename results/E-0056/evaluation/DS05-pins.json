@@ -1,0 +1,47 @@
+{
+  "experiment": "E-0056",
+  "run": "DS05",
+  "module": "policy_impl.py",
+  "weights": "runs/frozen.pt",
+  "reference": "runs/DS03-u08-dev.jsonl",
+  "reference_sha256": "7bbef650d8bc9e5fe19775cd1d53a2e741255f4e27bb27dd8d561e3884fbbf9a",
+  "runtime": {
+    "results/E-0056/policy_impl.py": "067f613c4fb4fa17553b79b948115673ab13628cc2104f92c572a837c872bdfd",
+    "results/E-0056/runs/frozen.pt": "cce69ce604b01a03e777de89dc0eb09b55a0a6f062254a31e6bff26479bbb834",
+    "results/E-0056/proposals.py": "5c0bb5b590689b749400f50fa9d29d1ee16c37d04deb080a06477ed315d4eff7",
+    "results/E-0056/guard_base.py": "b39c81692f1b8dfeaa0b6e44706900ff12da2b575e29dade0d3d6c4e238c89c9",
+    "results/E-0056/direction_base.py": "d3b03df32a7997ac8f5c56dc60cf50bc413bf0a7a53ae1db1285e40379d324d3",
+    "results/E-0056/route_base.py": "5ba8578c5382e425d5068a6c57364ec3c7bb3a99c7bdfa8242a96c6de9cf0fcd",
+    "results/E-0056/solver.dll": "c4bfe40c1cd69896b3ad283fdc56f1f643f27ccfbd7498d00483d3703187ba78",
+    "results/E-0018/policy.py": "7ba3f58990515b438311ffe8f4e29a269bb67523e71633712cd5ffa7adedaa2e"
+  },
+  "selection": {
+    "winner": {
+      "tag": "DS03-u08",
+      "success": 44,
+      "update": 8,
+      "sha256": "cce69ce604b01a03e777de89dc0eb09b55a0a6f062254a31e6bff26479bbb834"
+    },
+    "scores": [
+      [
+        43,
+        2
+      ],
+      [
+        44,
+        8
+      ],
+      [
+        43,
+        16
+      ],
+      [
+        43,
+        24
+      ]
+    ],
+    "handoff_sha256": "c1d306642a1b12bbb2e5c47dbcb8f2e806f236ef1b51160f1764a74273ffa11f",
+    "solver_cpp_sha256": "e3cfec5baedafe4a0550f58f8bf2b60ce0b399f28f94974b4465a289b8a08657"
+  },
+  "runner_sha256": "363c58c43d79617e048f09e6e89438beca8eb872baa28b53db2fc5b336456d4d"
+}
