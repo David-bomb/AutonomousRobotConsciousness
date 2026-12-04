@@ -1,0 +1,32 @@
+{
+  "run": "C94-100-SARSA",
+  "date": "2026-12-04T11:11:00.945457+03:00",
+  "question": "Сравнение с исходной сетью и вариантами на тех же картах",
+  "conditions": "sarsa, 100, seed 9404, cnn/base",
+  "method": "sarsa",
+  "size": 100,
+  "seed": 9404,
+  "encoder": "cnn",
+  "reward": "base",
+  "parent": null,
+  "logical_run": "C94-100-SARSA",
+  "retry_of": null,
+  "initialization": "Navigator with manual seed",
+  "budget": 262144,
+  "checkpoints": [
+    0,
+    131072,
+    262144
+  ],
+  "criteria": [
+    "dev finishes",
+    "coverage",
+    "negative bump rate"
+  ],
+  "source_sha": {
+    "train.py": "0d2ee11292e34038329e56815426c0a0544c81d3470b3f330fa0c4dc7d2fda7e",
+    "episodes.py": "c4aa58514b03ee7e680204fc73426eaf95338160656886f21d5ec7a0eafe8cd7",
+    "policy_impl.py": "ebe3cb3cd3cc9a8a57e2178d958bb7c1018555d0fbabd9a455ffe079a5750832"
+  },
+  "splits_sha": "a1ef7f8d888276dd235f3a1e0401475afe185bcc7004107cf3d18d428489b118"
+}

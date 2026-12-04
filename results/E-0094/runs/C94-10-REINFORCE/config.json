@@ -1,0 +1,34 @@
+{
+  "run": "C94-10-REINFORCE",
+  "method": "reinforce",
+  "size": 10,
+  "budget": 262144,
+  "seed": 9404,
+  "reward": "base",
+  "encoder": "cnn",
+  "pilot": false,
+  "members": [
+    "e93-train-baffles-092",
+    "e93-train-caverns-076",
+    "e18-train-chambers-029",
+    "e93-train-estuaries-088",
+    "e93-train-hubs-093",
+    "e18-train-islands-043",
+    "e18-train-mazes-034",
+    "e93-train-rings-054",
+    "e93-train-terraces-070",
+    "e93-train-trees-087"
+  ],
+  "subset_manifest": "a1ef7f8d888276dd235f3a1e0401475afe185bcc7004107cf3d18d428489b118",
+  "cuda": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+  "torch": "2.8.0+cu129",
+  "learning_rate": 0.0003,
+  "batch": 48,
+  "lanes": 32,
+  "code": {
+    "train.py": "0d2ee11292e34038329e56815426c0a0544c81d3470b3f330fa0c4dc7d2fda7e",
+    "policy_impl.py": "ebe3cb3cd3cc9a8a57e2178d958bb7c1018555d0fbabd9a455ffe079a5750832",
+    "episodes.py": "c4aa58514b03ee7e680204fc73426eaf95338160656886f21d5ec7a0eafe8cd7"
+  },
+  "initial_hash": "21545103c39adc3bb46a252679d54b48c16ef5ee0057ca54c4613681f092b60d"
+}

@@ -1,0 +1,4875 @@
+{
+  "thresholds": "x <= 1; 1 < x <= knee; x > knee; knee is 3 or 4 for late",
+  "units": "x = commands / (W + H); train summaries cumulative over completed episodes",
+  "main_training": {
+    "maps_with_completed_episodes": 200,
+    "finishes_by_map": {
+      "e93-train-caverns-076": 3,
+      "e93-train-hubs-072": 1,
+      "e93-train-hubs-088": 1,
+      "e18-train-baffles-025": 1
+    }
+  },
+  "observations": [
+    {
+      "run": "C94-10-PPO",
+      "seed": 9404,
+      "reward": "base",
+      "snapshot": "initial",
+      "split": "dev",
+      "episodes": 100,
+      "finishes": 0,
+      "early_losses": 87,
+      "groups": {
+        "success": {
+          "n": 0
+        },
+        "failure": {
+          "n": 100,
+          "length_p50_p90": [
+            0.5115440115440115,
+            1.1217254901960787
+          ],
+          "steps_p50_p90": [
+            28.5,
+            62.400000000000034
+          ],
+          "coverage_p50_p90": [
+            0.018216497125165855,
+            0.0511509324009324
+          ],
+          "penalty_p50_p90": [
+            0.007152186038325359,
+            0.010608627450980393
+          ],
+          "return_p50_p90": [
+            -0.007152186038325359,
+            -0.004869641772002156
+          ],
+          "root_fraction": 0.87,
+          "linear_fraction": 0.13,
+          "quadratic_fraction": 0.0,
+          "at_cap": 0.0
+        }
+      }
+    },
+    {
+      "run": "C94-10-PPO",
+      "seed": 9404,
+      "reward": "base",
+      "snapshot": "step-131072",
+      "split": "train",
+      "episodes": 4306,
+      "finishes": 0,
+      "early_losses": 3829,
+      "groups": {
+        "success": {
+          "n": 0
+        },
+        "failure": {
+          "n": 4306,
+          "length_p50_p90": [
+            0.5957446808510638,
+            1.5217391304347827
+          ],
+          "steps_p50_p90": [
+            28.0,
+            70.0
+          ],
+          "coverage_p50_p90": [
+            0.03125,
+            0.07017543859649122
+          ],
+          "penalty_p50_p90": [
+            0.007718449849879598,
+            0.012608695652173913
+          ],
+          "return_p50_p90": [
+            -0.007718449849879598,
+            -0.0038729833462074173
+          ],
+          "root_fraction": 0.8892243381328379,
+          "linear_fraction": 0.10659544821179749,
+          "quadratic_fraction": 0.0041802136553646075,
+          "at_cap": 0.00023223409196470042
+        }
+      }
+    },
+    {
+      "run": "C94-10-PPO",
+      "seed": 9404,
+      "reward": "base",
+      "snapshot": "step-131072",
+      "split": "dev",
+      "episodes": 100,
+      "finishes": 0,
+      "early_losses": 89,
+      "groups": {
+        "success": {
+          "n": 0
+        },
+        "failure": {
+          "n": 100,
+          "length_p50_p90": [
+            0.5074626865671642,
+            1.1017647058823532
+          ],
+          "steps_p50_p90": [
+            26.5,
+            58.400000000000034
+          ],
+          "coverage_p50_p90": [
+            0.01518224844796853,
+            0.03330882352941179
+          ],
+          "penalty_p50_p90": [
+            0.007123641530615955,
+            0.010508823529411767
+          ],
+          "return_p50_p90": [
+            -0.007123641530615955,
+            -0.004869641772002156
+          ],
+          "root_fraction": 0.89,
+          "linear_fraction": 0.11,
+          "quadratic_fraction": 0.0,
+          "at_cap": 0.0
+        }
+      }
+    },
+    {
+      "run": "C94-10-PPO",
+      "seed": 9404,
+      "reward": "base",
+      "snapshot": "step-262144",
+      "split": "train",
+      "episodes": 8946,
+      "finishes": 0,
+      "early_losses": 8004,
+      "groups": {
+        "success": {
+          "n": 0
+        },
+        "failure": {
+          "n": 8946,
+          "length_p50_p90": [
+            0.5957446808510638,
+            1.5217391304347827
+          ],
+          "steps_p50_p90": [
+            28.0,
+            70.0
+          ],
+          "coverage_p50_p90": [
+            0.02456140350877193,
+            0.06233766233766234
+          ],
+          "penalty_p50_p90": [
+            0.007718449849879598,
+            0.012608695652173913
+          ],
+          "return_p50_p90": [
+            -0.007718449849879598,
+            -0.0038729833462074173
+          ],
+          "root_fraction": 0.8947015425888666,
+          "linear_fraction": 0.10328638497652583,
+          "quadratic_fraction": 0.002012072434607646,
+          "at_cap": 0.000111781801922647
+        }
+      }
+    },
+    {
+      "run": "C94-10-PPO",
+      "seed": 9404,
+      "reward": "base",
+      "snapshot": "step-262144",
+      "split": "dev",
+      "episodes": 100,
+      "finishes": 0,
+      "early_losses": 89,
+      "groups": {
+        "success": {
+          "n": 0
+        },
+        "failure": {
+          "n": 100,
+          "length_p50_p90": [
+            0.5074626865671642,
+            1.1017647058823532
+          ],
+          "steps_p50_p90": [
+            26.5,
+            58.400000000000034
+          ],
+          "coverage_p50_p90": [
+            0.015228818800247372,
+            0.03330882352941179
+          ],
+          "penalty_p50_p90": [
+            0.007123641530615955,
+            0.010508823529411767
+          ],
+          "return_p50_p90": [
+            -0.007123641530615955,
+            -0.004869641772002156
+          ],
+          "root_fraction": 0.89,
+          "linear_fraction": 0.11,
+          "quadratic_fraction": 0.0,
+          "at_cap": 0.0
+        }
+      }
+    },
+    {
+      "run": "C94-10-Q",
+      "seed": 9404,
+      "reward": "base",
+      "snapshot": "initial",
+      "split": "dev",
+      "episodes": 100,
+      "finishes": 0,
+      "early_losses": 87,
+      "groups": {
+        "success": {
+          "n": 0
+        },
+        "failure": {
+          "n": 100,
+          "length_p50_p90": [
+            0.5115440115440115,
+            1.1217254901960787
+          ],
+          "steps_p50_p90": [
+            28.5,
+            62.400000000000034
+          ],
+          "coverage_p50_p90": [
+            0.018216497125165855,
+            0.0511509324009324
+          ],
+          "penalty_p50_p90": [
+            0.007152186038325359,
+            0.010608627450980393
+          ],
+          "return_p50_p90": [
+            -0.007152186038325359,
+            -0.004869641772002156
+          ],
+          "root_fraction": 0.87,
+          "linear_fraction": 0.13,
+          "quadratic_fraction": 0.0,
+          "at_cap": 0.0
+        }
+      }
+    },
+    {
+      "run": "C94-10-Q",
+      "seed": 9404,
+      "reward": "base",
+      "snapshot": "step-131072",
+      "split": "train",
+      "episodes": 2985,
+      "finishes": 0,
+      "early_losses": 2506,
+      "groups": {
+        "success": {
+          "n": 0
+        },
+        "failure": {
+          "n": 2985,
+          "length_p50_p90": [
+            0.5957446808510638,
+            1.5217391304347827
+          ],
+          "steps_p50_p90": [
+            28.0,
+            70.0
+          ],
+          "coverage_p50_p90": [
+            0.037037037037037035,
+            0.07133058984910837
+          ],
+          "penalty_p50_p90": [
+            0.007718449849879598,
+            0.012608695652173913
+          ],
+          "return_p50_p90": [
+            -0.007718449849879598,
+            -0.0038729833462074173
+          ],
+          "root_fraction": 0.8395309882747068,
+          "linear_fraction": 0.13333333333333333,
+          "quadratic_fraction": 0.027135678391959798,
+          "at_cap": 0.0036850921273031824
+        }
+      }
+    },
+    {
+      "run": "C94-10-Q",
+      "seed": 9404,
+      "reward": "base",
+      "snapshot": "step-131072",
+      "split": "dev",
+      "episodes": 100,
+      "finishes": 0,
+      "early_losses": 86,
+      "groups": {
+        "success": {
+          "n": 0
+        },
+        "failure": {
+          "n": 100,
+          "length_p50_p90": [
+            0.5207336523125996,
+            1.1217254901960787
+          ],
+          "steps_p50_p90": [
+            28.5,
+            68.70000000000006
+          ],
+          "coverage_p50_p90": [
+            0.020501564470181664,
+            0.04493827160493832
+          ],
+          "penalty_p50_p90": [
+            0.007216084063376425,
+            0.010608627450980393
+          ],
+          "return_p50_p90": [
+            -0.007216084063376425,
+            -0.004869641772002156
+          ],
+          "root_fraction": 0.86,
+          "linear_fraction": 0.14,
+          "quadratic_fraction": 0.0,
+          "at_cap": 0.0
+        }
+      }
+    },
+    {
+      "run": "C94-10-Q",
+      "seed": 9404,
+      "reward": "base",
+      "snapshot": "step-262144",
+      "split": "train",
+      "episodes": 5570,
+      "finishes": 3,
+      "early_losses": 4492,
+      "groups": {
+        "success": {
+          "n": 3,
+          "length_p50_p90": [
+            2.022727272727273,
+            3.131818181818182
+          ],
+          "steps_p50_p90": [
+            89.0,
+            137.8
+          ],
+          "coverage_p50_p90": [
+            0.2644628099173554,
+            0.26887052341597795
+          ],
+          "penalty_p50_p90": [
+            0.015113636363636366,
+            0.020826446280991735
+          ],
+          "return_p50_p90": [
+            0.9848863636363636,
+            0.9861590909090909
+          ],
+          "root_fraction": 0.0,
+          "linear_fraction": 0.6666666666666666,
+          "quadratic_fraction": 0.3333333333333333,
+          "at_cap": 0.0
+        },
+        "failure": {
+          "n": 5567,
+          "length_p50_p90": [
+            0.5957446808510638,
+            1.5217391304347827
+          ],
+          "steps_p50_p90": [
+            28.0,
+            77.0
+          ],
+          "coverage_p50_p90": [
+            0.03260869565217391,
+            0.07012987012987013
+          ],
+          "penalty_p50_p90": [
+            0.007718449849879598,
+            0.012608695652173913
+          ],
+          "return_p50_p90": [
+            -0.007718449849879598,
+            -0.0038729833462074173
+          ],
+          "root_fraction": 0.8068977905514639,
+          "linear_fraction": 0.1702892042392671,
+          "quadratic_fraction": 0.022813005209268905,
+          "at_cap": 0.0030537093587210346
+        }
+      }
+    },
+    {
+      "run": "C94-10-Q",
+      "seed": 9404,
+      "reward": "base",
+      "snapshot": "step-262144",
+      "split": "dev",
+      "episodes": 100,
+      "finishes": 0,
+      "early_losses": 86,
+      "groups": {
+        "success": {
+          "n": 0
+        },
+        "failure": {
+          "n": 100,
+          "length_p50_p90": [
+            0.5115440115440115,
+            1.1513982642237235
+          ],
+          "steps_p50_p90": [
+            27.5,
+            69.00000000000009
+          ],
+          "coverage_p50_p90": [
+            0.01914087685364281,
+            0.07543512043512045
+          ],
+          "penalty_p50_p90": [
+            0.007152186038325359,
+            0.010756991321118618
+          ],
+          "return_p50_p90": [
+            -0.007152186038325359,
+            -0.004869641772002156
+          ],
+          "root_fraction": 0.86,
+          "linear_fraction": 0.13,
+          "quadratic_fraction": 0.01,
+          "at_cap": 0.0
+        }
+      }
+    },
+    {
+      "run": "C94-10-REINFORCE",
+      "seed": 9404,
+      "reward": "base",
+      "snapshot": "initial",
+      "split": "dev",
+      "episodes": 100,
+      "finishes": 0,
+      "early_losses": 87,
+      "groups": {
+        "success": {
+          "n": 0
+        },
+        "failure": {
+          "n": 100,
+          "length_p50_p90": [
+            0.5115440115440115,
+            1.1217254901960787
+          ],
+          "steps_p50_p90": [
+            28.5,
+            62.400000000000034
+          ],
+          "coverage_p50_p90": [
+            0.018216497125165855,
+            0.0511509324009324
+          ],
+          "penalty_p50_p90": [
+            0.007152186038325359,
+            0.010608627450980393
+          ],
+          "return_p50_p90": [
+            -0.007152186038325359,
+            -0.004869641772002156
+          ],
+          "root_fraction": 0.87,
+          "linear_fraction": 0.13,
+          "quadratic_fraction": 0.0,
+          "at_cap": 0.0
+        }
+      }
+    },
+    {
+      "run": "C94-10-REINFORCE",
+      "seed": 9404,
+      "reward": "base",
+      "snapshot": "step-131072",
+      "split": "train",
+      "episodes": 3740,
+      "finishes": 0,
+      "early_losses": 3241,
+      "groups": {
+        "success": {
+          "n": 0
+        },
+        "failure": {
+          "n": 3740,
+          "length_p50_p90": [
+            0.5957446808510638,
+            1.5217391304347827
+          ],
+          "steps_p50_p90": [
+            28.0,
+            70.0
+          ],
+          "coverage_p50_p90": [
+            0.037037037037037035,
+            0.07523510971786834
+          ],
+          "penalty_p50_p90": [
+            0.007718449849879598,
+            0.012608695652173913
+          ],
+          "return_p50_p90": [
+            -0.007718449849879598,
+            -0.0038729833462074173
+          ],
+          "root_fraction": 0.8665775401069519,
+          "linear_fraction": 0.1144385026737968,
+          "quadratic_fraction": 0.01898395721925134,
+          "at_cap": 0.00026737967914438503
+        }
+      }
+    },
+    {
+      "run": "C94-10-REINFORCE",
+      "seed": 9404,
+      "reward": "base",
+      "snapshot": "step-131072",
+      "split": "dev",
+      "episodes": 100,
+      "finishes": 0,
+      "early_losses": 86,
+      "groups": {
+        "success": {
+          "n": 0
+        },
+        "failure": {
+          "n": 100,
+          "length_p50_p90": [
+            0.5115440115440115,
+            1.1513982642237235
+          ],
+          "steps_p50_p90": [
+            30.0,
+            69.00000000000009
+          ],
+          "coverage_p50_p90": [
+            0.02087013332688073,
+            0.05209658762290345
+          ],
+          "penalty_p50_p90": [
+            0.007152186038325359,
+            0.010756991321118618
+          ],
+          "return_p50_p90": [
+            -0.007152186038325359,
+            -0.004869641772002156
+          ],
+          "root_fraction": 0.86,
+          "linear_fraction": 0.14,
+          "quadratic_fraction": 0.0,
+          "at_cap": 0.0
+        }
+      }
+    },
+    {
+      "run": "C94-10-REINFORCE",
+      "seed": 9404,
+      "reward": "base",
+      "snapshot": "step-262144",
+      "split": "train",
+      "episodes": 8188,
+      "finishes": 0,
+      "early_losses": 7163,
+      "groups": {
+        "success": {
+          "n": 0
+        },
+        "failure": {
+          "n": 8188,
+          "length_p50_p90": [
+            0.5957446808510638,
+            1.5217391304347827
+          ],
+          "steps_p50_p90": [
+            28.0,
+            70.0
+          ],
+          "coverage_p50_p90": [
+            0.0390625,
+            0.0851534423924997
+          ],
+          "penalty_p50_p90": [
+            0.007718449849879598,
+            0.012608695652173913
+          ],
+          "return_p50_p90": [
+            -0.007718449849879598,
+            -0.0038729833462074173
+          ],
+          "root_fraction": 0.8748168050806058,
+          "linear_fraction": 0.11419149975574011,
+          "quadratic_fraction": 0.010991695163654128,
+          "at_cap": 0.00012212994626282364
+        }
+      }
+    },
+    {
+      "run": "C94-10-REINFORCE",
+      "seed": 9404,
+      "reward": "base",
+      "snapshot": "step-262144",
+      "split": "dev",
+      "episodes": 100,
+      "finishes": 0,
+      "early_losses": 89,
+      "groups": {
+        "success": {
+          "n": 0
+        },
+        "failure": {
+          "n": 100,
+          "length_p50_p90": [
+            0.5074626865671642,
+            1.1017647058823532
+          ],
+          "steps_p50_p90": [
+            26.5,
+            58.400000000000034
+          ],
+          "coverage_p50_p90": [
+            0.015306122448979591,
+            0.031585081585081595
+          ],
+          "penalty_p50_p90": [
+            0.007123641530615955,
+            0.010508823529411767
+          ],
+          "return_p50_p90": [
+            -0.007123641530615955,
+            -0.004869641772002156
+          ],
+          "root_fraction": 0.89,
+          "linear_fraction": 0.11,
+          "quadratic_fraction": 0.0,
+          "at_cap": 0.0
+        }
+      }
+    },
+    {
+      "run": "C94-10-SARSA",
+      "seed": 9404,
+      "reward": "base",
+      "snapshot": "initial",
+      "split": "dev",
+      "episodes": 100,
+      "finishes": 0,
+      "early_losses": 87,
+      "groups": {
+        "success": {
+          "n": 0
+        },
+        "failure": {
+          "n": 100,
+          "length_p50_p90": [
+            0.5115440115440115,
+            1.1217254901960787
+          ],
+          "steps_p50_p90": [
+            28.5,
+            62.400000000000034
+          ],
+          "coverage_p50_p90": [
+            0.018216497125165855,
+            0.0511509324009324
+          ],
+          "penalty_p50_p90": [
+            0.007152186038325359,
+            0.010608627450980393
+          ],
+          "return_p50_p90": [
+            -0.007152186038325359,
+            -0.004869641772002156
+          ],
+          "root_fraction": 0.87,
+          "linear_fraction": 0.13,
+          "quadratic_fraction": 0.0,
+          "at_cap": 0.0
+        }
+      }
+    },
+    {
+      "run": "C94-10-SARSA",
+      "seed": 9404,
+      "reward": "base",
+      "snapshot": "step-131072",
+      "split": "train",
+      "episodes": 3693,
+      "finishes": 0,
+      "early_losses": 3192,
+      "groups": {
+        "success": {
+          "n": 0
+        },
+        "failure": {
+          "n": 3693,
+          "length_p50_p90": [
+            0.5957446808510638,
+            1.5217391304347827
+          ],
+          "steps_p50_p90": [
+            28.0,
+            70.0
+          ],
+          "coverage_p50_p90": [
+            0.037037037037037035,
+            0.07254783048155382
+          ],
+          "penalty_p50_p90": [
+            0.007718449849879598,
+            0.012608695652173913
+          ],
+          "return_p50_p90": [
+            -0.007718449849879598,
+            -0.0038729833462074173
+          ],
+          "root_fraction": 0.8643379366368806,
+          "linear_fraction": 0.11697806661251016,
+          "quadratic_fraction": 0.01868399675060926,
+          "at_cap": 0.0008123476848090983
+        }
+      }
+    },
+    {
+      "run": "C94-10-SARSA",
+      "seed": 9404,
+      "reward": "base",
+      "snapshot": "step-131072",
+      "split": "dev",
+      "episodes": 100,
+      "finishes": 0,
+      "early_losses": 86,
+      "groups": {
+        "success": {
+          "n": 0
+        },
+        "failure": {
+          "n": 100,
+          "length_p50_p90": [
+            0.5115440115440115,
+            1.1262254901960784
+          ],
+          "steps_p50_p90": [
+            29.0,
+            66.20000000000002
+          ],
+          "coverage_p50_p90": [
+            0.015411681914144968,
+            0.037759197324414726
+          ],
+          "penalty_p50_p90": [
+            0.007152186038325359,
+            0.010631127450980394
+          ],
+          "return_p50_p90": [
+            -0.007152186038325359,
+            -0.004869641772002156
+          ],
+          "root_fraction": 0.86,
+          "linear_fraction": 0.14,
+          "quadratic_fraction": 0.0,
+          "at_cap": 0.0
+        }
+      }
+    },
+    {
+      "run": "C94-10-SARSA",
+      "seed": 9404,
+      "reward": "base",
+      "snapshot": "step-262144",
+      "split": "train",
+      "episodes": 7858,
+      "finishes": 0,
+      "early_losses": 6840,
+      "groups": {
+        "success": {
+          "n": 0
+        },
+        "failure": {
+          "n": 7858,
+          "length_p50_p90": [
+            0.5957446808510638,
+            1.5217391304347827
+          ],
+          "steps_p50_p90": [
+            28.0,
+            70.0
+          ],
+          "coverage_p50_p90": [
+            0.03125,
+            0.07012987012987013
+          ],
+          "penalty_p50_p90": [
+            0.007718449849879598,
+            0.012608695652173913
+          ],
+          "return_p50_p90": [
+            -0.007718449849879598,
+            -0.0038729833462074173
+          ],
+          "root_fraction": 0.8704504963094936,
+          "linear_fraction": 0.11860524306439298,
+          "quadratic_fraction": 0.010944260626113514,
+          "at_cap": 0.0005090353779587681
+        }
+      }
+    },
+    {
+      "run": "C94-10-SARSA",
+      "seed": 9404,
+      "reward": "base",
+      "snapshot": "step-262144",
+      "split": "dev",
+      "episodes": 100,
+      "finishes": 0,
+      "early_losses": 87,
+      "groups": {
+        "success": {
+          "n": 0
+        },
+        "failure": {
+          "n": 100,
+          "length_p50_p90": [
+            0.5076995972518361,
+            1.1217254901960787
+          ],
+          "steps_p50_p90": [
+            28.5,
+            66.20000000000002
+          ],
+          "coverage_p50_p90": [
+            0.025351897184822524,
+            0.05700111482720183
+          ],
+          "penalty_p50_p90": [
+            0.007125303990806969,
+            0.010608627450980393
+          ],
+          "return_p50_p90": [
+            -0.007125303990806969,
+            -0.004869641772002156
+          ],
+          "root_fraction": 0.87,
+          "linear_fraction": 0.13,
+          "quadratic_fraction": 0.0,
+          "at_cap": 0.0
+        }
+      }
+    },
+    {
+      "run": "C94-100-PPO",
+      "seed": 9404,
+      "reward": "base",
+      "snapshot": "initial",
+      "split": "dev",
+      "episodes": 100,
+      "finishes": 0,
+      "early_losses": 87,
+      "groups": {
+        "success": {
+          "n": 0
+        },
+        "failure": {
+          "n": 100,
+          "length_p50_p90": [
+            0.5115440115440115,
+            1.1217254901960787
+          ],
+          "steps_p50_p90": [
+            28.5,
+            62.400000000000034
+          ],
+          "coverage_p50_p90": [
+            0.018216497125165855,
+            0.0511509324009324
+          ],
+          "penalty_p50_p90": [
+            0.007152186038325359,
+            0.010608627450980393
+          ],
+          "return_p50_p90": [
+            -0.007152186038325359,
+            -0.004869641772002156
+          ],
+          "root_fraction": 0.87,
+          "linear_fraction": 0.13,
+          "quadratic_fraction": 0.0,
+          "at_cap": 0.0
+        }
+      }
+    },
+    {
+      "run": "C94-100-PPO",
+      "seed": 9404,
+      "reward": "base",
+      "snapshot": "step-131072",
+      "split": "train",
+      "episodes": 3333,
+      "finishes": 0,
+      "early_losses": 2640,
+      "groups": {
+        "success": {
+          "n": 0
+        },
+        "failure": {
+          "n": 3333,
+          "length_p50_p90": [
+            0.5833333333333334,
+            1.2424242424242424
+          ],
+          "steps_p50_p90": [
+            32.0,
+            70.0
+          ],
+          "coverage_p50_p90": [
+            0.034782608695652174,
+            0.07382431233362918
+          ],
+          "penalty_p50_p90": [
+            0.007637626158259734,
+            0.011212121212121211
+          ],
+          "return_p50_p90": [
+            -0.007637626158259734,
+            -0.005
+          ],
+          "root_fraction": 0.7920792079207921,
+          "linear_fraction": 0.19531953195319532,
+          "quadratic_fraction": 0.012601260126012601,
+          "at_cap": 0.0009000900090009
+        }
+      }
+    },
+    {
+      "run": "C94-100-PPO",
+      "seed": 9404,
+      "reward": "base",
+      "snapshot": "step-131072",
+      "split": "dev",
+      "episodes": 100,
+      "finishes": 0,
+      "early_losses": 84,
+      "groups": {
+        "success": {
+          "n": 0
+        },
+        "failure": {
+          "n": 100,
+          "length_p50_p90": [
+            0.5278637770897833,
+            1.2753688524590163
+          ],
+          "steps_p50_p90": [
+            30.0,
+            69.00000000000009
+          ],
+          "coverage_p50_p90": [
+            0.018990384615384617,
+            0.06648351648351652
+          ],
+          "penalty_p50_p90": [
+            0.007265415626095052,
+            0.011376844262295082
+          ],
+          "return_p50_p90": [
+            -0.007265415626095052,
+            -0.004869641772002156
+          ],
+          "root_fraction": 0.84,
+          "linear_fraction": 0.15,
+          "quadratic_fraction": 0.01,
+          "at_cap": 0.0
+        }
+      }
+    },
+    {
+      "run": "C94-100-PPO",
+      "seed": 9404,
+      "reward": "base",
+      "snapshot": "step-262144",
+      "split": "train",
+      "episodes": 6913,
+      "finishes": 0,
+      "early_losses": 5531,
+      "groups": {
+        "success": {
+          "n": 0
+        },
+        "failure": {
+          "n": 6913,
+          "length_p50_p90": [
+            0.5818181818181818,
+            1.2352941176470589
+          ],
+          "steps_p50_p90": [
+            32.0,
+            70.0
+          ],
+          "coverage_p50_p90": [
+            0.030612244897959183,
+            0.07012987012987013
+          ],
+          "penalty_p50_p90": [
+            0.007627700713964738,
+            0.011176470588235295
+          ],
+          "return_p50_p90": [
+            -0.007627700713964738,
+            -0.005
+          ],
+          "root_fraction": 0.8000867929986981,
+          "linear_fraction": 0.18863011717054826,
+          "quadratic_fraction": 0.011283089830753653,
+          "at_cap": 0.0004339649934905251
+        }
+      }
+    },
+    {
+      "run": "C94-100-PPO",
+      "seed": 9404,
+      "reward": "base",
+      "snapshot": "step-262144",
+      "split": "dev",
+      "episodes": 100,
+      "finishes": 0,
+      "early_losses": 86,
+      "groups": {
+        "success": {
+          "n": 0
+        },
+        "failure": {
+          "n": 100,
+          "length_p50_p90": [
+            0.5115440115440115,
+            1.1262254901960784
+          ],
+          "steps_p50_p90": [
+            29.0,
+            62.400000000000034
+          ],
+          "coverage_p50_p90": [
+            0.017569583783505684,
+            0.043920454545454554
+          ],
+          "penalty_p50_p90": [
+            0.007152186038325359,
+            0.010631127450980394
+          ],
+          "return_p50_p90": [
+            -0.007152186038325359,
+            -0.004869641772002156
+          ],
+          "root_fraction": 0.86,
+          "linear_fraction": 0.13,
+          "quadratic_fraction": 0.01,
+          "at_cap": 0.0
+        }
+      }
+    },
+    {
+      "run": "C94-100-Q",
+      "seed": 9404,
+      "reward": "base",
+      "snapshot": "initial",
+      "split": "dev",
+      "episodes": 100,
+      "finishes": 0,
+      "early_losses": 87,
+      "groups": {
+        "success": {
+          "n": 0
+        },
+        "failure": {
+          "n": 100,
+          "length_p50_p90": [
+            0.5115440115440115,
+            1.1217254901960787
+          ],
+          "steps_p50_p90": [
+            28.5,
+            62.400000000000034
+          ],
+          "coverage_p50_p90": [
+            0.018216497125165855,
+            0.0511509324009324
+          ],
+          "penalty_p50_p90": [
+            0.007152186038325359,
+            0.010608627450980393
+          ],
+          "return_p50_p90": [
+            -0.007152186038325359,
+            -0.004869641772002156
+          ],
+          "root_fraction": 0.87,
+          "linear_fraction": 0.13,
+          "quadratic_fraction": 0.0,
+          "at_cap": 0.0
+        }
+      }
+    },
+    {
+      "run": "C94-100-Q",
+      "seed": 9404,
+      "reward": "base",
+      "snapshot": "step-131072",
+      "split": "train",
+      "episodes": 3257,
+      "finishes": 1,
+      "early_losses": 2557,
+      "groups": {
+        "success": {
+          "n": 1,
+          "length_p50_p90": [
+            3.7111111111111112,
+            3.7111111111111112
+          ],
+          "steps_p50_p90": [
+            167.0,
+            167.0
+          ],
+          "coverage_p50_p90": [
+            0.188,
+            0.188
+          ],
+          "penalty_p50_p90": [
+            0.024187654320987656,
+            0.024187654320987656
+          ],
+          "return_p50_p90": [
+            0.9758123456790123,
+            0.9758123456790123
+          ],
+          "root_fraction": 0.0,
+          "linear_fraction": 0.0,
+          "quadratic_fraction": 1.0,
+          "at_cap": 0.0
+        },
+        "failure": {
+          "n": 3256,
+          "length_p50_p90": [
+            0.5833333333333334,
+            1.2432432432432432
+          ],
+          "steps_p50_p90": [
+            32.0,
+            74.0
+          ],
+          "coverage_p50_p90": [
+            0.03508771929824561,
+            0.07719741122255354
+          ],
+          "penalty_p50_p90": [
+            0.007637626158259734,
+            0.011216216216216214
+          ],
+          "return_p50_p90": [
+            -0.007637626158259734,
+            -0.005
+          ],
+          "root_fraction": 0.7853194103194103,
+          "linear_fraction": 0.1980958230958231,
+          "quadratic_fraction": 0.016584766584766583,
+          "at_cap": 0.0012285012285012285
+        }
+      }
+    },
+    {
+      "run": "C94-100-Q",
+      "seed": 9404,
+      "reward": "base",
+      "snapshot": "step-131072",
+      "split": "dev",
+      "episodes": 100,
+      "finishes": 0,
+      "early_losses": 84,
+      "groups": {
+        "success": {
+          "n": 0
+        },
+        "failure": {
+          "n": 100,
+          "length_p50_p90": [
+            0.5313725490196078,
+            1.28023143683703
+          ],
+          "steps_p50_p90": [
+            30.0,
+            70.80000000000007
+          ],
+          "coverage_p50_p90": [
+            0.017694349829693447,
+            0.042931893687707647
+          ],
+          "penalty_p50_p90": [
+            0.007289518092246101,
+            0.01140115718418515
+          ],
+          "return_p50_p90": [
+            -0.007289518092246101,
+            -0.004869641772002156
+          ],
+          "root_fraction": 0.84,
+          "linear_fraction": 0.14,
+          "quadratic_fraction": 0.02,
+          "at_cap": 0.01
+        }
+      }
+    },
+    {
+      "run": "C94-100-Q",
+      "seed": 9404,
+      "reward": "base",
+      "snapshot": "step-262144",
+      "split": "train",
+      "episodes": 6459,
+      "finishes": 1,
+      "early_losses": 5096,
+      "groups": {
+        "success": {
+          "n": 1,
+          "length_p50_p90": [
+            3.7111111111111112,
+            3.7111111111111112
+          ],
+          "steps_p50_p90": [
+            167.0,
+            167.0
+          ],
+          "coverage_p50_p90": [
+            0.188,
+            0.188
+          ],
+          "penalty_p50_p90": [
+            0.024187654320987656,
+            0.024187654320987656
+          ],
+          "return_p50_p90": [
+            0.9758123456790123,
+            0.9758123456790123
+          ],
+          "root_fraction": 0.0,
+          "linear_fraction": 0.0,
+          "quadratic_fraction": 1.0,
+          "at_cap": 0.0
+        },
+        "failure": {
+          "n": 6458,
+          "length_p50_p90": [
+            0.5833333333333334,
+            1.2426699426699428
+          ],
+          "steps_p50_p90": [
+            32.0,
+            74.0
+          ],
+          "coverage_p50_p90": [
+            0.030387638926538358,
+            0.07142857142857142
+          ],
+          "penalty_p50_p90": [
+            0.007637626158259734,
+            0.011213349713349714
+          ],
+          "return_p50_p90": [
+            -0.007637626158259734,
+            -0.005163977794943222
+          ],
+          "root_fraction": 0.7890987921957262,
+          "linear_fraction": 0.19510684422421803,
+          "quadratic_fraction": 0.015794363580055745,
+          "at_cap": 0.0013936203158872716
+        }
+      }
+    },
+    {
+      "run": "C94-100-Q",
+      "seed": 9404,
+      "reward": "base",
+      "snapshot": "step-262144",
+      "split": "dev",
+      "episodes": 100,
+      "finishes": 0,
+      "early_losses": 84,
+      "groups": {
+        "success": {
+          "n": 0
+        },
+        "failure": {
+          "n": 100,
+          "length_p50_p90": [
+            0.5416666666666667,
+            1.1262254901960784
+          ],
+          "steps_p50_p90": [
+            30.0,
+            70.50000000000004
+          ],
+          "coverage_p50_p90": [
+            0.015808710135093454,
+            0.039664335664335665
+          ],
+          "penalty_p50_p90": [
+            0.007359582960248939,
+            0.010631127450980394
+          ],
+          "return_p50_p90": [
+            -0.007359582960248939,
+            -0.004869641772002156
+          ],
+          "root_fraction": 0.84,
+          "linear_fraction": 0.16,
+          "quadratic_fraction": 0.0,
+          "at_cap": 0.0
+        }
+      }
+    },
+    {
+      "run": "C94-100-REINFORCE-R1",
+      "seed": 9404,
+      "reward": "base",
+      "snapshot": "initial",
+      "split": "dev",
+      "episodes": 100,
+      "finishes": 0,
+      "early_losses": 87,
+      "groups": {
+        "success": {
+          "n": 0
+        },
+        "failure": {
+          "n": 100,
+          "length_p50_p90": [
+            0.5115440115440115,
+            1.1217254901960787
+          ],
+          "steps_p50_p90": [
+            28.5,
+            62.400000000000034
+          ],
+          "coverage_p50_p90": [
+            0.018216497125165855,
+            0.0511509324009324
+          ],
+          "penalty_p50_p90": [
+            0.007152186038325359,
+            0.010608627450980393
+          ],
+          "return_p50_p90": [
+            -0.007152186038325359,
+            -0.004869641772002156
+          ],
+          "root_fraction": 0.87,
+          "linear_fraction": 0.13,
+          "quadratic_fraction": 0.0,
+          "at_cap": 0.0
+        }
+      }
+    },
+    {
+      "run": "C94-100-REINFORCE-R1",
+      "seed": 9404,
+      "reward": "base",
+      "snapshot": "step-131072",
+      "split": "train",
+      "episodes": 3387,
+      "finishes": 0,
+      "early_losses": 2687,
+      "groups": {
+        "success": {
+          "n": 0
+        },
+        "failure": {
+          "n": 3387,
+          "length_p50_p90": [
+            0.5818181818181818,
+            1.2424242424242424
+          ],
+          "steps_p50_p90": [
+            32.0,
+            70.0
+          ],
+          "coverage_p50_p90": [
+            0.03636363636363636,
+            0.07453416149068323
+          ],
+          "penalty_p50_p90": [
+            0.007627700713964738,
+            0.011212121212121211
+          ],
+          "return_p50_p90": [
+            -0.007627700713964738,
+            -0.005
+          ],
+          "root_fraction": 0.7933274284027163,
+          "linear_fraction": 0.1927959846471804,
+          "quadratic_fraction": 0.013876586950103336,
+          "at_cap": 0.0002952465308532625
+        }
+      }
+    },
+    {
+      "run": "C94-100-REINFORCE-R1",
+      "seed": 9404,
+      "reward": "base",
+      "snapshot": "step-131072",
+      "split": "dev",
+      "episodes": 100,
+      "finishes": 0,
+      "early_losses": 87,
+      "groups": {
+        "success": {
+          "n": 0
+        },
+        "failure": {
+          "n": 100,
+          "length_p50_p90": [
+            0.5147186147186147,
+            1.1513982642237235
+          ],
+          "steps_p50_p90": [
+            29.0,
+            66.20000000000002
+          ],
+          "coverage_p50_p90": [
+            0.021341816078658184,
+            0.07814685314685325
+          ],
+          "penalty_p50_p90": [
+            0.007174388640829548,
+            0.010756991321118618
+          ],
+          "return_p50_p90": [
+            -0.007174388640829548,
+            -0.004937669128731664
+          ],
+          "root_fraction": 0.87,
+          "linear_fraction": 0.12,
+          "quadratic_fraction": 0.01,
+          "at_cap": 0.0
+        }
+      }
+    },
+    {
+      "run": "C94-100-REINFORCE-R1",
+      "seed": 9404,
+      "reward": "base",
+      "snapshot": "step-262144",
+      "split": "train",
+      "episodes": 6784,
+      "finishes": 0,
+      "early_losses": 5400,
+      "groups": {
+        "success": {
+          "n": 0
+        },
+        "failure": {
+          "n": 6784,
+          "length_p50_p90": [
+            0.5818181818181818,
+            1.2424242424242424
+          ],
+          "steps_p50_p90": [
+            32.0,
+            70.0
+          ],
+          "coverage_p50_p90": [
+            0.03609336228287841,
+            0.07368421052631578
+          ],
+          "penalty_p50_p90": [
+            0.007627700713964738,
+            0.011212121212121211
+          ],
+          "return_p50_p90": [
+            -0.007627700713964738,
+            -0.005
+          ],
+          "root_fraction": 0.7959905660377359,
+          "linear_fraction": 0.19044811320754718,
+          "quadratic_fraction": 0.013561320754716982,
+          "at_cap": 0.0004422169811320755
+        }
+      }
+    },
+    {
+      "run": "C94-100-REINFORCE-R1",
+      "seed": 9404,
+      "reward": "base",
+      "snapshot": "step-262144",
+      "split": "dev",
+      "episodes": 100,
+      "finishes": 0,
+      "early_losses": 89,
+      "groups": {
+        "success": {
+          "n": 0
+        },
+        "failure": {
+          "n": 100,
+          "length_p50_p90": [
+            0.5074626865671642,
+            1.1017647058823532
+          ],
+          "steps_p50_p90": [
+            26.5,
+            58.400000000000034
+          ],
+          "coverage_p50_p90": [
+            0.015306122448979591,
+            0.03267945290004114
+          ],
+          "penalty_p50_p90": [
+            0.007123641530615955,
+            0.010508823529411767
+          ],
+          "return_p50_p90": [
+            -0.007123641530615955,
+            -0.004869641772002156
+          ],
+          "root_fraction": 0.89,
+          "linear_fraction": 0.11,
+          "quadratic_fraction": 0.0,
+          "at_cap": 0.0
+        }
+      }
+    },
+    {
+      "run": "C94-100-SARSA",
+      "seed": 9404,
+      "reward": "base",
+      "snapshot": "initial",
+      "split": "dev",
+      "episodes": 100,
+      "finishes": 0,
+      "early_losses": 87,
+      "groups": {
+        "success": {
+          "n": 0
+        },
+        "failure": {
+          "n": 100,
+          "length_p50_p90": [
+            0.5115440115440115,
+            1.1217254901960787
+          ],
+          "steps_p50_p90": [
+            28.5,
+            62.400000000000034
+          ],
+          "coverage_p50_p90": [
+            0.018216497125165855,
+            0.0511509324009324
+          ],
+          "penalty_p50_p90": [
+            0.007152186038325359,
+            0.010608627450980393
+          ],
+          "return_p50_p90": [
+            -0.007152186038325359,
+            -0.004869641772002156
+          ],
+          "root_fraction": 0.87,
+          "linear_fraction": 0.13,
+          "quadratic_fraction": 0.0,
+          "at_cap": 0.0
+        }
+      }
+    },
+    {
+      "run": "C94-100-SARSA",
+      "seed": 9404,
+      "reward": "base",
+      "snapshot": "step-131072",
+      "split": "train",
+      "episodes": 3238,
+      "finishes": 0,
+      "early_losses": 2571,
+      "groups": {
+        "success": {
+          "n": 0
+        },
+        "failure": {
+          "n": 3238,
+          "length_p50_p90": [
+            0.5818181818181818,
+            1.2424242424242424
+          ],
+          "steps_p50_p90": [
+            32.0,
+            70.0
+          ],
+          "coverage_p50_p90": [
+            0.034482758620689655,
+            0.07520325203252033
+          ],
+          "penalty_p50_p90": [
+            0.007627700713964738,
+            0.011212121212121211
+          ],
+          "return_p50_p90": [
+            -0.007627700713964738,
+            -0.005
+          ],
+          "root_fraction": 0.7940086473131562,
+          "linear_fraction": 0.18869672637430512,
+          "quadratic_fraction": 0.017294626312538603,
+          "at_cap": 0.0015441630636195182
+        }
+      }
+    },
+    {
+      "run": "C94-100-SARSA",
+      "seed": 9404,
+      "reward": "base",
+      "snapshot": "step-131072",
+      "split": "dev",
+      "episodes": 100,
+      "finishes": 0,
+      "early_losses": 87,
+      "groups": {
+        "success": {
+          "n": 0
+        },
+        "failure": {
+          "n": 100,
+          "length_p50_p90": [
+            0.5076995972518361,
+            1.1513982642237235
+          ],
+          "steps_p50_p90": [
+            27.5,
+            66.20000000000002
+          ],
+          "coverage_p50_p90": [
+            0.020501564470181664,
+            0.06283119658119661
+          ],
+          "penalty_p50_p90": [
+            0.007125303990806969,
+            0.010756991321118618
+          ],
+          "return_p50_p90": [
+            -0.007125303990806969,
+            -0.004869641772002156
+          ],
+          "root_fraction": 0.87,
+          "linear_fraction": 0.13,
+          "quadratic_fraction": 0.0,
+          "at_cap": 0.0
+        }
+      }
+    },
+    {
+      "run": "C94-100-SARSA",
+      "seed": 9404,
+      "reward": "base",
+      "snapshot": "step-262144",
+      "split": "train",
+      "episodes": 6745,
+      "finishes": 0,
+      "early_losses": 5390,
+      "groups": {
+        "success": {
+          "n": 0
+        },
+        "failure": {
+          "n": 6745,
+          "length_p50_p90": [
+            0.5818181818181818,
+            1.2352941176470589
+          ],
+          "steps_p50_p90": [
+            32.0,
+            70.0
+          ],
+          "coverage_p50_p90": [
+            0.03103448275862069,
+            0.07142857142857142
+          ],
+          "penalty_p50_p90": [
+            0.007627700713964738,
+            0.011176470588235295
+          ],
+          "return_p50_p90": [
+            -0.007627700713964738,
+            -0.005
+          ],
+          "root_fraction": 0.799110452186805,
+          "linear_fraction": 0.18813936249073387,
+          "quadratic_fraction": 0.012750185322461083,
+          "at_cap": 0.0007412898443291327
+        }
+      }
+    },
+    {
+      "run": "C94-100-SARSA",
+      "seed": 9404,
+      "reward": "base",
+      "snapshot": "step-262144",
+      "split": "dev",
+      "episodes": 100,
+      "finishes": 0,
+      "early_losses": 84,
+      "groups": {
+        "success": {
+          "n": 0
+        },
+        "failure": {
+          "n": 100,
+          "length_p50_p90": [
+            0.5416666666666667,
+            1.28023143683703
+          ],
+          "steps_p50_p90": [
+            29.0,
+            70.80000000000007
+          ],
+          "coverage_p50_p90": [
+            0.01642423273657289,
+            0.04008602150537635
+          ],
+          "penalty_p50_p90": [
+            0.007359582960248939,
+            0.01140115718418515
+          ],
+          "return_p50_p90": [
+            -0.007359582960248939,
+            -0.004937669128731664
+          ],
+          "root_fraction": 0.84,
+          "linear_fraction": 0.16,
+          "quadratic_fraction": 0.0,
+          "at_cap": 0.0
+        }
+      }
+    },
+    {
+      "run": "C94-200-PPO",
+      "seed": 9404,
+      "reward": "base",
+      "snapshot": "initial",
+      "split": "dev",
+      "episodes": 100,
+      "finishes": 0,
+      "early_losses": 87,
+      "groups": {
+        "success": {
+          "n": 0
+        },
+        "failure": {
+          "n": 100,
+          "length_p50_p90": [
+            0.5115440115440115,
+            1.1217254901960787
+          ],
+          "steps_p50_p90": [
+            28.5,
+            62.400000000000034
+          ],
+          "coverage_p50_p90": [
+            0.018216497125165855,
+            0.0511509324009324
+          ],
+          "penalty_p50_p90": [
+            0.007152186038325359,
+            0.010608627450980393
+          ],
+          "return_p50_p90": [
+            -0.007152186038325359,
+            -0.004869641772002156
+          ],
+          "root_fraction": 0.87,
+          "linear_fraction": 0.13,
+          "quadratic_fraction": 0.0,
+          "at_cap": 0.0
+        }
+      }
+    },
+    {
+      "run": "C94-200-PPO",
+      "seed": 9404,
+      "reward": "base",
+      "snapshot": "step-131072",
+      "split": "train",
+      "episodes": 3399,
+      "finishes": 1,
+      "early_losses": 2733,
+      "groups": {
+        "success": {
+          "n": 1,
+          "length_p50_p90": [
+            3.2333333333333334,
+            3.2333333333333334
+          ],
+          "steps_p50_p90": [
+            194.0,
+            194.0
+          ],
+          "coverage_p50_p90": [
+            0.155,
+            0.155
+          ],
+          "penalty_p50_p90": [
+            0.021234722222222224,
+            0.021234722222222224
+          ],
+          "return_p50_p90": [
+            0.9787652777777778,
+            0.9787652777777778
+          ],
+          "root_fraction": 0.0,
+          "linear_fraction": 0.0,
+          "quadratic_fraction": 1.0,
+          "at_cap": 0.0
+        },
+        "failure": {
+          "n": 3398,
+          "length_p50_p90": [
+            0.5588235294117647,
+            1.3658536585365855
+          ],
+          "steps_p50_p90": [
+            30.0,
+            74.0
+          ],
+          "coverage_p50_p90": [
+            0.0319693094629156,
+            0.07925407925407925
+          ],
+          "penalty_p50_p90": [
+            0.007475450015964021,
+            0.011829268292682929
+          ],
+          "return_p50_p90": [
+            -0.007475450015964021,
+            -0.004938647983247948
+          ],
+          "root_fraction": 0.8042966450853444,
+          "linear_fraction": 0.18098881695114774,
+          "quadratic_fraction": 0.014714537963507945,
+          "at_cap": 0.0002942907592701589
+        }
+      }
+    },
+    {
+      "run": "C94-200-PPO",
+      "seed": 9404,
+      "reward": "base",
+      "snapshot": "step-131072",
+      "split": "dev",
+      "episodes": 100,
+      "finishes": 0,
+      "early_losses": 88,
+      "groups": {
+        "success": {
+          "n": 0
+        },
+        "failure": {
+          "n": 100,
+          "length_p50_p90": [
+            0.5076995972518361,
+            1.1178823529411765
+          ],
+          "steps_p50_p90": [
+            26.5,
+            62.400000000000034
+          ],
+          "coverage_p50_p90": [
+            0.015517241379310345,
+            0.04024107142857145
+          ],
+          "penalty_p50_p90": [
+            0.007125303990806969,
+            0.010589411764705882
+          ],
+          "return_p50_p90": [
+            -0.007125303990806969,
+            -0.004869641772002156
+          ],
+          "root_fraction": 0.88,
+          "linear_fraction": 0.12,
+          "quadratic_fraction": 0.0,
+          "at_cap": 0.0
+        }
+      }
+    },
+    {
+      "run": "C94-200-PPO",
+      "seed": 9404,
+      "reward": "base",
+      "snapshot": "step-262144",
+      "split": "train",
+      "episodes": 7108,
+      "finishes": 1,
+      "early_losses": 5785,
+      "groups": {
+        "success": {
+          "n": 1,
+          "length_p50_p90": [
+            3.2333333333333334,
+            3.2333333333333334
+          ],
+          "steps_p50_p90": [
+            194.0,
+            194.0
+          ],
+          "coverage_p50_p90": [
+            0.155,
+            0.155
+          ],
+          "penalty_p50_p90": [
+            0.021234722222222224,
+            0.021234722222222224
+          ],
+          "return_p50_p90": [
+            0.9787652777777778,
+            0.9787652777777778
+          ],
+          "root_fraction": 0.0,
+          "linear_fraction": 0.0,
+          "quadratic_fraction": 1.0,
+          "at_cap": 0.0
+        },
+        "failure": {
+          "n": 7107,
+          "length_p50_p90": [
+            0.5522388059701493,
+            1.3333333333333333
+          ],
+          "steps_p50_p90": [
+            30.0,
+            70.0
+          ],
+          "coverage_p50_p90": [
+            0.02608695652173913,
+            0.06891140306045761
+          ],
+          "penalty_p50_p90": [
+            0.007431277184778868,
+            0.011666666666666665
+          ],
+          "return_p50_p90": [
+            -0.007431277184778868,
+            -0.00492278058417529
+          ],
+          "root_fraction": 0.8139862107781061,
+          "linear_fraction": 0.17672717039538482,
+          "quadratic_fraction": 0.009286618826509076,
+          "at_cap": 0.0001407063458561981
+        }
+      }
+    },
+    {
+      "run": "C94-200-PPO",
+      "seed": 9404,
+      "reward": "base",
+      "snapshot": "step-262144",
+      "split": "dev",
+      "episodes": 100,
+      "finishes": 0,
+      "early_losses": 88,
+      "groups": {
+        "success": {
+          "n": 0
+        },
+        "failure": {
+          "n": 100,
+          "length_p50_p90": [
+            0.5076995972518361,
+            1.1178823529411765
+          ],
+          "steps_p50_p90": [
+            26.5,
+            62.400000000000034
+          ],
+          "coverage_p50_p90": [
+            0.01620226335848176,
+            0.035300059417706475
+          ],
+          "penalty_p50_p90": [
+            0.007125303990806969,
+            0.010589411764705882
+          ],
+          "return_p50_p90": [
+            -0.007125303990806969,
+            -0.004869641772002156
+          ],
+          "root_fraction": 0.88,
+          "linear_fraction": 0.12,
+          "quadratic_fraction": 0.0,
+          "at_cap": 0.0
+        }
+      }
+    },
+    {
+      "run": "C94-200-PPO-HALF-9404",
+      "seed": 9404,
+      "reward": "half",
+      "snapshot": "initial",
+      "split": "dev",
+      "episodes": 100,
+      "finishes": 0,
+      "early_losses": 87,
+      "groups": {
+        "success": {
+          "n": 0
+        },
+        "failure": {
+          "n": 100,
+          "length_p50_p90": [
+            0.5115440115440115,
+            1.1217254901960787
+          ],
+          "steps_p50_p90": [
+            28.5,
+            62.400000000000034
+          ],
+          "coverage_p50_p90": [
+            0.018216497125165855,
+            0.0511509324009324
+          ],
+          "penalty_p50_p90": [
+            0.0035760930191626795,
+            0.005304313725490196
+          ],
+          "return_p50_p90": [
+            -0.0035760930191626795,
+            -0.002434820886001078
+          ],
+          "root_fraction": 0.87,
+          "linear_fraction": 0.13,
+          "quadratic_fraction": 0.0,
+          "at_cap": 0.0
+        }
+      }
+    },
+    {
+      "run": "C94-200-PPO-HALF-9404",
+      "seed": 9404,
+      "reward": "half",
+      "snapshot": "step-131072",
+      "split": "train",
+      "episodes": 3648,
+      "finishes": 0,
+      "early_losses": 2987,
+      "groups": {
+        "success": {
+          "n": 0
+        },
+        "failure": {
+          "n": 3648,
+          "length_p50_p90": [
+            0.5588235294117647,
+            1.302325581395349
+          ],
+          "steps_p50_p90": [
+            30.0,
+            69.0
+          ],
+          "coverage_p50_p90": [
+            0.023153021442495127,
+            0.0586580783682233
+          ],
+          "penalty_p50_p90": [
+            0.0037377250079820104,
+            0.005755813953488373
+          ],
+          "return_p50_p90": [
+            -0.0037377250079820104,
+            -0.002449489742783178
+          ],
+          "root_fraction": 0.8188048245614035,
+          "linear_fraction": 0.1757127192982456,
+          "quadratic_fraction": 0.005482456140350877,
+          "at_cap": 0.00027412280701754384
+        }
+      }
+    },
+    {
+      "run": "C94-200-PPO-HALF-9404",
+      "seed": 9404,
+      "reward": "half",
+      "snapshot": "step-131072",
+      "split": "dev",
+      "episodes": 100,
+      "finishes": 0,
+      "early_losses": 89,
+      "groups": {
+        "success": {
+          "n": 0
+        },
+        "failure": {
+          "n": 100,
+          "length_p50_p90": [
+            0.5074626865671642,
+            1.1017647058823532
+          ],
+          "steps_p50_p90": [
+            26.5,
+            58.400000000000034
+          ],
+          "coverage_p50_p90": [
+            0.01482213438735178,
+            0.03021530100334449
+          ],
+          "penalty_p50_p90": [
+            0.0035618207653079774,
+            0.005254411764705883
+          ],
+          "return_p50_p90": [
+            -0.0035618207653079774,
+            -0.002434820886001078
+          ],
+          "root_fraction": 0.89,
+          "linear_fraction": 0.11,
+          "quadratic_fraction": 0.0,
+          "at_cap": 0.0
+        }
+      }
+    },
+    {
+      "run": "C94-200-PPO-HALF-9404",
+      "seed": 9404,
+      "reward": "half",
+      "snapshot": "step-262144",
+      "split": "train",
+      "episodes": 7437,
+      "finishes": 0,
+      "early_losses": 6108,
+      "groups": {
+        "success": {
+          "n": 0
+        },
+        "failure": {
+          "n": 7437,
+          "length_p50_p90": [
+            0.5522388059701493,
+            1.2830188679245282
+          ],
+          "steps_p50_p90": [
+            29.0,
+            69.0
+          ],
+          "coverage_p50_p90": [
+            0.021538461538461538,
+            0.05087719298245614
+          ],
+          "penalty_p50_p90": [
+            0.003715638592389434,
+            0.00570754716981132
+          ],
+          "return_p50_p90": [
+            -0.003715638592389434,
+            -0.002449489742783178
+          ],
+          "root_fraction": 0.8212989108511497,
+          "linear_fraction": 0.17493613016001075,
+          "quadratic_fraction": 0.003764958988839586,
+          "at_cap": 0.0001344628210299852
+        }
+      }
+    },
+    {
+      "run": "C94-200-PPO-HALF-9404",
+      "seed": 9404,
+      "reward": "half",
+      "snapshot": "step-262144",
+      "split": "dev",
+      "episodes": 100,
+      "finishes": 0,
+      "early_losses": 87,
+      "groups": {
+        "success": {
+          "n": 0
+        },
+        "failure": {
+          "n": 100,
+          "length_p50_p90": [
+            0.5115440115440115,
+            1.1217254901960787
+          ],
+          "steps_p50_p90": [
+            28.5,
+            66.20000000000002
+          ],
+          "coverage_p50_p90": [
+            0.016563786008230455,
+            0.03549141395688712
+          ],
+          "penalty_p50_p90": [
+            0.0035760930191626795,
+            0.005304313725490196
+          ],
+          "return_p50_p90": [
+            -0.0035760930191626795,
+            -0.002434820886001078
+          ],
+          "root_fraction": 0.87,
+          "linear_fraction": 0.12,
+          "quadratic_fraction": 0.01,
+          "at_cap": 0.0
+        }
+      }
+    },
+    {
+      "run": "C94-200-PPO-HALF-9405",
+      "seed": 9405,
+      "reward": "half",
+      "snapshot": "initial",
+      "split": "dev",
+      "episodes": 100,
+      "finishes": 0,
+      "early_losses": 84,
+      "groups": {
+        "success": {
+          "n": 0
+        },
+        "failure": {
+          "n": 100,
+          "length_p50_p90": [
+            0.5278637770897833,
+            1.28023143683703
+          ],
+          "steps_p50_p90": [
+            29.0,
+            74.40000000000003
+          ],
+          "coverage_p50_p90": [
+            0.028006535947712418,
+            0.07756410256410262
+          ],
+          "penalty_p50_p90": [
+            0.003632707813047526,
+            0.005700578592092575
+          ],
+          "return_p50_p90": [
+            -0.003632707813047526,
+            -0.002482548479744931
+          ],
+          "root_fraction": 0.84,
+          "linear_fraction": 0.16,
+          "quadratic_fraction": 0.0,
+          "at_cap": 0.0
+        }
+      }
+    },
+    {
+      "run": "C94-200-PPO-HALF-9405",
+      "seed": 9405,
+      "reward": "half",
+      "snapshot": "step-131072",
+      "split": "train",
+      "episodes": 3495,
+      "finishes": 0,
+      "early_losses": 2839,
+      "groups": {
+        "success": {
+          "n": 0
+        },
+        "failure": {
+          "n": 3495,
+          "length_p50_p90": [
+            0.559322033898305,
+            1.3333333333333333
+          ],
+          "steps_p50_p90": [
+            30.0,
+            70.0
+          ],
+          "coverage_p50_p90": [
+            0.03103448275862069,
+            0.06944444444444445
+          ],
+          "penalty_p50_p90": [
+            0.0037393917750695267,
+            0.005833333333333333
+          ],
+          "return_p50_p90": [
+            -0.0037393917750695267,
+            -0.002457423442319498
+          ],
+          "root_fraction": 0.8123032904148784,
+          "linear_fraction": 0.17825464949928468,
+          "quadratic_fraction": 0.00944206008583691,
+          "at_cap": 0.0005722460658082976
+        }
+      }
+    },
+    {
+      "run": "C94-200-PPO-HALF-9405",
+      "seed": 9405,
+      "reward": "half",
+      "snapshot": "step-131072",
+      "split": "dev",
+      "episodes": 100,
+      "finishes": 0,
+      "early_losses": 89,
+      "groups": {
+        "success": {
+          "n": 0
+        },
+        "failure": {
+          "n": 100,
+          "length_p50_p90": [
+            0.5074626865671642,
+            1.1017647058823532
+          ],
+          "steps_p50_p90": [
+            26.5,
+            58.400000000000034
+          ],
+          "coverage_p50_p90": [
+            0.01482213438735178,
+            0.03021530100334449
+          ],
+          "penalty_p50_p90": [
+            0.0035618207653079774,
+            0.005254411764705883
+          ],
+          "return_p50_p90": [
+            -0.0035618207653079774,
+            -0.002434820886001078
+          ],
+          "root_fraction": 0.89,
+          "linear_fraction": 0.11,
+          "quadratic_fraction": 0.0,
+          "at_cap": 0.0
+        }
+      }
+    },
+    {
+      "run": "C94-200-PPO-HALF-9405",
+      "seed": 9405,
+      "reward": "half",
+      "snapshot": "step-262144",
+      "split": "train",
+      "episodes": 7273,
+      "finishes": 0,
+      "early_losses": 5953,
+      "groups": {
+        "success": {
+          "n": 0
+        },
+        "failure": {
+          "n": 7273,
+          "length_p50_p90": [
+            0.5588235294117647,
+            1.302325581395349
+          ],
+          "steps_p50_p90": [
+            29.0,
+            70.0
+          ],
+          "coverage_p50_p90": [
+            0.025555555555555557,
+            0.058941855456973044
+          ],
+          "penalty_p50_p90": [
+            0.0037377250079820104,
+            0.005755813953488373
+          ],
+          "return_p50_p90": [
+            -0.0037377250079820104,
+            -0.002449489742783178
+          ],
+          "root_fraction": 0.8185068059947752,
+          "linear_fraction": 0.1751684311838306,
+          "quadratic_fraction": 0.006324762821394198,
+          "at_cap": 0.00027498968788670426
+        }
+      }
+    },
+    {
+      "run": "C94-200-PPO-HALF-9405",
+      "seed": 9405,
+      "reward": "half",
+      "snapshot": "step-262144",
+      "split": "dev",
+      "episodes": 100,
+      "finishes": 0,
+      "early_losses": 88,
+      "groups": {
+        "success": {
+          "n": 0
+        },
+        "failure": {
+          "n": 100,
+          "length_p50_p90": [
+            0.5076995972518361,
+            1.1178823529411765
+          ],
+          "steps_p50_p90": [
+            27.5,
+            62.400000000000034
+          ],
+          "coverage_p50_p90": [
+            0.015808710135093454,
+            0.03330882352941179
+          ],
+          "penalty_p50_p90": [
+            0.0035626519954034845,
+            0.005294705882352941
+          ],
+          "return_p50_p90": [
+            -0.0035626519954034845,
+            -0.002434820886001078
+          ],
+          "root_fraction": 0.88,
+          "linear_fraction": 0.12,
+          "quadratic_fraction": 0.0,
+          "at_cap": 0.0
+        }
+      }
+    },
+    {
+      "run": "C94-200-PPO-SEED2",
+      "seed": 9405,
+      "reward": "base",
+      "snapshot": "initial",
+      "split": "dev",
+      "episodes": 100,
+      "finishes": 0,
+      "early_losses": 84,
+      "groups": {
+        "success": {
+          "n": 0
+        },
+        "failure": {
+          "n": 100,
+          "length_p50_p90": [
+            0.5278637770897833,
+            1.28023143683703
+          ],
+          "steps_p50_p90": [
+            29.0,
+            74.40000000000003
+          ],
+          "coverage_p50_p90": [
+            0.028006535947712418,
+            0.07756410256410262
+          ],
+          "penalty_p50_p90": [
+            0.007265415626095052,
+            0.01140115718418515
+          ],
+          "return_p50_p90": [
+            -0.007265415626095052,
+            -0.004965096959489862
+          ],
+          "root_fraction": 0.84,
+          "linear_fraction": 0.16,
+          "quadratic_fraction": 0.0,
+          "at_cap": 0.0
+        }
+      }
+    },
+    {
+      "run": "C94-200-PPO-SEED2",
+      "seed": 9405,
+      "reward": "base",
+      "snapshot": "step-131072",
+      "split": "train",
+      "episodes": 3395,
+      "finishes": 0,
+      "early_losses": 2724,
+      "groups": {
+        "success": {
+          "n": 0
+        },
+        "failure": {
+          "n": 3395,
+          "length_p50_p90": [
+            0.559322033898305,
+            1.3658536585365855
+          ],
+          "steps_p50_p90": [
+            30.0,
+            74.0
+          ],
+          "coverage_p50_p90": [
+            0.034858387799564274,
+            0.07797270955165692
+          ],
+          "penalty_p50_p90": [
+            0.007478783550139053,
+            0.011829268292682929
+          ],
+          "return_p50_p90": [
+            -0.007478783550139053,
+            -0.004938647983247948
+          ],
+          "root_fraction": 0.8023564064801179,
+          "linear_fraction": 0.1829160530191458,
+          "quadratic_fraction": 0.014727540500736377,
+          "at_cap": 0.00117820324005891
+        }
+      }
+    },
+    {
+      "run": "C94-200-PPO-SEED2",
+      "seed": 9405,
+      "reward": "base",
+      "snapshot": "step-131072",
+      "split": "dev",
+      "episodes": 100,
+      "finishes": 0,
+      "early_losses": 88,
+      "groups": {
+        "success": {
+          "n": 0
+        },
+        "failure": {
+          "n": 100,
+          "length_p50_p90": [
+            0.5076995972518361,
+            1.1017647058823532
+          ],
+          "steps_p50_p90": [
+            27.5,
+            62.400000000000034
+          ],
+          "coverage_p50_p90": [
+            0.01620226335848176,
+            0.03857075986893432
+          ],
+          "penalty_p50_p90": [
+            0.007125303990806969,
+            0.010508823529411767
+          ],
+          "return_p50_p90": [
+            -0.007125303990806969,
+            -0.004869641772002156
+          ],
+          "root_fraction": 0.88,
+          "linear_fraction": 0.12,
+          "quadratic_fraction": 0.0,
+          "at_cap": 0.0
+        }
+      }
+    },
+    {
+      "run": "C94-200-PPO-SEED2",
+      "seed": 9405,
+      "reward": "base",
+      "snapshot": "step-262144",
+      "split": "train",
+      "episodes": 6983,
+      "finishes": 1,
+      "early_losses": 5648,
+      "groups": {
+        "success": {
+          "n": 1,
+          "length_p50_p90": [
+            7.65,
+            7.65
+          ],
+          "steps_p50_p90": [
+            459.0,
+            459.0
+          ],
+          "coverage_p50_p90": [
+            0.1575,
+            0.1575
+          ],
+          "penalty_p50_p90": [
+            0.07027812500000001,
+            0.07027812500000001
+          ],
+          "return_p50_p90": [
+            0.929721875,
+            0.929721875
+          ],
+          "root_fraction": 0.0,
+          "linear_fraction": 0.0,
+          "quadratic_fraction": 1.0,
+          "at_cap": 0.0
+        },
+        "failure": {
+          "n": 6982,
+          "length_p50_p90": [
+            0.5588235294117647,
+            1.3384615384615384
+          ],
+          "steps_p50_p90": [
+            30.0,
+            70.0
+          ],
+          "coverage_p50_p90": [
+            0.03162055335968379,
+            0.071875
+          ],
+          "penalty_p50_p90": [
+            0.007475450015964021,
+            0.011692307692307691
+          ],
+          "return_p50_p90": [
+            -0.007475450015964021,
+            -0.004938647983247948
+          ],
+          "root_fraction": 0.8089372672586651,
+          "linear_fraction": 0.17989114866800343,
+          "quadratic_fraction": 0.011171584073331424,
+          "at_cap": 0.0008593526210254941
+        }
+      }
+    },
+    {
+      "run": "C94-200-PPO-SEED2",
+      "seed": 9405,
+      "reward": "base",
+      "snapshot": "step-262144",
+      "split": "dev",
+      "episodes": 100,
+      "finishes": 0,
+      "early_losses": 89,
+      "groups": {
+        "success": {
+          "n": 0
+        },
+        "failure": {
+          "n": 100,
+          "length_p50_p90": [
+            0.5074626865671642,
+            1.1017647058823532
+          ],
+          "steps_p50_p90": [
+            26.5,
+            58.400000000000034
+          ],
+          "coverage_p50_p90": [
+            0.015306122448979591,
+            0.03456389452332658
+          ],
+          "penalty_p50_p90": [
+            0.007123641530615955,
+            0.010508823529411767
+          ],
+          "return_p50_p90": [
+            -0.007123641530615955,
+            -0.004869641772002156
+          ],
+          "root_fraction": 0.89,
+          "linear_fraction": 0.11,
+          "quadratic_fraction": 0.0,
+          "at_cap": 0.0
+        }
+      }
+    },
+    {
+      "run": "C94-200-Q",
+      "seed": 9404,
+      "reward": "base",
+      "snapshot": "initial",
+      "split": "dev",
+      "episodes": 100,
+      "finishes": 0,
+      "early_losses": 87,
+      "groups": {
+        "success": {
+          "n": 0
+        },
+        "failure": {
+          "n": 100,
+          "length_p50_p90": [
+            0.5115440115440115,
+            1.1217254901960787
+          ],
+          "steps_p50_p90": [
+            28.5,
+            62.400000000000034
+          ],
+          "coverage_p50_p90": [
+            0.018216497125165855,
+            0.0511509324009324
+          ],
+          "penalty_p50_p90": [
+            0.007152186038325359,
+            0.010608627450980393
+          ],
+          "return_p50_p90": [
+            -0.007152186038325359,
+            -0.004869641772002156
+          ],
+          "root_fraction": 0.87,
+          "linear_fraction": 0.13,
+          "quadratic_fraction": 0.0,
+          "at_cap": 0.0
+        }
+      }
+    },
+    {
+      "run": "C94-200-Q",
+      "seed": 9404,
+      "reward": "base",
+      "snapshot": "step-131072",
+      "split": "train",
+      "episodes": 3040,
+      "finishes": 0,
+      "early_losses": 2436,
+      "groups": {
+        "success": {
+          "n": 0
+        },
+        "failure": {
+          "n": 3040,
+          "length_p50_p90": [
+            0.56,
+            1.3461538461538463
+          ],
+          "steps_p50_p90": [
+            30.0,
+            74.0
+          ],
+          "coverage_p50_p90": [
+            0.0345949263502455,
+            0.07457894736842104
+          ],
+          "penalty_p50_p90": [
+            0.007483314773547883,
+            0.011730769230769232
+          ],
+          "return_p50_p90": [
+            -0.007483314773547883,
+            -0.004938647983247948
+          ],
+          "root_fraction": 0.8013157894736842,
+          "linear_fraction": 0.1805921052631579,
+          "quadratic_fraction": 0.018092105263157895,
+          "at_cap": 0.002302631578947368
+        }
+      }
+    },
+    {
+      "run": "C94-200-Q",
+      "seed": 9404,
+      "reward": "base",
+      "snapshot": "step-131072",
+      "split": "dev",
+      "episodes": 100,
+      "finishes": 0,
+      "early_losses": 79,
+      "groups": {
+        "success": {
+          "n": 0
+        },
+        "failure": {
+          "n": 100,
+          "length_p50_p90": [
+            0.5919569672131147,
+            1.4527101335428139
+          ],
+          "steps_p50_p90": [
+            32.0,
+            86.20000000000002
+          ],
+          "coverage_p50_p90": [
+            0.02349896480331263,
+            0.06765094173560993
+          ],
+          "penalty_p50_p90": [
+            0.00769386514984249,
+            0.01226355066771407
+          ],
+          "return_p50_p90": [
+            -0.00769386514984249,
+            -0.004937669128731664
+          ],
+          "root_fraction": 0.79,
+          "linear_fraction": 0.19,
+          "quadratic_fraction": 0.02,
+          "at_cap": 0.0
+        }
+      }
+    },
+    {
+      "run": "C94-200-Q",
+      "seed": 9404,
+      "reward": "base",
+      "snapshot": "step-262144",
+      "split": "train",
+      "episodes": 6155,
+      "finishes": 0,
+      "early_losses": 4947,
+      "groups": {
+        "success": {
+          "n": 0
+        },
+        "failure": {
+          "n": 6155,
+          "length_p50_p90": [
+            0.56,
+            1.3461538461538463
+          ],
+          "steps_p50_p90": [
+            30.0,
+            74.0
+          ],
+          "coverage_p50_p90": [
+            0.030033370411568408,
+            0.0699477590397348
+          ],
+          "penalty_p50_p90": [
+            0.007483314773547883,
+            0.011730769230769232
+          ],
+          "return_p50_p90": [
+            -0.007483314773547883,
+            -0.004938647983247948
+          ],
+          "root_fraction": 0.8037367993501219,
+          "linear_fraction": 0.18115353371242893,
+          "quadratic_fraction": 0.015109666937449228,
+          "at_cap": 0.0025995125913891143
+        }
+      }
+    },
+    {
+      "run": "C94-200-Q",
+      "seed": 9404,
+      "reward": "base",
+      "snapshot": "step-262144",
+      "split": "dev",
+      "episodes": 100,
+      "finishes": 0,
+      "early_losses": 84,
+      "groups": {
+        "success": {
+          "n": 0
+        },
+        "failure": {
+          "n": 100,
+          "length_p50_p90": [
+            0.5416666666666667,
+            1.1513982642237235
+          ],
+          "steps_p50_p90": [
+            30.0,
+            70.80000000000007
+          ],
+          "coverage_p50_p90": [
+            0.01642423273657289,
+            0.044609735429808874
+          ],
+          "penalty_p50_p90": [
+            0.007359582960248939,
+            0.010756991321118618
+          ],
+          "return_p50_p90": [
+            -0.007359582960248939,
+            -0.004869641772002156
+          ],
+          "root_fraction": 0.84,
+          "linear_fraction": 0.16,
+          "quadratic_fraction": 0.0,
+          "at_cap": 0.0
+        }
+      }
+    },
+    {
+      "run": "C94-200-Q-CURVE-9404",
+      "seed": 9404,
+      "reward": "curve",
+      "snapshot": "initial",
+      "split": "dev",
+      "episodes": 100,
+      "finishes": 0,
+      "early_losses": 87,
+      "groups": {
+        "success": {
+          "n": 0
+        },
+        "failure": {
+          "n": 100,
+          "length_p50_p90": [
+            0.5115440115440115,
+            1.1217254901960787
+          ],
+          "steps_p50_p90": [
+            28.5,
+            62.400000000000034
+          ],
+          "coverage_p50_p90": [
+            0.018216497125165855,
+            0.0511509324009324
+          ],
+          "penalty_p50_p90": [
+            0.007152186038325359,
+            0.010608627450980393
+          ],
+          "return_p50_p90": [
+            -0.007152186038325359,
+            -0.004869641772002156
+          ],
+          "root_fraction": 0.87,
+          "linear_fraction": 0.13,
+          "quadratic_fraction": 0.0,
+          "at_cap": 0.0
+        }
+      }
+    },
+    {
+      "run": "C94-200-Q-CURVE-9404",
+      "seed": 9404,
+      "reward": "curve",
+      "snapshot": "step-131072",
+      "split": "train",
+      "episodes": 3010,
+      "finishes": 1,
+      "early_losses": 2379,
+      "groups": {
+        "success": {
+          "n": 1,
+          "length_p50_p90": [
+            3.022727272727273,
+            3.022727272727273
+          ],
+          "steps_p50_p90": [
+            133.0,
+            133.0
+          ],
+          "coverage_p50_p90": [
+            0.31129476584022037,
+            0.31129476584022037
+          ],
+          "penalty_p50_p90": [
+            0.020114927685950416,
+            0.020114927685950416
+          ],
+          "return_p50_p90": [
+            0.9798850723140495,
+            0.9798850723140495
+          ],
+          "root_fraction": 0.0,
+          "linear_fraction": 0.0,
+          "quadratic_fraction": 1.0,
+          "at_cap": 0.0
+        },
+        "failure": {
+          "n": 3009,
+          "length_p50_p90": [
+            0.5641025641025641,
+            1.3880597014925373
+          ],
+          "steps_p50_p90": [
+            31.0,
+            78.0
+          ],
+          "coverage_p50_p90": [
+            0.034722222222222224,
+            0.07936507936507936
+          ],
+          "penalty_p50_p90": [
+            0.007510676161988108,
+            0.011940298507462685
+          ],
+          "return_p50_p90": [
+            -0.007510676161988108,
+            -0.004955946277833521
+          ],
+          "root_fraction": 0.7906281156530409,
+          "linear_fraction": 0.18909936856098372,
+          "quadratic_fraction": 0.020272515785975408,
+          "at_cap": 0.004320372216683284
+        }
+      }
+    },
+    {
+      "run": "C94-200-Q-CURVE-9404",
+      "seed": 9404,
+      "reward": "curve",
+      "snapshot": "step-131072",
+      "split": "dev",
+      "episodes": 100,
+      "finishes": 0,
+      "early_losses": 88,
+      "groups": {
+        "success": {
+          "n": 0
+        },
+        "failure": {
+          "n": 100,
+          "length_p50_p90": [
+            0.5115440115440115,
+            1.1178823529411765
+          ],
+          "steps_p50_p90": [
+            28.5,
+            62.400000000000034
+          ],
+          "coverage_p50_p90": [
+            0.01595522778535923,
+            0.038461538461538464
+          ],
+          "penalty_p50_p90": [
+            0.007152186038325359,
+            0.010589411764705882
+          ],
+          "return_p50_p90": [
+            -0.007152186038325359,
+            -0.004869641772002156
+          ],
+          "root_fraction": 0.88,
+          "linear_fraction": 0.12,
+          "quadratic_fraction": 0.0,
+          "at_cap": 0.0
+        }
+      }
+    },
+    {
+      "run": "C94-200-Q-CURVE-9404",
+      "seed": 9404,
+      "reward": "curve",
+      "snapshot": "step-262144",
+      "split": "train",
+      "episodes": 6021,
+      "finishes": 1,
+      "early_losses": 4762,
+      "groups": {
+        "success": {
+          "n": 1,
+          "length_p50_p90": [
+            3.022727272727273,
+            3.022727272727273
+          ],
+          "steps_p50_p90": [
+            133.0,
+            133.0
+          ],
+          "coverage_p50_p90": [
+            0.31129476584022037,
+            0.31129476584022037
+          ],
+          "penalty_p50_p90": [
+            0.020114927685950416,
+            0.020114927685950416
+          ],
+          "return_p50_p90": [
+            0.9798850723140495,
+            0.9798850723140495
+          ],
+          "root_fraction": 0.0,
+          "linear_fraction": 0.0,
+          "quadratic_fraction": 1.0,
+          "at_cap": 0.0
+        },
+        "failure": {
+          "n": 6020,
+          "length_p50_p90": [
+            0.5641025641025641,
+            1.3666666666666667
+          ],
+          "steps_p50_p90": [
+            31.0,
+            78.0
+          ],
+          "coverage_p50_p90": [
+            0.03125,
+            0.07317073170731707
+          ],
+          "penalty_p50_p90": [
+            0.007510676161988108,
+            0.011833333333333335
+          ],
+          "return_p50_p90": [
+            -0.007510676161988108,
+            -0.004955946277833521
+          ],
+          "root_fraction": 0.7910299003322259,
+          "linear_fraction": 0.1898671096345515,
+          "quadratic_fraction": 0.01910299003322259,
+          "at_cap": 0.003654485049833887
+        }
+      }
+    },
+    {
+      "run": "C94-200-Q-CURVE-9404",
+      "seed": 9404,
+      "reward": "curve",
+      "snapshot": "step-262144",
+      "split": "dev",
+      "episodes": 100,
+      "finishes": 0,
+      "early_losses": 85,
+      "groups": {
+        "success": {
+          "n": 0
+        },
+        "failure": {
+          "n": 100,
+          "length_p50_p90": [
+            0.5207336523125996,
+            1.1513982642237235
+          ],
+          "steps_p50_p90": [
+            30.0,
+            66.20000000000002
+          ],
+          "coverage_p50_p90": [
+            0.016605392156862745,
+            0.04707322089675031
+          ],
+          "penalty_p50_p90": [
+            0.007216084063376425,
+            0.010756991321118618
+          ],
+          "return_p50_p90": [
+            -0.007216084063376425,
+            -0.004937669128731664
+          ],
+          "root_fraction": 0.85,
+          "linear_fraction": 0.15,
+          "quadratic_fraction": 0.0,
+          "at_cap": 0.0
+        }
+      }
+    },
+    {
+      "run": "C94-200-Q-CURVE-9405-R1",
+      "seed": 9405,
+      "reward": "curve",
+      "snapshot": "initial",
+      "split": "dev",
+      "episodes": 100,
+      "finishes": 0,
+      "early_losses": 84,
+      "groups": {
+        "success": {
+          "n": 0
+        },
+        "failure": {
+          "n": 100,
+          "length_p50_p90": [
+            0.5278637770897833,
+            1.28023143683703
+          ],
+          "steps_p50_p90": [
+            29.0,
+            74.40000000000003
+          ],
+          "coverage_p50_p90": [
+            0.028006535947712418,
+            0.07756410256410262
+          ],
+          "penalty_p50_p90": [
+            0.007265415626095052,
+            0.01140115718418515
+          ],
+          "return_p50_p90": [
+            -0.007265415626095052,
+            -0.004965096959489862
+          ],
+          "root_fraction": 0.84,
+          "linear_fraction": 0.16,
+          "quadratic_fraction": 0.0,
+          "at_cap": 0.0
+        }
+      }
+    },
+    {
+      "run": "C94-200-Q-CURVE-9405-R1",
+      "seed": 9405,
+      "reward": "curve",
+      "snapshot": "step-131072",
+      "split": "train",
+      "episodes": 2821,
+      "finishes": 0,
+      "early_losses": 2242,
+      "groups": {
+        "success": {
+          "n": 0
+        },
+        "failure": {
+          "n": 2821,
+          "length_p50_p90": [
+            0.56,
+            1.3666666666666667
+          ],
+          "steps_p50_p90": [
+            30.0,
+            78.0
+          ],
+          "coverage_p50_p90": [
+            0.034482758620689655,
+            0.07692307692307693
+          ],
+          "penalty_p50_p90": [
+            0.007483314773547883,
+            0.011833333333333335
+          ],
+          "return_p50_p90": [
+            -0.007483314773547883,
+            -0.004938647983247948
+          ],
+          "root_fraction": 0.7947536334633108,
+          "linear_fraction": 0.18752215526409075,
+          "quadratic_fraction": 0.01772421127259837,
+          "at_cap": 0.003544842254519674
+        }
+      }
+    },
+    {
+      "run": "C94-200-Q-CURVE-9405-R1",
+      "seed": 9405,
+      "reward": "curve",
+      "snapshot": "step-131072",
+      "split": "dev",
+      "episodes": 100,
+      "finishes": 0,
+      "early_losses": 86,
+      "groups": {
+        "success": {
+          "n": 0
+        },
+        "failure": {
+          "n": 100,
+          "length_p50_p90": [
+            0.5313725490196078,
+            1.1262254901960784
+          ],
+          "steps_p50_p90": [
+            30.0,
+            66.20000000000002
+          ],
+          "coverage_p50_p90": [
+            0.018662925696594425,
+            0.04741005371440156
+          ],
+          "penalty_p50_p90": [
+            0.007289518092246101,
+            0.010631127450980394
+          ],
+          "return_p50_p90": [
+            -0.007289518092246101,
+            -0.004937669128731664
+          ],
+          "root_fraction": 0.86,
+          "linear_fraction": 0.14,
+          "quadratic_fraction": 0.0,
+          "at_cap": 0.0
+        }
+      }
+    },
+    {
+      "run": "C94-200-Q-CURVE-9405-R1",
+      "seed": 9405,
+      "reward": "curve",
+      "snapshot": "step-262144",
+      "split": "train",
+      "episodes": 5521,
+      "finishes": 0,
+      "early_losses": 4415,
+      "groups": {
+        "success": {
+          "n": 0
+        },
+        "failure": {
+          "n": 5521,
+          "length_p50_p90": [
+            0.56,
+            1.3658536585365855
+          ],
+          "steps_p50_p90": [
+            30.0,
+            74.0
+          ],
+          "coverage_p50_p90": [
+            0.0310391363022942,
+            0.07211538461538461
+          ],
+          "penalty_p50_p90": [
+            0.007483314773547883,
+            0.011829268292682929
+          ],
+          "return_p50_p90": [
+            -0.007483314773547883,
+            -0.004955946277833521
+          ],
+          "root_fraction": 0.7996739721065025,
+          "linear_fraction": 0.1847491396486144,
+          "quadratic_fraction": 0.015576888244883173,
+          "at_cap": 0.003079152327476906
+        }
+      }
+    },
+    {
+      "run": "C94-200-Q-CURVE-9405-R1",
+      "seed": 9405,
+      "reward": "curve",
+      "snapshot": "step-262144",
+      "split": "dev",
+      "episodes": 100,
+      "finishes": 0,
+      "early_losses": 87,
+      "groups": {
+        "success": {
+          "n": 0
+        },
+        "failure": {
+          "n": 100,
+          "length_p50_p90": [
+            0.5076995972518361,
+            1.1217254901960787
+          ],
+          "steps_p50_p90": [
+            28.5,
+            66.20000000000002
+          ],
+          "coverage_p50_p90": [
+            0.016216690042075738,
+            0.04787277058926387
+          ],
+          "penalty_p50_p90": [
+            0.007125303990806969,
+            0.010608627450980393
+          ],
+          "return_p50_p90": [
+            -0.007125303990806969,
+            -0.004869641772002156
+          ],
+          "root_fraction": 0.87,
+          "linear_fraction": 0.12,
+          "quadratic_fraction": 0.01,
+          "at_cap": 0.0
+        }
+      }
+    },
+    {
+      "run": "C94-200-Q-SEED2",
+      "seed": 9405,
+      "reward": "base",
+      "snapshot": "initial",
+      "split": "dev",
+      "episodes": 100,
+      "finishes": 0,
+      "early_losses": 84,
+      "groups": {
+        "success": {
+          "n": 0
+        },
+        "failure": {
+          "n": 100,
+          "length_p50_p90": [
+            0.5278637770897833,
+            1.28023143683703
+          ],
+          "steps_p50_p90": [
+            29.0,
+            74.40000000000003
+          ],
+          "coverage_p50_p90": [
+            0.028006535947712418,
+            0.07756410256410262
+          ],
+          "penalty_p50_p90": [
+            0.007265415626095052,
+            0.01140115718418515
+          ],
+          "return_p50_p90": [
+            -0.007265415626095052,
+            -0.004965096959489862
+          ],
+          "root_fraction": 0.84,
+          "linear_fraction": 0.16,
+          "quadratic_fraction": 0.0,
+          "at_cap": 0.0
+        }
+      }
+    },
+    {
+      "run": "C94-200-Q-SEED2",
+      "seed": 9405,
+      "reward": "base",
+      "snapshot": "step-131072",
+      "split": "train",
+      "episodes": 2755,
+      "finishes": 0,
+      "early_losses": 2173,
+      "groups": {
+        "success": {
+          "n": 0
+        },
+        "failure": {
+          "n": 2755,
+          "length_p50_p90": [
+            0.56,
+            1.3666666666666667
+          ],
+          "steps_p50_p90": [
+            30.0,
+            78.0
+          ],
+          "coverage_p50_p90": [
+            0.034722222222222224,
+            0.07676236044657098
+          ],
+          "penalty_p50_p90": [
+            0.007483314773547883,
+            0.011833333333333335
+          ],
+          "return_p50_p90": [
+            -0.007483314773547883,
+            -0.004938647983247948
+          ],
+          "root_fraction": 0.7887477313974591,
+          "linear_fraction": 0.188021778584392,
+          "quadratic_fraction": 0.02323049001814882,
+          "at_cap": 0.005081669691470054
+        }
+      }
+    },
+    {
+      "run": "C94-200-Q-SEED2",
+      "seed": 9405,
+      "reward": "base",
+      "snapshot": "step-131072",
+      "split": "dev",
+      "episodes": 100,
+      "finishes": 0,
+      "early_losses": 84,
+      "groups": {
+        "success": {
+          "n": 0
+        },
+        "failure": {
+          "n": 100,
+          "length_p50_p90": [
+            0.5313725490196078,
+            1.28023143683703
+          ],
+          "steps_p50_p90": [
+            29.0,
+            70.80000000000007
+          ],
+          "coverage_p50_p90": [
+            0.021077745783628137,
+            0.05627943485086344
+          ],
+          "penalty_p50_p90": [
+            0.007289518092246101,
+            0.01140115718418515
+          ],
+          "return_p50_p90": [
+            -0.007289518092246101,
+            -0.004937669128731664
+          ],
+          "root_fraction": 0.84,
+          "linear_fraction": 0.16,
+          "quadratic_fraction": 0.0,
+          "at_cap": 0.0
+        }
+      }
+    },
+    {
+      "run": "C94-200-Q-SEED2",
+      "seed": 9405,
+      "reward": "base",
+      "snapshot": "step-262144",
+      "split": "train",
+      "episodes": 5253,
+      "finishes": 1,
+      "early_losses": 4159,
+      "groups": {
+        "success": {
+          "n": 1,
+          "length_p50_p90": [
+            3.310344827586207,
+            3.310344827586207
+          ],
+          "steps_p50_p90": [
+            96.0,
+            96.0
+          ],
+          "coverage_p50_p90": [
+            0.3380952380952381,
+            0.3380952380952381
+          ],
+          "penalty_p50_p90": [
+            0.021672116527942924,
+            0.021672116527942924
+          ],
+          "return_p50_p90": [
+            0.9783278834720571,
+            0.9783278834720571
+          ],
+          "root_fraction": 0.0,
+          "linear_fraction": 0.0,
+          "quadratic_fraction": 1.0,
+          "at_cap": 0.0
+        },
+        "failure": {
+          "n": 5252,
+          "length_p50_p90": [
+            0.5625,
+            1.366585365853659
+          ],
+          "steps_p50_p90": [
+            30.0,
+            78.0
+          ],
+          "coverage_p50_p90": [
+            0.030033370411568408,
+            0.07168459325879115
+          ],
+          "penalty_p50_p90": [
+            0.0075,
+            0.011832926829268297
+          ],
+          "return_p50_p90": [
+            -0.0075,
+            -0.004940377812706496
+          ],
+          "root_fraction": 0.7918888042650419,
+          "linear_fraction": 0.18945163747143945,
+          "quadratic_fraction": 0.018659558263518658,
+          "at_cap": 0.00456968773800457
+        }
+      }
+    },
+    {
+      "run": "C94-200-Q-SEED2",
+      "seed": 9405,
+      "reward": "base",
+      "snapshot": "step-262144",
+      "split": "dev",
+      "episodes": 100,
+      "finishes": 0,
+      "early_losses": 87,
+      "groups": {
+        "success": {
+          "n": 0
+        },
+        "failure": {
+          "n": 100,
+          "length_p50_p90": [
+            0.5115440115440115,
+            1.1205
+          ],
+          "steps_p50_p90": [
+            27.5,
+            62.400000000000034
+          ],
+          "coverage_p50_p90": [
+            0.015808710135093454,
+            0.043613865581828976
+          ],
+          "penalty_p50_p90": [
+            0.007152186038325359,
+            0.0106025
+          ],
+          "return_p50_p90": [
+            -0.007152186038325359,
+            -0.004869641772002156
+          ],
+          "root_fraction": 0.87,
+          "linear_fraction": 0.13,
+          "quadratic_fraction": 0.0,
+          "at_cap": 0.0
+        }
+      }
+    },
+    {
+      "run": "C94-200-REINFORCE",
+      "seed": 9404,
+      "reward": "base",
+      "snapshot": "initial",
+      "split": "dev",
+      "episodes": 100,
+      "finishes": 0,
+      "early_losses": 87,
+      "groups": {
+        "success": {
+          "n": 0
+        },
+        "failure": {
+          "n": 100,
+          "length_p50_p90": [
+            0.5115440115440115,
+            1.1217254901960787
+          ],
+          "steps_p50_p90": [
+            28.5,
+            62.400000000000034
+          ],
+          "coverage_p50_p90": [
+            0.018216497125165855,
+            0.0511509324009324
+          ],
+          "penalty_p50_p90": [
+            0.007152186038325359,
+            0.010608627450980393
+          ],
+          "return_p50_p90": [
+            -0.007152186038325359,
+            -0.004869641772002156
+          ],
+          "root_fraction": 0.87,
+          "linear_fraction": 0.13,
+          "quadratic_fraction": 0.0,
+          "at_cap": 0.0
+        }
+      }
+    },
+    {
+      "run": "C94-200-REINFORCE",
+      "seed": 9404,
+      "reward": "base",
+      "snapshot": "step-131072",
+      "split": "train",
+      "episodes": 3277,
+      "finishes": 0,
+      "early_losses": 2621,
+      "groups": {
+        "success": {
+          "n": 0
+        },
+        "failure": {
+          "n": 3277,
+          "length_p50_p90": [
+            0.559322033898305,
+            1.3658536585365855
+          ],
+          "steps_p50_p90": [
+            30.0,
+            74.0
+          ],
+          "coverage_p50_p90": [
+            0.03461538461538462,
+            0.07539682539682539
+          ],
+          "penalty_p50_p90": [
+            0.007478783550139053,
+            0.011829268292682929
+          ],
+          "return_p50_p90": [
+            -0.007478783550139053,
+            -0.004898979485566356
+          ],
+          "root_fraction": 0.7998169057064388,
+          "linear_fraction": 0.18400976502898994,
+          "quadratic_fraction": 0.016173329264571254,
+          "at_cap": 0.00183094293561184
+        }
+      }
+    },
+    {
+      "run": "C94-200-REINFORCE",
+      "seed": 9404,
+      "reward": "base",
+      "snapshot": "step-131072",
+      "split": "dev",
+      "episodes": 100,
+      "finishes": 0,
+      "early_losses": 89,
+      "groups": {
+        "success": {
+          "n": 0
+        },
+        "failure": {
+          "n": 100,
+          "length_p50_p90": [
+            0.5074626865671642,
+            1.1017647058823532
+          ],
+          "steps_p50_p90": [
+            26.5,
+            58.400000000000034
+          ],
+          "coverage_p50_p90": [
+            0.015306122448979591,
+            0.03529411764705882
+          ],
+          "penalty_p50_p90": [
+            0.007123641530615955,
+            0.010508823529411767
+          ],
+          "return_p50_p90": [
+            -0.007123641530615955,
+            -0.004869641772002156
+          ],
+          "root_fraction": 0.89,
+          "linear_fraction": 0.11,
+          "quadratic_fraction": 0.0,
+          "at_cap": 0.0
+        }
+      }
+    },
+    {
+      "run": "C94-200-REINFORCE",
+      "seed": 9404,
+      "reward": "base",
+      "snapshot": "step-262144",
+      "split": "train",
+      "episodes": 6666,
+      "finishes": 0,
+      "early_losses": 5358,
+      "groups": {
+        "success": {
+          "n": 0
+        },
+        "failure": {
+          "n": 6666,
+          "length_p50_p90": [
+            0.559322033898305,
+            1.3461538461538463
+          ],
+          "steps_p50_p90": [
+            30.0,
+            74.0
+          ],
+          "coverage_p50_p90": [
+            0.03375,
+            0.07509881422924901
+          ],
+          "penalty_p50_p90": [
+            0.007478783550139053,
+            0.011730769230769232
+          ],
+          "return_p50_p90": [
+            -0.007478783550139053,
+            -0.004898979485566356
+          ],
+          "root_fraction": 0.8037803780378038,
+          "linear_fraction": 0.18046804680468045,
+          "quadratic_fraction": 0.01575157515751575,
+          "at_cap": 0.0015001500150015
+        }
+      }
+    },
+    {
+      "run": "C94-200-REINFORCE",
+      "seed": 9404,
+      "reward": "base",
+      "snapshot": "step-262144",
+      "split": "dev",
+      "episodes": 100,
+      "finishes": 0,
+      "early_losses": 89,
+      "groups": {
+        "success": {
+          "n": 0
+        },
+        "failure": {
+          "n": 100,
+          "length_p50_p90": [
+            0.5074626865671642,
+            1.1017647058823532
+          ],
+          "steps_p50_p90": [
+            26.5,
+            58.400000000000034
+          ],
+          "coverage_p50_p90": [
+            0.015306122448979591,
+            0.03529411764705882
+          ],
+          "penalty_p50_p90": [
+            0.007123641530615955,
+            0.010508823529411767
+          ],
+          "return_p50_p90": [
+            -0.007123641530615955,
+            -0.004869641772002156
+          ],
+          "root_fraction": 0.89,
+          "linear_fraction": 0.11,
+          "quadratic_fraction": 0.0,
+          "at_cap": 0.0
+        }
+      }
+    },
+    {
+      "run": "C94-200-SARSA",
+      "seed": 9404,
+      "reward": "base",
+      "snapshot": "initial",
+      "split": "dev",
+      "episodes": 100,
+      "finishes": 0,
+      "early_losses": 87,
+      "groups": {
+        "success": {
+          "n": 0
+        },
+        "failure": {
+          "n": 100,
+          "length_p50_p90": [
+            0.5115440115440115,
+            1.1217254901960787
+          ],
+          "steps_p50_p90": [
+            28.5,
+            62.400000000000034
+          ],
+          "coverage_p50_p90": [
+            0.018216497125165855,
+            0.0511509324009324
+          ],
+          "penalty_p50_p90": [
+            0.007152186038325359,
+            0.010608627450980393
+          ],
+          "return_p50_p90": [
+            -0.007152186038325359,
+            -0.004869641772002156
+          ],
+          "root_fraction": 0.87,
+          "linear_fraction": 0.13,
+          "quadratic_fraction": 0.0,
+          "at_cap": 0.0
+        }
+      }
+    },
+    {
+      "run": "C94-200-SARSA",
+      "seed": 9404,
+      "reward": "base",
+      "snapshot": "step-131072",
+      "split": "train",
+      "episodes": 3328,
+      "finishes": 0,
+      "early_losses": 2661,
+      "groups": {
+        "success": {
+          "n": 0
+        },
+        "failure": {
+          "n": 3328,
+          "length_p50_p90": [
+            0.56,
+            1.3658536585365855
+          ],
+          "steps_p50_p90": [
+            30.0,
+            74.0
+          ],
+          "coverage_p50_p90": [
+            0.03484320557491289,
+            0.0760424612255276
+          ],
+          "penalty_p50_p90": [
+            0.007483314773547883,
+            0.011829268292682929
+          ],
+          "return_p50_p90": [
+            -0.007483314773547883,
+            -0.004938647983247948
+          ],
+          "root_fraction": 0.7995793269230769,
+          "linear_fraction": 0.18329326923076922,
+          "quadratic_fraction": 0.017127403846153848,
+          "at_cap": 0.0009014423076923077
+        }
+      }
+    },
+    {
+      "run": "C94-200-SARSA",
+      "seed": 9404,
+      "reward": "base",
+      "snapshot": "step-131072",
+      "split": "dev",
+      "episodes": 100,
+      "finishes": 0,
+      "early_losses": 89,
+      "groups": {
+        "success": {
+          "n": 0
+        },
+        "failure": {
+          "n": 100,
+          "length_p50_p90": [
+            0.5074626865671642,
+            1.1017647058823532
+          ],
+          "steps_p50_p90": [
+            26.5,
+            58.400000000000034
+          ],
+          "coverage_p50_p90": [
+            0.018662925696594425,
+            0.05135606060606063
+          ],
+          "penalty_p50_p90": [
+            0.007123641530615955,
+            0.010508823529411767
+          ],
+          "return_p50_p90": [
+            -0.007123641530615955,
+            -0.004869641772002156
+          ],
+          "root_fraction": 0.89,
+          "linear_fraction": 0.11,
+          "quadratic_fraction": 0.0,
+          "at_cap": 0.0
+        }
+      }
+    },
+    {
+      "run": "C94-200-SARSA",
+      "seed": 9404,
+      "reward": "base",
+      "snapshot": "step-262144",
+      "split": "train",
+      "episodes": 6931,
+      "finishes": 1,
+      "early_losses": 5577,
+      "groups": {
+        "success": {
+          "n": 1,
+          "length_p50_p90": [
+            4.379310344827586,
+            4.379310344827586
+          ],
+          "steps_p50_p90": [
+            127.0,
+            127.0
+          ],
+          "coverage_p50_p90": [
+            0.4380952380952381,
+            0.4380952380952381
+          ],
+          "penalty_p50_p90": [
+            0.029274673008323426,
+            0.029274673008323426
+          ],
+          "return_p50_p90": [
+            0.9707253269916766,
+            0.9707253269916766
+          ],
+          "root_fraction": 0.0,
+          "linear_fraction": 0.0,
+          "quadratic_fraction": 1.0,
+          "at_cap": 0.0
+        },
+        "failure": {
+          "n": 6930,
+          "length_p50_p90": [
+            0.559322033898305,
+            1.3461538461538463
+          ],
+          "steps_p50_p90": [
+            30.0,
+            70.0
+          ],
+          "coverage_p50_p90": [
+            0.03089255677039529,
+            0.0718764400921659
+          ],
+          "penalty_p50_p90": [
+            0.007478783550139053,
+            0.011730769230769232
+          ],
+          "return_p50_p90": [
+            -0.007478783550139053,
+            -0.004938647983247948
+          ],
+          "root_fraction": 0.8047619047619048,
+          "linear_fraction": 0.18383838383838383,
+          "quadratic_fraction": 0.0113997113997114,
+          "at_cap": 0.0004329004329004329
+        }
+      }
+    },
+    {
+      "run": "C94-200-SARSA",
+      "seed": 9404,
+      "reward": "base",
+      "snapshot": "step-262144",
+      "split": "dev",
+      "episodes": 100,
+      "finishes": 0,
+      "early_losses": 87,
+      "groups": {
+        "success": {
+          "n": 0
+        },
+        "failure": {
+          "n": 100,
+          "length_p50_p90": [
+            0.5184453227931489,
+            1.1217254901960787
+          ],
+          "steps_p50_p90": [
+            28.5,
+            66.20000000000002
+          ],
+          "coverage_p50_p90": [
+            0.016856060606060604,
+            0.046889790398918205
+          ],
+          "penalty_p50_p90": [
+            0.007200278405399442,
+            0.010608627450980393
+          ],
+          "return_p50_p90": [
+            -0.007200278405399442,
+            -0.004869641772002156
+          ],
+          "root_fraction": 0.87,
+          "linear_fraction": 0.12,
+          "quadratic_fraction": 0.01,
+          "at_cap": 0.0
+        }
+      }
+    },
+    {
+      "run": "C94-50-PPO",
+      "seed": 9404,
+      "reward": "base",
+      "snapshot": "initial",
+      "split": "dev",
+      "episodes": 100,
+      "finishes": 0,
+      "early_losses": 87,
+      "groups": {
+        "success": {
+          "n": 0
+        },
+        "failure": {
+          "n": 100,
+          "length_p50_p90": [
+            0.5115440115440115,
+            1.1217254901960787
+          ],
+          "steps_p50_p90": [
+            28.5,
+            62.400000000000034
+          ],
+          "coverage_p50_p90": [
+            0.018216497125165855,
+            0.0511509324009324
+          ],
+          "penalty_p50_p90": [
+            0.007152186038325359,
+            0.010608627450980393
+          ],
+          "return_p50_p90": [
+            -0.007152186038325359,
+            -0.004869641772002156
+          ],
+          "root_fraction": 0.87,
+          "linear_fraction": 0.13,
+          "quadratic_fraction": 0.0,
+          "at_cap": 0.0
+        }
+      }
+    },
+    {
+      "run": "C94-50-PPO",
+      "seed": 9404,
+      "reward": "base",
+      "snapshot": "step-131072",
+      "split": "train",
+      "episodes": 3597,
+      "finishes": 0,
+      "early_losses": 2938,
+      "groups": {
+        "success": {
+          "n": 0
+        },
+        "failure": {
+          "n": 3597,
+          "length_p50_p90": [
+            0.56,
+            1.2352941176470589
+          ],
+          "steps_p50_p90": [
+            28.0,
+            70.0
+          ],
+          "coverage_p50_p90": [
+            0.02922077922077922,
+            0.07211538461538461
+          ],
+          "penalty_p50_p90": [
+            0.007483314773547883,
+            0.011176470588235295
+          ],
+          "return_p50_p90": [
+            -0.007483314773547883,
+            -0.005163977794943222
+          ],
+          "root_fraction": 0.8167917709202113,
+          "linear_fraction": 0.1651376146788991,
+          "quadratic_fraction": 0.01807061440088963,
+          "at_cap": 0.0
+        }
+      }
+    },
+    {
+      "run": "C94-50-PPO",
+      "seed": 9404,
+      "reward": "base",
+      "snapshot": "step-131072",
+      "split": "dev",
+      "episodes": 100,
+      "finishes": 0,
+      "early_losses": 86,
+      "groups": {
+        "success": {
+          "n": 0
+        },
+        "failure": {
+          "n": 100,
+          "length_p50_p90": [
+            0.5115440115440115,
+            1.1262254901960784
+          ],
+          "steps_p50_p90": [
+            29.0,
+            62.400000000000034
+          ],
+          "coverage_p50_p90": [
+            0.0173494983277592,
+            0.04817038963688294
+          ],
+          "penalty_p50_p90": [
+            0.007152186038325359,
+            0.010631127450980394
+          ],
+          "return_p50_p90": [
+            -0.007152186038325359,
+            -0.004869641772002156
+          ],
+          "root_fraction": 0.86,
+          "linear_fraction": 0.14,
+          "quadratic_fraction": 0.0,
+          "at_cap": 0.0
+        }
+      }
+    },
+    {
+      "run": "C94-50-PPO",
+      "seed": 9404,
+      "reward": "base",
+      "snapshot": "step-262144",
+      "split": "train",
+      "episodes": 7295,
+      "finishes": 0,
+      "early_losses": 5992,
+      "groups": {
+        "success": {
+          "n": 0
+        },
+        "failure": {
+          "n": 7295,
+          "length_p50_p90": [
+            0.56,
+            1.1636363636363636
+          ],
+          "steps_p50_p90": [
+            28.0,
+            70.0
+          ],
+          "coverage_p50_p90": [
+            0.02488479262672811,
+            0.06376811594202898
+          ],
+          "penalty_p50_p90": [
+            0.007483314773547883,
+            0.010818181818181819
+          ],
+          "return_p50_p90": [
+            -0.007483314773547883,
+            -0.005163977794943222
+          ],
+          "root_fraction": 0.8213845099383139,
+          "linear_fraction": 0.1662782727895819,
+          "quadratic_fraction": 0.01233721727210418,
+          "at_cap": 0.0
+        }
+      }
+    },
+    {
+      "run": "C94-50-PPO",
+      "seed": 9404,
+      "reward": "base",
+      "snapshot": "step-262144",
+      "split": "dev",
+      "episodes": 100,
+      "finishes": 0,
+      "early_losses": 86,
+      "groups": {
+        "success": {
+          "n": 0
+        },
+        "failure": {
+          "n": 100,
+          "length_p50_p90": [
+            0.5207336523125996,
+            1.1262254901960784
+          ],
+          "steps_p50_p90": [
+            29.0,
+            66.20000000000002
+          ],
+          "coverage_p50_p90": [
+            0.01482213438735178,
+            0.03330882352941179
+          ],
+          "penalty_p50_p90": [
+            0.007216084063376425,
+            0.010631127450980394
+          ],
+          "return_p50_p90": [
+            -0.007216084063376425,
+            -0.004869641772002156
+          ],
+          "root_fraction": 0.86,
+          "linear_fraction": 0.13,
+          "quadratic_fraction": 0.01,
+          "at_cap": 0.0
+        }
+      }
+    },
+    {
+      "run": "C94-50-Q",
+      "seed": 9404,
+      "reward": "base",
+      "snapshot": "initial",
+      "split": "dev",
+      "episodes": 100,
+      "finishes": 0,
+      "early_losses": 87,
+      "groups": {
+        "success": {
+          "n": 0
+        },
+        "failure": {
+          "n": 100,
+          "length_p50_p90": [
+            0.5115440115440115,
+            1.1217254901960787
+          ],
+          "steps_p50_p90": [
+            28.5,
+            62.400000000000034
+          ],
+          "coverage_p50_p90": [
+            0.018216497125165855,
+            0.0511509324009324
+          ],
+          "penalty_p50_p90": [
+            0.007152186038325359,
+            0.010608627450980393
+          ],
+          "return_p50_p90": [
+            -0.007152186038325359,
+            -0.004869641772002156
+          ],
+          "root_fraction": 0.87,
+          "linear_fraction": 0.13,
+          "quadratic_fraction": 0.0,
+          "at_cap": 0.0
+        }
+      }
+    },
+    {
+      "run": "C94-50-Q",
+      "seed": 9404,
+      "reward": "base",
+      "snapshot": "step-131072",
+      "split": "train",
+      "episodes": 2909,
+      "finishes": 0,
+      "early_losses": 2348,
+      "groups": {
+        "success": {
+          "n": 0
+        },
+        "failure": {
+          "n": 2909,
+          "length_p50_p90": [
+            0.5625,
+            1.2352941176470589
+          ],
+          "steps_p50_p90": [
+            30.0,
+            74.0
+          ],
+          "coverage_p50_p90": [
+            0.03333333333333333,
+            0.07576489533011284
+          ],
+          "penalty_p50_p90": [
+            0.0075,
+            0.011176470588235295
+          ],
+          "return_p50_p90": [
+            -0.0075,
+            -0.005163977794943222
+          ],
+          "root_fraction": 0.8071502234444826,
+          "linear_fraction": 0.16672396012375387,
+          "quadratic_fraction": 0.026125816431763493,
+          "at_cap": 0.0037813681677552422
+        }
+      }
+    },
+    {
+      "run": "C94-50-Q",
+      "seed": 9404,
+      "reward": "base",
+      "snapshot": "step-131072",
+      "split": "dev",
+      "episodes": 100,
+      "finishes": 0,
+      "early_losses": 87,
+      "groups": {
+        "success": {
+          "n": 0
+        },
+        "failure": {
+          "n": 100,
+          "length_p50_p90": [
+            0.5115440115440115,
+            1.1217254901960787
+          ],
+          "steps_p50_p90": [
+            28.5,
+            66.20000000000002
+          ],
+          "coverage_p50_p90": [
+            0.017274535809018568,
+            0.040316205533596855
+          ],
+          "penalty_p50_p90": [
+            0.007152186038325359,
+            0.010608627450980393
+          ],
+          "return_p50_p90": [
+            -0.007152186038325359,
+            -0.004869641772002156
+          ],
+          "root_fraction": 0.87,
+          "linear_fraction": 0.12,
+          "quadratic_fraction": 0.01,
+          "at_cap": 0.0
+        }
+      }
+    },
+    {
+      "run": "C94-50-Q",
+      "seed": 9404,
+      "reward": "base",
+      "snapshot": "step-262144",
+      "split": "train",
+      "episodes": 6089,
+      "finishes": 0,
+      "early_losses": 4936,
+      "groups": {
+        "success": {
+          "n": 0
+        },
+        "failure": {
+          "n": 6089,
+          "length_p50_p90": [
+            0.5625,
+            1.2352941176470589
+          ],
+          "steps_p50_p90": [
+            30.0,
+            70.0
+          ],
+          "coverage_p50_p90": [
+            0.027548209366391185,
+            0.06910569105691057
+          ],
+          "penalty_p50_p90": [
+            0.0075,
+            0.011176470588235295
+          ],
+          "return_p50_p90": [
+            -0.0075,
+            -0.005163977794943222
+          ],
+          "root_fraction": 0.8106421415667597,
+          "linear_fraction": 0.16423057973394647,
+          "quadratic_fraction": 0.02512727869929381,
+          "at_cap": 0.003120381014944983
+        }
+      }
+    },
+    {
+      "run": "C94-50-Q",
+      "seed": 9404,
+      "reward": "base",
+      "snapshot": "step-262144",
+      "split": "dev",
+      "episodes": 100,
+      "finishes": 0,
+      "early_losses": 86,
+      "groups": {
+        "success": {
+          "n": 0
+        },
+        "failure": {
+          "n": 100,
+          "length_p50_p90": [
+            0.5207336523125996,
+            1.1217254901960787
+          ],
+          "steps_p50_p90": [
+            28.5,
+            68.20000000000002
+          ],
+          "coverage_p50_p90": [
+            0.015517241379310345,
+            0.035370018975332075
+          ],
+          "penalty_p50_p90": [
+            0.007216084063376425,
+            0.010608627450980393
+          ],
+          "return_p50_p90": [
+            -0.007216084063376425,
+            -0.004869641772002156
+          ],
+          "root_fraction": 0.86,
+          "linear_fraction": 0.14,
+          "quadratic_fraction": 0.0,
+          "at_cap": 0.0
+        }
+      }
+    },
+    {
+      "run": "C94-50-REINFORCE",
+      "seed": 9404,
+      "reward": "base",
+      "snapshot": "initial",
+      "split": "dev",
+      "episodes": 100,
+      "finishes": 0,
+      "early_losses": 87,
+      "groups": {
+        "success": {
+          "n": 0
+        },
+        "failure": {
+          "n": 100,
+          "length_p50_p90": [
+            0.5115440115440115,
+            1.1217254901960787
+          ],
+          "steps_p50_p90": [
+            28.5,
+            62.400000000000034
+          ],
+          "coverage_p50_p90": [
+            0.018216497125165855,
+            0.0511509324009324
+          ],
+          "penalty_p50_p90": [
+            0.007152186038325359,
+            0.010608627450980393
+          ],
+          "return_p50_p90": [
+            -0.007152186038325359,
+            -0.004869641772002156
+          ],
+          "root_fraction": 0.87,
+          "linear_fraction": 0.13,
+          "quadratic_fraction": 0.0,
+          "at_cap": 0.0
+        }
+      }
+    },
+    {
+      "run": "C94-50-REINFORCE",
+      "seed": 9404,
+      "reward": "base",
+      "snapshot": "step-131072",
+      "split": "train",
+      "episodes": 3403,
+      "finishes": 0,
+      "early_losses": 2760,
+      "groups": {
+        "success": {
+          "n": 0
+        },
+        "failure": {
+          "n": 3403,
+          "length_p50_p90": [
+            0.5625,
+            1.2352941176470589
+          ],
+          "steps_p50_p90": [
+            29.0,
+            70.0
+          ],
+          "coverage_p50_p90": [
+            0.03333333333333333,
+            0.07792207792207792
+          ],
+          "penalty_p50_p90": [
+            0.0075,
+            0.011176470588235295
+          ],
+          "return_p50_p90": [
+            -0.0075,
+            -0.005163977794943222
+          ],
+          "root_fraction": 0.8110490743461651,
+          "linear_fraction": 0.16191595650896268,
+          "quadratic_fraction": 0.027034969144872172,
+          "at_cap": 0.0
+        }
+      }
+    },
+    {
+      "run": "C94-50-REINFORCE",
+      "seed": 9404,
+      "reward": "base",
+      "snapshot": "step-131072",
+      "split": "dev",
+      "episodes": 100,
+      "finishes": 0,
+      "early_losses": 88,
+      "groups": {
+        "success": {
+          "n": 0
+        },
+        "failure": {
+          "n": 100,
+          "length_p50_p90": [
+            0.5076995972518361,
+            1.1178823529411765
+          ],
+          "steps_p50_p90": [
+            26.5,
+            62.400000000000034
+          ],
+          "coverage_p50_p90": [
+            0.015411681914144968,
+            0.033101090086384205
+          ],
+          "penalty_p50_p90": [
+            0.007125303990806969,
+            0.010589411764705882
+          ],
+          "return_p50_p90": [
+            -0.007125303990806969,
+            -0.004869641772002156
+          ],
+          "root_fraction": 0.88,
+          "linear_fraction": 0.12,
+          "quadratic_fraction": 0.0,
+          "at_cap": 0.0
+        }
+      }
+    },
+    {
+      "run": "C94-50-REINFORCE",
+      "seed": 9404,
+      "reward": "base",
+      "snapshot": "step-262144",
+      "split": "train",
+      "episodes": 6871,
+      "finishes": 0,
+      "early_losses": 5599,
+      "groups": {
+        "success": {
+          "n": 0
+        },
+        "failure": {
+          "n": 6871,
+          "length_p50_p90": [
+            0.5625,
+            1.2352941176470589
+          ],
+          "steps_p50_p90": [
+            29.0,
+            70.0
+          ],
+          "coverage_p50_p90": [
+            0.03305785123966942,
+            0.07792207792207792
+          ],
+          "penalty_p50_p90": [
+            0.0075,
+            0.011176470588235295
+          ],
+          "return_p50_p90": [
+            -0.0075,
+            -0.005163977794943222
+          ],
+          "root_fraction": 0.8148741085722602,
+          "linear_fraction": 0.1608208412167079,
+          "quadratic_fraction": 0.024305050211031874,
+          "at_cap": 0.0
+        }
+      }
+    },
+    {
+      "run": "C94-50-REINFORCE",
+      "seed": 9404,
+      "reward": "base",
+      "snapshot": "step-262144",
+      "split": "dev",
+      "episodes": 100,
+      "finishes": 0,
+      "early_losses": 89,
+      "groups": {
+        "success": {
+          "n": 0
+        },
+        "failure": {
+          "n": 100,
+          "length_p50_p90": [
+            0.5074626865671642,
+            1.1017647058823532
+          ],
+          "steps_p50_p90": [
+            26.5,
+            58.400000000000034
+          ],
+          "coverage_p50_p90": [
+            0.015306122448979591,
+            0.03566433566433569
+          ],
+          "penalty_p50_p90": [
+            0.007123641530615955,
+            0.010508823529411767
+          ],
+          "return_p50_p90": [
+            -0.007123641530615955,
+            -0.004869641772002156
+          ],
+          "root_fraction": 0.89,
+          "linear_fraction": 0.11,
+          "quadratic_fraction": 0.0,
+          "at_cap": 0.0
+        }
+      }
+    },
+    {
+      "run": "C94-50-SARSA",
+      "seed": 9404,
+      "reward": "base",
+      "snapshot": "initial",
+      "split": "dev",
+      "episodes": 100,
+      "finishes": 0,
+      "early_losses": 87,
+      "groups": {
+        "success": {
+          "n": 0
+        },
+        "failure": {
+          "n": 100,
+          "length_p50_p90": [
+            0.5115440115440115,
+            1.1217254901960787
+          ],
+          "steps_p50_p90": [
+            28.5,
+            62.400000000000034
+          ],
+          "coverage_p50_p90": [
+            0.018216497125165855,
+            0.0511509324009324
+          ],
+          "penalty_p50_p90": [
+            0.007152186038325359,
+            0.010608627450980393
+          ],
+          "return_p50_p90": [
+            -0.007152186038325359,
+            -0.004869641772002156
+          ],
+          "root_fraction": 0.87,
+          "linear_fraction": 0.13,
+          "quadratic_fraction": 0.0,
+          "at_cap": 0.0
+        }
+      }
+    },
+    {
+      "run": "C94-50-SARSA",
+      "seed": 9404,
+      "reward": "base",
+      "snapshot": "step-131072",
+      "split": "train",
+      "episodes": 3328,
+      "finishes": 0,
+      "early_losses": 2693,
+      "groups": {
+        "success": {
+          "n": 0
+        },
+        "failure": {
+          "n": 3328,
+          "length_p50_p90": [
+            0.5625,
+            1.2352941176470589
+          ],
+          "steps_p50_p90": [
+            29.0,
+            74.0
+          ],
+          "coverage_p50_p90": [
+            0.03321390267186819,
+            0.0775
+          ],
+          "penalty_p50_p90": [
+            0.0075,
+            0.011176470588235295
+          ],
+          "return_p50_p90": [
+            -0.0075,
+            -0.005163977794943222
+          ],
+          "root_fraction": 0.8091947115384616,
+          "linear_fraction": 0.16496394230769232,
+          "quadratic_fraction": 0.025841346153846152,
+          "at_cap": 0.0006009615384615385
+        }
+      }
+    },
+    {
+      "run": "C94-50-SARSA",
+      "seed": 9404,
+      "reward": "base",
+      "snapshot": "step-131072",
+      "split": "dev",
+      "episodes": 100,
+      "finishes": 0,
+      "early_losses": 89,
+      "groups": {
+        "success": {
+          "n": 0
+        },
+        "failure": {
+          "n": 100,
+          "length_p50_p90": [
+            0.5074626865671642,
+            1.1017647058823532
+          ],
+          "steps_p50_p90": [
+            26.5,
+            58.400000000000034
+          ],
+          "coverage_p50_p90": [
+            0.018510587093168867,
+            0.042174002468120135
+          ],
+          "penalty_p50_p90": [
+            0.007123641530615955,
+            0.010508823529411767
+          ],
+          "return_p50_p90": [
+            -0.007123641530615955,
+            -0.004869641772002156
+          ],
+          "root_fraction": 0.89,
+          "linear_fraction": 0.11,
+          "quadratic_fraction": 0.0,
+          "at_cap": 0.0
+        }
+      }
+    },
+    {
+      "run": "C94-50-SARSA",
+      "seed": 9404,
+      "reward": "base",
+      "snapshot": "step-262144",
+      "split": "train",
+      "episodes": 6824,
+      "finishes": 0,
+      "early_losses": 5553,
+      "groups": {
+        "success": {
+          "n": 0
+        },
+        "failure": {
+          "n": 6824,
+          "length_p50_p90": [
+            0.5625,
+            1.2352941176470589
+          ],
+          "steps_p50_p90": [
+            29.0,
+            70.0
+          ],
+          "coverage_p50_p90": [
+            0.030374208458947033,
+            0.07211538461538461
+          ],
+          "penalty_p50_p90": [
+            0.0075,
+            0.011176470588235295
+          ],
+          "return_p50_p90": [
+            -0.0075,
+            -0.005163977794943222
+          ],
+          "root_fraction": 0.8137456037514654,
+          "linear_fraction": 0.16632473622508792,
+          "quadratic_fraction": 0.01992966002344666,
+          "at_cap": 0.0004396248534583822
+        }
+      }
+    },
+    {
+      "run": "C94-50-SARSA",
+      "seed": 9404,
+      "reward": "base",
+      "snapshot": "step-262144",
+      "split": "dev",
+      "episodes": 100,
+      "finishes": 0,
+      "early_losses": 87,
+      "groups": {
+        "success": {
+          "n": 0
+        },
+        "failure": {
+          "n": 100,
+          "length_p50_p90": [
+            0.5115440115440115,
+            1.1205
+          ],
+          "steps_p50_p90": [
+            28.5,
+            62.400000000000034
+          ],
+          "coverage_p50_p90": [
+            0.02040816326530612,
+            0.05130131964809386
+          ],
+          "penalty_p50_p90": [
+            0.007152186038325359,
+            0.0106025
+          ],
+          "return_p50_p90": [
+            -0.007152186038325359,
+            -0.004869641772002156
+          ],
+          "root_fraction": 0.87,
+          "linear_fraction": 0.12,
+          "quadratic_fraction": 0.01,
+          "at_cap": 0.0
+        }
+      }
+    }
+  ]
+}
