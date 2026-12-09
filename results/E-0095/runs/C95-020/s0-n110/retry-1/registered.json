@@ -1,0 +1,40 @@
+{
+  "id": "C95-020-S0-N110-R1",
+  "original": "C95-020-S0-N110",
+  "matrix": "b13ef68f78c14cdbb09b58bb44b7e41ac3a3d072a647c8309337bbcb128e4f03",
+  "bank": "33fc7b0de833534a02ee8b2a1994f510727fa568be892957f4f67d46e930ac9e",
+  "config": {
+    "method": "dqn",
+    "schedule": "mixed",
+    "lr": 0.0003,
+    "batch": 96,
+    "capacity": 24576,
+    "sync": 128,
+    "epsilon": [
+      1.0,
+      0.05
+    ],
+    "id": "C95-020",
+    "block": "dqn",
+    "seed": 95002
+  },
+  "seed": 95002,
+  "device": "cuda:0",
+  "budget": 65536,
+  "original_error": "error-1796772331174475700.txt",
+  "error_sha256": "8916eec9dae85b79191b11b45639e737a586ba69611cb320d7cc9454f2ca2dfd",
+  "cause": "WinError 5 during atomic replacement of progress.json; training process exited with status 1.",
+  "recovery": "Continue from previous complete snapshot. Monitor the live process handle and finalized block artifacts; do not read rolling progress or live files while they are being replaced.",
+  "checkpoint_sha256": "7af6f2e792c3f0a1eebc81846b53eb360a80dee3ed5466911ab85d452e71db5b",
+  "saved_commands": 64323,
+  "saved_updates": 1994,
+  "saved_replay": 24576,
+  "saved_maps": 110,
+  "saved_bytes": 468631,
+  "uncommitted_commands": 3753,
+  "uncommitted_rides": 55,
+  "uncommitted_updates": 117,
+  "observed_commands": 68076,
+  "discarded_tail_sha256": "49453381c62a6bff7c6620b2aeb646dac4d012946aa9aa39197b08e6ce7d1e85",
+  "next": "Finish the 110-map training block once, then its pre-registered stage evaluation."
+}

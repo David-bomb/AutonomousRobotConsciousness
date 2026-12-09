@@ -1,0 +1,43 @@
+{
+  "registration": "1da9b8a1159507c645b5a1e6d7f8a1121185200ca3e7dad458f2e26e1dfec651",
+  "device": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+  "losses": {
+    "dqn": {
+      "expected": 0.5325000000000001,
+      "actual": 0.5325000286102295,
+      "gradient_max_error": 7.450580596923828e-09
+    },
+    "q": {
+      "expected": 0.33125,
+      "actual": 0.33125001192092896,
+      "gradient_max_error": 7.450580596923828e-09
+    },
+    "sarsa": {
+      "expected": 0.40625,
+      "actual": 0.40625,
+      "gradient_max_error": 7.450580596923828e-09
+    },
+    "ppo": {
+      "expected": 0.30000000000000004,
+      "actual": 0.30000004172325134,
+      "gradient_max_error": 2.1713092518416133e-08
+    },
+    "reinforce": {
+      "expected": -0.19092763232930077,
+      "actual": -0.1909276247024536,
+      "gradient_max_error": 2.0601518990748247e-08
+    }
+  },
+  "next_actions": [
+    2,
+    0,
+    3,
+    0
+  ],
+  "episodic_returns": [
+    0.9,
+    0.9,
+    0.0,
+    0.0
+  ]
+}

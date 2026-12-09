@@ -1,0 +1,1206 @@
+{
+  "seed": 95002,
+  "bank": "33fc7b0de833534a02ee8b2a1994f510727fa568be892957f4f67d46e930ac9e",
+  "qa": "795b3f8401859edebc6ea780d7d58554fa9a153079f5619cdb722c2feabd2ec2",
+  "cuda": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+  "code": {
+    "results\\E-0095\\common.py": "74d4c1e49b79a9c66d9759391802d3d0e73c924454bf8247108261d9516441bd",
+    "results\\E-0095\\learning.py": "94a4a73da32f222785b7d949c040d8e072e0de2ac617543ebe9ac96f4057e4b3",
+    "results\\E-0095\\runtime.py": "f1779680436768f0cc25225c92f53606bc2d464b14f43c3df3bcad5d8b751e68",
+    "results\\E-0095\\series.py": "a853ba9098e5a650be8a06b22f527d80241d1ee57540650a5b58db66c0fdc0ac",
+    "results\\E-0095\\bank.py": "e116cf387392deff320d38b7d73c025cb9f8fc64ca257318c1ea55ff7bb2f78e",
+    "results\\E-0095\\qa.py": "d3fe082d33a5befca76f62c80f0497524216a03d0fbd9f2fd907d3fdb034ca0b",
+    "results\\E-0094\\episodes.py": "c4aa58514b03ee7e680204fc73426eaf95338160656886f21d5ec7a0eafe8cd7",
+    "results\\E-0094\\policy_impl.py": "ebe3cb3cd3cc9a8a57e2178d958bb7c1018555d0fbabd9a455ffe079a5750832",
+    "results\\E-0018\\policy.py": "7ba3f58990515b438311ffe8f4e29a269bb67523e71633712cd5ffa7adedaa2e",
+    "maze\\environment.py": "1c735a6ea91ef7bbcf68f17487974c42a35dc06f2fd53b2a7899bf344712372b",
+    "maze\\memory.py": "026f40914da9f29b687b181884c11dcd1ba521a8b8aa06b4292e90f1bdb67b57",
+    "maze\\grid.py": "e0e0e0a3bc7912a2d08f68210d980cafe78aa810bd7a68bc9d57461d9661d867",
+    "maze\\levels.py": "6b100178a475715d90399ca3aa9cf32530981d94af2ceaa0b6467bb6a247a842",
+    "maze\\interface.py": "71009a026fe9825b31c66f416bd0ae7e8fa21f780d08e42ac5b1ab3d7aab662f"
+  },
+  "reward": "finish-v1",
+  "gamma": 1.0,
+  "grad_clip": 1.0,
+  "lanes": 32,
+  "rollout": 1024,
+  "warmup": 512,
+  "update_every": 32,
+  "budget": 65536,
+  "common_seed": 95002,
+  "near": "half additional stage-1 draws prefer near during first 8192 commands",
+  "schedule": "70/30 by episode in groups of ten after stage 1; round-robin shuffled maps",
+  "fresh": "fresh complete rides; PPO three epochs, REINFORCE one aggregate update",
+  "baselines": "previous fresh batch mean; divide by max(.01, current return standard deviation)",
+  "official_sha256": "a68db774fa4cc01b436c745358880e1a13b2a58a70645e20645dd6742c8e929b",
+  "configs": [
+    {
+      "method": "dqn",
+      "schedule": "adaptive",
+      "lr": 0.0003,
+      "batch": 48,
+      "capacity": 24576,
+      "sync": 128,
+      "epsilon": [
+        0.5,
+        0.1
+      ],
+      "id": "C95-001",
+      "block": "baseline",
+      "seed": 95002
+    },
+    {
+      "method": "dqn",
+      "schedule": "mixed",
+      "lr": 0.0003,
+      "batch": 48,
+      "capacity": 24576,
+      "sync": 128,
+      "epsilon": [
+        0.5,
+        0.1
+      ],
+      "id": "C95-002",
+      "block": "dqn",
+      "seed": 95002
+    },
+    {
+      "method": "dqn",
+      "schedule": "adaptive",
+      "lr": 0.0003,
+      "batch": 48,
+      "capacity": 24576,
+      "sync": 128,
+      "epsilon": [
+        1.0,
+        0.05
+      ],
+      "id": "C95-003",
+      "block": "dqn",
+      "seed": 95002
+    },
+    {
+      "method": "dqn",
+      "schedule": "mixed",
+      "lr": 0.0003,
+      "batch": 48,
+      "capacity": 24576,
+      "sync": 128,
+      "epsilon": [
+        1.0,
+        0.05
+      ],
+      "id": "C95-004",
+      "block": "dqn",
+      "seed": 95002
+    },
+    {
+      "method": "dqn",
+      "schedule": "adaptive",
+      "lr": 0.0003,
+      "batch": 48,
+      "capacity": 24576,
+      "sync": 512,
+      "epsilon": [
+        0.5,
+        0.1
+      ],
+      "id": "C95-005",
+      "block": "dqn",
+      "seed": 95002
+    },
+    {
+      "method": "dqn",
+      "schedule": "mixed",
+      "lr": 0.0003,
+      "batch": 48,
+      "capacity": 24576,
+      "sync": 512,
+      "epsilon": [
+        0.5,
+        0.1
+      ],
+      "id": "C95-006",
+      "block": "dqn",
+      "seed": 95002
+    },
+    {
+      "method": "dqn",
+      "schedule": "adaptive",
+      "lr": 0.0003,
+      "batch": 48,
+      "capacity": 24576,
+      "sync": 512,
+      "epsilon": [
+        1.0,
+        0.05
+      ],
+      "id": "C95-007",
+      "block": "dqn",
+      "seed": 95002
+    },
+    {
+      "method": "dqn",
+      "schedule": "mixed",
+      "lr": 0.0003,
+      "batch": 48,
+      "capacity": 24576,
+      "sync": 512,
+      "epsilon": [
+        1.0,
+        0.05
+      ],
+      "id": "C95-008",
+      "block": "dqn",
+      "seed": 95002
+    },
+    {
+      "method": "dqn",
+      "schedule": "adaptive",
+      "lr": 0.0003,
+      "batch": 48,
+      "capacity": 65536,
+      "sync": 128,
+      "epsilon": [
+        0.5,
+        0.1
+      ],
+      "id": "C95-009",
+      "block": "dqn",
+      "seed": 95002
+    },
+    {
+      "method": "dqn",
+      "schedule": "mixed",
+      "lr": 0.0003,
+      "batch": 48,
+      "capacity": 65536,
+      "sync": 128,
+      "epsilon": [
+        0.5,
+        0.1
+      ],
+      "id": "C95-010",
+      "block": "dqn",
+      "seed": 95002
+    },
+    {
+      "method": "dqn",
+      "schedule": "adaptive",
+      "lr": 0.0003,
+      "batch": 48,
+      "capacity": 65536,
+      "sync": 128,
+      "epsilon": [
+        1.0,
+        0.05
+      ],
+      "id": "C95-011",
+      "block": "dqn",
+      "seed": 95002
+    },
+    {
+      "method": "dqn",
+      "schedule": "mixed",
+      "lr": 0.0003,
+      "batch": 48,
+      "capacity": 65536,
+      "sync": 128,
+      "epsilon": [
+        1.0,
+        0.05
+      ],
+      "id": "C95-012",
+      "block": "dqn",
+      "seed": 95002
+    },
+    {
+      "method": "dqn",
+      "schedule": "adaptive",
+      "lr": 0.0003,
+      "batch": 48,
+      "capacity": 65536,
+      "sync": 512,
+      "epsilon": [
+        0.5,
+        0.1
+      ],
+      "id": "C95-013",
+      "block": "dqn",
+      "seed": 95002
+    },
+    {
+      "method": "dqn",
+      "schedule": "mixed",
+      "lr": 0.0003,
+      "batch": 48,
+      "capacity": 65536,
+      "sync": 512,
+      "epsilon": [
+        0.5,
+        0.1
+      ],
+      "id": "C95-014",
+      "block": "dqn",
+      "seed": 95002
+    },
+    {
+      "method": "dqn",
+      "schedule": "adaptive",
+      "lr": 0.0003,
+      "batch": 48,
+      "capacity": 65536,
+      "sync": 512,
+      "epsilon": [
+        1.0,
+        0.05
+      ],
+      "id": "C95-015",
+      "block": "dqn",
+      "seed": 95002
+    },
+    {
+      "method": "dqn",
+      "schedule": "mixed",
+      "lr": 0.0003,
+      "batch": 48,
+      "capacity": 65536,
+      "sync": 512,
+      "epsilon": [
+        1.0,
+        0.05
+      ],
+      "id": "C95-016",
+      "block": "dqn",
+      "seed": 95002
+    },
+    {
+      "method": "dqn",
+      "schedule": "adaptive",
+      "lr": 0.0003,
+      "batch": 96,
+      "capacity": 24576,
+      "sync": 128,
+      "epsilon": [
+        0.5,
+        0.1
+      ],
+      "id": "C95-017",
+      "block": "dqn",
+      "seed": 95002
+    },
+    {
+      "method": "dqn",
+      "schedule": "mixed",
+      "lr": 0.0003,
+      "batch": 96,
+      "capacity": 24576,
+      "sync": 128,
+      "epsilon": [
+        0.5,
+        0.1
+      ],
+      "id": "C95-018",
+      "block": "dqn",
+      "seed": 95002
+    },
+    {
+      "method": "dqn",
+      "schedule": "adaptive",
+      "lr": 0.0003,
+      "batch": 96,
+      "capacity": 24576,
+      "sync": 128,
+      "epsilon": [
+        1.0,
+        0.05
+      ],
+      "id": "C95-019",
+      "block": "dqn",
+      "seed": 95002
+    },
+    {
+      "method": "dqn",
+      "schedule": "mixed",
+      "lr": 0.0003,
+      "batch": 96,
+      "capacity": 24576,
+      "sync": 128,
+      "epsilon": [
+        1.0,
+        0.05
+      ],
+      "id": "C95-020",
+      "block": "dqn",
+      "seed": 95002
+    },
+    {
+      "method": "dqn",
+      "schedule": "adaptive",
+      "lr": 0.0003,
+      "batch": 96,
+      "capacity": 24576,
+      "sync": 512,
+      "epsilon": [
+        0.5,
+        0.1
+      ],
+      "id": "C95-021",
+      "block": "dqn",
+      "seed": 95002
+    },
+    {
+      "method": "dqn",
+      "schedule": "mixed",
+      "lr": 0.0003,
+      "batch": 96,
+      "capacity": 24576,
+      "sync": 512,
+      "epsilon": [
+        0.5,
+        0.1
+      ],
+      "id": "C95-022",
+      "block": "dqn",
+      "seed": 95002
+    },
+    {
+      "method": "dqn",
+      "schedule": "adaptive",
+      "lr": 0.0003,
+      "batch": 96,
+      "capacity": 24576,
+      "sync": 512,
+      "epsilon": [
+        1.0,
+        0.05
+      ],
+      "id": "C95-023",
+      "block": "dqn",
+      "seed": 95002
+    },
+    {
+      "method": "dqn",
+      "schedule": "mixed",
+      "lr": 0.0003,
+      "batch": 96,
+      "capacity": 24576,
+      "sync": 512,
+      "epsilon": [
+        1.0,
+        0.05
+      ],
+      "id": "C95-024",
+      "block": "dqn",
+      "seed": 95002
+    },
+    {
+      "method": "dqn",
+      "schedule": "adaptive",
+      "lr": 0.0003,
+      "batch": 96,
+      "capacity": 65536,
+      "sync": 128,
+      "epsilon": [
+        0.5,
+        0.1
+      ],
+      "id": "C95-025",
+      "block": "dqn",
+      "seed": 95002
+    },
+    {
+      "method": "dqn",
+      "schedule": "mixed",
+      "lr": 0.0003,
+      "batch": 96,
+      "capacity": 65536,
+      "sync": 128,
+      "epsilon": [
+        0.5,
+        0.1
+      ],
+      "id": "C95-026",
+      "block": "dqn",
+      "seed": 95002
+    },
+    {
+      "method": "dqn",
+      "schedule": "adaptive",
+      "lr": 0.0003,
+      "batch": 96,
+      "capacity": 65536,
+      "sync": 128,
+      "epsilon": [
+        1.0,
+        0.05
+      ],
+      "id": "C95-027",
+      "block": "dqn",
+      "seed": 95002
+    },
+    {
+      "method": "dqn",
+      "schedule": "mixed",
+      "lr": 0.0003,
+      "batch": 96,
+      "capacity": 65536,
+      "sync": 128,
+      "epsilon": [
+        1.0,
+        0.05
+      ],
+      "id": "C95-028",
+      "block": "dqn",
+      "seed": 95002
+    },
+    {
+      "method": "dqn",
+      "schedule": "adaptive",
+      "lr": 0.0003,
+      "batch": 96,
+      "capacity": 65536,
+      "sync": 512,
+      "epsilon": [
+        0.5,
+        0.1
+      ],
+      "id": "C95-029",
+      "block": "dqn",
+      "seed": 95002
+    },
+    {
+      "method": "dqn",
+      "schedule": "mixed",
+      "lr": 0.0003,
+      "batch": 96,
+      "capacity": 65536,
+      "sync": 512,
+      "epsilon": [
+        0.5,
+        0.1
+      ],
+      "id": "C95-030",
+      "block": "dqn",
+      "seed": 95002
+    },
+    {
+      "method": "dqn",
+      "schedule": "adaptive",
+      "lr": 0.0003,
+      "batch": 96,
+      "capacity": 65536,
+      "sync": 512,
+      "epsilon": [
+        1.0,
+        0.05
+      ],
+      "id": "C95-031",
+      "block": "dqn",
+      "seed": 95002
+    },
+    {
+      "method": "dqn",
+      "schedule": "mixed",
+      "lr": 0.0003,
+      "batch": 96,
+      "capacity": 65536,
+      "sync": 512,
+      "epsilon": [
+        1.0,
+        0.05
+      ],
+      "id": "C95-032",
+      "block": "dqn",
+      "seed": 95002
+    },
+    {
+      "method": "dqn",
+      "schedule": "adaptive",
+      "lr": 0.0001,
+      "batch": 48,
+      "capacity": 24576,
+      "sync": 128,
+      "epsilon": [
+        0.5,
+        0.1
+      ],
+      "id": "C95-033",
+      "block": "dqn",
+      "seed": 95002
+    },
+    {
+      "method": "dqn",
+      "schedule": "mixed",
+      "lr": 0.0001,
+      "batch": 48,
+      "capacity": 24576,
+      "sync": 128,
+      "epsilon": [
+        0.5,
+        0.1
+      ],
+      "id": "C95-034",
+      "block": "dqn",
+      "seed": 95002
+    },
+    {
+      "method": "dqn",
+      "schedule": "adaptive",
+      "lr": 0.0001,
+      "batch": 48,
+      "capacity": 24576,
+      "sync": 128,
+      "epsilon": [
+        1.0,
+        0.05
+      ],
+      "id": "C95-035",
+      "block": "dqn",
+      "seed": 95002
+    },
+    {
+      "method": "dqn",
+      "schedule": "mixed",
+      "lr": 0.0001,
+      "batch": 48,
+      "capacity": 24576,
+      "sync": 128,
+      "epsilon": [
+        1.0,
+        0.05
+      ],
+      "id": "C95-036",
+      "block": "dqn",
+      "seed": 95002
+    },
+    {
+      "method": "dqn",
+      "schedule": "adaptive",
+      "lr": 0.0001,
+      "batch": 48,
+      "capacity": 24576,
+      "sync": 512,
+      "epsilon": [
+        0.5,
+        0.1
+      ],
+      "id": "C95-037",
+      "block": "dqn",
+      "seed": 95002
+    },
+    {
+      "method": "dqn",
+      "schedule": "mixed",
+      "lr": 0.0001,
+      "batch": 48,
+      "capacity": 24576,
+      "sync": 512,
+      "epsilon": [
+        0.5,
+        0.1
+      ],
+      "id": "C95-038",
+      "block": "dqn",
+      "seed": 95002
+    },
+    {
+      "method": "dqn",
+      "schedule": "adaptive",
+      "lr": 0.0001,
+      "batch": 48,
+      "capacity": 24576,
+      "sync": 512,
+      "epsilon": [
+        1.0,
+        0.05
+      ],
+      "id": "C95-039",
+      "block": "dqn",
+      "seed": 95002
+    },
+    {
+      "method": "dqn",
+      "schedule": "mixed",
+      "lr": 0.0001,
+      "batch": 48,
+      "capacity": 24576,
+      "sync": 512,
+      "epsilon": [
+        1.0,
+        0.05
+      ],
+      "id": "C95-040",
+      "block": "dqn",
+      "seed": 95002
+    },
+    {
+      "method": "dqn",
+      "schedule": "adaptive",
+      "lr": 0.0001,
+      "batch": 48,
+      "capacity": 65536,
+      "sync": 128,
+      "epsilon": [
+        0.5,
+        0.1
+      ],
+      "id": "C95-041",
+      "block": "dqn",
+      "seed": 95002
+    },
+    {
+      "method": "dqn",
+      "schedule": "mixed",
+      "lr": 0.0001,
+      "batch": 48,
+      "capacity": 65536,
+      "sync": 128,
+      "epsilon": [
+        0.5,
+        0.1
+      ],
+      "id": "C95-042",
+      "block": "dqn",
+      "seed": 95002
+    },
+    {
+      "method": "dqn",
+      "schedule": "adaptive",
+      "lr": 0.0001,
+      "batch": 48,
+      "capacity": 65536,
+      "sync": 128,
+      "epsilon": [
+        1.0,
+        0.05
+      ],
+      "id": "C95-043",
+      "block": "dqn",
+      "seed": 95002
+    },
+    {
+      "method": "dqn",
+      "schedule": "mixed",
+      "lr": 0.0001,
+      "batch": 48,
+      "capacity": 65536,
+      "sync": 128,
+      "epsilon": [
+        1.0,
+        0.05
+      ],
+      "id": "C95-044",
+      "block": "dqn",
+      "seed": 95002
+    },
+    {
+      "method": "dqn",
+      "schedule": "adaptive",
+      "lr": 0.0001,
+      "batch": 48,
+      "capacity": 65536,
+      "sync": 512,
+      "epsilon": [
+        0.5,
+        0.1
+      ],
+      "id": "C95-045",
+      "block": "dqn",
+      "seed": 95002
+    },
+    {
+      "method": "dqn",
+      "schedule": "mixed",
+      "lr": 0.0001,
+      "batch": 48,
+      "capacity": 65536,
+      "sync": 512,
+      "epsilon": [
+        0.5,
+        0.1
+      ],
+      "id": "C95-046",
+      "block": "dqn",
+      "seed": 95002
+    },
+    {
+      "method": "dqn",
+      "schedule": "adaptive",
+      "lr": 0.0001,
+      "batch": 48,
+      "capacity": 65536,
+      "sync": 512,
+      "epsilon": [
+        1.0,
+        0.05
+      ],
+      "id": "C95-047",
+      "block": "dqn",
+      "seed": 95002
+    },
+    {
+      "method": "dqn",
+      "schedule": "mixed",
+      "lr": 0.0001,
+      "batch": 48,
+      "capacity": 65536,
+      "sync": 512,
+      "epsilon": [
+        1.0,
+        0.05
+      ],
+      "id": "C95-048",
+      "block": "dqn",
+      "seed": 95002
+    },
+    {
+      "method": "dqn",
+      "schedule": "adaptive",
+      "lr": 0.0001,
+      "batch": 96,
+      "capacity": 24576,
+      "sync": 128,
+      "epsilon": [
+        0.5,
+        0.1
+      ],
+      "id": "C95-049",
+      "block": "dqn",
+      "seed": 95002
+    },
+    {
+      "method": "dqn",
+      "schedule": "mixed",
+      "lr": 0.0001,
+      "batch": 96,
+      "capacity": 24576,
+      "sync": 128,
+      "epsilon": [
+        0.5,
+        0.1
+      ],
+      "id": "C95-050",
+      "block": "dqn",
+      "seed": 95002
+    },
+    {
+      "method": "dqn",
+      "schedule": "adaptive",
+      "lr": 0.0001,
+      "batch": 96,
+      "capacity": 24576,
+      "sync": 128,
+      "epsilon": [
+        1.0,
+        0.05
+      ],
+      "id": "C95-051",
+      "block": "dqn",
+      "seed": 95002
+    },
+    {
+      "method": "dqn",
+      "schedule": "mixed",
+      "lr": 0.0001,
+      "batch": 96,
+      "capacity": 24576,
+      "sync": 128,
+      "epsilon": [
+        1.0,
+        0.05
+      ],
+      "id": "C95-052",
+      "block": "dqn",
+      "seed": 95002
+    },
+    {
+      "method": "dqn",
+      "schedule": "adaptive",
+      "lr": 0.0001,
+      "batch": 96,
+      "capacity": 24576,
+      "sync": 512,
+      "epsilon": [
+        0.5,
+        0.1
+      ],
+      "id": "C95-053",
+      "block": "dqn",
+      "seed": 95002
+    },
+    {
+      "method": "dqn",
+      "schedule": "mixed",
+      "lr": 0.0001,
+      "batch": 96,
+      "capacity": 24576,
+      "sync": 512,
+      "epsilon": [
+        0.5,
+        0.1
+      ],
+      "id": "C95-054",
+      "block": "dqn",
+      "seed": 95002
+    },
+    {
+      "method": "dqn",
+      "schedule": "adaptive",
+      "lr": 0.0001,
+      "batch": 96,
+      "capacity": 24576,
+      "sync": 512,
+      "epsilon": [
+        1.0,
+        0.05
+      ],
+      "id": "C95-055",
+      "block": "dqn",
+      "seed": 95002
+    },
+    {
+      "method": "dqn",
+      "schedule": "mixed",
+      "lr": 0.0001,
+      "batch": 96,
+      "capacity": 24576,
+      "sync": 512,
+      "epsilon": [
+        1.0,
+        0.05
+      ],
+      "id": "C95-056",
+      "block": "dqn",
+      "seed": 95002
+    },
+    {
+      "method": "dqn",
+      "schedule": "adaptive",
+      "lr": 0.0001,
+      "batch": 96,
+      "capacity": 65536,
+      "sync": 128,
+      "epsilon": [
+        0.5,
+        0.1
+      ],
+      "id": "C95-057",
+      "block": "dqn",
+      "seed": 95002
+    },
+    {
+      "method": "dqn",
+      "schedule": "mixed",
+      "lr": 0.0001,
+      "batch": 96,
+      "capacity": 65536,
+      "sync": 128,
+      "epsilon": [
+        0.5,
+        0.1
+      ],
+      "id": "C95-058",
+      "block": "dqn",
+      "seed": 95002
+    },
+    {
+      "method": "dqn",
+      "schedule": "adaptive",
+      "lr": 0.0001,
+      "batch": 96,
+      "capacity": 65536,
+      "sync": 128,
+      "epsilon": [
+        1.0,
+        0.05
+      ],
+      "id": "C95-059",
+      "block": "dqn",
+      "seed": 95002
+    },
+    {
+      "method": "dqn",
+      "schedule": "mixed",
+      "lr": 0.0001,
+      "batch": 96,
+      "capacity": 65536,
+      "sync": 128,
+      "epsilon": [
+        1.0,
+        0.05
+      ],
+      "id": "C95-060",
+      "block": "dqn",
+      "seed": 95002
+    },
+    {
+      "method": "dqn",
+      "schedule": "adaptive",
+      "lr": 0.0001,
+      "batch": 96,
+      "capacity": 65536,
+      "sync": 512,
+      "epsilon": [
+        0.5,
+        0.1
+      ],
+      "id": "C95-061",
+      "block": "dqn",
+      "seed": 95002
+    },
+    {
+      "method": "dqn",
+      "schedule": "mixed",
+      "lr": 0.0001,
+      "batch": 96,
+      "capacity": 65536,
+      "sync": 512,
+      "epsilon": [
+        0.5,
+        0.1
+      ],
+      "id": "C95-062",
+      "block": "dqn",
+      "seed": 95002
+    },
+    {
+      "method": "dqn",
+      "schedule": "adaptive",
+      "lr": 0.0001,
+      "batch": 96,
+      "capacity": 65536,
+      "sync": 512,
+      "epsilon": [
+        1.0,
+        0.05
+      ],
+      "id": "C95-063",
+      "block": "dqn",
+      "seed": 95002
+    },
+    {
+      "method": "dqn",
+      "schedule": "mixed",
+      "lr": 0.0001,
+      "batch": 96,
+      "capacity": 65536,
+      "sync": 512,
+      "epsilon": [
+        1.0,
+        0.05
+      ],
+      "id": "C95-064",
+      "block": "dqn",
+      "seed": 95002
+    },
+    {
+      "method": "q",
+      "schedule": "adaptive",
+      "lr": 0.0003,
+      "batch": 48,
+      "epsilon": [
+        0.5,
+        0.1
+      ],
+      "id": "C95-065",
+      "block": "q",
+      "seed": 95002
+    },
+    {
+      "method": "q",
+      "schedule": "mixed",
+      "lr": 0.0003,
+      "batch": 48,
+      "epsilon": [
+        0.5,
+        0.1
+      ],
+      "id": "C95-066",
+      "block": "q",
+      "seed": 95002
+    },
+    {
+      "method": "q",
+      "schedule": "adaptive",
+      "lr": 0.0001,
+      "batch": 48,
+      "epsilon": [
+        0.5,
+        0.1
+      ],
+      "id": "C95-067",
+      "block": "q",
+      "seed": 95002
+    },
+    {
+      "method": "q",
+      "schedule": "mixed",
+      "lr": 0.0001,
+      "batch": 48,
+      "epsilon": [
+        0.5,
+        0.1
+      ],
+      "id": "C95-068",
+      "block": "q",
+      "seed": 95002
+    },
+    {
+      "method": "sarsa",
+      "schedule": "adaptive",
+      "lr": 0.0003,
+      "batch": 48,
+      "epsilon": [
+        0.5,
+        0.1
+      ],
+      "id": "C95-069",
+      "block": "sarsa",
+      "seed": 95002
+    },
+    {
+      "method": "sarsa",
+      "schedule": "mixed",
+      "lr": 0.0003,
+      "batch": 48,
+      "epsilon": [
+        0.5,
+        0.1
+      ],
+      "id": "C95-070",
+      "block": "sarsa",
+      "seed": 95002
+    },
+    {
+      "method": "sarsa",
+      "schedule": "adaptive",
+      "lr": 0.0001,
+      "batch": 48,
+      "epsilon": [
+        0.5,
+        0.1
+      ],
+      "id": "C95-071",
+      "block": "sarsa",
+      "seed": 95002
+    },
+    {
+      "method": "sarsa",
+      "schedule": "mixed",
+      "lr": 0.0001,
+      "batch": 48,
+      "epsilon": [
+        0.5,
+        0.1
+      ],
+      "id": "C95-072",
+      "block": "sarsa",
+      "seed": 95002
+    },
+    {
+      "method": "ppo",
+      "schedule": "adaptive",
+      "lr": 0.0003,
+      "batch": 48,
+      "epsilon": [
+        0.5,
+        0.1
+      ],
+      "id": "C95-073",
+      "block": "ppo",
+      "seed": 95002
+    },
+    {
+      "method": "ppo",
+      "schedule": "mixed",
+      "lr": 0.0003,
+      "batch": 48,
+      "epsilon": [
+        0.5,
+        0.1
+      ],
+      "id": "C95-074",
+      "block": "ppo",
+      "seed": 95002
+    },
+    {
+      "method": "ppo",
+      "schedule": "adaptive",
+      "lr": 0.0001,
+      "batch": 48,
+      "epsilon": [
+        0.5,
+        0.1
+      ],
+      "id": "C95-075",
+      "block": "ppo",
+      "seed": 95002
+    },
+    {
+      "method": "ppo",
+      "schedule": "mixed",
+      "lr": 0.0001,
+      "batch": 48,
+      "epsilon": [
+        0.5,
+        0.1
+      ],
+      "id": "C95-076",
+      "block": "ppo",
+      "seed": 95002
+    },
+    {
+      "method": "reinforce",
+      "schedule": "adaptive",
+      "lr": 0.0003,
+      "batch": 48,
+      "epsilon": [
+        0.5,
+        0.1
+      ],
+      "id": "C95-077",
+      "block": "reinforce",
+      "seed": 95002
+    },
+    {
+      "method": "reinforce",
+      "schedule": "mixed",
+      "lr": 0.0003,
+      "batch": 48,
+      "epsilon": [
+        0.5,
+        0.1
+      ],
+      "id": "C95-078",
+      "block": "reinforce",
+      "seed": 95002
+    },
+    {
+      "method": "reinforce",
+      "schedule": "adaptive",
+      "lr": 0.0001,
+      "batch": 48,
+      "epsilon": [
+        0.5,
+        0.1
+      ],
+      "id": "C95-079",
+      "block": "reinforce",
+      "seed": 95002
+    },
+    {
+      "method": "reinforce",
+      "schedule": "mixed",
+      "lr": 0.0001,
+      "batch": 48,
+      "epsilon": [
+        0.5,
+        0.1
+      ],
+      "id": "C95-080",
+      "block": "reinforce",
+      "seed": 95002
+    }
+  ]
+}
