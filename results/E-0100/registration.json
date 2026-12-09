@@ -1,0 +1,44 @@
+{
+  "code": "c5a129fcaec9fb61e3f4ba5d793dc8dfdae4172d8d89398877361c0d5fc473f2",
+  "initial": "f11a6c0e205e295349b97234cedd9115bb2802b85fd619d7668ddbed5c59149d",
+  "bank": "1172c034dcd8b1899abc976d6a85b438ad80813115216a732c43a5a98ef7518d",
+  "stage": "234d6815eb78a5ab3fa38931b81d23515cbe4599525af61b8257db6637fd787c",
+  "gamma": 0.9,
+  "trace": 0.85,
+  "config": {
+    "method": "sarsa",
+    "lr": 0.0003,
+    "batch": 48,
+    "epsilon": [
+      0.15,
+      0.15
+    ]
+  },
+  "block": 8192,
+  "gpu": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+  "torch": "2.8.0+cu129",
+  "criterion": "P1 exact 16; P2 and P3 within L+1 on 16 each; all held by one snapshot",
+  "caps": {
+    "1": [
+      16,
+      32,
+      80,
+      160,
+      240
+    ],
+    "2": [
+      80,
+      160,
+      240,
+      380
+    ],
+    "3": [
+      16,
+      32,
+      80,
+      160,
+      240,
+      380
+    ]
+  }
+}
