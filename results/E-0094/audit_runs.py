@@ -250,6 +250,11 @@ def completion():
     for spec_path in sorted(register.glob("C94-V-*.json")):
         spec=read(spec_path)
         name=spec["run"][6:].lower()
+        if not stop:
+            decision=HERE/"thresholds"/spec_path.name
+            if decision.is_file():
+                val[name]=(spec["candidate"],read(decision)["threshold_reached"])
+            continue
         official=evaluation/"runs"/("c94-"+name)
         if not (official/"complete.json").is_file():
             continue

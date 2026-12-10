@@ -29,7 +29,15 @@ def register_matrix():
                 official_sha256=VALID_HASH,configs=configurations())
     target=HERE/"matrix.json"
     if target.exists():
-        if values!=read(target):
+        registered=read(target)
+        if values!=registered:
+            # Only the audited driver revision is compatible with the old
+            # matrix. All training and bank fingerprints must still match.
+            revision=read(HERE/"decision-recovery-revision.json")
+            key=str((HERE/"series.py").relative_to(ROOT))
+            if (registered["code"].get(key),values["code"].get(key))==(revision["before"],revision["after"]):
+                values["code"][key]=revision["before"]
+        if values!=registered:
             raise RuntimeError("Matrix or source drift. Reconcile before resuming.")
     else:
         save(target,values)
@@ -122,12 +130,39 @@ def register(folder,rid,purpose,info):
                        bank=digest(HERE/"data/manifest.json"),**info))
         event(rid,purpose,info["decision"],path)
 
+def official_decision(folder,rid,weights,names):
+    registration=read(folder/"registered.json")
+    stats=read(folder/"result.json")
+    stream=folder/"rides.jsonl"
+    weight_hash=digest(weights)
+    if (registration["purpose"]!="Зачёт E-0020" or registration["id"]!=rid
+            or registration["maps"]!=names or registration["weights"]!=weight_hash
+            or stats["hash_weights"]!=weight_hash or stats["hash_rides"]!=digest(stream)):
+        raise ValueError("Official result is not bound to the registered weights and tape")
+    records=lines(stream)
+    if (len(names)!=100 or len(records)!=100 or stats["episodes"]!=100
+            or {r["name"] for r in records}!=set(names) or len(set(names))!=100
+            or any(r["success"]!=int(r["status"]=="SUCCESS") for r in records)
+            or stats["successes"]!=sum(r["success"] for r in records)):
+        raise ValueError("Official summary and registered rides differ")
+    reached=stats["successes"]>=50
+    decision=dict(threshold_reached=reached,total=len(names),weights=weight_hash)
+    public=folder/"decision.json"
+    if public.exists():
+        if read(public)!=decision:
+            raise ValueError("Saved threshold decision differs from the verified result")
+    else:
+        save(public,decision)
+        event(rid,registration["purpose"],"Порог достигнут." if reached else "Порог пока не достигнут.",public)
+    return decision
+
+
 @torch.no_grad()
 def evaluate(net,rows,folder,rid,weights,purpose):
     result=folder/"result.json"
-    if result.exists():
-        return read(result)
     official=purpose=="Зачёт E-0020"
+    if result.exists():
+        return official_decision(folder,rid,weights,[r["name"] for r in rows]) if official else read(result)
     register(folder,rid,purpose,dict(weights=digest(weights),seed=SEED,device="cuda:0",
              maps=[r["name"] for r in rows],decision=f"Одна жадная поездка на каждой из {len(rows)} карт."))
     net.eval()
@@ -166,10 +201,7 @@ def evaluate(net,rows,folder,rid,weights,purpose):
     stats.update(hash_weights=digest(weights),hash_rides=digest(stream))
     save(result,stats)
     if official:
-        public=folder/"decision.json"
-        reached=stats["successes"]>=50
-        save(public,dict(threshold_reached=reached,total=len(rows),weights=digest(weights)))
-        event(rid,purpose,"Порог достигнут." if reached else "Порог пока не достигнут.",public)
+        stats=official_decision(folder,rid,weights,[r["name"] for r in rows])
     else:
         event(rid,purpose,f"Финиши {stats['successes']}/{len(rows)}, столкновения {stats['bump_rate']:.3f}.",result)
     net.train()
@@ -301,7 +333,14 @@ def main():
                 save(dest/"nomination.json",dict(candidate=chosen,block=block,eligible=eligible,
                      inference=digest(LEGACY/"policy_impl.py"),validation=VALID_HASH,matrix=digest(HERE/"matrix.json")))
                 event(chosen["id"]+"-N","Кандидат зафиксирован",f"Выбран по dev в блоке {block}.",dest/"nomination.json")
-            if not (dest/"decision.json").exists():
+            if (dest/"result.json").exists() and not (dest/"decision.json").exists():
+                registration=read(dest/"registered.json")
+                nomination=read(dest/"nomination.json")
+                if (nomination["candidate"]!=chosen or nomination["validation"]!=VALID_HASH
+                        or nomination["matrix"]!=digest(HERE/"matrix.json")):
+                    raise ValueError("Official nomination mismatch")
+                official_decision(dest,chosen["id"]+"-V100",f,registration["maps"])
+            elif not (dest/"decision.json").exists():
                 net=Learner(group[0]).net
                 net.load_state_dict(torch.load(f,map_location="cuda",weights_only=True)["state"])
                 evaluate(net,assess_rows("official"),dest,chosen["id"]+"-V100",f,"Зачёт E-0020")

@@ -30,6 +30,7 @@ def planner(branch, names):
     original = {r["name"] for r in read_episodes(G05, names) if r["success"]}
     budget = read(branch / "budget.json")["N"]
     table = []
+    successful_steps = {}
     lock = read(branch / "actor-lock.json")
     for phase, update in zip(("P04a","P04b","P04c"), (budget//4,budget//2,budget), strict=True):
         run = branch / "runs" / phase
@@ -43,8 +44,13 @@ def planner(branch, names):
         success = sum(r["success"] for r in rows)
         common = sum(r["steps"] for r in rows if r["success"] and r["name"] in original)
         assert (success, common, digest(reference)) == (sums["success"], sums["common_success_steps"], sums["episodes_sha256"])
-        table.append(dict(phase=phase, update=update, success=success, common_steps=common,
+        successful_steps[phase] = {r["name"]: r["steps"] for r in rows if r["success"]}
+        table.append(dict(phase=phase, update=update, success=success,
                           weights_hash=digest(weights), reference_hash=digest(reference)))
+    shared = original.intersection(*successful_steps.values())
+    for row in table:
+        row["common_maps"] = len(shared)
+        row["common_steps"] = sum(successful_steps[row["phase"]][name] for name in shared)
     win = min(table,key=lambda r:(-r["success"],r["common_steps"],r["update"]))
     assert pick["phase"] == win["phase"] and pick["sha256"] == win["weights_hash"] and pick["score"] == win["success"]
     assert Path(pick["weights"]) == Path("runs/P03") / f"u-{win['update']:04}/actor.pt"

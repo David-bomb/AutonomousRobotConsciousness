@@ -1,0 +1,16 @@
+{
+  "parent": "reinforce-mixed-normal/b005-s0-n900-r1/weights.pt",
+  "hash": "b168960188a4454bf69c7e1b6279f769bb566e71f1032eada34e2169d4d5da14",
+  "source": "76233c514948f4dbd734eadc6d2cc97046b2f78e2c7cfab2a4a3bf1b080e8056",
+  "lr": 0.0001,
+  "method": "reinforce",
+  "full_maps": 1000,
+  "schedule": [
+    "100 short 3",
+    "200 short 7 and 200 local service",
+    "500 short 14 and original review",
+    "1000 original and targeted subproblems"
+  ],
+  "budget_per_block": 8192,
+  "source_bank": "d27c18c72bc38056257a63799e0a6e30cb84efc38620d72a0f2f1f3aca01c6e2"
+}

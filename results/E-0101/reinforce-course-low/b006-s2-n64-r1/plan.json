@@ -1,0 +1,539 @@
+{
+  "method": "reinforce",
+  "lr": 0.0001,
+  "budget": 8192,
+  "seed": 101007,
+  "current": [
+    "c95-train-s2-001",
+    "c95-train-s2-002",
+    "c95-train-s2-003",
+    "c95-train-s2-004",
+    "c95-train-s2-005",
+    "c95-train-s2-006",
+    "c95-train-s2-007",
+    "c95-train-s2-008",
+    "c95-train-s2-009",
+    "c95-train-s2-010",
+    "c95-train-s2-011",
+    "c95-train-s2-012",
+    "c95-train-s2-013",
+    "c95-train-s2-014",
+    "c95-train-s2-015",
+    "c95-train-s2-016",
+    "c95-train-s2-017",
+    "c95-train-s2-018",
+    "c95-train-s2-019",
+    "c95-train-s2-020",
+    "c95-train-s2-021",
+    "c95-train-s2-022",
+    "c95-train-s2-023",
+    "c95-train-s2-024",
+    "c95-train-s2-025",
+    "c95-train-s2-026",
+    "c95-train-s2-027",
+    "c95-train-s2-028",
+    "c95-train-s2-029",
+    "c95-train-s2-030",
+    "c95-train-s2-031",
+    "c95-train-s2-032",
+    "c95-train-s2-033",
+    "c95-train-s2-034",
+    "c95-train-s2-035",
+    "c95-train-s2-036",
+    "c95-train-s2-037",
+    "c95-train-s2-038",
+    "c95-train-s2-039",
+    "c95-train-s2-040",
+    "c95-train-s2-041",
+    "c95-train-s2-042",
+    "c95-train-s2-043",
+    "c95-train-s2-044",
+    "c95-train-s2-045",
+    "c95-train-s2-046",
+    "c95-train-s2-047",
+    "c95-train-s2-048",
+    "c95-train-s2-049",
+    "c95-train-s2-050",
+    "c95-train-s2-051",
+    "c95-train-s2-052",
+    "c95-train-s2-053",
+    "c95-train-s2-054",
+    "c95-train-s2-055",
+    "c95-train-s2-056",
+    "c95-train-s2-057",
+    "c95-train-s2-058",
+    "c95-train-s2-059",
+    "c95-train-s2-060",
+    "c95-train-s2-061",
+    "c95-train-s2-062",
+    "c95-train-s2-063",
+    "c95-train-s2-064"
+  ],
+  "review": [
+    "c96-train-p1-001",
+    "c96-train-p1-002",
+    "c96-train-p1-003",
+    "c96-train-p1-004",
+    "c96-train-p1-005",
+    "c96-train-p1-006",
+    "c96-train-p1-007",
+    "c96-train-p1-008",
+    "c96-train-p1-009",
+    "c96-train-p1-010",
+    "c96-train-p1-011",
+    "c96-train-p1-012",
+    "c96-train-p1-013",
+    "c96-train-p1-014",
+    "c96-train-p1-015",
+    "c96-train-p1-016",
+    "c96-train-p2-001",
+    "c96-train-p2-002",
+    "c96-train-p2-003",
+    "c96-train-p2-004",
+    "c96-train-p2-005",
+    "c96-train-p2-006",
+    "c96-train-p2-007",
+    "c96-train-p2-008",
+    "c96-train-p2-009",
+    "c96-train-p2-010",
+    "c96-train-p2-011",
+    "c96-train-p2-012",
+    "c96-train-p2-013",
+    "c96-train-p2-014",
+    "c96-train-p2-015",
+    "c96-train-p2-016",
+    "c96-train-p3-001",
+    "c96-train-p3-002",
+    "c96-train-p3-003",
+    "c96-train-p3-004",
+    "c96-train-p3-005",
+    "c96-train-p3-006",
+    "c96-train-p3-007",
+    "c96-train-p3-008",
+    "c96-train-p3-009",
+    "c96-train-p3-010",
+    "c96-train-p3-011",
+    "c96-train-p3-012",
+    "c96-train-p3-013",
+    "c96-train-p3-014",
+    "c96-train-p3-015",
+    "c96-train-p3-016"
+  ],
+  "short": [
+    "c95-train-s2-002-short10",
+    "c95-train-s2-004-short10",
+    "c95-train-s2-008-short10",
+    "c95-train-s2-009-short10",
+    "c95-train-s2-010-short10",
+    "c95-train-s2-014-short10",
+    "c95-train-s2-016-short10",
+    "c95-train-s2-018-short10",
+    "c95-train-s2-020-short10",
+    "c95-train-s2-024-short10",
+    "c95-train-s2-025-short10",
+    "c95-train-s2-026-short10",
+    "c95-train-s2-030-short10",
+    "c95-train-s2-032-short10",
+    "c95-train-s2-034-short10",
+    "c95-train-s2-036-short10",
+    "c95-train-s2-040-short10",
+    "c95-train-s2-041-short10",
+    "c95-train-s2-042-short10",
+    "c95-train-s2-046-short10",
+    "c95-train-s2-048-short10",
+    "c95-train-s2-050-short10",
+    "c95-train-s2-052-short10",
+    "c95-train-s2-056-short10",
+    "c95-train-s2-057-short10",
+    "c95-train-s2-058-short10",
+    "c95-train-s2-062-short10",
+    "c95-train-s2-064-short10"
+  ],
+  "initial_weak": {
+    "c95-train-s2-002": [
+      "b005-s2-n64-r0/3993",
+      "SUCCESS",
+      37,
+      5
+    ],
+    "c95-train-s2-024": [
+      "b005-s2-n64-r0/10891",
+      "EMPTY",
+      100,
+      13
+    ],
+    "c95-train-s2-008": [
+      "b005-s2-n64-r0/8157",
+      "SUCCESS",
+      66,
+      9
+    ],
+    "c95-train-s2-001": [
+      "b005-s2-n64-r0/3993",
+      "SUCCESS",
+      18,
+      4
+    ],
+    "c95-train-s2-004": [
+      "b005-s2-n64-r0/18373",
+      "SUCCESS",
+      23,
+      4
+    ],
+    "c95-train-s2-017": [
+      "b005-s2-n64-r0/14730",
+      "SUCCESS",
+      44,
+      4
+    ],
+    "c95-train-s2-031": [
+      "b005-s2-n64-r0/18373",
+      "EMPTY",
+      256,
+      14
+    ],
+    "c95-train-s2-018": [
+      "b005-s2-n64-r0/10891",
+      "SUCCESS",
+      88,
+      7
+    ],
+    "c95-train-s2-010": [
+      "b005-s2-n64-r0/8157",
+      "SUCCESS",
+      94,
+      15
+    ],
+    "c95-train-s2-020": [
+      "b005-s2-n64-r0/3993",
+      "LIMIT",
+      96,
+      4
+    ],
+    "c95-train-s2-055": [
+      "b005-s2-n64-r0/3993",
+      "SUCCESS",
+      74,
+      11
+    ],
+    "c95-train-s2-015": [
+      "b005-s2-n64-r0/8157",
+      "SUCCESS",
+      499,
+      15
+    ],
+    "c95-train-s2-021": [
+      "b005-s2-n64-r0/18373",
+      "EMPTY",
+      100,
+      14
+    ],
+    "c95-train-s2-048": [
+      "b005-s2-n64-r0/3993",
+      "EMPTY",
+      100,
+      18
+    ],
+    "c95-train-s2-030": [
+      "b005-s2-n64-r0/8157",
+      "EMPTY",
+      132,
+      18
+    ],
+    "c95-train-s2-045": [
+      "b005-s2-n64-r0/3993",
+      "EMPTY",
+      100,
+      14
+    ],
+    "c95-train-s2-026": [
+      "b005-s2-n64-r0/14730",
+      "EMPTY",
+      325,
+      13
+    ],
+    "c95-train-s2-029": [
+      "b005-s2-n64-r0/18373",
+      "SUCCESS",
+      87,
+      15
+    ],
+    "c95-train-s2-047": [
+      "b005-s2-n64-r0/3993",
+      "EMPTY",
+      189,
+      19
+    ],
+    "c95-train-s2-009": [
+      "b005-s2-n64-r0/10891",
+      "BROKEN",
+      246,
+      16
+    ],
+    "c95-train-s2-003": [
+      "b005-s2-n64-r0/18373",
+      "SUCCESS",
+      36,
+      7
+    ],
+    "c95-train-s2-023": [
+      "b005-s2-n64-r0/10891",
+      "EMPTY",
+      100,
+      9
+    ],
+    "c95-train-s2-050": [
+      "b005-s2-n64-r0/8157",
+      "SUCCESS",
+      41,
+      5
+    ],
+    "c95-train-s2-053": [
+      "b005-s2-n64-r0/8157",
+      "SUCCESS",
+      93,
+      9
+    ],
+    "c95-train-s2-042": [
+      "b005-s2-n64-r0/8157",
+      "EMPTY",
+      100,
+      14
+    ],
+    "c95-train-s2-043": [
+      "b005-s2-n64-r0/8157",
+      "EMPTY",
+      147,
+      16
+    ],
+    "c95-train-s2-007": [
+      "b005-s2-n64-r0/10891",
+      "SUCCESS",
+      52,
+      12
+    ],
+    "c95-train-s2-064": [
+      "b005-s2-n64-r0/8157",
+      "SUCCESS",
+      164,
+      14
+    ],
+    "c95-train-s2-034": [
+      "b005-s2-n64-r0/18373",
+      "LIMIT",
+      56,
+      6
+    ],
+    "c95-train-s2-012": [
+      "b005-s2-n64-r0/18373",
+      "EMPTY",
+      100,
+      14
+    ],
+    "c95-train-s2-027": [
+      "b005-s2-n64-r0/14730",
+      "EMPTY",
+      154,
+      15
+    ],
+    "c95-train-s2-040": [
+      "b005-s2-n64-r0/18373",
+      "LIMIT",
+      120,
+      13
+    ],
+    "c95-train-s2-011": [
+      "b005-s2-n64-r0/14730",
+      "SUCCESS",
+      130,
+      11
+    ],
+    "c95-train-s2-028": [
+      "b005-s2-n64-r0/14730",
+      "SUCCESS",
+      39,
+      8
+    ],
+    "c95-train-s2-049": [
+      "b005-s2-n64-r0/18373",
+      "SUCCESS",
+      93,
+      8
+    ],
+    "c95-train-s2-032": [
+      "b005-s2-n64-r0/14730",
+      "SUCCESS",
+      88,
+      13
+    ],
+    "c95-train-s2-057": [
+      "b005-s2-n64-r0/18373",
+      "EMPTY",
+      110,
+      10
+    ],
+    "c95-train-s2-044": [
+      "b005-s2-n64-r0/14730",
+      "SUCCESS",
+      71,
+      9
+    ],
+    "c95-train-s2-052": [
+      "b005-s2-n64-r0/14730",
+      "LIMIT",
+      96,
+      8
+    ],
+    "c95-train-s2-038": [
+      "b005-s2-n64-r0/14730",
+      "EMPTY",
+      100,
+      16
+    ],
+    "c95-train-s2-006": [
+      "b005-s2-n64-r0/14730",
+      "EMPTY",
+      100,
+      12
+    ],
+    "c95-train-s2-054": [
+      "b005-s2-n64-r0/14730",
+      "EMPTY",
+      100,
+      15
+    ],
+    "c95-train-s2-037": [
+      "b005-s2-n64-r0/14730",
+      "EMPTY",
+      100,
+      14
+    ],
+    "c95-train-s2-062": [
+      "b005-s2-n64-r0/14730",
+      "EMPTY",
+      125,
+      19
+    ],
+    "c95-train-s2-056": [
+      "b005-s2-n64-r0/14730",
+      "EMPTY",
+      100,
+      10
+    ],
+    "c95-train-s2-013": [
+      "b005-s2-n64-r0/14730",
+      "SUCCESS",
+      133,
+      12
+    ],
+    "c95-train-s2-060": [
+      "b005-s2-n64-r0/14730",
+      "EMPTY",
+      136,
+      13
+    ],
+    "c95-train-s2-041": [
+      "b005-s2-n64-r0/18373",
+      "SUCCESS",
+      171,
+      15
+    ],
+    "c95-train-s2-019": [
+      "b005-s2-n64-r0/18373",
+      "SUCCESS",
+      7,
+      4
+    ],
+    "c95-train-s2-036": [
+      "b005-s2-n64-r0/18373",
+      "SUCCESS",
+      30,
+      6
+    ],
+    "c95-train-s2-035": [
+      "b005-s2-n64-r0/18373",
+      "SUCCESS",
+      35,
+      6
+    ],
+    "c95-train-s2-059": [
+      "b005-s2-n64-r0/18373",
+      "SUCCESS",
+      56,
+      14
+    ],
+    "c95-train-s2-033": [
+      "b005-s2-n64-r0/18373",
+      "LIMIT",
+      72,
+      6
+    ],
+    "c95-train-s2-051": [
+      "b005-s2-n64-r0/18373",
+      "LIMIT",
+      120,
+      6
+    ],
+    "c95-train-s2-063": [
+      "b005-s2-n64-r0/18373",
+      "EMPTY",
+      100,
+      17
+    ],
+    "c95-train-s2-014": [
+      "b005-s2-n64-r0/18373",
+      "EMPTY",
+      100,
+      14
+    ],
+    "c95-train-s2-039": [
+      "b005-s2-n64-r0/18373",
+      "EMPTY",
+      100,
+      11
+    ],
+    "c95-train-s2-025": [
+      "b005-s2-n64-r0/18373",
+      "EMPTY",
+      100,
+      19
+    ],
+    "c95-train-s2-005": [
+      "b005-s2-n64-r0/18373",
+      "EMPTY",
+      100,
+      17
+    ],
+    "c95-train-s2-016": [
+      "b005-s2-n64-r0/18373",
+      "SUCCESS",
+      121,
+      12
+    ],
+    "c95-train-s2-058": [
+      "b005-s2-n64-r0/18373",
+      "EMPTY",
+      121,
+      15
+    ],
+    "c95-train-s2-022": [
+      "b005-s2-n64-r0/18373",
+      "LIMIT",
+      176,
+      10
+    ],
+    "c95-train-s2-061": [
+      "b005-s2-n64-r0/18373",
+      "SUCCESS",
+      177,
+      13
+    ],
+    "c95-train-s2-046": [
+      "b005-s2-n64-r0/18373",
+      "SUCCESS",
+      265,
+      13
+    ]
+  },
+  "initial_updates": 17
+}

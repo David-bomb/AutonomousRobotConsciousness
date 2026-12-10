@@ -157,13 +157,16 @@ def main():
         if not result.is_file() or read(config)["pilot"]:
             continue
         all_runs.append((config.parent.name,read(config),read(result)))
+    stop=read(HERE/"stop.json") if (HERE/"stop.json").is_file() else {}
     validation=[]
     for path in sorted(REG.glob("C94-V-*.json")):
         spec=read(path); tag=spec["run"][6:].lower()
         complete=EVAL/("c94-"+tag)/"complete.json"
-        if complete.is_file():
+        decision=HERE/"thresholds"/path.name
+        if stop and complete.is_file():
             validation.append((spec,read(complete),complete))
-    stop=read(HERE/"stop.json") if (HERE/"stop.json").is_file() else {}
+        elif decision.is_file():
+            validation.append((spec,read(decision),decision))
     reason={"threshold":"Достигнут порог 86/100","exhausted":"Перебор исчерпан"}.get(stop.get("reason"),"Серия выполняется")
     if (HERE/"pause.json").is_file():
         reason="Серия на паузе по команде пользователя"
@@ -241,8 +244,12 @@ def main():
     best_val=None
     for spec,result,p in validation:
         model=spec["candidate"]
+        if not stop:
+            verdict="порог достигнут" if result["threshold_reached"] else "порог не достигнут"
+            text.append(f"- [{spec['run']}](thresholds/{p.name}) · {model}, {verdict}.")
+            continue
         text.append(f"- [{spec['run']}](../E-0020/evaluation/runs/{p.parent.name}/complete.json) · {model}, **{result['score']}/100**. По семействам — "+", ".join(f"{n} {v}" for n,v in result["by_family"].items())+".")
-    if validation:
+    if validation and stop:
         validation.sort(key=lambda v:v[1]["finished"])
         spec, verified, outcome = max(validation,key=lambda v:v[1]["score"])
         best_val = spec["candidate"]
@@ -252,7 +259,7 @@ def main():
         text.extend(["", f"Наивысший зачётный результат — {verified['score']}/100. "
                      f"[Веса {best_val}](runs/{best_val}/{selected}.pt) · "
                      f"[100 поездок и команды](../E-0020/evaluation/runs/{outcome.parent.name}/outcomes.jsonl)."+tie_note])
-    else:
+    elif not validation:
         text.append("Полная оценка ожидается.")
     candidate=best_val or best_dev
     replay=RUNS/"C94-DEV-WORKER-200/result.json"
@@ -312,8 +319,8 @@ def main():
                             f"терминальный исход изменился на {len(item['changed_terminal_status'])}. "
                             f"[Сверка весов и поездок](runs/C94-AUDIT/{comparison.name})")
     if (HERE/"pause.json").is_file():
-        text.extend(["","[Контрольная точка паузы и оставшиеся опыты](pause.json). "
-                     "Снимки и регистрации четырёх зачётных кандидатов сохранены."])
+        text.extend(["","## Точка продолжения","",
+                     "Серия на паузе. Пороговые решения приведены в разделе зачёта."])
     text+=["","Незакрытые основные сочетания: "+(", ".join(f"{m}/{n}" for n in (200,10,50,100,500,700,1000) for m in COLORS
                          if not any(row[1]["size"]==n and row[1]["method"]==m for row in base)) or "нет")+".",
            "","[Условия опыта](../../docs/experiments/E-0094-cnn-rl.md) · [Журнал](../../docs/experiments/journal.md)"]

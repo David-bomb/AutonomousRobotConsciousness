@@ -84,6 +84,19 @@ def key(run):
     return score["successes"],score["coverage"],-score["bump_rate"]
 
 
+def publish_threshold(run, registration, reached):
+    dest=HERE/"thresholds"/(run+".json")
+    dest.parent.mkdir(exist_ok=True)
+    decision=dict(registered_sha256=registration,threshold_reached=reached)
+    if dest.exists():
+        if read(dest)!=decision:
+            raise ValueError("Threshold decision differs from the frozen registration")
+        return
+    temp=dest.with_suffix(".tmp")
+    temp.write_text(json.dumps(decision),encoding="utf-8")
+    temp.replace(dest)
+
+
 def train(run,method,size,seed=BASESEED,reward="base",encoder="cnn",parent=None):
     original=run
     retry=0
@@ -129,7 +142,6 @@ def validate(block, candidate):
     tag = result["selected"]
     source = RUNS/candidate/(tag+".pt")
     reg = EVAL/"frozen"/cid/"registered.json"
-    official = EVAL/"runs"/cid
     register(run,f"Порог 86 для {candidate}",f"{tag}, validation-100",candidate=candidate,
              weights=sha(source),policy=sha(HERE/"policy_impl.py"),validation_sha=VHASH,decision="argmax")
     if not reg.exists():
@@ -147,19 +159,17 @@ def validate(block, candidate):
         if not (inbox/"freeze.json").exists():
             write(inbox/"freeze.json",spec)
         command(["-I","-B",str(EVAL/"evaluate.py"),"register",cid],REG/(run+".log"))
-    assert read(reg)["spec"]["files"]["frozen.pt"] == sha(source)
-    if not (official/"complete.json").exists():
-        if official.exists():
-            raise RuntimeError(f"Incomplete official evaluation {cid}: inspect process and records")
-        command(["-I","-B",str(EVAL/"evaluate.py"),"run",cid,cid,sha(reg)],REG/(run+".log"))
-    result=read(official/"complete.json")
-    records=[json.loads(line) for line in (official/"outcomes.jsonl").read_bytes().splitlines()]
-    assert len(records)==len({r["name"] for r in records})==100
-    assert all(r["steps"]==len(r["commands"]) and r["success"]==int(r["status"]=="SUCCESS") for r in records)
-    assert sum(r["success"] for r in records)==result["score"] and sha(official/"outcomes.jsonl")==result["outcomes_sha256"]
-    assert result["validation_sha256"]==VHASH and result["registered_sha256"]==sha(reg)
-    finish(run,f"Полная оценка {result['score']}/100",f"../../results/E-0020/evaluation/runs/{cid}/complete.json")
-    return result["score"]>=86
+    spec=read(reg)["spec"]
+    if (spec["files"]["frozen.pt"]!=sha(source) or spec["files"]["policy_impl.py"]!=sha(HERE/"policy_impl.py")
+            or spec["validation_sha256"]!=VHASH or spec["journal_run"]!=run):
+        raise ValueError("Frozen candidate differs from the E-0094 registration")
+    public=subprocess.check_output([sys.executable,"-I","-B",str(EVAL/"c94_threshold.py"),cid,sha(reg),VHASH])
+    reached=json.loads(public)
+    if type(reached) is not bool:
+        raise ValueError("Expected a binary threshold decision")
+    publish_threshold(run,sha(reg),reached)
+    finish(run,"Порог достигнут" if reached else "Порог не достигнут",f"../../results/E-0094/thresholds/{run}.json")
+    return reached
 
 
 def records(run, tag):

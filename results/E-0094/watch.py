@@ -14,7 +14,7 @@ VALIDATIONS = HERE.parent / "E-0020/evaluation/runs"
 
 def published():
     return tuple(sorted(str(p) for pattern, root in (
-        ("*/result.json", RUNS), ("c94-*/complete.json", VALIDATIONS),
+        ("*/result.json", RUNS), ("*.json", HERE / "thresholds"),
         ("*-decision.json", HERE / "registrations"), ("stop.json", HERE)
     ) for p in root.glob(pattern)))
 
