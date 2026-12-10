@@ -7,6 +7,23 @@ from common import DEV, HERE, VALID, VALID_HASH, digest, lines, read
 from episodes import Ride as OriginalRide, MOVES, Status, penalty
 from policy_impl import encode, batch, Navigator
 
+def qualify(ride, row):
+    if ride["status"] != "SUCCESS":
+        return False
+    stage = row.get("stage")
+    if stage == 1:
+        return ride["steps"] <= row["shortest"] + 1
+    if stage == 2 and "junction" in row:
+        return ride["first_arm"] is True
+    if stage in (4, 5):
+        visits = ride["services"]  # порядок первых посещений
+        required = row["required"]
+        if row["group"] < 2:
+            visits = "".join(symbol for symbol in visits if symbol in required)
+        return visits == required
+    return True
+
+
 class Ride(OriginalRide):
     def __init__(self,row):
         super().__init__(row,"base")
@@ -44,14 +61,7 @@ class Ride(OriginalRide):
                       reward="finish-v1")
         if "bypass_direction" in row:
             result["bypass_direction"] = row["bypass_direction"]
-        ok = bool(result["success"])
-        if row.get("stage")==1:
-            ok &= result["steps"] <= row["shortest"]+1
-        if "junction" in row:
-            ok &= self.first_arm is True
-        if row.get("stage") in (4,5):
-            ok &= result["services"] == row["required"]
-        result["qualified"] = bool(ok)
+        result["qualified"] = qualify(result, row)
         return result
 
 def bank(split):

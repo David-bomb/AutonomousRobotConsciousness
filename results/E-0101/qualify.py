@@ -5,6 +5,35 @@ from course import (HERE,ROOT,VALID_HASH,CourseRide,assess_rows,digest,enriched,
                     note,read,register,save,torch,trainer)
 
 
+def scored_decision(dest):
+    nomination = read(dest/"nomination.json")
+    nominee = nomination["nominee"]
+    weights = digest(HERE/nominee["weights"])
+    if weights != nominee["sha256"] or nomination["validation"] != VALID_HASH:
+        raise ValueError("Frozen weights or validation bank differ from the nomination")
+    names = [row["name"] for row in assess_rows("official")]
+    files = [dest/"rides"/f"{i:03}.json" for i in range(len(names))]
+    if len(names) != 100 or len(set(names)) != 100 or set(files) != set((dest/"rides").glob("*.json")):
+        raise ValueError("Expected exactly one saved ride for each of the 100 validation maps")
+    wins = 0
+    for name, file in zip(names, files):
+        ride = read(file)
+        status = ride["status"]
+        won = status == "SUCCESS"
+        if (ride["name"] != name or status not in {"SUCCESS", "EMPTY", "BROKEN", "LIMIT"}
+                or type(ride["success"]) not in (int, bool) or ride["success"] != int(won)):
+            raise ValueError("Saved ride has an unexpected map or inconsistent terminal outcome")
+        wins += won
+    return dict(threshold_reached=wins >= 50, total=len(names), weights=weights)
+
+
+def verified_decision(dest):
+    decision = read(dest/"decision.json")
+    if type(decision["threshold_reached"]) is not bool or decision != scored_decision(dest):
+        raise ValueError("Saved threshold decision differs from the scored rides")
+    return decision
+
+
 @torch.no_grad()
 def official(method, names):
     dest=HERE/"official"/method
@@ -16,13 +45,16 @@ def official(method, names):
             assert digest(f)==r["sha256"]
             records.append(dict(name=name,weights=r["weights"],sha256=r["sha256"],dev=r["score"],bump=r["collisions"]))
     chosen=min(records,key=lambda r:(-r["dev"],r["bump"],names.index(r["name"])))
+    if (dest/"decision.json").exists():
+        nomination=read(dest/"nomination.json")
+        if nomination["candidates"]!=records or nomination["nominee"]!=chosen:
+            raise ValueError("Candidates differ from the completed nomination")
+        return verified_decision(dest)["threshold_reached"]
     code=[Path(__file__),HERE/"course.py",HERE/"route_length.py",ROOT/"results/E-0094/policy_impl.py",
           ROOT/"results/E-0095/runtime.py",ROOT/"results/E-0094/episodes.py",
           ROOT/"results/E-0018/policy.py",*(ROOT/"maze"/f"{part}.py" for part in ("environment","memory","grid","levels","interface"))]
     register(dest/"nomination.json",dict(candidates=records,nominee=chosen,validation=VALID_HASH,
         sources={p.relative_to(ROOT).as_posix():digest(p) for p in code},mode="greedy unmasked 8 actions, 1 ride per map"))
-    if (dest/"decision.json").exists():
-        return read(dest/"decision.json")["threshold_reached"]
     # The validation loader is called only after registration of a fixed candidate.
     rows=assess_rows("official")
     assert len(rows)==len({r["name"] for r in rows})==100
@@ -48,10 +80,9 @@ def official(method, names):
                 else:
                     keep.append((i,r))
             active=keep
-    rides=[read(f) for f in files]
-    assert [r["name"] for r in rides]==[r["name"] for r in rows]
-    passed=sum(r["success"] for r in rides)>=50
-    save(dest/"decision.json",dict(threshold_reached=passed,total=100,weights=chosen["sha256"]))
+    decision=scored_decision(dest)
+    passed=decision["threshold_reached"]
+    save(dest/"decision.json",decision)
     note(dest,"official-end",dict(threshold_reached=passed,total=100))
     return passed
 

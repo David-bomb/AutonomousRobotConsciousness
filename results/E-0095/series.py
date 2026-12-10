@@ -33,10 +33,11 @@ def register_matrix():
         if values!=registered:
             # Only the audited driver revision is compatible with the old
             # matrix. All training and bank fingerprints must still match.
-            revision=read(HERE/"decision-recovery-revision.json")
-            key=str((HERE/"series.py").relative_to(ROOT))
-            if (registered["code"].get(key),values["code"].get(key))==(revision["before"],revision["after"]):
-                values["code"][key]=revision["before"]
+            revision=read(HERE/"qualification-revision.json")
+            for name, hashes in revision.items():
+                key=str((HERE/name).relative_to(ROOT))
+                if (registered["code"].get(key),values["code"].get(key))==(hashes["before"],hashes["after"]):
+                    values["code"][key]=hashes["before"]
         if values!=registered:
             raise RuntimeError("Matrix or source drift. Reconcile before resuming.")
     else:

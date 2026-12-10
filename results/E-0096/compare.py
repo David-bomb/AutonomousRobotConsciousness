@@ -5,6 +5,10 @@ import time
 from collections import Counter
 
 from open_field import HERE, ROOT, SIZES, excess_penalty
+from historical_replay import activate, reference
+
+if __name__ == "__main__":
+    activate()
 
 PREVIOUS = ROOT / "results/E-0095"
 sys.path.insert(0, str(PREVIOUS))
@@ -15,6 +19,13 @@ from learning import LANES, ROLLOUT, Learner
 from runtime import Ride, encode, summarize, tensors
 from series import Deck, freeze, restore, snapshot
 import torch
+from pathlib import Path
+
+
+def replay_sources():
+    modules = ("open_field", "learning", "series", "runtime", "policy_impl")
+    files = [HERE/"compare.py", *(Path(sys.modules[m].__file__) for m in modules)]
+    return {p.name:digest(p) for p in files}
 
 
 def event(label, message, artifact):
@@ -192,8 +203,7 @@ def main():
     qa = dict(gpu=torch.cuda.get_device_name(),torch=torch.__version__,cuda=torch.version.cuda,
               train=digest(HERE/"train.jsonl"),stage=digest(HERE/"stage.jsonl"),seed=SEED,
               transfer_bank=digest(PREVIOUS/"data/stage.jsonl"),
-              sources={p.name:digest(p) for p in (HERE/"compare.py",HERE/"open_field.py",PREVIOUS/"learning.py",
-                       PREVIOUS/"series.py",PREVIOUS/"runtime.py",ROOT/"results/E-0094/policy_impl.py")})
+              sources=replay_sources())
     for rows in bank.values():
         for tier in range(1,4):
             part = [r for r in rows if r["tier"] == tier]
@@ -203,9 +213,11 @@ def main():
     for length in range(1,9):
         vals = [excess_penalty(t,length) for t in range(length,150)]
         assert vals == sorted(vals) and vals[0] == 0 and vals[-1] == .15
-    if (HERE/"registration.json").exists():
-        assert qa == read(HERE/"registration.json")
-    save(HERE/"registration.json",qa)
+    if qa != reference(HERE):
+        raise ValueError("E-0096 replay differs from its registration")
+    if sys.argv[1:] == ["--check-registration"]:
+        print("E-0096 replay registration OK")
+        return
     event("C96-QA","Банк 240 + 48, расстояния и баланс направлений проверены. Зарегистрирован парный запуск.", HERE/"registration.json")
     results = {name:run_arm(name,bank,original) for name in ("finish-v1","excess-v1")}
     assert len({r["initial_sha256"] for r in results.values()})==1

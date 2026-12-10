@@ -3,6 +3,7 @@ from collections import Counter
 import math
 import os
 from common import BUDGET, HERE, SIZES, VAL_N, digest, event, lines, read, save
+from runtime import qualify
 
 def expected_return(row):
     if row["status"]!="SUCCESS":
@@ -10,20 +11,6 @@ def expected_return(row):
     x=len(row["commands"])/(row["w"]+row["h"])
     p=math.sqrt(x) if x<=1 else 1+(x-1)/2+(max(0.,x-3)**2)/8
     return 1-min(.15,.01*p)
-
-def qualify(ride,row):
-    if ride["status"]!="SUCCESS":
-        return False
-    stage=row["stage"]
-    if stage==1:
-        return ride["steps"]<=row["shortest"]+1
-    if stage==2 and "junction" in row:
-        return ride["first_arm"] is True
-    if stage in (4,5):
-        if row["group"]>=2:
-            return ride["services"]==row["required"]
-        return "".join(s for s in ride["services"] if s in row["required"])==row["required"]
-    return True
 
 def gate(stage,rows,by_name):
     good=[by_name[r["name"]] for r in rows if qualify(r,by_name[r["name"]])]

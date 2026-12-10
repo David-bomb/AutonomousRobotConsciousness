@@ -7,6 +7,9 @@ from unittest.mock import patch
 HERE = Path(__file__).resolve().parent
 BASE = HERE.parent / "E-0096"
 sys.path.insert(0,str(BASE))
+from historical_replay import activate, reference
+if __name__ == "__main__":
+    activate()
 import compare as trainer
 from common import JOURNAL, digest, lines, read, save
 from learning import Learner
@@ -57,11 +60,10 @@ def evaluate_snapshot(weights, rows, reward_name, destination, label):
 
 def main():
     assert torch.cuda.is_available()
-    ref = read(BASE/"registration.json")
+    ref = reference(BASE)
     prior = HERE.parent/"E-0095"
-    for path in (BASE/"compare.py",BASE/"open_field.py",prior/"learning.py",prior/"series.py",
-                 prior/"runtime.py",HERE.parent/"E-0094/policy_impl.py"):
-        assert ref["sources"][path.name] == digest(path)
+    if trainer.replay_sources() != ref["sources"]:
+        raise ValueError("E-0097 loaded unregistered training sources")
     for name in ("train","stage"):
         assert digest(BASE/f"{name}.jsonl")==ref[name]
     original_path = prior/"data/stage.jsonl"
@@ -70,23 +72,26 @@ def main():
     original = [row for row in lines(original_path) if row["stage"]==1]
     assert len(original)==16
     config = dict(method="sarsa",lr=.0003,batch=48,epsilon=[.5,.1])
-    model = Learner(config)
     init = HERE/"log-v1/initial.pt"
-    init.parent.mkdir(exist_ok=True)
-    if not init.exists():
-        freeze(model.net,init)
-    assert digest(init)==read(BASE/"excess-v1/result.json")["initial_sha256"]
+    initial_hash = read(BASE/"excess-v1/result.json")["initial_sha256"]
     for length in range(1,9):
         values = [log_penalty(t,length) for t in range(length,length+80)]
         assert values[0]==0 and 0<values[1]<.15 and values==sorted(values) and values[-1]==.15
         assert values[1]>excess_penalty(length+1,length)
     registration = dict(source=digest(Path(__file__)),baseline_registration=digest(BASE/"registration.json"),
                         data={key:ref[key] for key in ("train","stage","transfer_bank")},
-                        common_initial=digest(init),cuda=torch.version.cuda,gpu=torch.cuda.get_device_name(),
+                        common_initial=initial_hash,cuda=torch.version.cuda,gpu=torch.cuda.get_device_name(),
                         torch=torch.__version__,config=config,seed=trainer.SEED,budget=trainer.BUDGET)
-    if (HERE/"registration.json").exists():
-        assert read(HERE/"registration.json")==registration
-    save(HERE/"registration.json",registration)
+    if registration != reference(HERE) or (init.exists() and digest(init) != initial_hash):
+        raise ValueError("E-0097 replay differs from its registration")
+    if sys.argv[1:] == ["--check-registration"]:
+        print("E-0097 replay registration OK")
+        return
+    model = Learner(config)
+    if not init.exists():
+        init.parent.mkdir(exist_ok=True)
+        freeze(model.net,init)
+    assert digest(init)==initial_hash
     event("C97-QA","Проверены CUDA, исходные веса, файлы карт, код тренера и границы log-v1.", HERE/"registration.json")
     # Bind the archived training loop to this experiment only in this process.
     # The preceding archive hashes pin the loop and the exact simulation interface.

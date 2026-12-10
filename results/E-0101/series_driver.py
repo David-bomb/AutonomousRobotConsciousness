@@ -1,12 +1,10 @@
 """Один процесс обучения на GPU. Переход к следующему методу по бинарному зачёту."""
 import json
-import hashlib
 import os
 import subprocess
 import sys
 import time
 import traceback
-from pathlib import Path
 from matrix import HERE, METHODS, RUNS
 
 
@@ -32,16 +30,8 @@ def completed_decision(method):
     decision_file=dest/"decision.json"
     if not decision_file.exists():
         return None
-    decision=json.loads(decision_file.read_bytes())
-    nominee=json.loads((dest/"nomination.json").read_bytes())["nominee"]
-    sha=hashlib.sha256((HERE/nominee["weights"]).read_bytes()).hexdigest()
-    if sha!=nominee["sha256"] or sha!=decision["weights"] or decision["total"]!=100:
-        raise ValueError(f"{method}: inconsistent frozen nomination or decision")
-    if type(decision["threshold_reached"]) is not bool or not all(
-        (dest/"rides"/f"{i:03}.json").is_file() for i in range(100)
-    ):
-        raise ValueError(f"{method}: incomplete scored run")
-    return decision
+    from qualify import verified_decision
+    return verified_decision(dest)
 
 
 def main():
@@ -64,7 +54,7 @@ def main():
             execute("families.py",method)
             names.append(f"{method}-families")
             execute("qualify.py",method,*names)
-            decision=json.loads((HERE/"official"/method/"decision.json").read_bytes())
+            decision=completed_decision(method)
             print(method,decision,flush=True)
             if decision["threshold_reached"]:
                 save(HERE/"series-result.json",dict(reason="threshold",method=method,decision=decision))

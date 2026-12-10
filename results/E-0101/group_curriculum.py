@@ -6,6 +6,15 @@ from course import (HERE,CourseDeck,assess_rows,bank,digest,evaluate,learner_for
 from families import collect_bank,service_example
 
 BANDS=(2,4,8,16,32,64)
+EXPANSION = dict(sizes=[100, 200], min_advanced_maps=50, max_blocks_at_initial_size=3)
+
+
+def next_size(size, decisions, blocks, rule):
+    initial, expanded = rule["sizes"]
+    advanced = sum(item["after"] > item["before"] for item in decisions)
+    if size == initial and (advanced >= rule["min_advanced_maps"] or blocks >= rule["max_blocks_at_initial_size"]):
+        return expanded
+    return size
 
 
 def main():
@@ -17,7 +26,7 @@ def main():
     source=(HERE/parent["weights"]).parent
     register(root/"config.json",dict(code=digest(Path(__file__)),parent=parent["weights"],weights=parent["sha256"],
         lr=.0001,bands=list(BANDS),initial_band=8,rule="p>=.75 advance, p<=.25 retreat, otherwise repeat",
-        sizes=[100,200],repeats_before_expansion=2,max_teaching_blocks=6,
+        **EXPANSION,max_teaching_blocks=6,
         final_original=900,group=4,service_slots="2 of each 10 teaching groups"))
     learner=learner_for("grpo",.0001)
     trainer.restore(source/"state.pt.gz",learner)
@@ -26,7 +35,8 @@ def main():
     bank_real=collect_bank()
     levels=defaultdict(lambda:2)
     weak={}
-    size=100
+    rule=read(root/"config.json")
+    size=rule["sizes"][0]
     use_count=0
     for step in range(1,8):
         folder=root/f"b{step:03}"
@@ -67,8 +77,7 @@ def main():
                                       before=BANDS[before],after=BANDS[levels[name]]))
             save(folder/"map-decisions.json",decisions)
             use_count+=1
-            if size==100 and (sum(d["after"]>d["before"] for d in decisions)>=50 or use_count>=3):
-                size=200
+            size=next_size(size,decisions,use_count,rule)
         print("grpo-distance",step,stage["successes"],dict(Counter(levels.values())),flush=True)
     dev=evaluate(learner.net,assess_rows("dev"),root/"dev",weights)
     save(root/"result.json",dict(eligible=True,score=dev["successes"],collisions=dev["bump_rate"],

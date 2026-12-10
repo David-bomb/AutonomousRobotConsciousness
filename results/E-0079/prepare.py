@@ -1,4 +1,5 @@
 import argparse
+import sys
 from hashlib import sha256
 import numpy as np
 
@@ -6,14 +7,8 @@ from common import BASE, HERE, PINS, ROLES, RUN, TRAIN, Portfolio, checked, dump
 from policy_impl import station_features
 
 
-def geometry(grid):
-    wall = np.array([[c=="#" for c in row] for row in grid], dtype=np.uint8)
-    if wall.any():
-        yy, xx = np.where(wall)
-        wall = wall[yy.min():yy.max()+1, xx.min():xx.max()+1]
-    forms = [mat.shape[0].to_bytes(4,"big") + mat.shape[1].to_bytes(4,"big") + mat.tobytes()
-             for turns in range(4) for rot in [np.rot90(wall, turns)] for mat in [rot, rot[:, ::-1]]]
-    return sha256(min(forms)).hexdigest()
+sys.path.insert(0, str(HERE.parent / "E-0018/audit"))
+from audit_splits import shape as geometry
 
 
 def lock(out):
