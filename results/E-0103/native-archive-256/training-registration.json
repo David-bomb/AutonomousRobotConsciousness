@@ -1,0 +1,27 @@
+{
+  "code": "7c5d390eb04a53939bb93e10e78186979b8a399c4a386d9f2379d6773337fcc6",
+  "inventory": "71281061840e8c0e79cc720ebd0e5582cf07232d2c8ac8a1559f91a8ee2fd942",
+  "pack": "3e2960ec0fe714261ccd887d055e13ba47edb6096745ffbbc99e8e5da2c6c1bb",
+  "previous": "50679bf00b86e667f8da6d86697cfae0f0abf229fb6a4ec827d2e10ffce74d4b",
+  "preparation": "47a2d3b4a6172477455e34d98e7739097703c7242b47e9d7ea38e657cf00de75",
+  "transfer": "e73c433f1ae68e3efc3c243cbf8b4912abd7857fe59b39acd59a14b183b0e886",
+  "weights": "ef553989adad6bc49eab7bdd51a97afaa8a98441559c5373a734d5df33ffac3a",
+  "seed": 95002,
+  "device": "cuda",
+  "lr": 0.0001,
+  "T": 0.25,
+  "batch": 96,
+  "preparation_steps": [
+    128,
+    512,
+    2048,
+    8192
+  ],
+  "online": [
+    4096,
+    16384,
+    65536,
+    131072
+  ],
+  "design": "Same frozen online34 with fresh Adam. Compare one historical native success per original 655 parents; the same 655 with exactly 122 substantially shorter actual successes; then that shorter bank plus the 25 newly solved original starts. All separately verified, eight physical orientations, original stock settings. Two equal-size arms get the same family, parent, orientation and continuous time-quantile draws. Never provide the action sequence at eval. Rank nominees by held native40, d32, d16, lower budget. Transfer all three into online 4-rollout GRPO with 16 starts and fresh Adam at .000025. Separate adaptation from online command counts."
+}

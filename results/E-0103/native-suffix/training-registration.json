@@ -1,0 +1,41 @@
+{
+  "origin": "pooled25",
+  "weights": "202c22b66375579dbbc29aaafed88c64b43e190bfd65131616d93e227e9105c1",
+  "archive": "0c48df18df42b417c0d4a2d7e2911401641217b8acc05424bb8a1cc46861cbe5",
+  "pilot": "1caee7422de6f1228aed067a84949fcc89cd158b340801b59e6079a85b08e207",
+  "source": "de3662ad388af196c493e6ebf2e8d51c5e0527d5ee32081e6e5ae178ef6b73e5",
+  "group": 4,
+  "starts": 16,
+  "lr": 0.0001,
+  "temperature": 0.25,
+  "epochs": 2,
+  "seed": 95002,
+  "device": "cuda",
+  "budgets": [
+    65536,
+    131072,
+    262144,
+    524288
+  ],
+  "variants": [
+    "native-no-prefix",
+    "native-reverse-prefix"
+  ],
+  "bands": [
+    8,
+    16,
+    32,
+    0
+  ],
+  "initialization": "single verified 25/100 GRPO and fresh Adam for both",
+  "curriculum": "Per ten groups select six previously solved native maps, one solved native review, two previously unsolved native maps, and repeat the last historic failure. Each stratum is family-balanced; identical parent stream at equal group indices. Prefix branch takes over with remaining successful route length chosen per map. Increase following 4/4 finishes and decrease following 0/4. The last level means original native start. Control always drives from original A. Different ride lengths yield different group counts at matched physical budgets.",
+  "objective": "Same clipped GRPO of newly sampled suffix actions. Archive prefix never enters gradient. Costs and terminal reward count every prefix and every newly chosen command. No teacher action, route or clock in policy inputs. Full native initial conditions for all dev, stage and held40 drives.",
+  "repeat": "If either exceeds 25, repeat both on seed+1 through the best budget. One independently reproduced native dev policy >=50 stops.",
+  "code": {
+    "native_suffix_course.py": "614790622b559482332b39846ddb24299a7160c5260363e2f7ec67e7612ab40b",
+    "pooled_groups.py": "3eb07197acec3259c8544132efd714e4779f1973cef73076aa10eb41c20a3392",
+    "night.py": "fb6bea40f5f4cbcecbb6f9d196a522c2e0a13220f431d4a0e2edee9c48a3c039",
+    "objectives.py": "9f301d3b0bbbab39e4590b72fcba98e2ff9deb32de40895f1b067372716513a0",
+    "native_suffix_probe.py": "0bdf25627ea51fb4ceb7334458bb3bbad1a70ed05192d944c66b451dafc7f65e"
+  }
+}

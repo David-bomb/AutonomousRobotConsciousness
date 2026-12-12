@@ -1,0 +1,807 @@
+{
+  "n": 126,
+  "by_snapshot": {
+    "baselines/grpo-95002": {
+      "failed_without_visible_repeat": 31,
+      "stationary": 37,
+      "commands_from_first_recurrence": 1569,
+      "finished": 23,
+      "moving_cycle": 9
+    },
+    "baselines/grpo-95003": {
+      "failed_without_visible_repeat": 31,
+      "stationary": 37,
+      "commands_from_first_recurrence": 1569,
+      "finished": 23,
+      "moving_cycle": 9
+    },
+    "baselines/ppo-95002": {
+      "moving_cycle": 35,
+      "commands_from_first_recurrence": 2651,
+      "stationary": 48,
+      "failed_without_visible_repeat": 11,
+      "finished": 6
+    },
+    "baselines/sarsa-95002": {
+      "stationary": 96,
+      "commands_from_first_recurrence": 2722,
+      "moving_cycle": 4
+    },
+    "baselines/sarsa-95003": {
+      "stationary": 96,
+      "commands_from_first_recurrence": 2722,
+      "moving_cycle": 4
+    },
+    "baselines/scratch-95002": {
+      "stationary": 100,
+      "commands_from_first_recurrence": 2898
+    },
+    "baselines/scratch-95003": {
+      "stationary": 99,
+      "commands_from_first_recurrence": 2885,
+      "moving_cycle": 1
+    },
+    "runs/dapo-g16-grpo-s95002/65536": {
+      "failed_without_visible_repeat": 35,
+      "stationary": 33,
+      "commands_from_first_recurrence": 14333,
+      "finished": 19,
+      "moving_cycle": 13
+    },
+    "runs/dapo-g16-sarsa-s95002/65536": {
+      "stationary": 93,
+      "commands_from_first_recurrence": 2593,
+      "failed_without_visible_repeat": 5,
+      "moving_cycle": 2
+    },
+    "runs/dapo-g16-scratch-s95002/65536": {
+      "stationary": 97,
+      "commands_from_first_recurrence": 2800,
+      "moving_cycle": 2,
+      "failed_without_visible_repeat": 1
+    },
+    "runs/dapo-g32-grpo-s95002/65536": {
+      "failed_without_visible_repeat": 32,
+      "moving_cycle": 16,
+      "commands_from_first_recurrence": 6724,
+      "finished": 18,
+      "stationary": 34
+    },
+    "runs/dapo-g32-sarsa-s95002/65536": {
+      "stationary": 75,
+      "commands_from_first_recurrence": 3128,
+      "moving_cycle": 23,
+      "failed_without_visible_repeat": 2
+    },
+    "runs/dapo-g32-scratch-s95002/65536": {
+      "stationary": 89,
+      "commands_from_first_recurrence": 2842,
+      "moving_cycle": 11
+    },
+    "runs/dcpo-g16-grpo-s95002/65536": {
+      "stationary": 54,
+      "commands_from_first_recurrence": 2381,
+      "failed_without_visible_repeat": 25,
+      "finished": 14,
+      "moving_cycle": 7
+    },
+    "runs/dcpo-g16-sarsa-s95002/262144": {
+      "stationary": 92,
+      "commands_from_first_recurrence": 2845,
+      "failed_without_visible_repeat": 5,
+      "finished": 1,
+      "moving_cycle": 2
+    },
+    "runs/dcpo-g16-sarsa-s95002/65536": {
+      "stationary": 96,
+      "commands_from_first_recurrence": 2659,
+      "failed_without_visible_repeat": 2,
+      "finished": 1,
+      "moving_cycle": 1
+    },
+    "runs/dcpo-g16-sarsa-s95003/262144": {
+      "stationary": 91,
+      "commands_from_first_recurrence": 2896,
+      "failed_without_visible_repeat": 5,
+      "moving_cycle": 4
+    },
+    "runs/dcpo-g16-scratch-s95002/65536": {
+      "stationary": 98,
+      "commands_from_first_recurrence": 2790,
+      "failed_without_visible_repeat": 2
+    },
+    "runs/dcpo-g32-grpo-s95002/65536": {
+      "failed_without_visible_repeat": 29,
+      "stationary": 49,
+      "commands_from_first_recurrence": 2131,
+      "moving_cycle": 9,
+      "finished": 13
+    },
+    "runs/dcpo-g32-sarsa-s95002/65536": {
+      "stationary": 97,
+      "commands_from_first_recurrence": 2849,
+      "moving_cycle": 2,
+      "failed_without_visible_repeat": 1
+    },
+    "runs/dcpo-g32-scratch-s95002/262144": {
+      "stationary": 100,
+      "commands_from_first_recurrence": 2899
+    },
+    "runs/dcpo-g32-scratch-s95002/65536": {
+      "stationary": 99,
+      "commands_from_first_recurrence": 2932,
+      "failed_without_visible_repeat": 1
+    },
+    "runs/dcpo-g32-scratch-s95003/262144": {
+      "failed_without_visible_repeat": 6,
+      "stationary": 94,
+      "commands_from_first_recurrence": 2607
+    },
+    "runs/dr-grpo-g16-grpo-s95002/262144": {
+      "failed_without_visible_repeat": 36,
+      "moving_cycle": 20,
+      "commands_from_first_recurrence": 4387,
+      "finished": 22,
+      "stationary": 22
+    },
+    "runs/dr-grpo-g16-grpo-s95002/65536": {
+      "failed_without_visible_repeat": 29,
+      "stationary": 36,
+      "commands_from_first_recurrence": 2034,
+      "moving_cycle": 13,
+      "finished": 22
+    },
+    "runs/dr-grpo-g16-grpo-s95003/262144": {
+      "stationary": 44,
+      "commands_from_first_recurrence": 2136,
+      "failed_without_visible_repeat": 28,
+      "finished": 15,
+      "moving_cycle": 13
+    },
+    "runs/dr-grpo-g16-sarsa-s95002/65536": {
+      "stationary": 83,
+      "commands_from_first_recurrence": 2680,
+      "failed_without_visible_repeat": 8,
+      "moving_cycle": 6,
+      "finished": 3
+    },
+    "runs/dr-grpo-g16-scratch-s95002/65536": {
+      "stationary": 98,
+      "commands_from_first_recurrence": 2994,
+      "failed_without_visible_repeat": 2
+    },
+    "runs/dr-grpo-g32-grpo-s95002/65536": {
+      "failed_without_visible_repeat": 31,
+      "stationary": 49,
+      "commands_from_first_recurrence": 2162,
+      "finished": 13,
+      "moving_cycle": 7
+    },
+    "runs/dr-grpo-g32-sarsa-s95002/65536": {
+      "stationary": 95,
+      "commands_from_first_recurrence": 2936,
+      "failed_without_visible_repeat": 3,
+      "moving_cycle": 2
+    },
+    "runs/dr-grpo-g32-scratch-s95002/65536": {
+      "stationary": 100,
+      "commands_from_first_recurrence": 3046
+    },
+    "runs/grpo-g16-grpo-s95002/262144": {
+      "failed_without_visible_repeat": 26,
+      "stationary": 55,
+      "commands_from_first_recurrence": 4342,
+      "finished": 11,
+      "moving_cycle": 8
+    },
+    "runs/grpo-g16-grpo-s95002/65536": {
+      "failed_without_visible_repeat": 31,
+      "stationary": 38,
+      "commands_from_first_recurrence": 4951,
+      "finished": 22,
+      "moving_cycle": 9
+    },
+    "runs/grpo-g16-grpo-s95002-eight-starts/262144": {
+      "stationary": 46,
+      "commands_from_first_recurrence": 2038,
+      "failed_without_visible_repeat": 31,
+      "moving_cycle": 9,
+      "finished": 14
+    },
+    "runs/grpo-g16-grpo-s95002-eight-starts/65536": {
+      "failed_without_visible_repeat": 29,
+      "moving_cycle": 13,
+      "commands_from_first_recurrence": 1957,
+      "stationary": 40,
+      "finished": 18
+    },
+    "runs/grpo-g16-grpo-s95002-obstacle-bridge/262144": {
+      "failed_without_visible_repeat": 30,
+      "stationary": 44,
+      "commands_from_first_recurrence": 1875,
+      "finished": 18,
+      "moving_cycle": 8
+    },
+    "runs/grpo-g16-grpo-s95002-obstacle-bridge/65536": {
+      "stationary": 54,
+      "commands_from_first_recurrence": 2092,
+      "failed_without_visible_repeat": 23,
+      "finished": 18,
+      "moving_cycle": 5
+    },
+    "runs/grpo-g16-grpo-s95002-service-bridge/262144": {
+      "failed_without_visible_repeat": 18,
+      "moving_cycle": 27,
+      "commands_from_first_recurrence": 5501,
+      "finished": 18,
+      "stationary": 37
+    },
+    "runs/grpo-g16-grpo-s95002-service-bridge/65536": {
+      "stationary": 40,
+      "commands_from_first_recurrence": 5330,
+      "failed_without_visible_repeat": 26,
+      "finished": 19,
+      "moving_cycle": 15
+    },
+    "runs/grpo-g16-grpo-s95002-temperature-050/262144": {
+      "failed_without_visible_repeat": 25,
+      "stationary": 58,
+      "commands_from_first_recurrence": 2071,
+      "finished": 15,
+      "moving_cycle": 2
+    },
+    "runs/grpo-g16-grpo-s95002-temperature-050/65536": {
+      "stationary": 54,
+      "commands_from_first_recurrence": 20090,
+      "finished": 12,
+      "failed_without_visible_repeat": 23,
+      "moving_cycle": 11
+    },
+    "runs/grpo-g16-grpo-s95003/262144": {
+      "stationary": 43,
+      "commands_from_first_recurrence": 1511,
+      "failed_without_visible_repeat": 27,
+      "finished": 22,
+      "moving_cycle": 8
+    },
+    "runs/grpo-g16-grpo-s95003-eight-starts/262144": {
+      "failed_without_visible_repeat": 23,
+      "moving_cycle": 12,
+      "commands_from_first_recurrence": 2333,
+      "stationary": 50,
+      "finished": 15
+    },
+    "runs/grpo-g16-grpo-s95003-obstacle-bridge/262144": {
+      "failed_without_visible_repeat": 28,
+      "stationary": 49,
+      "commands_from_first_recurrence": 2026,
+      "finished": 15,
+      "moving_cycle": 8
+    },
+    "runs/grpo-g16-grpo-s95003-service-bridge/262144": {
+      "failed_without_visible_repeat": 24,
+      "stationary": 50,
+      "commands_from_first_recurrence": 4270,
+      "finished": 16,
+      "moving_cycle": 10
+    },
+    "runs/grpo-g16-grpo-s95003-temperature-050/262144": {
+      "failed_without_visible_repeat": 22,
+      "stationary": 56,
+      "commands_from_first_recurrence": 1749,
+      "finished": 19,
+      "moving_cycle": 3
+    },
+    "runs/grpo-g16-sarsa-s95002/262144": {
+      "stationary": 96,
+      "commands_from_first_recurrence": 2817,
+      "failed_without_visible_repeat": 4
+    },
+    "runs/grpo-g16-sarsa-s95002/65536": {
+      "stationary": 92,
+      "commands_from_first_recurrence": 2971,
+      "moving_cycle": 6,
+      "failed_without_visible_repeat": 2
+    },
+    "runs/grpo-g16-sarsa-s95003/262144": {
+      "stationary": 98,
+      "commands_from_first_recurrence": 2907,
+      "failed_without_visible_repeat": 2
+    },
+    "runs/grpo-g16-scratch-s95002/65536": {
+      "failed_without_visible_repeat": 1,
+      "moving_cycle": 13,
+      "commands_from_first_recurrence": 2866,
+      "stationary": 86
+    },
+    "runs/grpo-g32-grpo-s95002/262144": {
+      "failed_without_visible_repeat": 25,
+      "stationary": 59,
+      "commands_from_first_recurrence": 2259,
+      "finished": 12,
+      "moving_cycle": 4
+    },
+    "runs/grpo-g32-grpo-s95002/65536": {
+      "failed_without_visible_repeat": 27,
+      "stationary": 47,
+      "commands_from_first_recurrence": 1796,
+      "finished": 16,
+      "moving_cycle": 10
+    },
+    "runs/grpo-g32-grpo-s95003/262144": {
+      "failed_without_visible_repeat": 20,
+      "stationary": 65,
+      "commands_from_first_recurrence": 11966,
+      "finished": 7,
+      "moving_cycle": 8
+    },
+    "runs/grpo-g32-ppo-s95002/262144": {
+      "stationary": 47,
+      "commands_from_first_recurrence": 2560,
+      "failed_without_visible_repeat": 18,
+      "moving_cycle": 30,
+      "finished": 5
+    },
+    "runs/grpo-g32-sarsa-s95002/65536": {
+      "stationary": 94,
+      "commands_from_first_recurrence": 2950,
+      "moving_cycle": 6
+    },
+    "runs/grpo-g32-scratch-s95002/262144": {
+      "stationary": 90,
+      "commands_from_first_recurrence": 2643,
+      "failed_without_visible_repeat": 10
+    },
+    "runs/grpo-g32-scratch-s95002/65536": {
+      "stationary": 99,
+      "commands_from_first_recurrence": 2939,
+      "failed_without_visible_repeat": 1
+    },
+    "runs/grpo-g32-scratch-s95003/262144": {
+      "stationary": 97,
+      "commands_from_first_recurrence": 2796,
+      "failed_without_visible_repeat": 3
+    },
+    "runs/grpo-g4-grpo-s95002/65536": {
+      "failed_without_visible_repeat": 31,
+      "stationary": 36,
+      "commands_from_first_recurrence": 4637,
+      "finished": 20,
+      "moving_cycle": 13
+    },
+    "runs/grpo-g4-grpo-s95002-family-fixed/131072": {
+      "failed_without_visible_repeat": 30,
+      "stationary": 45,
+      "commands_from_first_recurrence": 1881,
+      "finished": 19,
+      "moving_cycle": 6
+    },
+    "runs/grpo-g4-grpo-s95002-family-fixed/196608": {
+      "failed_without_visible_repeat": 34,
+      "stationary": 35,
+      "commands_from_first_recurrence": 1838,
+      "finished": 13,
+      "moving_cycle": 18
+    },
+    "runs/grpo-g4-grpo-s95002-family-fixed/262144": {
+      "failed_without_visible_repeat": 33,
+      "stationary": 28,
+      "commands_from_first_recurrence": 1823,
+      "finished": 19,
+      "moving_cycle": 20
+    },
+    "runs/grpo-g4-grpo-s95002-family-fixed/327680": {
+      "stationary": 28,
+      "commands_from_first_recurrence": 1654,
+      "failed_without_visible_repeat": 29,
+      "moving_cycle": 25,
+      "finished": 18
+    },
+    "runs/grpo-g4-grpo-s95002-family-fixed/393216": {
+      "failed_without_visible_repeat": 38,
+      "stationary": 34,
+      "commands_from_first_recurrence": 1299,
+      "finished": 17,
+      "moving_cycle": 11
+    },
+    "runs/grpo-g4-grpo-s95002-family-fixed/65536": {
+      "failed_without_visible_repeat": 37,
+      "stationary": 34,
+      "commands_from_first_recurrence": 4493,
+      "finished": 17,
+      "moving_cycle": 12
+    },
+    "runs/grpo-g4-grpo-s95002-family-fixed-r2/131072": {
+      "failed_without_visible_repeat": 33,
+      "stationary": 31,
+      "commands_from_first_recurrence": 4563,
+      "finished": 24,
+      "moving_cycle": 12
+    },
+    "runs/grpo-g4-grpo-s95002-family-fixed-r2/196608": {
+      "failed_without_visible_repeat": 31,
+      "stationary": 39,
+      "commands_from_first_recurrence": 4665,
+      "moving_cycle": 10,
+      "finished": 20
+    },
+    "runs/grpo-g4-grpo-s95002-family-fixed-r2/262144": {
+      "failed_without_visible_repeat": 29,
+      "stationary": 43,
+      "commands_from_first_recurrence": 1583,
+      "finished": 20,
+      "moving_cycle": 8
+    },
+    "runs/grpo-g4-grpo-s95002-family-fixed-r2/327680": {
+      "failed_without_visible_repeat": 29,
+      "stationary": 34,
+      "commands_from_first_recurrence": 1901,
+      "finished": 20,
+      "moving_cycle": 17
+    },
+    "runs/grpo-g4-grpo-s95002-family-fixed-r2/393216": {
+      "failed_without_visible_repeat": 32,
+      "stationary": 26,
+      "commands_from_first_recurrence": 1729,
+      "moving_cycle": 22,
+      "finished": 20
+    },
+    "runs/grpo-g4-grpo-s95002-family-fixed-r2/458752": {
+      "failed_without_visible_repeat": 33,
+      "moving_cycle": 17,
+      "commands_from_first_recurrence": 1767,
+      "stationary": 31,
+      "finished": 19
+    },
+    "runs/grpo-g4-grpo-s95002-family-fixed-r2/524288": {
+      "stationary": 29,
+      "commands_from_first_recurrence": 10504,
+      "failed_without_visible_repeat": 34,
+      "finished": 17,
+      "moving_cycle": 20
+    },
+    "runs/grpo-g4-grpo-s95002-family-fixed-r2/589824": {
+      "moving_cycle": 26,
+      "commands_from_first_recurrence": 1934,
+      "failed_without_visible_repeat": 33,
+      "stationary": 26,
+      "finished": 15
+    },
+    "runs/grpo-g4-grpo-s95002-family-fixed-r2/65536": {
+      "failed_without_visible_repeat": 31,
+      "stationary": 42,
+      "commands_from_first_recurrence": 1662,
+      "moving_cycle": 15,
+      "finished": 12
+    },
+    "runs/grpo-g4-grpo-s95002-family-fixed-r2/655360": {
+      "failed_without_visible_repeat": 26,
+      "moving_cycle": 18,
+      "commands_from_first_recurrence": 1777,
+      "stationary": 37,
+      "finished": 19
+    },
+    "runs/grpo-g4-grpo-s95002-family-fixed-r2/720896": {
+      "failed_without_visible_repeat": 30,
+      "moving_cycle": 14,
+      "commands_from_first_recurrence": 1863,
+      "stationary": 40,
+      "finished": 16
+    },
+    "runs/grpo-g4-grpo-s95002-family-frontier/131072": {
+      "failed_without_visible_repeat": 32,
+      "stationary": 29,
+      "commands_from_first_recurrence": 1603,
+      "finished": 20,
+      "moving_cycle": 19
+    },
+    "runs/grpo-g4-grpo-s95002-family-frontier/196608": {
+      "failed_without_visible_repeat": 29,
+      "stationary": 34,
+      "commands_from_first_recurrence": 1607,
+      "moving_cycle": 15,
+      "finished": 22
+    },
+    "runs/grpo-g4-grpo-s95002-family-frontier/262144": {
+      "failed_without_visible_repeat": 32,
+      "stationary": 32,
+      "commands_from_first_recurrence": 1447,
+      "moving_cycle": 17,
+      "finished": 19
+    },
+    "runs/grpo-g4-grpo-s95002-family-frontier/327680": {
+      "failed_without_visible_repeat": 32,
+      "stationary": 40,
+      "commands_from_first_recurrence": 4210,
+      "finished": 15,
+      "moving_cycle": 13
+    },
+    "runs/grpo-g4-grpo-s95002-family-frontier/393216": {
+      "failed_without_visible_repeat": 27,
+      "stationary": 40,
+      "commands_from_first_recurrence": 5003,
+      "moving_cycle": 20,
+      "finished": 13
+    },
+    "runs/grpo-g4-grpo-s95002-family-frontier/458752": {
+      "failed_without_visible_repeat": 26,
+      "stationary": 21,
+      "commands_from_first_recurrence": 4900,
+      "finished": 19,
+      "moving_cycle": 34
+    },
+    "runs/grpo-g4-grpo-s95002-family-frontier/524288": {
+      "stationary": 37,
+      "commands_from_first_recurrence": 10367,
+      "failed_without_visible_repeat": 30,
+      "moving_cycle": 19,
+      "finished": 14
+    },
+    "runs/grpo-g4-grpo-s95002-family-frontier/589824": {
+      "failed_without_visible_repeat": 33,
+      "stationary": 32,
+      "commands_from_first_recurrence": 1603,
+      "moving_cycle": 18,
+      "finished": 17
+    },
+    "runs/grpo-g4-grpo-s95002-family-frontier/65536": {
+      "failed_without_visible_repeat": 30,
+      "stationary": 38,
+      "commands_from_first_recurrence": 1923,
+      "finished": 17,
+      "moving_cycle": 15
+    },
+    "runs/grpo-g4-grpo-s95002-family-frontier/655360": {
+      "failed_without_visible_repeat": 26,
+      "stationary": 35,
+      "commands_from_first_recurrence": 1804,
+      "moving_cycle": 18,
+      "finished": 21
+    },
+    "runs/grpo-g4-grpo-s95002-family-frontier/720896": {
+      "failed_without_visible_repeat": 35,
+      "stationary": 29,
+      "commands_from_first_recurrence": 1926,
+      "moving_cycle": 18,
+      "finished": 18
+    },
+    "runs/grpo-g4-grpo-s95002-retry-bump/65536": {
+      "failed_without_visible_repeat": 32,
+      "stationary": 44,
+      "commands_from_first_recurrence": 18938,
+      "finished": 9,
+      "moving_cycle": 15
+    },
+    "runs/grpo-g4-grpo-s95002-retry-greedy/131072": {
+      "stationary": 53,
+      "commands_from_first_recurrence": 4639,
+      "failed_without_visible_repeat": 27,
+      "moving_cycle": 10,
+      "finished": 10
+    },
+    "runs/grpo-g4-grpo-s95002-retry-greedy/262144": {
+      "failed_without_visible_repeat": 33,
+      "stationary": 42,
+      "commands_from_first_recurrence": 1602,
+      "moving_cycle": 12,
+      "finished": 13
+    },
+    "runs/grpo-g4-grpo-s95002-retry-greedy/524288": {
+      "stationary": 35,
+      "commands_from_first_recurrence": 1967,
+      "failed_without_visible_repeat": 28,
+      "moving_cycle": 15,
+      "finished": 22
+    },
+    "runs/grpo-g4-grpo-s95002-retry-greedy/65536": {
+      "stationary": 44,
+      "commands_from_first_recurrence": 1839,
+      "failed_without_visible_repeat": 26,
+      "finished": 23,
+      "moving_cycle": 7
+    },
+    "runs/grpo-g4-grpo-s95002-retry-rotate/65536": {
+      "stationary": 49,
+      "commands_from_first_recurrence": 1740,
+      "failed_without_visible_repeat": 26,
+      "finished": 17,
+      "moving_cycle": 8
+    },
+    "runs/grpo-g4-grpo-s95002-retry-uniform/131072": {
+      "failed_without_visible_repeat": 30,
+      "stationary": 45,
+      "commands_from_first_recurrence": 2013,
+      "finished": 18,
+      "moving_cycle": 7
+    },
+    "runs/grpo-g4-grpo-s95002-retry-uniform/262144": {
+      "failed_without_visible_repeat": 27,
+      "stationary": 44,
+      "commands_from_first_recurrence": 1751,
+      "finished": 21,
+      "moving_cycle": 8
+    },
+    "runs/grpo-g4-grpo-s95002-retry-uniform/524288": {
+      "failed_without_visible_repeat": 28,
+      "stationary": 38,
+      "commands_from_first_recurrence": 1731,
+      "moving_cycle": 15,
+      "finished": 19
+    },
+    "runs/grpo-g4-grpo-s95002-retry-uniform/65536": {
+      "failed_without_visible_repeat": 24,
+      "stationary": 51,
+      "commands_from_first_recurrence": 1927,
+      "finished": 18,
+      "moving_cycle": 7
+    },
+    "runs/grpo-g4-sarsa-s95002/65536": {
+      "stationary": 95,
+      "commands_from_first_recurrence": 2900,
+      "failed_without_visible_repeat": 2,
+      "moving_cycle": 3
+    },
+    "runs/grpo-g4-scratch-s95002/65536": {
+      "stationary": 98,
+      "commands_from_first_recurrence": 2790,
+      "failed_without_visible_repeat": 2
+    },
+    "runs/gspo-g16-grpo-s95002/65536": {
+      "failed_without_visible_repeat": 31,
+      "stationary": 46,
+      "commands_from_first_recurrence": 6652,
+      "finished": 16,
+      "moving_cycle": 7
+    },
+    "runs/gspo-g16-sarsa-s95002/65536": {
+      "stationary": 95,
+      "commands_from_first_recurrence": 2720,
+      "failed_without_visible_repeat": 4,
+      "moving_cycle": 1
+    },
+    "runs/gspo-g16-scratch-s95002/65536": {
+      "stationary": 100,
+      "commands_from_first_recurrence": 2888
+    },
+    "runs/gspo-g32-grpo-s95002/65536": {
+      "failed_without_visible_repeat": 28,
+      "stationary": 43,
+      "commands_from_first_recurrence": 1577,
+      "finished": 22,
+      "moving_cycle": 7
+    },
+    "runs/gspo-g32-sarsa-s95002/65536": {
+      "stationary": 94,
+      "commands_from_first_recurrence": 2713,
+      "moving_cycle": 4,
+      "failed_without_visible_repeat": 2
+    },
+    "runs/gspo-g32-scratch-s95002/65536": {
+      "stationary": 100,
+      "commands_from_first_recurrence": 2888
+    },
+    "runs/llds-g16-grpo-s95002/65536": {
+      "failed_without_visible_repeat": 26,
+      "stationary": 51,
+      "commands_from_first_recurrence": 14170,
+      "finished": 19,
+      "moving_cycle": 4
+    },
+    "runs/llds-g16-sarsa-s95002/65536": {
+      "stationary": 97,
+      "commands_from_first_recurrence": 2899,
+      "failed_without_visible_repeat": 2,
+      "moving_cycle": 1
+    },
+    "runs/llds-g16-scratch-s95002/65536": {
+      "stationary": 100,
+      "commands_from_first_recurrence": 2900
+    },
+    "runs/llds-g32-grpo-s95002/262144": {
+      "failed_without_visible_repeat": 30,
+      "stationary": 48,
+      "commands_from_first_recurrence": 1716,
+      "finished": 17,
+      "moving_cycle": 5
+    },
+    "runs/llds-g32-grpo-s95002/65536": {
+      "failed_without_visible_repeat": 32,
+      "stationary": 38,
+      "commands_from_first_recurrence": 1645,
+      "finished": 23,
+      "moving_cycle": 7
+    },
+    "runs/llds-g32-grpo-s95003/262144": {
+      "failed_without_visible_repeat": 33,
+      "stationary": 46,
+      "commands_from_first_recurrence": 1711,
+      "finished": 10,
+      "moving_cycle": 11
+    },
+    "runs/llds-g32-ppo-s95002/262144": {
+      "stationary": 36,
+      "commands_from_first_recurrence": 2481,
+      "failed_without_visible_repeat": 18,
+      "moving_cycle": 42,
+      "finished": 4
+    },
+    "runs/llds-g32-sarsa-s95002/65536": {
+      "stationary": 87,
+      "commands_from_first_recurrence": 2941,
+      "moving_cycle": 12,
+      "failed_without_visible_repeat": 1
+    },
+    "runs/llds-g32-scratch-s95002/65536": {
+      "stationary": 100,
+      "commands_from_first_recurrence": 2883
+    },
+    "runs/sapo-g16-grpo-s95002/65536": {
+      "stationary": 50,
+      "commands_from_first_recurrence": 14436,
+      "failed_without_visible_repeat": 28,
+      "finished": 15,
+      "moving_cycle": 7
+    },
+    "runs/sapo-g16-sarsa-s95002/65536": {
+      "stationary": 90,
+      "commands_from_first_recurrence": 3016,
+      "moving_cycle": 8,
+      "failed_without_visible_repeat": 2
+    },
+    "runs/sapo-g16-scratch-s95002/65536": {
+      "stationary": 100,
+      "commands_from_first_recurrence": 2911
+    },
+    "runs/sapo-g32-grpo-s95002/65536": {
+      "failed_without_visible_repeat": 25,
+      "stationary": 43,
+      "commands_from_first_recurrence": 14113,
+      "finished": 20,
+      "moving_cycle": 12
+    },
+    "runs/sapo-g32-sarsa-s95002/65536": {
+      "stationary": 100,
+      "commands_from_first_recurrence": 2791
+    },
+    "runs/sapo-g32-scratch-s95002/65536": {
+      "stationary": 100,
+      "commands_from_first_recurrence": 2910
+    },
+    "runs/stratified-g16-grpo-s95002/65536": {
+      "stationary": 49,
+      "commands_from_first_recurrence": 2418,
+      "failed_without_visible_repeat": 23,
+      "finished": 13,
+      "moving_cycle": 15
+    },
+    "runs/stratified-g16-sarsa-s95002/65536": {
+      "stationary": 87,
+      "commands_from_first_recurrence": 2969,
+      "moving_cycle": 12,
+      "failed_without_visible_repeat": 1
+    },
+    "runs/stratified-g16-scratch-s95002/65536": {
+      "stationary": 99,
+      "commands_from_first_recurrence": 2932,
+      "failed_without_visible_repeat": 1
+    },
+    "runs/stratified-g32-grpo-s95002/65536": {
+      "failed_without_visible_repeat": 24,
+      "stationary": 44,
+      "commands_from_first_recurrence": 1833,
+      "finished": 20,
+      "moving_cycle": 12
+    },
+    "runs/stratified-g32-sarsa-s95002/65536": {
+      "stationary": 91,
+      "commands_from_first_recurrence": 2756,
+      "failed_without_visible_repeat": 6,
+      "moving_cycle": 3
+    },
+    "runs/stratified-g32-scratch-s95002/65536": {
+      "stationary": 89,
+      "commands_from_first_recurrence": 2901,
+      "moving_cycle": 11
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "code": "f1c8d9833b0d56932f00359c2f49d9a3c41a4a0cfd255b52fb6a6d54170f0f25",
+  "forks": "62ec21ec6e9775932ff63890caefe5d2dc2199b9aab748acebe6e3338885a16d",
+  "paired_objective": "9bbe1281935f2b853bfcfebd56fdda96506bf70f1c3c697357dcdfc4b680d286",
+  "donor": "ef553989adad6bc49eab7bdd51a97afaa8a98441559c5373a734d5df33ffac3a",
+  "seed": 95002,
+  "device": "cuda",
+  "prep": [
+    128,
+    512,
+    2048
+  ],
+  "online": [
+    4096,
+    16384,
+    65536,
+    131072
+  ],
+  "design": "Same 48 native successes, 24 ordinary online34 anchors, 12 hard and 12 control physical decision pairs per batch. For each adjacent native prefix where the complete frozen greedy suffix changes from failure to success or vice versa, target the action with the successful rollout. Positive target margin is the observed absolute difference of native terminal returns. Retain the donor-relative action gap on both sets, train margins on only mandatory detours, only matched controls, or both. Same tensors, one mean objective, same T=.25 and fresh Adam .0001. No service class or map identifier enters Navigator. Report held native40 separately from its four no-safe-shortest tasks. Nominate each student by native40/d32/d16/earlier budget, then transfer each to the same full online GRPO, four budgets and a single greedy native dev policy."
+}

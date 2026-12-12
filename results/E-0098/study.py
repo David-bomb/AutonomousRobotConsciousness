@@ -9,6 +9,13 @@ HERE = Path(__file__).resolve().parent
 RESULTS = HERE.parent
 E96 = RESULTS/"E-0096"
 E97 = RESULTS/"E-0097"
+sys.path.insert(0,str(E96))
+from historical_replay import activate, reference
+
+# E-0100+ import the reward through run -> probe -> study. They use modern E-0095.
+entry = Path(getattr(sys.modules["__main__"], "__file__", "")).resolve()
+if "open_stage" not in sys.modules and entry != RESULTS/"E-0100/open_stage.py":
+    activate()
 sys.path.insert(0,str(E97))
 import log_sarsa as previous
 from log_sarsa import trainer, LogRide
@@ -68,15 +75,32 @@ def make_fields():
     return rows
 
 
+def replay_plan(folder):
+    revision=read(folder/"replay-revision.json")
+    original=folder/"registration.json"
+    if digest(original)!=revision["registration"] or digest(E96/"replay-revision.json")!=revision["upstream"]:
+        raise ValueError(f"{folder.name}: historical registration changed")
+    ref=reference(E96)
+    if trainer.replay_sources()!=ref["sources"] or digest(Path(previous.__file__))!=reference(E97)["source"]:
+        raise ValueError("Wrong historical SARSA modules. Use a fresh replay process.")
+    for path,key in ((E96/"train.jsonl","train"),(E96/"stage.jsonl","stage"),
+                     (RESULTS/"E-0095/data/stage.jsonl","transfer_bank")):
+        if digest(path)!=ref[key]:
+            raise ValueError(f"Unregistered map bank: {path}")
+    if digest(Path(__file__))!=revision["study"]:
+        raise ValueError("Unregistered E-0098 driver")
+    expected=read(original)
+    if folder==HERE:
+        expected["code"]=revision["study"]
+    else:
+        if digest(HERE/"replay-revision.json")!=revision["parent"]:
+            raise ValueError("E-0098 replay revision changed")
+        expected["sources"].update({"run.py":revision["run"], "compare.py":ref["sources"]["compare.py"]})
+    return expected
+
+
 def prepare():
-    ref=read(E96/"registration.json")
-    for name in ("train","stage"):
-        assert digest(E96/f"{name}.jsonl")==ref[name]
-    assert digest(RESULTS/"E-0095/data/stage.jsonl")==ref["transfer_bank"]
-    assert digest(E97/"log_sarsa.py")==read(E97/"registration.json")["source"]
-    for path in (E96/"compare.py", E96/"open_field.py",RESULTS/"E-0095/learning.py",
-                 RESULTS/"E-0095/runtime.py",RESULTS/"E-0094/policy_impl.py"):
-        assert digest(path)==ref["sources"][path.name]
+    expected=replay_plan(HERE)
     rows=make_fields()
     shapes={(len(r["grid"]),len(r["grid"][0])) for r in rows}
     for source in (E96/"train.jsonl",E96/"stage.jsonl",RESULTS/"E-0095/data/train.jsonl",RESULTS/"E-0095/data/stage.jsonl"):
@@ -85,18 +109,13 @@ def prepare():
             if all("#" not in row for row in g):
                 assert (len(g),len(g[0])) not in shapes
     path=HERE/"diagnostic-fields.json"
-    if path.exists():
-        assert read(path)==rows
-    save(path,rows)
-    assert torch.cuda.is_available()
+    if read(path)!=rows or not torch.cuda.is_available():
+        raise ValueError("E-0098 requires the original diagnostic fields and CUDA")
     manifest=dict(code=digest(Path(__file__)),reference=digest(E96/"registration.json"),
                   fields=digest(path),new_arms=ARMS,blocks=BLOCKS,config=CONFIG,budget=trainer.BUDGET,
                   torch=torch.__version__,cuda=torch.version.cuda,gpu=torch.cuda.get_device_name())
-    reg=HERE/"registration.json"
-    if reg.exists():
-        assert read(reg)==json.loads(json.dumps(manifest))
-    save(reg,manifest)
-    event("C98-QA","Зафиксированы банк диагностики, исходники, CUDA и три контролируемых повтора.",reg)
+    if expected!=json.loads(json.dumps(manifest)):
+        raise ValueError("E-0098 replay differs from its registration")
 
 
 def run_arm(name,seed):
@@ -133,13 +152,20 @@ def run_arm(name,seed):
 
 if __name__=="__main__":
     prepare()
+    if sys.argv[1:]==["--check"]:
+        print("E-0098 replay inputs verified")
+        sys.exit(0)
+    if sys.argv[1:]:
+        sys.exit("Expected no arguments or --check")
     # Sanity-check the binary return on a one-command finish and on depletion.
     sample=lines(E96/"train.jsonl")[0]
     ride=StudyRide(sample,"finish-only")
     move=Move((ride.view().dx,ride.view().dy))
-    assert ride.step(DIRECTIONS.index(move))==(1.,True) and ride.record()["actual_return"]==1.
+    result=ride.step(DIRECTIONS.index(move))
+    assert result==(1.,True) and ride.record()["actual_return"]==1.
     synthetic=dict(sample,name="c98-qa-empty",grid=["ABFR","...."],fuel=1)
     ride=StudyRide(synthetic,"finish-only")
-    assert ride.step(0)==(0.,True) and ride.record()["status"]=="EMPTY"
+    result=ride.step(0)
+    assert result==(0.,True) and ride.record()["status"]=="EMPTY"
     for name,seed in ARMS:
         run_arm(name,seed)

@@ -1,0 +1,113 @@
+{
+  "files": {
+    "service_skills_maps.py": "5f208705dd45f65842b3e56349b394970c22f516955830152412d9804483e617",
+    "service_skills_verify.py": "91ee8d3b3e38341acdf1aa5ae801181ae4bea38f026fd4291f653d2574fe516c",
+    "service_skills_course.py": "1fa85f8d5af4125c6ad5218c72eb17524edc8c148a8c4a2d78accf62911ae7f1",
+    "service_skills_check.py": "e0bb58e20128b0fb2ccaa99a2d1372d0c04071f53d61b02b0db51d43b89fbcb3",
+    "night.py": "4a15394282be89c56ca8a370cc0111c06005c101b61770f97458e03fdc39b42d",
+    "objectives.py": "9f301d3b0bbbab39e4590b72fcba98e2ff9deb32de40895f1b067372716513a0",
+    "measure.py": "a6f58122fe17837e1bd42b7449eeff58e87937b379df705a08434e4d1692f285",
+    "pooled_groups.py": "3eb07197acec3259c8544132efd714e4779f1973cef73076aa10eb41c20a3392",
+    "family_report.py": "db7254ccb72aaea426992ea95d2cd778576ed2e7d83abb843e274447f9b8e71e",
+    "retry_candidates.py": "ad38a07ab33dcfcfbd9b4f5bcfe27e23a07c1b0821c29b521b21a0dd8957c575",
+    "train_policy_drift.py": "f09de8b5856e1eb0fc0572e92cef43a34526424edc6144d7a5ff5793e5b43c31",
+    "verify_series.py": "7375a537ded0e8ea55679ee54e2e101c4b769e648e04f4236e016add21a73844",
+    "service-stage/design.json": "e9782f2d2f2bf529b869274425c014b19a6bf36b28ad86166584396eeeb82ec9",
+    "service-skills-v1/checks.json": "1b1d2b1bb5ec2a67873dfe5151a37f550ec2fff9668e1138cad9e0b294123944",
+    "service-skills-v1/train-pools.json": "fec3e8ed7eb951df38cf9f00839877908bf3b7ecbc1ba72b9d43ecab76405c19",
+    "service-skills-v1/validation.json": "a5148826121d52dc5c3235a878016dbfaac1b2de87ef7ae33b29ce15a6e087eb",
+    "service-skills-v1/data-check.json": "a3a141e9bc846bff56ed16ac3985c42f3d0b356920d7cfe3f7375a967c7d9074",
+    "service-skills-v1/objectives.py": "9f301d3b0bbbab39e4590b72fcba98e2ff9deb32de40895f1b067372716513a0"
+  },
+  "donors": {
+    "scratch": {
+      "path": null,
+      "sha": "scratch"
+    },
+    "side39": {
+      "path": "runs/grpo-g4-side-choice-prior-2048-s95002-elite-transfer/4096",
+      "sha": "3cd2f707d9e2cc31b965d483bdf2a35c4bff8f82375db105cea161d4f9524e43"
+    },
+    "recovery39": {
+      "path": "runs/gspo-g32-recovery39-old-s95002-leader-native-frontier/1024",
+      "sha": "bb49f33944df9b69fb5171f3bf811bcf3e20fe35dddb9a8052234a49c1c01969"
+    },
+    "long39": {
+      "path": "runs/gspo-g32-recovery39-old-s95002-leader-native-frontier/16384",
+      "sha": "c3d465d875bf4a659ee6f0d3c735f7c16d7af74e58625520c00ff105565336f3"
+    },
+    "route39": {
+      "path": "runs/grpo-g4-route39-gap-close-128-s95002-elite-transfer/1024",
+      "sha": "8488f01a64f60bd6171877dc854b21c6f5a94ed582ced0481805870df7632a6b"
+    },
+    "two39": {
+      "path": "runs/grpo-g4-two39-both-16-s95002-elite-transfer/1024",
+      "sha": "92d0944cb875c80ac3a9030e884c578a7091b6af7ed35ff5d47605fd11d60fdf"
+    }
+  },
+  "device": "cuda",
+  "target": 50,
+  "budgets": [
+    4096,
+    16384,
+    32768,
+    49152,
+    65536
+  ],
+  "sizes": [
+    20,
+    40,
+    80,
+    160,
+    250
+  ],
+  "pilot": [
+    "side39",
+    "grpo",
+    4,
+    95002
+  ],
+  "pairs": [
+    [
+      "recovery39",
+      "gspo",
+      32,
+      95002
+    ],
+    [
+      "long39",
+      "gspo",
+      32,
+      95002
+    ],
+    [
+      "route39",
+      "grpo",
+      4,
+      95002
+    ],
+    [
+      "two39",
+      "grpo",
+      4,
+      95002
+    ],
+    [
+      "scratch",
+      "grpo",
+      4,
+      95002
+    ],
+    [
+      "side39",
+      "grpo",
+      4,
+      95003
+    ]
+  ],
+  "lr": 2.5e-05,
+  "temperature": 0.25,
+  "reward": "log-linear-exp",
+  "comparison": "Original 960 and balanced 1960. Three common native starts, five additional native or one per service skill, two within-training retries or native. Pilot also adds nested progression by band. Fresh Adam, G4 x16 or G32 x1. Cumulative commands at complete group boundaries.",
+  "validation": "200 separate skill checks. Advance with at least 43/50 and 8/10 per type. Separate unchanged E-0095 and dev E-0018. Stop at first independently reproduced 50/100 dev."
+}

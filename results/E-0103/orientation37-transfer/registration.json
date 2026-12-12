@@ -1,0 +1,36 @@
+{
+  "code": "b1b8c2d2fa19e4f6aaa2a99a97c1a57d2dd440ec656547b2ce30b9f2ad839d53",
+  "weights": "462eeceab9f60dbbdfc703e9108a7c7e55f676aef6730bcd3d0fbf375963bf05",
+  "replay": "da1568e38940f22403d5ae384ba4b51a6e49ae62cef031b20d403c335808914e",
+  "preparation": "67b111e70e18177863876f2fb8efd6a5df4936d796b10e64dbd54cd02c3001b4",
+  "common": "e73c433f1ae68e3efc3c243cbf8b4912abd7857fe59b39acd59a14b183b0e886",
+  "seed": 95002,
+  "device": "cuda",
+  "rates": [
+    2.5e-05,
+    6.25e-06
+  ],
+  "budgets": [
+    4096,
+    16384,
+    65536,
+    131072
+  ],
+  "comparison": {
+    "unrotated128": {
+      "before": 30,
+      "after": 37,
+      "shared": 29,
+      "gained": 8,
+      "lost": 1
+    },
+    "initial34": {
+      "before": 34,
+      "after": 37,
+      "shared": 33,
+      "gained": 4,
+      "lost": 1
+    }
+  },
+  "design": "Separate run from the preregistered held40 nomination. Take the 128-update preparation because it improved the allowed development metric from 34 to 37. Apply the established G4 x 16 real-rollout GRPO with fresh Adam at its ordinary or quarter rate. Keep 720 tasks, retry schedule, two epochs and four budgets. Check initial 16 tasks and every action before the first update across rates. For a setting that improves over its own 37 starting point, repeat both rates on seed+1 through the peak budget; stop on independently confirmed 50/100. Development has been used for selection. No score here establishes final-validation performance."
+}

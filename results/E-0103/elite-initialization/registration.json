@@ -1,0 +1,45 @@
+{
+  "seed": 95002,
+  "arms": [
+    "cold",
+    "warm"
+  ],
+  "initial_warm": "202c22b66375579dbbc29aaafed88c64b43e190bfd65131616d93e227e9105c1",
+  "data": "62fd9969681f4d47654ae2427bab5d9f71fd4153d13792d2fc5a0cd7455897f0",
+  "device": "cuda",
+  "lr": 0.0001,
+  "T": 0.25,
+  "steps": [
+    128,
+    512,
+    2048,
+    8192
+  ],
+  "batch": 96,
+  "driver": "47a2d3b4a6172477455e34d98e7739097703c7242b47e9d7ea38e657cf00de75",
+  "offline": "Supplementary return-weighted maximum likelihood on actions from one's own successful native interactions. Each minibatch samples family, map of that family, orientation and time uniformly, in that order. No expert or planner. This preparation is off-policy imitation of rewarded self-generated moves, not on-policy GRPO.",
+  "select": "Per initialization choose by wins on 40 held native training geometries, ties by d32, d16, lower update budget. Transfer only if winner native40>=5 or dev>=25. A preparatory snapshot alone does not count as GRPO success for this comparison.",
+  "online": {
+    "method": "grpo",
+    "group": 4,
+    "starts": 16,
+    "lr": 2.5e-05,
+    "epochs": 2,
+    "temperature": 0.25,
+    "budgets": [
+      16384,
+      65536,
+      131072
+    ],
+    "sampler": "same frozen 720-task family and retry-uniform course as 25/100",
+    "selection": "65f433708c17829de012ba6969bd81d618cd9ef1c4ccf897de3bd43c9347d9c4",
+    "rule": "Run eligible nominees to all three budgets; before stop, verify first qualifying online dev snapshot and its native commands."
+  },
+  "code": {
+    "elite_data.py": "7ac1a5358e729d82e72af182931f9a29a59730438ed113f9fa4f5e27737a055a",
+    "pooled_groups.py": "3eb07197acec3259c8544132efd714e4779f1973cef73076aa10eb41c20a3392",
+    "retry_course.py": "c5c1058ca09d65195d573177b8c29d1dda6abe6a3c97a3c3dd2ebd64ebc032a5",
+    "night.py": "fb6bea40f5f4cbcecbb6f9d196a522c2e0a13220f431d4a0e2edee9c48a3c039",
+    "objectives.py": "9f301d3b0bbbab39e4590b72fcba98e2ff9deb32de40895f1b067372716513a0"
+  }
+}

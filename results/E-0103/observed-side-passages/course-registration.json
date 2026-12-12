@@ -1,0 +1,22 @@
+{
+  "driver": "d8a4c6f419717c23789001a3b876dc16ac585e21a777c79756b91fcab4add27e",
+  "data": "38ce68a02f33ead55d725e13ad5e6968fc1e577f1e378758f83e190fc927ccc6",
+  "train": "23dfeee9cb62d63128651b23ee4748e9903c7f9987e11ced12d7f52c7a03f354",
+  "held": "f051772af21659fb780d4e3e1ce9fcc11f901603f23b2ca5b3e45d7b32d78bbf",
+  "native": "de3662ad388af196c493e6ebf2e8d51c5e0527d5ee32081e6e5ae178ef6b73e5",
+  "source": "462eeceab9f60dbbdfc703e9108a7c7e55f676aef6730bcd3d0fbf375963bf05",
+  "seed": 95002,
+  "device": "cuda",
+  "group": 4,
+  "starts": 16,
+  "lr": 2.5e-05,
+  "temperature": 0.25,
+  "epochs": 2,
+  "budgets": [
+    4096,
+    16384,
+    65536,
+    131072
+  ],
+  "design": "Keep only parents with at least three different widths and identical feasible length and witness return at all four widths. Original A, original B, all services and normal stocks. Same family/parent decks for 105 train; seven distinct held parents control a common cap for both varied orders. Per ten groups, six draw a chosen parent, two draw a normal native, one an earlier skill and one repeats a failure or draws a native. Native control always uses original width on the chosen parents. Shuffled and ordered each use every open width exactly once per complete per-parent cycle; ordered goes narrow to wide, shuffled uses a deterministic permutation independent of training RNG. Reset cycles only when the common cap changes. After each budget the ordered arm sets the next cap for BOTH variants, advance one if >=5/7 current and >=4/7 all easier, fall one if <=2/7 current. Record actual exposures at equal command budgets. Test all warm on 4096/16384/65536/131072. Run native control and best varied order cold through 65536; the best varied arm then sets their shared cap. Repeat highest warm varied point and native control on seed+1 through that budget if above source37 and matching native control. Always profile held40, stage100, dev100. No route, family or width inputs to the actor. Stop at authenticated original greedy dev50."
+}

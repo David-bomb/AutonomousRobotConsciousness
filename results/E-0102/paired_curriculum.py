@@ -43,7 +43,7 @@ def source_hashes():
              Path(sys.modules[BlindView.__module__].__file__)]
     inputs = ("E-0093/data/train.jsonl", "E-0095/data/train.jsonl", "E-0095/data/stage.jsonl",
               "E-0095/learning.py", "E-0095/runtime.py", "E-0095/series.py", "E-0099/sampling.py",
-              "E-0094/policy_impl.py", "E-0094/episodes.py", "E-0099/run.py", "E-0096/open_field.py",
+              "E-0094/policy_impl.py", "E-0094/episodes.py", "E-0099/run.py", "E-0098/study.py", "E-0096/open_field.py",
               "E-0096/compare.py", "E-0095/common.py", "E-0018/audit/audit_splits.py", "E-0100/open_stage.py")
     files.extend(HERE.parent / p for p in inputs)
     files.append(Path(sys.modules[course.previous.excess_penalty.__module__].__file__))
@@ -54,7 +54,7 @@ def source_hashes():
     return result
 
 
-def expected_registration():
+def expected_registration(*, before_sarsa_repair=False):
     original = HERE / "registration.json"
     registered = read(original)
     revision = HERE / "source-revision.json"
@@ -63,4 +63,9 @@ def expected_registration():
         if digest(original) != amendment["original_sha256"]:
             raise ValueError("Historical registration changed")
         registered["sources"].update(amendment["sources"])
+    if not before_sarsa_repair:
+        repair=read(HERE/"source-revision-v2.json")
+        if digest(revision)!=repair["previous"]:
+            raise ValueError("Previous E-0102 amendment changed")
+        registered["sources"].update(repair["sources"])
     return registered

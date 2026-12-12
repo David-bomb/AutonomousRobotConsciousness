@@ -1,0 +1,91 @@
+{
+  "code": "48f7fb9fff72f8bcc6a611e995bf7d331382119ed2ca6337e5e1b9148fc76662",
+  "original": "5b176fe7f16b32d1bcea4a3060afb2ce64c91b2ede19280b9a467d9d0557fc3e",
+  "outcome": "8401de68636186ddc4d36e212fa52fba864ee04e395746b1da4bf6eb78abbc79",
+  "reference": {
+    "grpo-16": {
+      "dev": 30,
+      "stage": 49,
+      "weights": "21ef75dccc529be861f70fd1f5b5530c86b801a549e64b5b369b066ae23f6858"
+    },
+    "llds-16": {
+      "dev": 29,
+      "stage": 49,
+      "weights": "a40d36d171801b15369c19ef34016e9c5767c7d2c00b86060f7cf63fc6cd0b34"
+    },
+    "sapo-16": {
+      "dev": 21,
+      "stage": 49,
+      "weights": "aa5f15b313b667aceab90ea777ed06654a2efdcf8681785462822bc345af5572"
+    },
+    "gspo-16": {
+      "dev": 29,
+      "stage": 49,
+      "weights": "185959fc3aca1d6be1100fb4377a58c09fd1e8b028b3fb9698b1ecd87ddd9458"
+    },
+    "dcpo-16": {
+      "dev": 22,
+      "stage": 49,
+      "weights": "029093be3a0bdd91c3a449c7b0d68a9a3e27b5940121f127387cbd85d5906f9a"
+    },
+    "dapo-16": {
+      "dev": 26,
+      "stage": 49,
+      "weights": "75527240f5ce320fae18c1ba3ee8435491457e2019c1a40c97e0ba01aa80ef91"
+    },
+    "grpo-32": {
+      "dev": 26,
+      "stage": 49,
+      "weights": "981c0af6db18a2333533bc59543ae082248f1817a3fcfc00408a56a853ea9569"
+    },
+    "llds-32": {
+      "dev": 27,
+      "stage": 49,
+      "weights": "d8efd0103dc184a0c64e16a618caaed2952e98deb64a233bf3fa8caa564eb734"
+    },
+    "sapo-32": {
+      "dev": 29,
+      "stage": 49,
+      "weights": "f53dc4fcdb95e00cdcce07ef5e0520bd2e531e40f0ff660da4163969bb80ed41"
+    },
+    "gspo-32": {
+      "dev": 25,
+      "stage": 49,
+      "weights": "db236d1997ffae5309c02c6f20cddcd52f03de94e2e5f9f78078e9877a3865e3"
+    },
+    "dcpo-32": {
+      "dev": 27,
+      "stage": 47,
+      "weights": "00a3cb44594587236a513ef91f120427c2cadf4863b257b2b8d0f910c6f9572a"
+    },
+    "dapo-32": {
+      "dev": 27,
+      "stage": 50,
+      "weights": "5623fc37b1dc6be02baf91998d13f93cb65feef644b75b1ce873e52469dd7bd1"
+    }
+  },
+  "weights": "ef553989adad6bc49eab7bdd51a97afaa8a98441559c5373a734d5df33ffac3a",
+  "check": "16100565ed819262b4e03da5f40de975acd5e833d92db01b015f1b8e3447fc8b",
+  "loss_checks": "4aa163636259e5e5eebd451a886f49ebdcd54bf84a96d0a7724f3f6a7f9878ca",
+  "seed": 95002,
+  "device": "cuda",
+  "group": [
+    16,
+    32
+  ],
+  "methods": [
+    "grpo",
+    "llds",
+    "sapo",
+    "gspo",
+    "dcpo",
+    "dapo"
+  ],
+  "budgets": [
+    65536,
+    131072,
+    262144
+  ],
+  "design": "For each original one-start GRPO/LLDS/SAPO/GSPO/DCPO/DAPO implementation and G16/G32, change only donor28 to donor34 with fresh Adam. Reuse exactly the prior train bank, immutable 28-calibrated priority strata, full native source resources, geometry decks, per-method update rule, T=.25, lr=.000025, and 65536-command budget. Repeat failures react to each policy. Both G values also run uniform native GRPO. Separately report final scores, gains from the starting score, and same-loss/size/budget differences against archived 28 donors.",
+  "extension": "At each G take best non-GRPO short and its GRPO directed and uniform controls to 131072 and 262144 if either directed score reaches 32 or its own matched 28 starting-weight short is beaten by at least three. If neither G qualifies, run best non-GRPO plus its two GRPO controls once to 131072. Check the winning non-GRPO method from scratch at both sizes against scratch GRPO, reusing byte-identical old cells. If a warm point exceeds 34, repeat its method and directed GRPO (uniform when winner is directed GRPO) on seed+1 through peak budget. A true verified native dev50 stops immediately."
+}

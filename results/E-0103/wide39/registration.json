@@ -1,0 +1,42 @@
+{
+  "code": "d0fcc0bff357f472358a7493ca1cccfbc4d7d1723e84686fa86fdcbc3f504b3c",
+  "files": {
+    "wide39_course.py": "d1c9129f153e1ca312b50463baab2d2aa6dc58c2e65f443c6cf63eeb107394a6",
+    "retry_course.py": "c5c1058ca09d65195d573177b8c29d1dda6abe6a3c97a3c3dd2ebd64ebc032a5",
+    "night.py": "4f1a69ad5e970b066dfa5faf2acf1b99873b1bd8686c8d7b178cff235b29db84",
+    "pooled_groups.py": "3eb07197acec3259c8544132efd714e4779f1973cef73076aa10eb41c20a3392",
+    "own_grpo_transfer.py": "e73c433f1ae68e3efc3c243cbf8b4912abd7857fe59b39acd59a14b183b0e886",
+    "greedy-retry/candidates.json": "6bc373ce62a447edba1e242af975b56bbb0c536f4472548cf421b759229cc7ea",
+    "family-frontier/train.json": "de3662ad388af196c493e6ebf2e8d51c5e0527d5ee32081e6e5ae178ef6b73e5",
+    "exposure39/result.json": "69cc815fd1a4461d76705d3c6fed4b7b9484f03940a976397be52384737b0edb"
+  },
+  "parents": {
+    "39": "3cd2f707d9e2cc31b965d483bdf2a35c4bff8f82375db105cea161d4f9524e43",
+    "38": "740149c9a5de8a6ea3e34fbe9403f3724324c5fda981866391401f83badeeae3"
+  },
+  "budgets": {
+    "39": [
+      1024,
+      4096,
+      16384,
+      65536
+    ],
+    "38": [
+      4096,
+      16384,
+      65536
+    ]
+  },
+  "methods": [
+    "reference",
+    "native",
+    "all"
+  ],
+  "seed": 95002,
+  "device": "cuda",
+  "lr": 2.5e-05,
+  "temperature": 0.25,
+  "group": 4,
+  "starts": 16,
+  "design": "Compare unchanged legacy G4x16 GRPO transfer from online39 and preparatory38 with two changes to the available pool. For every background draw advance exactly the same shadow 720-task sampler. Keep its family and band. Within that stratum draw without replacement from all released tasks using a separate RNG per family and band. The native arm replaces only original start draws (120 to 960, all 600 shorter starts unchanged); all widens all six bands. Same physical reward, Adam, freeze boundaries, eight-action public navigator, rotating old skills and own failed retries. Exact matching is by background slot; realized weak retries, commands per group, update counts and coverage can differ. The two expanded arms share a native stream within each seed. For each initialization keep both variants through 16384, then continue both to 65536. Compare to saved direct 39 and 38 controls at identical budgets. Repeat a best variant and matched source at seed+1 up to peak budget when >39 and above control, or gaining >=3 on at least two boundaries. Absolute release criterion remains 50 verified dev finishes by one frozen policy."
+}

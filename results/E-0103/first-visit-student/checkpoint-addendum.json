@@ -1,0 +1,7 @@
+{
+  "driver": "14690c1f85fafcfeaa338d572ecb47004c1b7db2420a3c9ba845ded3d9011a50",
+  "protocol": "e6911f146dcc8aeb9b2c089524aaff0eb05ac89aa40888e0fc78b7b731979a99",
+  "previous": "47a2d3b4a6172477455e34d98e7739097703c7242b47e9d7ea38e657cf00de75",
+  "trainer": "f9bd2560abcf63d17d6a8c453646dd66320e504d40595857fe4f7bf03e97d04d",
+  "design": "Persist the complete network, Adam, RNG, accumulated loss and physical optimizer-step counter at every frozen preparation budget, including step 32. The only change in the archived trainer is adding the end-of-budget condition. The three historical paired-policy preparation branches reached 32 without an Adam checkpoint and repeated those 32 updates to reach 128; account for 96 extra preparation updates, no additional native online commands."
+}

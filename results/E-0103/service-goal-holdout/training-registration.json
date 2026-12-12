@@ -1,0 +1,23 @@
+{
+  "driver": "8f194074ce416bc02f964406361f97e9e2dbddd6427cc9be4547900c3a35076f",
+  "baseline": "d43ef2764392e6a432b7f8dcc7e092ccf5d35c659d76b7e3520ffb71c4110ddf",
+  "pairs": "0fa3e2effb1581672834165ff1dbbcfb220308b3ad7441b081f9700c912c1b72",
+  "train": "0483921760ef010586c49fb48d4122846c91118551b1ae2646d86db99fa8d9eb",
+  "held": "4270200628b0c98824e3b8f11ecb955eadab09f6c47979f403854ea6cf39ab46",
+  "native": "de3662ad388af196c493e6ebf2e8d51c5e0527d5ee32081e6e5ae178ef6b73e5",
+  "donor": "ef553989adad6bc49eab7bdd51a97afaa8a98441559c5373a734d5df33ffac3a",
+  "device": "cuda",
+  "seed": 95002,
+  "T": 0.25,
+  "G": 4,
+  "starts": 16,
+  "epochs": 2,
+  "lr": 2.5e-05,
+  "budgets": [
+    16384,
+    65536,
+    131072,
+    262144
+  ],
+  "design": "Same family-balanced draws from the 78 training parents and 140 matched service-required pairs. In ten starts use six paired targets, two original goals, one earlier skill and one repeat of an observed failure or native fallback. Fixed arms use all safe-geodesic or all mandatory-detour tasks. Adaptive starts 3 hard of 6; after each frozen block use only the 17 independent held geometries: if safe wins >=8 use 5 hard if hard wins <= safe, otherwise 3. If safe wins <=3 use 1 hard; retain the fraction otherwise. Holdout comes from unseen geometries and no donor behavior was used to choose those goals. Same G4 pooled native GRPO, no privileged observations, no synthetic rewards. Compare each warm arm through 131072, then top at 131072 and safe control (adaptive if safe wins) to 262144. Stronger non-safe course from scratch through 131072. If a warm point surpasses 34, repeat its arm with safe (adaptive if safe wins) to its best budget at seed+1."
+}

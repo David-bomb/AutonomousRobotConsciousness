@@ -1,0 +1,1057 @@
+{
+  "stage_bank": "E-0095",
+  "stats": {
+    "s4-R": {
+      "cases": 5,
+      "success": 1,
+      "qualified": 1,
+      "any_seen_in_ordered_services": 1,
+      "visited_first_required": 1,
+      "reached_distinct_choice": 5,
+      "chose_toward_site": 1
+    },
+    "s4-F": {
+      "cases": 5,
+      "success": 0,
+      "qualified": 0,
+      "any_seen_in_ordered_services": 1,
+      "visited_first_required": 1,
+      "reached_distinct_choice": 5,
+      "chose_toward_site": 1
+    },
+    "s4-optional": {
+      "cases": 10,
+      "success": 10,
+      "qualified": 9,
+      "any_seen_in_ordered_services": 1
+    },
+    "s5-FR": {
+      "cases": 5,
+      "success": 0,
+      "qualified": 0,
+      "any_seen_in_ordered_services": 2,
+      "visited_first_required": 2,
+      "reached_distinct_choice": 5,
+      "chose_toward_site": 2
+    },
+    "s5-RF": {
+      "cases": 5,
+      "success": 0,
+      "qualified": 0,
+      "any_seen_in_ordered_services": 0,
+      "visited_first_required": 0,
+      "reached_distinct_choice": 5,
+      "chose_toward_site": 0
+    },
+    "s5-F": {
+      "cases": 5,
+      "success": 0,
+      "qualified": 0,
+      "any_seen_in_ordered_services": 0,
+      "visited_first_required": 0,
+      "reached_distinct_choice": 5,
+      "chose_toward_site": 0
+    },
+    "s5-R": {
+      "cases": 5,
+      "success": 0,
+      "qualified": 0,
+      "any_seen_in_ordered_services": 0,
+      "visited_first_required": 0,
+      "reached_distinct_choice": 5,
+      "chose_toward_site": 0
+    }
+  },
+  "choices": [
+    {
+      "name": "c95-stage-s4-014",
+      "step": 3,
+      "position": [
+        4,
+        3
+      ],
+      "window": [
+        "###",
+        "...",
+        "#.#"
+      ],
+      "delta": [
+        15,
+        0
+      ],
+      "distances": [
+        11,
+        2
+      ],
+      "previous": "Move.EAST",
+      "moved": true,
+      "chosen": "EAST",
+      "required": "R",
+      "nearer_site": [
+        "SOUTH"
+      ],
+      "nearer_goal": [
+        "EAST"
+      ],
+      "success": 0,
+      "services": ""
+    },
+    {
+      "name": "c95-stage-s4-013",
+      "step": 4,
+      "position": [
+        5,
+        17
+      ],
+      "window": [
+        "#.#",
+        "#..",
+        "#.#"
+      ],
+      "delta": [
+        0,
+        -15
+      ],
+      "distances": [
+        2,
+        11
+      ],
+      "previous": "Move.NORTH",
+      "moved": true,
+      "chosen": "NORTH",
+      "required": "F",
+      "nearer_site": [
+        "EAST"
+      ],
+      "nearer_goal": [
+        "NORTH"
+      ],
+      "success": 0,
+      "services": ""
+    },
+    {
+      "name": "c95-stage-s4-001",
+      "step": 3,
+      "position": [
+        5,
+        4
+      ],
+      "window": [
+        "#.#",
+        "...",
+        "###"
+      ],
+      "delta": [
+        14,
+        0
+      ],
+      "distances": [
+        4,
+        11
+      ],
+      "previous": "Move.EAST",
+      "moved": true,
+      "chosen": "EAST",
+      "required": "F",
+      "nearer_site": [
+        "NORTH"
+      ],
+      "nearer_goal": [
+        "EAST"
+      ],
+      "success": 0,
+      "services": ""
+    },
+    {
+      "name": "c95-stage-s4-006",
+      "step": 4,
+      "position": [
+        14,
+        3
+      ],
+      "window": [
+        "###",
+        "...",
+        "#.#"
+      ],
+      "delta": [
+        -14,
+        0
+      ],
+      "distances": [
+        10,
+        2
+      ],
+      "previous": "Move.WEST",
+      "moved": true,
+      "chosen": "WEST",
+      "required": "R",
+      "nearer_site": [
+        "SOUTH"
+      ],
+      "nearer_goal": [
+        "WEST"
+      ],
+      "success": 0,
+      "services": ""
+    },
+    {
+      "name": "c95-stage-s4-005",
+      "step": 4,
+      "position": [
+        4,
+        4
+      ],
+      "window": [
+        "#.#",
+        "..#",
+        "#.#"
+      ],
+      "delta": [
+        0,
+        19
+      ],
+      "distances": [
+        4,
+        12
+      ],
+      "previous": "Move.SOUTH",
+      "moved": true,
+      "chosen": "SOUTH",
+      "required": "F",
+      "nearer_site": [
+        "WEST"
+      ],
+      "nearer_goal": [
+        "SOUTH"
+      ],
+      "success": 0,
+      "services": ""
+    },
+    {
+      "name": "c95-stage-s4-002",
+      "step": 4,
+      "position": [
+        4,
+        5
+      ],
+      "window": [
+        "#.#",
+        "..#",
+        "#.#"
+      ],
+      "delta": [
+        0,
+        16
+      ],
+      "distances": [
+        11,
+        4
+      ],
+      "previous": "Move.SOUTH",
+      "moved": true,
+      "chosen": "SOUTH",
+      "required": "R",
+      "nearer_site": [
+        "WEST"
+      ],
+      "nearer_goal": [
+        "SOUTH"
+      ],
+      "success": 0,
+      "services": ""
+    },
+    {
+      "name": "c95-stage-s4-010",
+      "step": 5,
+      "position": [
+        4,
+        24
+      ],
+      "window": [
+        "#.#",
+        "..#",
+        "#.#"
+      ],
+      "delta": [
+        0,
+        -23
+      ],
+      "distances": [
+        7,
+        4
+      ],
+      "previous": "Move.NORTH",
+      "moved": true,
+      "chosen": "NORTH",
+      "required": "R",
+      "nearer_site": [
+        "WEST"
+      ],
+      "nearer_goal": [
+        "NORTH"
+      ],
+      "success": 0,
+      "services": ""
+    },
+    {
+      "name": "c95-stage-s4-009",
+      "step": 4,
+      "position": [
+        17,
+        2
+      ],
+      "window": [
+        "#.#",
+        "...",
+        "###"
+      ],
+      "delta": [
+        -14,
+        0
+      ],
+      "distances": [
+        2,
+        9
+      ],
+      "previous": "Move.WEST",
+      "moved": true,
+      "chosen": "NORTH",
+      "required": "F",
+      "nearer_site": [
+        "NORTH"
+      ],
+      "nearer_goal": [
+        "WEST"
+      ],
+      "success": 0,
+      "services": "F"
+    },
+    {
+      "name": "c95-stage-s5-001",
+      "step": 3,
+      "position": [
+        5,
+        2
+      ],
+      "window": [
+        "###",
+        "...",
+        "#.#"
+      ],
+      "delta": [
+        18,
+        0
+      ],
+      "distances": [
+        2,
+        11
+      ],
+      "previous": "Move.EAST",
+      "moved": true,
+      "chosen": "EAST",
+      "required": "F",
+      "nearer_site": [
+        "SOUTH"
+      ],
+      "nearer_goal": [
+        "EAST"
+      ],
+      "success": 0,
+      "services": ""
+    },
+    {
+      "name": "c95-stage-s5-002",
+      "step": 3,
+      "position": [
+        2,
+        5
+      ],
+      "window": [
+        "#.#",
+        "..#",
+        "#.#"
+      ],
+      "delta": [
+        0,
+        18
+      ],
+      "distances": [
+        11,
+        2
+      ],
+      "previous": "Move.SOUTH",
+      "moved": true,
+      "chosen": "SOUTH",
+      "required": "R",
+      "nearer_site": [
+        "WEST"
+      ],
+      "nearer_goal": [
+        "SOUTH"
+      ],
+      "success": 0,
+      "services": ""
+    },
+    {
+      "name": "c95-stage-s5-015",
+      "step": 3,
+      "position": [
+        2,
+        2
+      ],
+      "window": [
+        "#.#",
+        "..#",
+        "#.#"
+      ],
+      "delta": [
+        0,
+        13
+      ],
+      "distances": [
+        2,
+        15
+      ],
+      "previous": "Move.SOUTH",
+      "moved": true,
+      "chosen": "SOUTH",
+      "required": "F",
+      "nearer_site": [
+        "WEST"
+      ],
+      "nearer_goal": [
+        "SOUTH"
+      ],
+      "success": 0,
+      "services": ""
+    },
+    {
+      "name": "c95-stage-s5-007",
+      "step": 4,
+      "position": [
+        2,
+        21
+      ],
+      "window": [
+        "#.#",
+        "..#",
+        "#.#"
+      ],
+      "delta": [
+        0,
+        -18
+      ],
+      "distances": [
+        2,
+        9
+      ],
+      "previous": "Move.NORTH",
+      "moved": true,
+      "chosen": "NORTH",
+      "required": "F",
+      "nearer_site": [
+        "WEST"
+      ],
+      "nearer_goal": [
+        "NORTH"
+      ],
+      "success": 0,
+      "services": ""
+    },
+    {
+      "name": "c95-stage-s5-013",
+      "step": 4,
+      "position": [
+        2,
+        27
+      ],
+      "window": [
+        "#.#",
+        "..#",
+        "#.#"
+      ],
+      "delta": [
+        0,
+        -24
+      ],
+      "distances": [
+        2,
+        11
+      ],
+      "previous": "Move.NORTH",
+      "moved": true,
+      "chosen": "NORTH",
+      "required": "F",
+      "nearer_site": [
+        "WEST"
+      ],
+      "nearer_goal": [
+        "NORTH"
+      ],
+      "success": 0,
+      "services": ""
+    },
+    {
+      "name": "c95-stage-s5-019",
+      "step": 3,
+      "position": [
+        17,
+        3
+      ],
+      "window": [
+        "###",
+        "...",
+        "#.#"
+      ],
+      "delta": [
+        -16,
+        0
+      ],
+      "distances": [
+        3,
+        12
+      ],
+      "previous": "Move.WEST",
+      "moved": true,
+      "chosen": "WEST",
+      "required": "F",
+      "nearer_site": [
+        "SOUTH"
+      ],
+      "nearer_goal": [
+        "WEST"
+      ],
+      "success": 0,
+      "services": ""
+    },
+    {
+      "name": "c95-stage-s5-003",
+      "step": 3,
+      "position": [
+        19,
+        5
+      ],
+      "window": [
+        "###",
+        "...",
+        "#.#"
+      ],
+      "delta": [
+        -19,
+        0
+      ],
+      "distances": [
+        4,
+        12
+      ],
+      "previous": "Move.WEST",
+      "moved": true,
+      "chosen": "WEST",
+      "required": "F",
+      "nearer_site": [
+        "SOUTH"
+      ],
+      "nearer_goal": [
+        "WEST"
+      ],
+      "success": 0,
+      "services": ""
+    },
+    {
+      "name": "c95-stage-s5-004",
+      "step": 4,
+      "position": [
+        4,
+        23
+      ],
+      "window": [
+        "#.#",
+        "#..",
+        "#.#"
+      ],
+      "delta": [
+        0,
+        -20
+      ],
+      "distances": [
+        12,
+        2
+      ],
+      "previous": "Move.NORTH",
+      "moved": true,
+      "chosen": "NORTH",
+      "required": "R",
+      "nearer_site": [
+        "EAST"
+      ],
+      "nearer_goal": [
+        "NORTH"
+      ],
+      "success": 0,
+      "services": ""
+    },
+    {
+      "name": "c95-stage-s5-006",
+      "step": 3,
+      "position": [
+        27,
+        3
+      ],
+      "window": [
+        "#.#",
+        "...",
+        "###"
+      ],
+      "delta": [
+        -25,
+        0
+      ],
+      "distances": [
+        11,
+        3
+      ],
+      "previous": "Move.WEST",
+      "moved": true,
+      "chosen": "WEST",
+      "required": "R",
+      "nearer_site": [
+        "NORTH"
+      ],
+      "nearer_goal": [
+        "WEST"
+      ],
+      "success": 0,
+      "services": ""
+    },
+    {
+      "name": "c95-stage-s5-008",
+      "step": 4,
+      "position": [
+        3,
+        3
+      ],
+      "window": [
+        "#.#",
+        "...",
+        "###"
+      ],
+      "delta": [
+        24,
+        0
+      ],
+      "distances": [
+        14,
+        3
+      ],
+      "previous": "Move.EAST",
+      "moved": true,
+      "chosen": "EAST",
+      "required": "R",
+      "nearer_site": [
+        "NORTH"
+      ],
+      "nearer_goal": [
+        "EAST"
+      ],
+      "success": 0,
+      "services": ""
+    },
+    {
+      "name": "c95-stage-s5-010",
+      "step": 3,
+      "position": [
+        2,
+        25
+      ],
+      "window": [
+        "#.#",
+        "#..",
+        "#.#"
+      ],
+      "delta": [
+        0,
+        -25
+      ],
+      "distances": [
+        11,
+        4
+      ],
+      "previous": "Move.NORTH",
+      "moved": true,
+      "chosen": "NORTH",
+      "required": "R",
+      "nearer_site": [
+        "EAST"
+      ],
+      "nearer_goal": [
+        "NORTH"
+      ],
+      "success": 0,
+      "services": ""
+    },
+    {
+      "name": "c95-stage-s5-012",
+      "step": 3,
+      "position": [
+        4,
+        3
+      ],
+      "window": [
+        "#.#",
+        "..#",
+        "#.#"
+      ],
+      "delta": [
+        0,
+        13
+      ],
+      "distances": [
+        13,
+        4
+      ],
+      "previous": "Move.SOUTH",
+      "moved": true,
+      "chosen": "SOUTH",
+      "required": "R",
+      "nearer_site": [
+        "WEST"
+      ],
+      "nearer_goal": [
+        "SOUTH"
+      ],
+      "success": 0,
+      "services": ""
+    },
+    {
+      "name": "c95-stage-s5-017",
+      "step": 4,
+      "position": [
+        6,
+        2
+      ],
+      "window": [
+        "###",
+        "...",
+        "#.#"
+      ],
+      "delta": [
+        24,
+        0
+      ],
+      "distances": [
+        3,
+        9
+      ],
+      "previous": "Move.EAST",
+      "moved": true,
+      "chosen": "EAST",
+      "required": "F",
+      "nearer_site": [
+        "SOUTH"
+      ],
+      "nearer_goal": [
+        "EAST"
+      ],
+      "success": 0,
+      "services": ""
+    },
+    {
+      "name": "c95-stage-s5-018",
+      "step": 5,
+      "position": [
+        2,
+        6
+      ],
+      "window": [
+        "#.#",
+        "..#",
+        "#.#"
+      ],
+      "delta": [
+        0,
+        18
+      ],
+      "distances": [
+        9,
+        2
+      ],
+      "previous": "Move.SOUTH",
+      "moved": true,
+      "chosen": "SOUTH",
+      "required": "R",
+      "nearer_site": [
+        "WEST"
+      ],
+      "nearer_goal": [
+        "SOUTH"
+      ],
+      "success": 0,
+      "services": ""
+    },
+    {
+      "name": "c95-stage-s4-017",
+      "step": 5,
+      "position": [
+        5,
+        3
+      ],
+      "window": [
+        "###",
+        "...",
+        "#.#"
+      ],
+      "delta": [
+        23,
+        0
+      ],
+      "distances": [
+        3,
+        11
+      ],
+      "previous": "Move.EAST",
+      "moved": true,
+      "chosen": "EAST",
+      "required": "F",
+      "nearer_site": [
+        "SOUTH"
+      ],
+      "nearer_goal": [
+        "EAST"
+      ],
+      "success": 0,
+      "services": ""
+    },
+    {
+      "name": "c95-stage-s5-011",
+      "step": 5,
+      "position": [
+        7,
+        2
+      ],
+      "window": [
+        "###",
+        "...",
+        "#.#"
+      ],
+      "delta": [
+        21,
+        0
+      ],
+      "distances": [
+        4,
+        10
+      ],
+      "previous": "Move.EAST",
+      "moved": true,
+      "chosen": "EAST",
+      "required": "F",
+      "nearer_site": [
+        "SOUTH"
+      ],
+      "nearer_goal": [
+        "EAST"
+      ],
+      "success": 0,
+      "services": ""
+    },
+    {
+      "name": "c95-stage-s5-014",
+      "step": 4,
+      "position": [
+        3,
+        5
+      ],
+      "window": [
+        "###",
+        "...",
+        "#.#"
+      ],
+      "delta": [
+        22,
+        0
+      ],
+      "distances": [
+        13,
+        4
+      ],
+      "previous": "Move.EAST",
+      "moved": true,
+      "chosen": "EAST",
+      "required": "R",
+      "nearer_site": [
+        "SOUTH"
+      ],
+      "nearer_goal": [
+        "EAST"
+      ],
+      "success": 0,
+      "services": ""
+    },
+    {
+      "name": "c95-stage-s5-016",
+      "step": 5,
+      "position": [
+        14,
+        3
+      ],
+      "window": [
+        "#.#",
+        "...",
+        "###"
+      ],
+      "delta": [
+        -12,
+        0
+      ],
+      "distances": [
+        8,
+        3
+      ],
+      "previous": "Move.WEST",
+      "moved": true,
+      "chosen": "WEST",
+      "required": "R",
+      "nearer_site": [
+        "NORTH"
+      ],
+      "nearer_goal": [
+        "WEST"
+      ],
+      "success": 0,
+      "services": ""
+    },
+    {
+      "name": "c95-stage-s5-020",
+      "step": 5,
+      "position": [
+        4,
+        24
+      ],
+      "window": [
+        "#.#",
+        "..#",
+        "#.#"
+      ],
+      "delta": [
+        0,
+        -22
+      ],
+      "distances": [
+        10,
+        4
+      ],
+      "previous": "Move.NORTH",
+      "moved": true,
+      "chosen": "NORTH",
+      "required": "R",
+      "nearer_site": [
+        "WEST"
+      ],
+      "nearer_goal": [
+        "NORTH"
+      ],
+      "success": 0,
+      "services": ""
+    },
+    {
+      "name": "c95-stage-s5-009",
+      "step": 5,
+      "position": [
+        20,
+        2
+      ],
+      "window": [
+        "#.#",
+        "...",
+        "###"
+      ],
+      "delta": [
+        -18,
+        0
+      ],
+      "distances": [
+        2,
+        8
+      ],
+      "previous": "Move.WEST",
+      "moved": true,
+      "chosen": "NORTH",
+      "required": "F",
+      "nearer_site": [
+        "NORTH"
+      ],
+      "nearer_goal": [
+        "WEST"
+      ],
+      "success": 0,
+      "services": "F"
+    },
+    {
+      "name": "c95-stage-s5-005",
+      "step": 5,
+      "position": [
+        3,
+        6
+      ],
+      "window": [
+        "#.#",
+        "#..",
+        "#.#"
+      ],
+      "delta": [
+        0,
+        20
+      ],
+      "distances": [
+        4,
+        10
+      ],
+      "previous": "Move.SOUTH",
+      "moved": true,
+      "chosen": "EAST",
+      "required": "F",
+      "nearer_site": [
+        "EAST"
+      ],
+      "nearer_goal": [
+        "SOUTH"
+      ],
+      "success": 0,
+      "services": "F"
+    },
+    {
+      "name": "c95-stage-s4-018",
+      "step": 5,
+      "position": [
+        4,
+        4
+      ],
+      "window": [
+        "#.#",
+        "#..",
+        "#.#"
+      ],
+      "delta": [
+        0,
+        21
+      ],
+      "distances": [
+        9,
+        2
+      ],
+      "previous": "Move.SOUTH",
+      "moved": true,
+      "chosen": "EAST",
+      "required": "R",
+      "nearer_site": [
+        "EAST"
+      ],
+      "nearer_goal": [
+        "SOUTH"
+      ],
+      "success": 1,
+      "services": "R"
+    }
+  ]
+}

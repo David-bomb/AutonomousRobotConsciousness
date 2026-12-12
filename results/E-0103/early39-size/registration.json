@@ -1,0 +1,30 @@
+{
+  "code": "04bf63781daf1343b584336ec8304f9bf512e64d2faa4f4c8a45e8fab3a6b582",
+  "parents": "86b1cf514b4b0927e20ca4aecabd61721d28e64cf0072b93ca75927146dc8c54",
+  "reference": "4f6923759a9ee8304108caa45c406cf30ef7f1230001d25c9b29c0440251fdc0",
+  "source": "3cd2f707d9e2cc31b965d483bdf2a35c4bff8f82375db105cea161d4f9524e43",
+  "seed": 95002,
+  "device": "cuda",
+  "arms": [
+    "margin-native",
+    "margin-rotated",
+    "hard-rotated"
+  ],
+  "prep": [
+    16,
+    64,
+    128,
+    512,
+    2048
+  ],
+  "online": [
+    1024,
+    4096,
+    16384
+  ],
+  "trainer": "f9bd2560abcf63d17d6a8c453646dd66320e504d40595857fe4f7bf03e97d04d",
+  "sampler": "31c396e9d3c08fc981cff098972fd3d682ff390d7ed6d71742614b98bf604bd2",
+  "base": "979a97bf424cc50e2698d49baff25c5e7a0f8768e3a35cbaf6ec463676cfa96b",
+  "transfer": "e73c433f1ae68e3efc3c243cbf8b4912abd7857fe59b39acd59a14b183b0e886",
+  "design": "Compare the original 301 physically matched choice pairs with 485 train pairs. At each 96-input Adam update exactly retain the previous 48 free winning actions, 24 occupancy anchors, and for all 24 decision slots their class, family, and orientation. Conditional on those, independently replace a parent with a uniformly sampled new one with probability n_new/n_all. Therefore parents remain uniform within strata. Identical Adam .0001 from online GRPO 39, temperature .25, one return-weighted CE. Only volume changes within each paired arm. Same native margin, rotated margin and rotated one-hot as before. Assess native40/d32/d16 plus dev and stages at every cut. Nominate per arm by native40/d32/d16/earlier and one overall by dev/stage/earlier. For EVERY selected expanded arm and step, compare the exact 301 arm and step in G4x16 GRPO, fresh Adam .000025 through 1024,4096,16384 commands. Reuse earlier runs only at identical frozen boundaries and initial weights. Same direct 39 reference. If expanded exceeds 39 and both controls, repeat best such matched triple at seed+1 through that budget. Stop on verified online dev>=50. Greedy original view only."
+}

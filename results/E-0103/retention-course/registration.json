@@ -1,0 +1,27 @@
+{
+  "seed": 95002,
+  "origin": "E-0102 GRPO",
+  "loss": "unchanged GRPO",
+  "group": 4,
+  "lr": 0.0001,
+  "T": 0.25,
+  "epochs": 2,
+  "device": "cuda",
+  "control": "retry-greedy",
+  "budgets": [
+    65536,
+    131072,
+    262144
+  ],
+  "course": "3 recoverable errors, 2 newly lost donor wins, 1 retained donor win, 2 background, 1 old skill, 1 exact retry per 10 groups",
+  "empty_lost": "when no lost tasks are available, rehearse a prior donor win",
+  "source_train": "de3662ad388af196c493e6ebf2e8d51c5e0527d5ee32081e6e5ae178ef6b73e5",
+  "donor_labels": "6bc373ce62a447edba1e242af975b56bbb0c536f4472548cf421b759229cc7ea",
+  "code": {
+    "retention_course.py": "bdb11f401cfcda1d47fb702b912a1a9bac07ddd5e01981df8f8c4591d5b39705",
+    "retry_course.py": "c5c1058ca09d65195d573177b8c29d1dda6abe6a3c97a3c3dd2ebd64ebc032a5",
+    "night.py": "fb6bea40f5f4cbcecbb6f9d196a522c2e0a13220f431d4a0e2edee9c48a3c039",
+    "objectives.py": "9f301d3b0bbbab39e4590b72fcba98e2ff9deb32de40895f1b067372716513a0"
+  },
+  "extension": "if above donor 23 and matched targeted control, extend to 524288; repeat to best budget on seed+1"
+}

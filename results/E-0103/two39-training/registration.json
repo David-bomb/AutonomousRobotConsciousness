@@ -1,0 +1,28 @@
+{
+  "code": "f692a229ad942b780709d8358dabbf0cd4c30fc29b8734c4d4281dc4f230dae3",
+  "device": "cuda",
+  "seed": 95002,
+  "source": "3cd2f707d9e2cc31b965d483bdf2a35c4bff8f82375db105cea161d4f9524e43",
+  "data": "059d1f0cff46edb523ff7e15555e0f4fa5b9ba6682d1accec5dc2a90f0e25c8b",
+  "control": "286c95a80829b30c172606a9941bdf5abc177f0958b6890a62802ed1937dc161",
+  "prior": "04bf63781daf1343b584336ec8304f9bf512e64d2faa4f4c8a45e8fab3a6b582",
+  "trainer": "f9bd2560abcf63d17d6a8c453646dd66320e504d40595857fe4f7bf03e97d04d",
+  "transfer": "e73c433f1ae68e3efc3c243cbf8b4912abd7857fe59b39acd59a14b183b0e886",
+  "prep": [
+    16,
+    64,
+    128,
+    512,
+    2048
+  ],
+  "online": [
+    1024,
+    4096,
+    16384
+  ],
+  "arms": [
+    "first",
+    "both"
+  ],
+  "design": "Start with the exact expanded 485 hard-rotated sampler. Of 96 per update keep 48 self-wins, 24 anchors, 8 protective cases and all family choices. Among 16 helpful cases pair slots of one family in encounter order. With probability 1/2 for each available pair draw a new successful native trajectory of the same family. First: put only the earlier correction in the first slot and retain the standard 485 case in the second. Both: same first plus matching later action, same physical orientation, in second slot. Reference: unchanged 485 inputs. Thus only second-slot inputs differ between first and both. One return-weighted CE, native commands, fresh Adam .0001, T=.25. Nominate per arm on native40/d32/d16/earlier and one overall on dev/stage/earlier. For each distinct nominated step run both arms and exact 485 control out to same 1024/4096/16384 with standard G4x16 GRPO, fresh Adam .000025. Repeat the best triplet to peak at seed+1 if either exceeds 39 and 485 at matched budget. Stop only on verified online dev>=50 or operator."
+}

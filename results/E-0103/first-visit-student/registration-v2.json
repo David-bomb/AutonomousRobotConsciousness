@@ -1,0 +1,26 @@
+{
+  "driver": "5ede1ee8449f3c16cb7ff7eeda1b81ddfa5920b3e120aef5503ac6c6cb066dd2",
+  "forks": "e9a54ac10ac78c9ba1e3f4d9cd69d4ea534c21bd6b5b39193b43b973f0f3f5d7",
+  "general": "babb5d9a446366eba9d4b1493a58c7932a042d56da0ff20fee7b79dcea819f76",
+  "donor": "8cf83f382bd227cb4142423e3f3c76bf3d12b3f7b77b3944fa120e39e365b0a7",
+  "seed": 95002,
+  "device": "cuda",
+  "warm": true,
+  "steps": [
+    32,
+    128,
+    512,
+    2048
+  ],
+  "online": [
+    4096,
+    16384,
+    65536,
+    131072
+  ],
+  "base": "145de6ad887ad8098fed4f08198a07efb1c72ac5e8ee83c15c921d09b85d1b47",
+  "transfer": "e73c433f1ae68e3efc3c243cbf8b4912abd7857fe59b39acd59a14b183b0e886",
+  "design": "Same 48 observed successful moves from the original 500 maps, 24 ordinary one-view teacher distributions from all 960 native train starts, 24 first-occurrence decisions where the frozen teacher loses but at least one alternative first physical command finishes with its usual greedy continuation. Both branches use identical one-view input and sample indices. At correction points the control matches the teacher prior; treatment conditions the prior on actually winning commands, multiplying by their observed terminal returns before normalization. Conditional labels use only the native orientation with a certified physical continuation. No visit count, mask or test-time search. Same reward-weighted cross entropy, Adam .0001, T=.25 and frozen online28 start. Rank on native40/d32/d16/earlier budget, pass both into standard G4 GRPO.",
+  "first_registration": "05335015af45cadcdb0e3299795f52f08b2e1a00e14953a50450f4bd74eebc16",
+  "amendment": "The original preflight used stored integer 0/1 as NumPy indices. Cast them to a Boolean mask when checking support. The training targets already used the Boolean positive-return mask. No weights were trained beforehand."
+}

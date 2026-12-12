@@ -1,0 +1,24 @@
+{
+  "code": "a85df898add1b017754a7f80b7a3307bb5f3530cf241fbcf2d2736b4f2d93384",
+  "bank": "9e723ea5f6a853f7427f023cf02d3fcbcd06e1ace1e71554249b3302c20d6a82",
+  "additional": "3205a5a41e46e46c8fd56ffb505eb094b64e1b69d09e715fcac8303773947f71",
+  "train": "de3662ad388af196c493e6ebf2e8d51c5e0527d5ee32081e6e5ae178ef6b73e5",
+  "pack": "8e27288534dabe31a4d8fc3a29db2f3ef64e2dec13c8b35e3a7f54ba8bfbb349",
+  "trainer": "47a2d3b4a6172477455e34d98e7739097703c7242b47e9d7ea38e657cf00de75",
+  "weights": "ef553989adad6bc49eab7bdd51a97afaa8a98441559c5373a734d5df33ffac3a",
+  "seed": 95002,
+  "device": "cuda",
+  "prep": [
+    128,
+    512,
+    2048,
+    8192
+  ],
+  "online": [
+    4096,
+    16384,
+    65536,
+    131072
+  ],
+  "design": "Same online34, fresh Adam .0001, T=.25, 96 observed actions per return-weighted CE update. Freeze the same shortest complete original successful tape on every one of the baseline 703 geometries. Add one individually certified new native win on each of the 22 older failures from the completed nested rollout comparison. Compare old only, expanded uniform within family and expanded with a minimum 25% conditional share of those newly solvable maps in families that have them. Same family, old and new parent draws, orientation and relative position per sample across arms. No oversampling of families, validation parent or extra updates. Keep 40 held + stage100 + dev100 geometries excluded. Choose each nominee by held native40, d32, d16, lower effective update count; transfer every nominee to the same G4 16-start GRPO. Count CPU collection, preparation and gradient-bearing online commands separately."
+}

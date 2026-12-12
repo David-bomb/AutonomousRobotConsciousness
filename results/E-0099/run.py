@@ -8,7 +8,7 @@ HERE=Path(__file__).resolve().parent
 sys.path.insert(0,str(HERE.parent/"E-0098"))
 import probe
 from coverage_training import evalsets
-from study import CONFIG, E96, JOURNAL, digest, learning, lines, read, save, torch, trainer
+from study import CONFIG, E96, JOURNAL, digest, learning, lines, read, replay_plan, save, torch, trainer
 from open_field import create_map, excess_penalty
 from sampling import RetryDeck
 
@@ -66,10 +66,9 @@ def checked_save(path,value):
 
 
 def prepare():
-    ref=read(E96/"registration.json")
-    assert digest(E96/"train.jsonl")==ref["train"] and digest(E96/"stage.jsonl")==ref["stage"]
-    assert digest(E96/"open_field.py")==ref["sources"]["open_field.py"]
-    assert digest(BASE/"weights.pt")==read(BASE/"train-result.json")["weights_sha256"]
+    expected=replay_plan(HERE)
+    if digest(BASE/"weights.pt")!=read(BASE/"train-result.json")["weights_sha256"]:
+        raise ValueError("E-0099 initial weights changed")
     bank=lines(E96/"train.jsonl")
     old=[r for r in bank if r["tier"]==2]
     prior=[r for r in bank if r["tier"]==1][:16]
@@ -82,7 +81,8 @@ def prepare():
     fresh=extend([],100,val_shapes,99002,"fresh-val",occupied)
     assert train[:80]==old and len(set(r["name"] for r in train))==500
     for key,rows in (("train",train),("fresh-val",fresh)):
-        checked_save(HERE/f"{key}.json",rows)
+        if read(HERE/f"{key}.json")!=rows:
+            raise ValueError(f"E-0099 changed bank: {key}")
     sets["fresh100"]=fresh
     sets["train80"]=old
     for length in range(1,10):
@@ -95,7 +95,8 @@ def prepare():
               arms=ARMS,budget=trainer.BUDGET,config=CONFIG,gpu=torch.cuda.get_device_name(),
               train=digest(HERE/"train.json"),validation=digest(HERE/"fresh-val.json"),
               sets={k:[r["name"] for r in rows] for k,rows in sets.items()})
-    checked_save(HERE/"registration.json",plan)
+    if plan!=expected:
+        raise ValueError("E-0099 replay differs from its registration")
     return train,prior,sets
 
 
@@ -153,4 +154,10 @@ def run():
 
 
 if __name__=="__main__":
-    run()
+    if sys.argv[1:]==["--check"]:
+        prepare()
+        print("E-0099 replay inputs verified")
+    elif sys.argv[1:]:
+        sys.exit("Expected no arguments or --check")
+    else:
+        run()

@@ -1,0 +1,35 @@
+{
+  "origin": "distance24",
+  "parent": "runs/grpo-g4-grpo-s95002-family-fixed-r2/131072",
+  "weights": "f5c2cd73287a002b6bedd38057f3acd5f1a78aa72235543ae85fb73f89bdb295",
+  "parent_commands": 131081,
+  "parent_origin": "E-0102 GRPO",
+  "prior_cost": "E-0102 scratch b12 plus 131081 commands",
+  "replay": "239e0b386e29c2efd97c94a7ec1a685311d782cb0d3dfe0be0effc5275fb42a6",
+  "selection": "first independently replayed snapshot above 23",
+  "variants": [
+    "grpo",
+    "llds"
+  ],
+  "group": 32,
+  "seed": 95002,
+  "comparison": "same E-0102 mixed course, unchanged GRPO / LLDS loss",
+  "training": "9f5327a40d440c5feaab6ed8c02cb877101fffe9d84d195e2bdbcbaa8b167db5",
+  "device": "cuda",
+  "epochs": 2,
+  "lr": 0.0001,
+  "T": 0.25,
+  "optimizer": "fresh Adam",
+  "budgets": [
+    65536,
+    262144
+  ],
+  "extension": "run both short; if either retains at least 24, continue both to long and compare on seed+1 to the better budget of the best first-seed candidate",
+  "sources": {
+    "leader_transfer.py": "b84989bdaf17789003693e50ea4ac93d6803f8cea7f7f5399ea07aa19ea0a76a",
+    "night.py": "fb6bea40f5f4cbcecbb6f9d196a522c2e0a13220f431d4a0e2edee9c48a3c039",
+    "objectives.py": "9f301d3b0bbbab39e4590b72fcba98e2ff9deb32de40895f1b067372716513a0",
+    "measure.py": "a6f58122fe17837e1bd42b7449eeff58e87937b379df705a08434e4d1692f285",
+    "protocol.py": "858008ff0ec4fffb19adb1bdf566c42131d29e6d0da5deeb28492558c2978c89"
+  }
+}

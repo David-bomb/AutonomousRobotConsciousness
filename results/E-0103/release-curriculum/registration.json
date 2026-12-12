@@ -1,0 +1,31 @@
+{
+  "driver": "b553a58fa82ceccfef95a296f4882524dc27aae5279f82bf2710373d9d9215a2",
+  "tasks": "90b45d8981f2718a644440b35b9de99235c80a4f03387bd420db633a0938bf59",
+  "bank": "de3662ad388af196c493e6ebf2e8d51c5e0527d5ee32081e6e5ae178ef6b73e5",
+  "donor": "ef553989adad6bc49eab7bdd51a97afaa8a98441559c5373a734d5df33ffac3a",
+  "archive": "6780178dffca5170138f96c6b7e6018801c27c737c9081c6cece45ee38710427",
+  "common": {
+    "native_suffix_course.py": "614790622b559482332b39846ddb24299a7160c5260363e2f7ec67e7612ab40b",
+    "pooled_groups.py": "3eb07197acec3259c8544132efd714e4779f1973cef73076aa10eb41c20a3392",
+    "objectives.py": "9f301d3b0bbbab39e4590b72fcba98e2ff9deb32de40895f1b067372716513a0",
+    "night.py": "4f1a69ad5e970b066dfa5faf2acf1b99873b1bd8686c8d7b178cff235b29db84"
+  },
+  "device": "cuda",
+  "G": 4,
+  "starts": 16,
+  "seed": 95002,
+  "arms": [
+    "native",
+    "after",
+    "before",
+    "fade"
+  ],
+  "budgets": [
+    16384,
+    65536,
+    131072
+  ],
+  "lr": 2.5e-05,
+  "temperature": 0.25,
+  "design": "On the first witnessed prefix whose release actually rescued a failed native map, k-1 still fails and k finishes. Reserve one fifth of rescue parents per family from all updates in this study. Six groups in ten target training rescue parents; the other four are native draws, including a retry of a training failure. Compare original A, fixed release after k, fixed release just before k and progressively earlier release. Fade begins before k; after >=3/4 finishes advance one level toward A, after 0/4 fall back one level toward k. Levels are the positions before consecutive genuinely non-greedy actions. Original stocks, full memory, unchanged target B, and original reward/horizon in all arms. Only newly sampled steps enter GRPO. Count all warmup commands and measure every model from native A. Pair four warm arms at 16384/65536 new commands. Continue best intervention and native control to 131072. Repeat best intervention and native control from scratch to 65536. If a warm point beats 34, repeat winner plus control at new seed through peak budget. Diagnostics include full greedy native40 and counts on the reserved rescue parents from A and the two critical releases. Native greedy dev50 stops."
+}

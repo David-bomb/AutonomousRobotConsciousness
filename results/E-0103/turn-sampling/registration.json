@@ -1,0 +1,23 @@
+{
+  "driver": "54f37a2e16400241de94b7bbb124955c2cb4f8266ba17521d7af231f3a7ac0c0",
+  "profile": "b16a7f71990ea85cdf87ee85aa846d98a427ff1bf662c76d76122c350de630f6",
+  "bank": "50679bf00b86e667f8da6d86697cfae0f0abf229fb6a4ec827d2e10ffce74d4b",
+  "control": "4e209f77934c8c6051c3a21df6a7307ac6956c8ea0d575582890f292f4cf96cd",
+  "donor": "8cf83f382bd227cb4142423e3f3c76bf3d12b3f7b77b3944fa120e39e365b0a7",
+  "seed": 95002,
+  "transfer": "e73c433f1ae68e3efc3c243cbf8b4912abd7857fe59b39acd59a14b183b0e886",
+  "updates": [
+    128,
+    512,
+    2048,
+    8192
+  ],
+  "online": [
+    4096,
+    16384,
+    65536,
+    131072
+  ],
+  "device": "cuda",
+  "design": "Pair with the exact expanded 655-map arm in iterated-native. Same family, parent, physical orientation, original uniform timestamp, RNG and initialization. With independent probability 1/2 on parents with certified moved heading changes, replace the time by a uniform such turn on the same successful trajectory. Keep the actual reward-weighted action loss, fresh Adam, and uniform time everywhere else. Select by held native40, d32, d16, lower budget. Transfer both into the same G4 GRPO; reuse registered uniform control tapes."
+}
