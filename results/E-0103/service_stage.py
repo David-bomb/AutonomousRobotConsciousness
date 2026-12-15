@@ -17,6 +17,7 @@ PREP = HERE/"service-positive-preparation"
 DECISION = HERE/"greedy-retry/decisions/uniform-diagnostic.json"
 DESIGN = read(OUT/"design.json")
 TARGET = HERE/"verified-target.json"
+RELEASE = OUT/"first-turn-v2"
 
 
 def registration():
@@ -43,7 +44,7 @@ def resolve(tag):
         return None
     if tag in DESIGN["donors"]:
         folder = HERE/DESIGN["donors"][tag]
-        assert digest(folder/"weights.pt")==read(OUT/"registration.json")["donors"][tag]
+        assert digest(folder/"weights.pt")==read(RELEASE/"registration.json")["donors"][tag]
     else:
         assert tag in ("safe","hard")
         complete = read(PREP/"complete.json")
@@ -63,7 +64,7 @@ def config(spec, arm, budget, state, source):
         lesson=state[0], size=state[1], arm=arm, course="service-bridge", temperature=.25,
         starts_per_batch=WIDTH if g==4 else 1, learning_rate=DESIGN["lr"],
         selection_sha=digest(DECISION), selection_file=DECISION.name, source_weights=source,
-        family_bank=digest(HERE/"family-frontier/train.json"), study=digest(OUT/"registration.json"))
+        family_bank=digest(HERE/"family-frontier/train.json"), study=digest(RELEASE/"registration.json"))
 
 
 def initial(arm):
@@ -146,7 +147,7 @@ def compare(spec,arms,pool,rows,extra=False):
             return None
     if extra:
         # Keep longer comparisons separate from the common screening budget.
-        for _ in range(read(OUT/"registration.json")["max_additional_blocks"]):
+        for _ in range(read(RELEASE/"registration.json")["max_additional_blocks"]):
             last = log["expand"][-1]
             cfg = last["config"]
             skill = cfg["lesson"]
@@ -161,11 +162,12 @@ def compare(spec,arms,pool,rows,extra=False):
 def main():
     if TARGET.exists() or (OUT/"complete.json").exists():
         return
-    assert read(OUT/"registration.json")==registration()
-    check = read(OUT/"check.json")
-    assert check["registration"]==digest(OUT/"registration.json")
-    admission = read(OUT/"admission.json")
-    assert admission["check"]==digest(OUT/"check.json") and admission["registration"]==check["registration"]
+    assert read(RELEASE/"registration.json")==registration()
+    check = read(RELEASE/"check.json")
+    assert check["registration"]==digest(RELEASE/"registration.json")
+    admission = read(RELEASE/"admission.json")
+    assert admission["original"]==digest(OUT/"admission.json")
+    assert admission["check"]==digest(RELEASE/"check.json") and admission["registration"]==check["registration"]
     assert torch.cuda.is_available()
     torch.set_num_threads(1)
     pool = bank()

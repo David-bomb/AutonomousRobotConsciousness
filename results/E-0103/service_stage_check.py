@@ -6,9 +6,27 @@ from unittest.mock import patch
 import service_stage as t
 from service_stage_data import OUT, SIZES, bank, prepare
 from service_stage_schedule import Lessons
+from service_stage_metrics import branch_report
 from protocol import HERE, course, digest, read
 from retry_course import RetrySchedule
 from runtime import passed
+
+
+def first_decision(pool):
+    row=next(x for x in pool["4"] if x["name"]=="c95-train-s4-001")
+    ride=course.CourseRide(row)
+    for action in "111000222"+"1"*20:
+        ride.step(int(action))
+    tape=ride.record()
+    assert tape["success"] and tape["services"]=="F" and tape["steps"]==29
+    fields=("reached","decisions","first_turn","turned")
+    # Prefixes isolate the counter. Only the complete ride is a simulator outcome.
+    cases=[(tape["commands"],(1,1,1,1)),("11",(0,0,0,0)),("111",(1,0,0,0)),
+           ("111130",(1,1,0,1)),("11120",(1,1,0,1)),("111020",(1,1,1,1))]
+    for actions,expected in cases:
+        out=branch_report([row],{row["name"]:dict(tape,commands=actions)})
+        assert tuple(out.get(k,0) for k in fields)==expected, (actions,out)
+    return dict(training_example=tape,fields=fields,cases=cases)
 
 
 def check():
@@ -24,7 +42,15 @@ def check():
         folder = HERE/t.DESIGN["donors"][name]
         report = t.skills(read(folder/"stage/rides.json"))
         assert sum(g["qualified"] for g in report["groups"].values())==sum(read(folder/"summary.json")["skills"][3:5])
-    course.register(OUT/"registration.json",spec)
+    prior=read(OUT/"registration.json")
+    assert digest(OUT/"registration.json")==read(OUT/"admission.json")["registration"]
+    changed={k for k,v in prior["files"].items() if spec["files"][k]!=v}
+    assert changed=={"service_stage.py","service_stage_metrics.py","service_stage_check.py"}
+    assert dict(spec,files=prior["files"])==prior and set(spec["files"])==set(prior["files"])
+    for name in changed:
+        assert digest(OUT/"first-turn-v1"/(name+".orig"))==prior["files"][name]
+    t.RELEASE.mkdir(exist_ok=True)
+    course.register(t.RELEASE/"registration.json",spec)
     pilot = t.DESIGN["screen"]
     arms = [t.DESIGN["baseline"],*t.DESIGN["variants"]]
     keys = set()
@@ -102,10 +128,15 @@ def check():
     assert t.advance("staged",("4",20),{"4":True,"5":False})==("5",20)
     assert t.advance("expand",("5",180),{"4":True,"5":True})==("mixed",0)
     assert t.advance("expand",("5",40),{"4":False,"5":True})==("4",20)
-    report = dict(registration=digest(OUT/"registration.json"),training=False,draws=sum(counts.values()),
+    report = dict(registration=digest(t.RELEASE/"registration.json"),training=False,draws=sum(counts.values()),
         by_type=dict(counts),paired_rehearsal=0.3,pilot=len(arms),pairs=len(t.DESIGN["pairs"]),
         distinct_possible_branch_keys=len(keys),donors_verified=list(spec["donors"]),pending_nominees=["safe","hard"],
         old_tapes_checked=6,verified_sizes=SIZES,ordinary_matches_reference=True,checkpoint_restore=True,
         identical_cycle_multisets=True,stop_after_target=True)
-    course.register(OUT/"check.json",report)
+    assert dict(report,registration=digest(OUT/"registration.json"))==read(OUT/"check.json")
+    report["first_decision"]=first_decision(pool)
+    course.register(t.RELEASE/"check.json",report)
+    course.register(t.RELEASE/"admission.json",dict(original=digest(OUT/"admission.json"),
+        registration=report["registration"],check=digest(t.RELEASE/"check.json"),changed=sorted(changed),
+        date="2026-12-13",reason="Count the first command at a junction separately from arrival. No selection change."))
     print("Service schedule checked",report["draws"],"draws,",report["pairs"],"pairs",flush=True)

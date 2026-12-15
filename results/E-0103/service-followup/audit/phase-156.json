@@ -1,0 +1,591 @@
+{
+  "code": "3d3b73d6c2e8fccfcad820d163f0534888d90e4f2bf01e5d41dde1446554abc2",
+  "checks": "24f020a4d88817e349c0805a8b2adf9ead67290022ff5500cf22a8819e412744",
+  "phase": 156,
+  "start": "2026-12-13T21:52:11.272181+00:00",
+  "end": "2026-12-13T22:03:09.479103+00:00",
+  "admission": "76ec0ee8856d17ca22ac3266ea1b3cb0646ab2fd651cc45c4075caf96314029d",
+  "marker": "0827365977082d8b8b47b5e9e248f8637480f9ce2c3a550469120d1a4d94f718",
+  "best_online_dev": 48,
+  "points": {
+    "runs/grpo-g4-angleonline48-failure-plain-t5-s95002-angleonline48/2048": {
+      "weights": "b0d5baea20dac7851da795362d0be9ed45a9a82da647ba9321920d98d1d51a36",
+      "dev": 48,
+      "stage": 52,
+      "online": true,
+      "tapes": {
+        "dev": "39d5302df0d259a42c5dc13793fe4368b8b83ec24010aa26bc66d9509c565bbc",
+        "stage": "d16a2a3847888c628306eb20fcb6417621d70b06ebe1ceb49f95b48a3395ff39"
+      },
+      "mean_return": 0.3954733708151603,
+      "commands_verified": 7721
+    },
+    "runs/grpo-g4-angleonline48-failure-slow-t5-s95002-angleonline48/2048": {
+      "weights": "070830abb95db51bbc645bd78c8e7a80a1dece1f2cf152593eaaf6d8b06f8d2f",
+      "dev": 46,
+      "stage": 53,
+      "online": true,
+      "tapes": {
+        "dev": "f9d12647d7e290144ce1c6d112c9b47263ee5a4f26404b1228ce9611401dc64f",
+        "stage": "3601a03a81e2bf20c9a0758efe6463b1d4a7f445fe1f04969fb9ac5250df199f"
+      },
+      "mean_return": 0.3954733708151603
+    },
+    "runs/grpo-g4-angleonline48-failure-fast-t5-s95002-angleonline48/2048": {
+      "weights": "227c8bed45d89588d9d7a5e62d5bcee4941fe9b2edbf140f647f672628fffa36",
+      "dev": 45,
+      "stage": 53,
+      "online": true,
+      "tapes": {
+        "dev": "967f849d725687db0d61b35fa8889491dbc38cc8e1176954f6ca50e33f66bac6",
+        "stage": "5b26d99140cf2de8b94aef135bb915c7e08ad6cf87591b43185a16cc38680b4d"
+      },
+      "mean_return": 0.3954733708151603
+    },
+    "runs/grpo-g4-angleonline48-rescue-plain-t5-s95002-angleonline48/2048": {
+      "weights": "724c8a6d7948fa22c5f0d1545b10a56d9363b38409afe8559b010c16e198a48c",
+      "dev": 47,
+      "stage": 53,
+      "online": true,
+      "tapes": {
+        "dev": "654059ff0bf73c40a19c0bcf52acb867bcf2eb7845700f7f11bb42bffdbf730a",
+        "stage": "3601a03a81e2bf20c9a0758efe6463b1d4a7f445fe1f04969fb9ac5250df199f"
+      },
+      "mean_return": 0.5243795500974355
+    },
+    "runs/grpo-g4-angleonline48-rescue-slow-t5-s95002-angleonline48/2048": {
+      "weights": "b07dbbd4e6e6adb0dbca798dc3a8695673ae23e7be51abc8361a6c6db4089827",
+      "dev": 47,
+      "stage": 53,
+      "online": true,
+      "tapes": {
+        "dev": "a8d6a741289bde36c48996608acc1724f84ce1a16b97269865935f525c701c9f",
+        "stage": "81a0f511a45d7c3c87b552f47b5c38d04eb96d2266e6f058a8fc126b83be6bac"
+      },
+      "mean_return": 0.5243795500974355
+    },
+    "runs/grpo-g4-angleonline48-rescue-fast-t5-s95002-angleonline48/2048": {
+      "weights": "177b6ed9b7d7b88cdaafc8dfb9423f2d9799c9298fa259e64531abff5a0c5b57",
+      "dev": 45,
+      "stage": 53,
+      "online": true,
+      "tapes": {
+        "dev": "8bf2efbb56c98470aa6e1e843e2399cf50e2d672eb8c347d2947c2c5e5c98949",
+        "stage": "81a0f511a45d7c3c87b552f47b5c38d04eb96d2266e6f058a8fc126b83be6bac"
+      },
+      "mean_return": 0.5243795500974355
+    },
+    "runs/grpo-g4-angleonline48-close-plain-t5-s95002-angleonline48/2048": {
+      "weights": "7036e042eb394427a42eaf54c26adf8372a6fb60519dd1a6d60951a709e1013f",
+      "dev": 46,
+      "stage": 52,
+      "online": true,
+      "tapes": {
+        "dev": "3d8d09ceb3b5b932a3dd137da6edbf643739161b597d7c788809fb43e111ae01",
+        "stage": "70febaf3f1fdba4e87e3ba0a204cbe4d4f628866dc8bb5abb3a6a27b0e6b7e79"
+      },
+      "mean_return": 0.49914465242559314
+    },
+    "runs/grpo-g4-angleonline48-close-slow-t5-s95002-angleonline48/2048": {
+      "weights": "bca707413790f5aab5e3387439b4229bcf3bd6a69d1b531513e64025a5734ce5",
+      "dev": 47,
+      "stage": 53,
+      "online": true,
+      "tapes": {
+        "dev": "e00cfded122bde469db4c9a611b8255a247cfe01994c6b7f80dd43b171ece72c",
+        "stage": "3601a03a81e2bf20c9a0758efe6463b1d4a7f445fe1f04969fb9ac5250df199f"
+      },
+      "mean_return": 0.49914465242559314
+    },
+    "runs/grpo-g4-angleonline48-close-fast-t5-s95002-angleonline48/2048": {
+      "weights": "90c214e1ba42ff01e9215ce054dab462d5a123b4dbe16f95b257641b3be29607",
+      "dev": 47,
+      "stage": 53,
+      "online": true,
+      "tapes": {
+        "dev": "565b86e22e80b3cf83edb62bb321de4e1c8161dad747af318dc627d240228df7",
+        "stage": "175ede01e355469266f6cc8680e8d1a668e134d1c31a1178dfa2a0775b763ee4"
+      },
+      "mean_return": 0.49914465242559314
+    },
+    "runs/grpo-g4-angleonline48-failure-plain-t25-s95002-angleonline48/2048": {
+      "weights": "39c398524af6f9085390e963fc67412037de3f2e954560a966268cecc509ef76",
+      "dev": 47,
+      "stage": 52,
+      "online": true,
+      "tapes": {
+        "dev": "94901ef172dd9b931e8b1d71a1f0e4b057f209bb6a7e443ee8cb8a3928253cb4",
+        "stage": "70febaf3f1fdba4e87e3ba0a204cbe4d4f628866dc8bb5abb3a6a27b0e6b7e79"
+      },
+      "mean_return": 0.3531873856743679
+    },
+    "runs/grpo-g4-angleonline48-failure-slow-t25-s95002-angleonline48/2048": {
+      "weights": "06c79d07348ef42c1fbf8b414e75de3cca8946181151128b0e500c459ce5cf82",
+      "dev": 48,
+      "stage": 53,
+      "online": true,
+      "tapes": {
+        "dev": "4bd816f7329f0cdacd210c8e0b4a1e0861d685021b10728557d0bb571f11c185",
+        "stage": "3601a03a81e2bf20c9a0758efe6463b1d4a7f445fe1f04969fb9ac5250df199f"
+      },
+      "mean_return": 0.3531873856743679,
+      "commands_verified": 16454
+    },
+    "runs/grpo-g4-angleonline48-failure-fast-t25-s95002-angleonline48/2048": {
+      "weights": "a1483ac5ac93783701584a9afd42eb6428f7dcd037397c651d1242113e27d12d",
+      "dev": 48,
+      "stage": 53,
+      "online": true,
+      "tapes": {
+        "dev": "85820fd2dc4074884b109b33790a521c74c3ac4360617302f21ece3d59bde392",
+        "stage": "3601a03a81e2bf20c9a0758efe6463b1d4a7f445fe1f04969fb9ac5250df199f"
+      },
+      "mean_return": 0.3531873856743679,
+      "commands_verified": 16454
+    },
+    "runs/grpo-g4-angleonline48-rescue-plain-t25-s95002-angleonline48/2048": {
+      "weights": "bfe9b62c5c1d0b529bdd031330b2a8ba049945765c65c8044388930c40af3fa4",
+      "dev": 48,
+      "stage": 52,
+      "online": true,
+      "tapes": {
+        "dev": "9545ad18fe37a6db589e601f073711d1f67669880488642e91d16c8f4dcdb822",
+        "stage": "d16a2a3847888c628306eb20fcb6417621d70b06ebe1ceb49f95b48a3395ff39"
+      },
+      "mean_return": 0.4659923910690639,
+      "commands_verified": 7721
+    },
+    "runs/grpo-g4-angleonline48-rescue-slow-t25-s95002-angleonline48/2048": {
+      "weights": "40c5c175e162201f5c6ce3a588a896bb0072f44135d9c93e489541daa6919e36",
+      "dev": 47,
+      "stage": 53,
+      "online": true,
+      "tapes": {
+        "dev": "bcccd566adb0d42dcd297f377d29240f798fde64ee1e030c863ba37ae09e9b09",
+        "stage": "3601a03a81e2bf20c9a0758efe6463b1d4a7f445fe1f04969fb9ac5250df199f"
+      },
+      "mean_return": 0.4659923910690639
+    },
+    "runs/grpo-g4-angleonline48-rescue-fast-t25-s95002-angleonline48/2048": {
+      "weights": "575310d9e36830bbc213926b63afeb5cfdf07503502e45bf3f9f8bc9cbb3220b",
+      "dev": 46,
+      "stage": 53,
+      "online": true,
+      "tapes": {
+        "dev": "b5f4b985b2303a13e28dd0f98c28fa657a76469f7220a109025c2699cbf921d9",
+        "stage": "3601a03a81e2bf20c9a0758efe6463b1d4a7f445fe1f04969fb9ac5250df199f"
+      },
+      "mean_return": 0.4659923910690639
+    },
+    "runs/grpo-g4-angleonline48-close-plain-t25-s95002-angleonline48/2048": {
+      "weights": "971698eaaca713de833cd61bc836785ae282ad496d63542c952e2cddfa2d0485",
+      "dev": 47,
+      "stage": 52,
+      "online": true,
+      "tapes": {
+        "dev": "bcccd566adb0d42dcd297f377d29240f798fde64ee1e030c863ba37ae09e9b09",
+        "stage": "d16a2a3847888c628306eb20fcb6417621d70b06ebe1ceb49f95b48a3395ff39"
+      },
+      "mean_return": 0.3492747861849932
+    },
+    "runs/grpo-g4-angleonline48-close-slow-t25-s95002-angleonline48/2048": {
+      "weights": "397b109371b3762d63716e2c3a02c9f20d2289786dcf9c4fc489e5358ed18d43",
+      "dev": 48,
+      "stage": 53,
+      "online": true,
+      "tapes": {
+        "dev": "2f3df6195aebfbe90f004b26f42567ad9b0280f3a6946c57b10718a088505d7d",
+        "stage": "3601a03a81e2bf20c9a0758efe6463b1d4a7f445fe1f04969fb9ac5250df199f"
+      },
+      "mean_return": 0.3492747861849932,
+      "commands_verified": 16454
+    },
+    "runs/grpo-g4-angleonline48-close-fast-t25-s95002-angleonline48/2048": {
+      "weights": "417d6db7c50b332e1403eb226100d0d779895fc852175e590132541ad7d37077",
+      "dev": 43,
+      "stage": 52,
+      "online": true,
+      "tapes": {
+        "dev": "feb92a3ca86e73f3237b916ac50ffce3c592de97bf54563bdf5803ccd40ff715",
+        "stage": "d16a2a3847888c628306eb20fcb6417621d70b06ebe1ceb49f95b48a3395ff39"
+      },
+      "mean_return": 0.3492747861849932
+    },
+    "runs/grpo-g4-angleonline48-failure-plain-t5-s95002-angleonline48/8192": {
+      "weights": "a76a3c84a438d8e8b239d0ba5e7c7d38261cedb6fab6a2810814a014af73ca15",
+      "dev": 47,
+      "stage": 52,
+      "online": true,
+      "tapes": {
+        "dev": "17351e0d0479e299a2894cc74f78173f2e21923aabd0d73576fd62a9654e1fc3",
+        "stage": "70febaf3f1fdba4e87e3ba0a204cbe4d4f628866dc8bb5abb3a6a27b0e6b7e79"
+      },
+      "mean_return": 0.4564087954597365
+    },
+    "runs/grpo-g4-angleonline48-failure-slow-t5-s95002-angleonline48/8192": {
+      "weights": "e7b61ce1249e6a85654615df6ba4309ea5b23e606b7182597c1003bb6fc20053",
+      "dev": 47,
+      "stage": 53,
+      "online": true,
+      "tapes": {
+        "dev": "ea2836f0d0c8aac153faa02003b37dea4b201f70d72c7649206a8913439d6522",
+        "stage": "81a0f511a45d7c3c87b552f47b5c38d04eb96d2266e6f058a8fc126b83be6bac"
+      },
+      "mean_return": 0.4564087954597365
+    },
+    "runs/grpo-g4-angleonline48-failure-fast-t5-s95002-angleonline48/8192": {
+      "weights": "cd4b3f67b446c6ddc2f5c5cff9c08012fab37bee5ef111f0fff675c783fcd132",
+      "dev": 45,
+      "stage": 53,
+      "online": true,
+      "tapes": {
+        "dev": "5dc8d79aa1b932a23de68087e3da3f17507f291eb38413f2d422c2573e235c23",
+        "stage": "d85fa38de8776718b9d7d4fc8c7105b32b5b5d7e1fec52c8706da4bb784660e8"
+      },
+      "mean_return": 0.4118118690576617
+    },
+    "runs/grpo-g4-angleonline48-rescue-plain-t5-s95002-angleonline48/8192": {
+      "weights": "9088b0c50f73f62982db248b2ebd54daa80d330dc031664eda752e07f97d80f4",
+      "dev": 47,
+      "stage": 53,
+      "online": true,
+      "tapes": {
+        "dev": "ff9f2f2368aa8cb3b54d9c00dbe061e7dba9c3851eb8a9d3849faba8334c01f8",
+        "stage": "3601a03a81e2bf20c9a0758efe6463b1d4a7f445fe1f04969fb9ac5250df199f"
+      },
+      "mean_return": 0.5178197915348395
+    },
+    "runs/grpo-g4-angleonline48-rescue-slow-t5-s95002-angleonline48/8192": {
+      "weights": "99729d10578fd25d81f5071ebb3a0b534507e0c80252c962e7fd1e6db3221778",
+      "dev": 45,
+      "stage": 53,
+      "online": true,
+      "tapes": {
+        "dev": "eb0d5a427bc5cd65f3b127873f57bfc2a47126a6ad2e63b04151dcdfbd14271a",
+        "stage": "81a0f511a45d7c3c87b552f47b5c38d04eb96d2266e6f058a8fc126b83be6bac"
+      },
+      "mean_return": 0.5317240484276272
+    },
+    "runs/grpo-g4-angleonline48-rescue-fast-t5-s95002-angleonline48/8192": {
+      "weights": "c775ce41c787987d4b0be8e41c1647b165987714d35348f40b450d7ed25ed803",
+      "dev": 43,
+      "stage": 53,
+      "online": true,
+      "tapes": {
+        "dev": "d3e258b7cc9afaff0fe2b60e032608fd46450986bfbe4c06ed6d90e6c7838a20",
+        "stage": "81a0f511a45d7c3c87b552f47b5c38d04eb96d2266e6f058a8fc126b83be6bac"
+      },
+      "mean_return": 0.5391767224092924
+    },
+    "runs/grpo-g4-angleonline48-close-plain-t5-s95002-angleonline48/8192": {
+      "weights": "86dc8c04f2c362e9415167e3c3956d6c49eeba7fb4811b8824ed45452ef3e448",
+      "dev": 46,
+      "stage": 52,
+      "online": true,
+      "tapes": {
+        "dev": "a17877ab6f6c9dc3197e49883a979e117a51899f23d6265f887f8527ff9b722b",
+        "stage": "70febaf3f1fdba4e87e3ba0a204cbe4d4f628866dc8bb5abb3a6a27b0e6b7e79"
+      },
+      "mean_return": 0.5899487720392378
+    },
+    "runs/grpo-g4-angleonline48-close-slow-t5-s95002-angleonline48/8192": {
+      "weights": "0784ba035ab6b72e027fd6a346604344e0e30832dbb508bfd251a1af2dca24bc",
+      "dev": 48,
+      "stage": 53,
+      "online": true,
+      "tapes": {
+        "dev": "478a7e1bdc767f1569ef134c1f1dd1c4b7fb590cda34d80587887c8a5bc28976",
+        "stage": "3601a03a81e2bf20c9a0758efe6463b1d4a7f445fe1f04969fb9ac5250df199f"
+      },
+      "mean_return": 0.6074338569159388,
+      "commands_verified": 16456
+    },
+    "runs/grpo-g4-angleonline48-close-fast-t5-s95002-angleonline48/8192": {
+      "weights": "990d54c0df24674743c6d084c7021c1d37181a2edba043f683ab8c7a758f4219",
+      "dev": 47,
+      "stage": 53,
+      "online": true,
+      "tapes": {
+        "dev": "f761ebaf5c66114167cd97f1df6d2cb44971e1190d2b7e239bdfd4a5fdb60bab",
+        "stage": "81a0f511a45d7c3c87b552f47b5c38d04eb96d2266e6f058a8fc126b83be6bac"
+      },
+      "mean_return": 0.5382725723561603
+    },
+    "runs/grpo-g4-angleonline48-failure-plain-t25-s95002-angleonline48/8192": {
+      "weights": "8c1dfc0d8dd6b478c08c044d32add3be2dbbdf3a8528b5727af48c7e75e93437",
+      "dev": 47,
+      "stage": 52,
+      "online": true,
+      "tapes": {
+        "dev": "9f4f26963d19c7ae264a3eb8ab839d84dfa1c3f8bb8135b60181f5c5faa69820",
+        "stage": "70febaf3f1fdba4e87e3ba0a204cbe4d4f628866dc8bb5abb3a6a27b0e6b7e79"
+      },
+      "mean_return": 0.3807397873653333
+    },
+    "runs/grpo-g4-angleonline48-failure-slow-t25-s95002-angleonline48/8192": {
+      "weights": "a71668eaa54481f6e2d31d4aaf465de9b74db2f7fd4b67bb9ee0f96d243c85e1",
+      "dev": 47,
+      "stage": 53,
+      "online": true,
+      "tapes": {
+        "dev": "ee27261f6d37a6e1ad2682adfea36043d48c8c14608993ae3745d9f5218bf1ac",
+        "stage": "3601a03a81e2bf20c9a0758efe6463b1d4a7f445fe1f04969fb9ac5250df199f"
+      },
+      "mean_return": 0.40192491942076697
+    },
+    "runs/grpo-g4-angleonline48-failure-fast-t25-s95002-angleonline48/8192": {
+      "weights": "02f2f258f0aeb22a02147a7ca2440c39e0258d06177a46a84404d999cf2b24fc",
+      "dev": 44,
+      "stage": 51,
+      "online": true,
+      "tapes": {
+        "dev": "11dd29476901a911f848618ecd04680a4152923751b0167acb143e0f1cd40789",
+        "stage": "416bc682e9f8a1869c6d74c98583c2a6dd8a0a6b1219f016c0eaaaa2b1ec661f"
+      },
+      "mean_return": 0.3116362232723576
+    },
+    "runs/grpo-g4-angleonline48-rescue-plain-t25-s95002-angleonline48/8192": {
+      "weights": "eca2cb59f81854128b01623adb76aacb3972c6b72470f52f4b3ddb72cbe2e105",
+      "dev": 47,
+      "stage": 52,
+      "online": true,
+      "tapes": {
+        "dev": "62dced83c152bc08805a56a1a72a62f17926f64b6cb7b7b976f4610f42c693cd",
+        "stage": "d16a2a3847888c628306eb20fcb6417621d70b06ebe1ceb49f95b48a3395ff39"
+      },
+      "mean_return": 0.4401886143137053
+    },
+    "runs/grpo-g4-angleonline48-rescue-slow-t25-s95002-angleonline48/8192": {
+      "weights": "c95a9b6878f3bf4319916f8a1f7117d103039d67d2b6563f6e5b6f923770a30b",
+      "dev": 46,
+      "stage": 53,
+      "online": true,
+      "tapes": {
+        "dev": "811707b3480e99e5127dac3e5221a7655850f84b78f48db493d82b559cbfbe96",
+        "stage": "3601a03a81e2bf20c9a0758efe6463b1d4a7f445fe1f04969fb9ac5250df199f"
+      },
+      "mean_return": 0.4611266846413502
+    },
+    "runs/grpo-g4-angleonline48-rescue-fast-t25-s95002-angleonline48/8192": {
+      "weights": "98ce64620d289b1ed9728808ce2c99cf40346bee5031627c0c2824ec8b67be4d",
+      "dev": 44,
+      "stage": 53,
+      "online": true,
+      "tapes": {
+        "dev": "26399b08feb99bab2ae8a84d1081c24f9d61a43ea15ad770298b5e26f4af035b",
+        "stage": "9826874ec283646b95a6b11513c0060c6fbb87769ca4913389fd22cd48672646"
+      },
+      "mean_return": 0.42150748101550223
+    },
+    "runs/grpo-g4-angleonline48-close-plain-t25-s95002-angleonline48/8192": {
+      "weights": "eb6f2f6f5872daf85ed0b04ec38c30bb3f7f97e83666477d0b473e77ffe285ec",
+      "dev": 47,
+      "stage": 52,
+      "online": true,
+      "tapes": {
+        "dev": "8dae8c35ecbfc07d2694dbc334f15ac43cd68b4eafd3393d81a596785a096d14",
+        "stage": "d16a2a3847888c628306eb20fcb6417621d70b06ebe1ceb49f95b48a3395ff39"
+      },
+      "mean_return": 0.4267403944138762
+    },
+    "runs/grpo-g4-angleonline48-close-slow-t25-s95002-angleonline48/8192": {
+      "weights": "9a9822f453821b3b1e1eb1f4b999c0025aa374d4898c76f8b61f0235427ad778",
+      "dev": 45,
+      "stage": 52,
+      "online": true,
+      "tapes": {
+        "dev": "bd429b81e7b000ce716521a5d43510585ed0821f7d6740e7a9917da5d4e6f224",
+        "stage": "ec7989c01b869eaf468b33e2c3f6d60c7f7cf3154ed7cb38aca08494870e9d47"
+      },
+      "mean_return": 0.44761493639598243
+    },
+    "runs/grpo-g4-angleonline48-close-fast-t25-s95002-angleonline48/8192": {
+      "weights": "27f0a67f37677969df39ccd2616c0ba632c24b28df431d766ec5627ecb70a224",
+      "dev": 41,
+      "stage": 52,
+      "online": true,
+      "tapes": {
+        "dev": "0cfe53a3fe0d1f1dd3e729e1fe47162d4d5676cb9fdb6e160f49fac4d60d8a2d",
+        "stage": "745588bf7041ff947cd465eb8d06c838ad932a0c140f54059cdd38dc4dedd411"
+      },
+      "mean_return": 0.4551693433664107
+    }
+  },
+  "counts": {
+    "online": 36,
+    "prep_updates": 0,
+    "prep_runs": 0,
+    "branches": 18,
+    "groups": 560,
+    "rides": 2240,
+    "commands": 157463,
+    "no_success": 192,
+    "wins": 1063,
+    "varied": 311,
+    "updates": 1120
+  },
+  "expenses": {
+    "runs/grpo-g4-angleonline48-failure-plain-t5-s95002-angleonline48": {
+      "groups": 32,
+      "rides": 128,
+      "commands": 8457,
+      "no_success": 16,
+      "wins": 59,
+      "varied": 8,
+      "updates": 64
+    },
+    "runs/grpo-g4-angleonline48-failure-slow-t5-s95002-angleonline48": {
+      "groups": 32,
+      "rides": 128,
+      "commands": 8457,
+      "no_success": 16,
+      "wins": 59,
+      "varied": 8,
+      "updates": 64
+    },
+    "runs/grpo-g4-angleonline48-failure-fast-t5-s95002-angleonline48": {
+      "groups": 21,
+      "rides": 84,
+      "commands": 13835,
+      "no_success": 11,
+      "wins": 35,
+      "varied": 6,
+      "updates": 42
+    },
+    "runs/grpo-g4-angleonline48-rescue-plain-t5-s95002-angleonline48": {
+      "groups": 35,
+      "rides": 140,
+      "commands": 8492,
+      "no_success": 11,
+      "wins": 73,
+      "varied": 16,
+      "updates": 70
+    },
+    "runs/grpo-g4-angleonline48-rescue-slow-t5-s95002-angleonline48": {
+      "groups": 35,
+      "rides": 140,
+      "commands": 8250,
+      "no_success": 11,
+      "wins": 75,
+      "varied": 18,
+      "updates": 70
+    },
+    "runs/grpo-g4-angleonline48-rescue-fast-t5-s95002-angleonline48": {
+      "groups": 35,
+      "rides": 140,
+      "commands": 8364,
+      "no_success": 11,
+      "wins": 76,
+      "varied": 16,
+      "updates": 70
+    },
+    "runs/grpo-g4-angleonline48-close-plain-t5-s95002-angleonline48": {
+      "groups": 33,
+      "rides": 132,
+      "commands": 9014,
+      "no_success": 6,
+      "wins": 79,
+      "varied": 22,
+      "updates": 66
+    },
+    "runs/grpo-g4-angleonline48-close-slow-t5-s95002-angleonline48": {
+      "groups": 33,
+      "rides": 132,
+      "commands": 8196,
+      "no_success": 4,
+      "wins": 81,
+      "varied": 23,
+      "updates": 66
+    },
+    "runs/grpo-g4-angleonline48-close-fast-t5-s95002-angleonline48": {
+      "groups": 21,
+      "rides": 84,
+      "commands": 8603,
+      "no_success": 4,
+      "wins": 46,
+      "varied": 13,
+      "updates": 42
+    },
+    "runs/grpo-g4-angleonline48-failure-plain-t25-s95002-angleonline48": {
+      "groups": 31,
+      "rides": 124,
+      "commands": 8256,
+      "no_success": 15,
+      "wins": 48,
+      "varied": 16,
+      "updates": 62
+    },
+    "runs/grpo-g4-angleonline48-failure-slow-t25-s95002-angleonline48": {
+      "groups": 30,
+      "rides": 120,
+      "commands": 8241,
+      "no_success": 13,
+      "wins": 49,
+      "varied": 17,
+      "updates": 60
+    },
+    "runs/grpo-g4-angleonline48-failure-fast-t25-s95002-angleonline48": {
+      "groups": 30,
+      "rides": 120,
+      "commands": 8318,
+      "no_success": 16,
+      "wins": 38,
+      "varied": 14,
+      "updates": 60
+    },
+    "runs/grpo-g4-angleonline48-rescue-plain-t25-s95002-angleonline48": {
+      "groups": 30,
+      "rides": 120,
+      "commands": 8402,
+      "no_success": 8,
+      "wins": 54,
+      "varied": 22,
+      "updates": 60
+    },
+    "runs/grpo-g4-angleonline48-rescue-slow-t25-s95002-angleonline48": {
+      "groups": 32,
+      "rides": 128,
+      "commands": 8325,
+      "no_success": 9,
+      "wins": 60,
+      "varied": 23,
+      "updates": 64
+    },
+    "runs/grpo-g4-angleonline48-rescue-fast-t25-s95002-angleonline48": {
+      "groups": 32,
+      "rides": 128,
+      "commands": 8525,
+      "no_success": 10,
+      "wins": 55,
+      "varied": 22,
+      "updates": 64
+    },
+    "runs/grpo-g4-angleonline48-close-plain-t25-s95002-angleonline48": {
+      "groups": 33,
+      "rides": 132,
+      "commands": 8532,
+      "no_success": 12,
+      "wins": 57,
+      "varied": 21,
+      "updates": 66
+    },
+    "runs/grpo-g4-angleonline48-close-slow-t25-s95002-angleonline48": {
+      "groups": 32,
+      "rides": 128,
+      "commands": 8253,
+      "no_success": 10,
+      "wins": 58,
+      "varied": 22,
+      "updates": 64
+    },
+    "runs/grpo-g4-angleonline48-close-fast-t25-s95002-angleonline48": {
+      "groups": 33,
+      "rides": 132,
+      "commands": 8943,
+      "no_success": 9,
+      "wins": 61,
+      "varied": 24,
+      "updates": 66
+    }
+  }
+}

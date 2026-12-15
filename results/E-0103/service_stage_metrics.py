@@ -31,17 +31,20 @@ def branch_report(rows, tapes):
         bx,by = course.locate(grid,req[0])
         cross = (bx if gx!=pos[0] else pos[0], by if gy!=pos[1] else pos[1])
         turn = (cross[0]+(bx>cross[0])-(bx<cross[0]),cross[1]+(by>cross[1])-(by<cross[1]))
-        arrived = turned = visited = returned = False
+        arrived = decided = turned = visited = returned = False
         for cmd in rec["commands"]:
             old = pos
             pos = destination(grid,old,tuple(Move)[int(cmd)]) or old
-            if old == cross and not arrived:
+            # Arrival can end the episode. Count the first command issued at the junction,
+            # including a blocked command, exactly once even after a later return.
+            if old == cross and not decided:
+                decided = True
                 c["first_turn"] += int(pos==turn)
             arrived |= pos==cross or old==cross
             turned |= old==cross and pos==turn
             visited |= pos==(bx,by)
             returned |= visited and pos==cross
-        c.update(reached=int(arrived), turned=int(turned), first_site=int(visited),
+        c.update(reached=int(arrived), decisions=int(decided), turned=int(turned), first_site=int(visited),
                  returned=int(returned), correct_order=int(rec["services"].startswith(req)),
                  returned_and_won=int(returned and rec["success"]))
     return dict(c)
