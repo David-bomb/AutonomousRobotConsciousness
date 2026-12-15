@@ -1,0 +1,34 @@
+{
+  "driver": "0f0294a38e0d93028e8be3bf8a50a2d2c187d952849f39e6a61d6d26138a2d41",
+  "data": "31d9938ce8d3185a28788f8122a7307900bae6a2d3d0a8dfb5e098944fb13eff",
+  "source": "462eeceab9f60dbbdfc703e9108a7c7e55f676aef6730bcd3d0fbf375963bf05",
+  "prior_study": "d542527794abae5a5659cdce141a463356d1392fbc04dc732e851c6ae82c88c8",
+  "base_loader": "31c396e9d3c08fc981cff098972fd3d682ff390d7ed6d71742614b98bf604bd2",
+  "trainer": "f9bd2560abcf63d17d6a8c453646dd66320e504d40595857fe4f7bf03e97d04d",
+  "seed": 95002,
+  "device": "cuda",
+  "prep": [
+    16,
+    64,
+    128,
+    512,
+    2048
+  ],
+  "online": [
+    1024,
+    4096,
+    16384,
+    65536,
+    131072
+  ],
+  "cycle": 128,
+  "design": "Use the same dev37 donor, fresh Adam .0001, T=.25 and 96-example return-weighted CE batches as the 82-width-decision comparison. Its best of pair and hard targets by held40/d32/d16/earlier step (pair on a tie) defines ONE treatment objective before any new fitting. All arms retain exactly the same 48 native own moves and 24 source37 anchors. Draw the final 16 helpful and eight protective decisions by family, native parent, context, orientation. Compare source prior on full bank, treatment on nested 70+12 individual contexts, treatment on entire bank, and treatment on the identical full bank ordered within each 128-update cycle by number of earlier non-greedy acts before the decision. Reorder ONLY within the same outcome sign and family: even per-batch family/sign counts match. At every complete cycle both full arms have exactly the same sample/return/orientation multiset. The small arm has one decision per selected parent per sign and uses the same family and orientation draws as full. Measure intermediate 16/64 results as different exposure, 128/512/2048 as same full multiset. Choose each arm by held40/d32/d16/earliest and separately the best prep by allowed dev/stage/earliest. Compare distinct nominees in the same unmodified native G4 x16 GRPO from 1024 through 131072 actual requested commands. Repeat a new online peak >37 on seed+1. Single blind policy, no routes, oracle, family, source or depth as inputs.",
+  "counts": {
+    "helpful": 558,
+    "depth0": 206,
+    "depth1": 119,
+    "depth2plus": 341,
+    "protective": 108
+  },
+  "physical_checks": 10656
+}

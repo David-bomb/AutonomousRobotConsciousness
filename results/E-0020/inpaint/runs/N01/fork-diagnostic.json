@@ -1,0 +1,89 @@
+{
+  "weights_sha256": "fc450beef0d57b644c4ddc87bc4dc3a33ce1180fa9e545fa2c1bd1986e7903d7",
+  "panel_seed": 20472,
+  "panel_cells": 256070,
+  "counts": {
+    "trees/near_fork": {
+      "cells": 10469,
+      "squared_error": 2562.9607076644897,
+      "confident": 867,
+      "wrong": 131,
+      "confidence_sum": 732.2970495223999,
+      "false_road": 4,
+      "false_wall": 127,
+      "brier": 0.24481428098810676,
+      "accuracy_when_confident": 0.8489042675893888,
+      "mean_confidence": 0.8446332751123413
+    },
+    "trees/elsewhere": {
+      "cells": 15979,
+      "squared_error": 3822.6620121002197,
+      "confident": 1226,
+      "wrong": 240,
+      "confidence_sum": 1017.1769523620605,
+      "false_road": 18,
+      "false_wall": 222,
+      "brier": 0.23923036561112834,
+      "accuracy_when_confident": 0.8042414355628058,
+      "mean_confidence": 0.8296712498874882
+    },
+    "mazes/near_fork": {
+      "cells": 5431,
+      "squared_error": 1377.4252281188965,
+      "confident": 556,
+      "wrong": 153,
+      "confidence_sum": 467.93364214897156,
+      "false_road": 1,
+      "false_wall": 152,
+      "brier": 0.25362276341721535,
+      "accuracy_when_confident": 0.724820143884892,
+      "mean_confidence": 0.8416072700521071
+    },
+    "mazes/elsewhere": {
+      "cells": 15080,
+      "squared_error": 3749.29758644104,
+      "confident": 1601,
+      "wrong": 365,
+      "confidence_sum": 1340.9454727172852,
+      "false_road": 31,
+      "false_wall": 334,
+      "brier": 0.24862716090457826,
+      "accuracy_when_confident": 0.7720174890693317,
+      "mean_confidence": 0.8375674407978045
+    }
+  },
+  "examples": {
+    "trees/near_fork": {
+      "map": "e18-dev-trees-008",
+      "snapshot": 0,
+      "x": 0,
+      "y": 1,
+      "p": 0.24300417304039001,
+      "road": 1
+    },
+    "trees/elsewhere": {
+      "map": "e18-dev-trees-008",
+      "snapshot": 0,
+      "x": 40,
+      "y": 23,
+      "p": 0.1796058714389801,
+      "road": 1
+    },
+    "mazes/near_fork": {
+      "map": "e18-dev-mazes-007",
+      "snapshot": 0,
+      "x": 6,
+      "y": 14,
+      "p": 0.24638725817203522,
+      "road": 1
+    },
+    "mazes/elsewhere": {
+      "map": "e18-dev-mazes-007",
+      "snapshot": 0,
+      "x": 22,
+      "y": 2,
+      "p": 0.8504965901374817,
+      "road": 0
+    }
+  }
+}

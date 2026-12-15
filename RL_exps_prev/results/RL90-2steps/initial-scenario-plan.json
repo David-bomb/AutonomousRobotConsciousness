@@ -1,0 +1,7 @@
+{
+ "hypothesis":"On the opening decision, supplied initial stocks also give information about which fully hypothetical layouts are compatible with the original placement procedure. Compare exactly the same generated maps weighted by gauges alone, by gauges plus relaxed placement constraints, and by tighter agreement.",
+ "sampling":"Propose 640 connected layouts per initial view, including candidates constructed with one or two empirical paths. Enforce the observed terrain. Account for plausible size tier, A-B range, witness distances and margins, two off-route decoy stations, and resource budgets. A capped search with up to four service legs gives approximate route features only. Do not access the active layout or its seed.",
+ "training":"Use 1600 spatial training geometries, with physically measured complete returns for every first action on the first 600. Keep every ninth geometry for calibration and checkpoint choice. Limit the intervention to the very first physical action: all subsequent actions use the frozen wave9 policy.",
+ "selection":"Global fit80 and pick100, then two new balanced hundreds with the native starting inventory. Four net wins and no losing hundred qualify the opening controller for an independent central comparison. Archive all paired outcomes and the upper bound attainable by a changed first action.",
+ "seeds":[291129810,291129811]
+}

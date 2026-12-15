@@ -1,0 +1,104 @@
+{
+  "eligible": false,
+  "failed_stage": 2,
+  "covered": 120,
+  "blocks": 8,
+  "directory": "b008-s2-n120-r1",
+  "training_diagnosis": {
+    "episodes": 120,
+    "commands": 3930,
+    "maps": 120,
+    "geometries": 45,
+    "successes": 95,
+    "qualified": 95,
+    "collisions": 2047,
+    "status": {
+      "SUCCESS": 95,
+      "EMPTY": 22,
+      "BROKEN": 3
+    },
+    "refuels": 384,
+    "repairs": 99,
+    "reached_cap": 0,
+    "bump_rate": 0.5208651399491094,
+    "nonzero_fraction": 0.7916666666666666,
+    "actual_return_quantiles": [
+      0.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "penalty_quantiles": [
+      0.0,
+      0.0,
+      0.0020955270472354593,
+      0.00880096001803768
+    ],
+    "coverage_quantiles": [
+      0.10256410256410256,
+      0.5170068027210885,
+      0.8894736842105263,
+      1.0
+    ],
+    "steps_quantiles": [
+      4.0,
+      13.0,
+      102.10000000000001,
+      204.0
+    ],
+    "stale_quantiles": [
+      0.0,
+      1.0,
+      98.0,
+      198.0
+    ],
+    "success_penalty_quantiles": [
+      0.0,
+      0.0,
+      0.003033274175108632,
+      0.00880096001803768
+    ],
+    "patterns": {
+      "failures": 25,
+      "causes": {
+        "EMPTY": 22,
+        "BROKEN": 3
+      },
+      "repeated_one": 20,
+      "alternating": 4,
+      "with_collision": 25,
+      "by_family": {
+        "s2-g12": 5,
+        "s2-g9": 7,
+        "s2-g13": 6,
+        "s2-g8": 2,
+        "s2-g10": 2,
+        "s2-g5": 2,
+        "s2-g1": 1
+      }
+    }
+  },
+  "stage": {
+    "block": 8,
+    "stage": 2,
+    "n": 120,
+    "repeat": 1,
+    "finishes": 14,
+    "qualified": 14,
+    "retained": null,
+    "passed": false,
+    "patterns": {
+      "failures": 2,
+      "causes": {
+        "EMPTY": 2
+      },
+      "repeated_one": 2,
+      "alternating": 0,
+      "with_collision": 2,
+      "by_family": {
+        "s2-g9": 1,
+        "s2-g10": 1
+      }
+    }
+  }
+}

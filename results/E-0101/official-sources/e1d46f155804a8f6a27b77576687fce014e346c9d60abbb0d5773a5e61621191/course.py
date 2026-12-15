@@ -1,0 +1,315 @@
+"""Учебные поездки и отбор по отдельным валидационным картам."""
+import argparse
+import json
+import os
+import random
+import sys
+from collections import Counter
+from pathlib import Path
+from unittest.mock import patch
+
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parents[1]
+E100 = HERE.parent/"E-0100"
+sys.path.insert(0,str(E100))
+from open_stage import TraceLearner, previous, trainer, torch, learning, digest, read, save, lines
+from common import SIZES, VALID_HASH, append
+from maze.grid import wave
+from runtime import Ride, bank, passed, assess_rows, summarize
+from sampling import RetryDeck
+
+START = E100/"block-006"
+METHODS = ("sarsa","ppo","grpo","reinforce","q")
+RATES = {"normal":.0003,"low":.0001}
+BUDGET = 8192
+BASE_SEED = 101001
+
+
+def register(file, data):
+    previous.checked_save(file,json.loads(json.dumps(data)))
+
+
+def note(folder, label, info):
+    append(HERE/"events.jsonl",dict(folder=folder.relative_to(HERE).as_posix(),event=label,**info))
+
+
+def locate(grid, symbol):
+    return next((row.index(symbol),y) for y,row in enumerate(grid) if symbol in row)
+
+
+def enriched(row):
+    if "shortest" in row:
+        return row
+    grid=tuple(row["grid"])
+    finish=locate(grid,"B")
+    length=next(d for p,d,_ in wave(grid,[locate(grid,"A")]) if p==finish)
+    return dict(row,shortest=length)
+
+
+class CourseRide(Ride):
+    def __init__(self,row,reward=None):
+        super().__init__(row)
+
+    def step(self,action):
+        reward, done=super().step(action)
+        if reward:
+            self.cost=previous.excess_penalty(self.env.steps,self.row["shortest"])
+            self.total=reward=1-self.cost
+        return reward,done
+
+    def record(self):
+        r=super().record()
+        r.update(shortest=self.row["shortest"],reward=previous.NAME)
+        if self.row.get("tier")==1:
+            r["qualified"]=bool(r["success"] and r["steps"]==1)
+        return r
+
+
+def short_map(row, seed, radius):
+    """Uniform feasible start in a distance band on the unchanged training geometry."""
+    rng=random.Random(f"{seed}/{row['name']}/{radius}")
+    grid=tuple(row["grid"])
+    a=locate(grid,"A")
+    choices=[(p,d) for p,d,_ in wave(grid,[locate(grid,"B")])
+             if 1<=d<=radius and grid[p[1]][p[0]]=="."]
+    if not choices:
+        return None
+    farther=[v for v in choices if v[1]>=max(1,radius//2)]
+    (x,y),length=rng.choice(farther or choices)
+    cells=list(map(list,grid))
+    cells[a[1]][a[0]]="."
+    cells[y][x]="A"
+    # A moved start can be far from the original mandatory service. The short
+    # navigation lesson must admit a complete trip at its own starting resources.
+    return dict(row,name=f"{row['name']}-short{radius}",grid=["".join(line) for line in cells],
+                shortest=length,parent=row["name"],fuel=max(row["fuel"],length+1),
+                health=max(row["health"],(length+2)//2))
+
+
+def difficulty(records):
+    failures=[r for r in records if not r["success"]]
+    return dict(failures=len(failures),causes=dict(Counter(r["status"] for r in failures)),
+        repeated_one=sum(len(r["commands"])>=8 and len(set(r["commands"][-8:]))==1 for r in failures),
+        alternating=sum(len(r["commands"])>=8 and len(set(r["commands"][-2:]))==2 and
+                        r["commands"][-8:]==r["commands"][-2:]*4 for r in failures),
+        with_collision=sum(r["bumps"]>0 for r in failures),
+        by_family=dict(Counter(r["family"] for r in failures)))
+
+
+@torch.no_grad()
+def evaluate(net,rows,folder,weights):
+    register(folder/"plan.json",dict(weights=digest(weights),ids=[r["name"] for r in rows],greedy=True))
+    if (folder/"result.json").exists():
+        return read(folder/"result.json")
+    note(folder,"evaluation-start",dict(count=len(rows)))
+    rows=[enriched(r) for r in rows]
+    net.eval()
+    records=[]
+    for i in range(0,len(rows),32):
+        active=[CourseRide(r) for r in rows[i:i+32]]
+        cache={}
+        while active:
+            views=[r.view() for r in active]
+            new=list(dict.fromkeys(v for v in views if v not in cache))
+            if new:
+                actions=net(*trainer.tensors([trainer.encode(v) for v in new])).argmax(1).tolist()
+                cache.update(zip(new,actions))
+            keep=[]
+            for ride,view in zip(active,views):
+                if ride.step(cache[view])[1]:
+                    records.append(ride.record())
+                else:
+                    keep.append(ride)
+            active=keep
+    assert len(records)==len(rows)==len({r["name"] for r in records})
+    save(folder/"rides.json",records)
+    stats=dict(summarize(records),patterns=difficulty(records))
+    save(folder/"result.json",stats)
+    note(folder,"evaluation-end",dict(episodes=len(rows)))
+    return stats
+
+
+class CourseDeck(RetryDeck):
+    def __init__(self,current,prior,seed,variants):
+        super().__init__(current,prior,seed,False)
+        self.variants=variants
+        self.short_queue=[]
+        self.used_short=0
+
+    def draw(self,local):
+        if self.variants and self.i%10 in (0,3):
+            if not self.short_queue:
+                self.short_queue=self.rng.sample(self.variants,len(self.variants))
+            self.i+=1
+            self.used_short+=1
+            return self.short_queue.pop()
+        return super().draw(local)
+
+
+def learner_for(method,rate):
+    cfg=dict(method=method,lr=rate,batch=48,epsilon=[.15,.15])
+    if method=="sarsa":
+        learner=TraceLearner(cfg)
+        trainer.restore(START/"state.pt.gz",learner)
+        for g in learner.optim.param_groups:
+            g["lr"]=rate
+    else:
+        from alternatives import make_learner
+        learner=make_learner(cfg,START/"weights.pt")
+    assert next(learner.net.parameters()).is_cuda
+    return learner
+
+
+def train(learner, current, prior, variants, weak, folder, seed, method):
+    if (folder/"train-result.json").exists():
+        state=trainer.restore(folder/"state.pt.gz",learner)
+        return state["deck"].weak
+    ids={r["name"] for r in current}
+    assert len(ids)==len(current) and all("train" in r["name"] for r in current+prior+variants)
+    plan=dict(method=method,lr=learner.optim.param_groups[0]["lr"],budget=BUDGET,seed=seed,
+              current=[r["name"] for r in current],review=[r["name"] for r in prior],
+              short=[r["name"] for r in variants],initial_weak=weak,initial_updates=learner.updates)
+    register(folder/"plan.json",plan)
+    register(folder/"short-maps.json",variants)
+    deck=CourseDeck(current,prior,seed,variants)
+    deck.weak.update({k:v for k,v in weak.items() if k in ids})
+    note(folder,"train-start",dict(method=method))
+    seen=set()
+    used=offset=0
+    track=folder/"train.jsonl"
+    if (folder/"state.pt.gz").exists():
+        state=trainer.restore(folder/"state.pt.gz",learner)
+        deck,seen,used,offset=(state[k] for k in ("deck","covered","local","records_size"))
+    if track.exists() and track.stat().st_size!=offset:
+        with track.open("rb+") as f:
+            assert track.stat().st_size>offset
+            f.seek(offset)
+            import time
+            (folder/f"uncredited-{time.time_ns()}.jsonl").write_bytes(f.read())
+            f.truncate()
+    torch.cuda.reset_peak_memory_stats()
+    learner.net.train()
+    with patch.object(trainer,"OpenRide",CourseRide):
+        while used<BUDGET or not ids<=seen:
+            wanted=min(1024,BUDGET-used) if used<BUDGET else 1024
+            if method=="grpo":
+                from alternatives import group_wave
+                rides=group_wave(learner,deck,wanted,CourseRide)
+            else:
+                rides=trainer.wave_train(learner,deck,wanted,previous.NAME)
+            seen.update(r["name"] for r in rides)
+            used+=sum(r["steps"] for r in rides)
+            deck.observe(rides,f"{folder.name}/{used}")
+            with track.open("a",encoding="utf-8") as f:
+                for r in rides:
+                    f.write(json.dumps(r,separators=(",",":"))+"\n")
+            trainer.snapshot(folder/"state.pt.gz",learner,deck,seen,used,track.stat().st_size)
+    trainer.freeze(learner.net,folder/"weights.pt")
+    data=lines(track)
+    stats=summarize(data)
+    assert stats["commands"]==used and ids<=seen
+    stats.update(updates=learner.updates-plan["initial_updates"],sha256=digest(folder/"weights.pt"),
+                 retry=len(deck.retries),unique_seen=sorted(seen),patterns=difficulty(data),
+                 short_draws=deck.used_short,peak_bytes=torch.cuda.max_memory_allocated(),loss=learner.last_loss)
+    save(folder/"retry.json",deck.retries)
+    save(folder/"train-result.json",stats)
+    note(folder,"train-end",dict(commands=used,finishes=stats["successes"],updates=stats["updates"]))
+    return deck.weak
+
+
+def run(method,schedule,rate_name,variant=""):
+    folder=HERE/(f"{method}-{schedule}-{rate_name}"+("-"+variant if variant else ""))
+    if (folder/"result.json").exists():
+        return read(folder/"result.json")
+    rate=RATES[rate_name]
+    learner=learner_for(method,rate)
+    corpus=bank("train")
+    stageval=bank("stage")
+    open_check=lines(previous.E96/"stage.jsonl")
+    open_train=read(E100/"training-bank.json")
+    current_by={i:[r for r in corpus if r["stage"]==i] for i in range(1,7)}
+    old=[r for t in (1,2,3) for r in [x for x in open_train if x["tier"]==t][:16]]
+    source=digest(Path(__file__))
+    if folder.name=="sarsa-mixed-normal" and (folder/"config.json").exists():
+        archived=digest(HERE/"course_registered_v1.py")
+        if read(folder/"config.json")["source"]==archived:
+            register(folder/"recovery.json",dict(before=archived,after=source,
+                     last_completed=3,reason="IndexError before block 4; plateau each exhausted prefix at its registered maximum"))
+            source=archived
+    register(folder/"config.json",dict(method=method,schedule=schedule,lr=rate,device=torch.cuda.get_device_name(),
+        initial=digest(START/"weights.pt"),source=source,train=digest(HERE.parent/"E-0095/data/train.jsonl"),
+        stage=digest(HERE.parent/"E-0095/data/stage.jsonl"),torch=torch.__version__,cuda=torch.version.cuda,
+        algorithm=digest(Path(__file__).with_name("alternatives.py")) if method!="sarsa" else digest(E100/"open_stage.py"),
+        reward=previous.NAME,validation_after_each_block=True))
+    stages=range(2,7) if schedule=="course" else [0]
+    block=0
+    weak={}
+    for stage in stages:
+        sizes=SIZES[stage-1] if stage else range(4)
+        targets=[r for r in stageval if not stage or r["stage"]==stage]
+        # A previous stage can have many more maps: balance review across skills.
+        prior=old if stage else []
+        if stage>2:
+            prior=old+[r for s in range(2,stage) for r in current_by[s][:min(48,len(current_by[s]))]]
+        before=START/"weights.pt" if block==0 else f/"weights.pt"
+        baseline=evaluate(learner.net,targets,folder/f"s{stage}-before",before)
+        deficient=[g for g,v in Counter(r["group"] for r in read(folder/f"s{stage}-before/rides.json")
+                                         if not r["qualified"]).most_common()]
+        for index,size in enumerate(sizes):
+            current=current_by[stage][:size] if stage else [
+                r for s,limits in enumerate(SIZES,1) for r in current_by[s][:limits[min(index,len(limits)-1)]]]
+            for repeat in range(2):
+                block+=1
+                f=folder/f"b{block:03}-s{stage}-n{len(current)}-r{repeat}"
+                seed=BASE_SEED+block
+                variants=[]
+                if repeat or (not stage and index):
+                    parents=[r for r in current if r["group"] in deficient] or current
+                    if not stage:
+                        parents=current
+                    radius=(3,6,10,16)[index]
+                    variants=[v for row in parents if (v:=short_map(row,seed,radius))]
+                weak=train(learner,current,prior,variants,weak,f,seed,method)
+                stats=evaluate(learner.net,targets,f/"stage",f/"weights.pt")
+                rides=read(f/"stage/rides.json")
+                deficient=[g for g,v in Counter(r["group"] for r in rides if not r["qualified"]).most_common()]
+                ok=bool(stage and passed(stage,rides))
+                retained=None
+                if ok:
+                    retained=evaluate(learner.net,open_check,f/"open",f/"weights.pt")["qualified"]==48
+                    for former in range(2,stage):
+                        earlier=[row for row in stageval if row["stage"]==former]
+                        dest=f/f"retain-{former}"
+                        evaluate(learner.net,earlier,dest,f/"weights.pt")
+                        retained=passed(former,read(dest/"rides.json")) and retained
+                    ok=bool(retained)
+                brief=dict(block=block,stage=stage,n=len(current),repeat=repeat,finishes=stats["successes"],
+                           qualified=stats["qualified"],retained=retained,passed=ok,patterns=stats["patterns"])
+                save(f/"verdict.json",brief)
+                print(folder.name,json.dumps(brief),flush=True)
+                if ok or (not stage and index<len(sizes)-1):
+                    break
+            if ok:
+                break
+        if stage and not ok:
+            diagnosis=evaluate(learner.net,current,f/"train-diagnosis",f/"weights.pt")
+            result=dict(eligible=False,failed_stage=stage,covered=len(current),blocks=block,
+                        directory=f.name,training_diagnosis=diagnosis,stage=brief)
+            save(folder/"result.json",result)
+            return result
+    weights=f/"weights.pt"
+    dev=evaluate(learner.net,assess_rows("dev"),folder/"dev",weights)
+    result=dict(eligible=True,score=dev["successes"],collisions=dev["bump_rate"],blocks=block,
+                weights=str(weights.relative_to(HERE).as_posix()),sha256=digest(weights))
+    save(folder/"result.json",result)
+    return result
+
+
+if __name__=="__main__":
+    p=argparse.ArgumentParser()
+    p.add_argument("method",choices=METHODS)
+    p.add_argument("schedule",choices=("course","mixed"))
+    p.add_argument("rate",choices=RATES)
+    p.add_argument("--variant",choices=("feasible",),default="")
+    args=p.parse_args()
+    run(args.method,args.schedule,args.rate,args.variant)

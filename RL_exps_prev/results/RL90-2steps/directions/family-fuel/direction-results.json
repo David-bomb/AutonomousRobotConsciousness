@@ -1,0 +1,1247 @@
+{
+  "models": [
+    "common-pretrain",
+    "ordinary",
+    "family"
+  ],
+  "labels": [
+    "descend",
+    "equal",
+    "ascend",
+    "illegal"
+  ],
+  "sets": {
+    "w9-validation/all": {
+      "n": 14203,
+      "top": [
+        13727,
+        14052,
+        14045
+      ],
+      "nll": [
+        0.127927,
+        0.046221,
+        0.04684
+      ],
+      "parent": 10442,
+      "corrected": [
+        3586,
+        3666,
+        3664
+      ],
+      "spoiled": [
+        301,
+        56,
+        61
+      ],
+      "route": 13168,
+      "geometries": 200,
+      "family_minus_ordinary_cluster_bootstrap_95": [
+        -0.001635,
+        0.000661
+      ]
+    },
+    "w9-validation/critical": {
+      "n": 8091,
+      "top": [
+        7848,
+        8044,
+        8040
+      ],
+      "nll": [
+        0.122285,
+        0.026555,
+        0.026783
+      ],
+      "parent": 7666,
+      "corrected": [
+        372,
+        388,
+        388
+      ],
+      "spoiled": [
+        190,
+        10,
+        14
+      ],
+      "route": 7707,
+      "geometries": 172,
+      "family_minus_ordinary_cluster_bootstrap_95": [
+        -0.001688,
+        0.000579
+      ]
+    },
+    "w9-validation/critical-parent-wrong": {
+      "n": 425,
+      "top": [
+        372,
+        388,
+        388
+      ],
+      "nll": [
+        0.388764,
+        0.218691,
+        0.238443
+      ],
+      "parent": 0,
+      "corrected": [
+        372,
+        388,
+        388
+      ],
+      "spoiled": [
+        0,
+        0,
+        0
+      ],
+      "route": 393,
+      "geometries": 160,
+      "family_minus_ordinary_cluster_bootstrap_95": [
+        -0.017545,
+        0.01699
+      ]
+    },
+    "w9-validation/critical-parent-right": {
+      "n": 7666,
+      "top": [
+        7476,
+        7656,
+        7652
+      ],
+      "nll": [
+        0.107511,
+        0.015903,
+        0.015048
+      ],
+      "parent": 7666,
+      "corrected": [
+        0,
+        0,
+        0
+      ],
+      "spoiled": [
+        190,
+        10,
+        14
+      ],
+      "route": 7314,
+      "geometries": 159,
+      "family_minus_ordinary_cluster_bootstrap_95": [
+        -0.00127,
+        0.000141
+      ]
+    },
+    "w9-validation/last-viable": {
+      "n": 41,
+      "top": [
+        22,
+        24,
+        24
+      ],
+      "nll": [
+        0.554781,
+        0.530601,
+        0.567918
+      ],
+      "parent": 2,
+      "corrected": [
+        20,
+        22,
+        22
+      ],
+      "spoiled": [
+        0,
+        0,
+        0
+      ],
+      "route": 29,
+      "geometries": 41,
+      "family_minus_ordinary_cluster_bootstrap_95": [
+        -0.121951,
+        0.121951
+      ]
+    },
+    "w9-validation/success-control": {
+      "n": 12717,
+      "top": [
+        12319,
+        12621,
+        12617
+      ],
+      "nll": [
+        0.128882,
+        0.041859,
+        0.041918
+      ],
+      "parent": 9325,
+      "corrected": [
+        3271,
+        3344,
+        3343
+      ],
+      "spoiled": [
+        277,
+        48,
+        51
+      ],
+      "route": 11943,
+      "geometries": 159,
+      "family_minus_ordinary_cluster_bootstrap_95": [
+        -0.001494,
+        0.000754
+      ]
+    },
+    "w9-validation/critical-success-control": {
+      "n": 7452,
+      "top": [
+        7243,
+        7433,
+        7428
+      ],
+      "nll": [
+        0.122536,
+        0.021785,
+        0.021274
+      ],
+      "parent": 7097,
+      "corrected": [
+        330,
+        345,
+        344
+      ],
+      "spoiled": [
+        184,
+        9,
+        13
+      ],
+      "route": 7139,
+      "geometries": 133,
+      "family_minus_ordinary_cluster_bootstrap_95": [
+        -0.00165,
+        0.000263
+      ]
+    },
+    "w9-validation/critical-failed": {
+      "n": 639,
+      "top": [
+        605,
+        611,
+        612
+      ],
+      "nll": [
+        0.119349,
+        0.082177,
+        0.091022
+      ],
+      "parent": 569,
+      "corrected": [
+        42,
+        43,
+        44
+      ],
+      "spoiled": [
+        6,
+        1,
+        1
+      ],
+      "route": 568,
+      "geometries": 39,
+      "family_minus_ordinary_cluster_bootstrap_95": [
+        -0.007033,
+        0.01119
+      ]
+    },
+    "w9-validation/first-observation": {
+      "n": 100,
+      "top": [
+        79,
+        80,
+        74
+      ],
+      "nll": [
+        0.495242,
+        0.610161,
+        0.670819
+      ],
+      "parent": 75,
+      "corrected": [
+        12,
+        13,
+        9
+      ],
+      "spoiled": [
+        8,
+        8,
+        10
+      ],
+      "route": 52,
+      "geometries": 100,
+      "family_minus_ordinary_cluster_bootstrap_95": [
+        -0.13,
+        0.01
+      ]
+    },
+    "w9-validation/early-eight": {
+      "n": 884,
+      "top": [
+        834,
+        836,
+        829
+      ],
+      "nll": [
+        0.142936,
+        0.153641,
+        0.166632
+      ],
+      "parent": 728,
+      "corrected": [
+        125,
+        123,
+        120
+      ],
+      "spoiled": [
+        19,
+        15,
+        19
+      ],
+      "route": 525,
+      "geometries": 170,
+      "family_minus_ordinary_cluster_bootstrap_95": [
+        -0.018953,
+        0.002362
+      ]
+    },
+    "w9-validation/late-after-service": {
+      "n": 12589,
+      "top": [
+        12193,
+        12511,
+        12510
+      ],
+      "nll": [
+        0.129805,
+        0.037373,
+        0.037164
+      ],
+      "parent": 9082,
+      "corrected": [
+        3382,
+        3463,
+        3461
+      ],
+      "spoiled": [
+        271,
+        34,
+        33
+      ],
+      "route": 12105,
+      "geometries": 181,
+      "family_minus_ordinary_cluster_bootstrap_95": [
+        -0.001068,
+        0.00089
+      ]
+    },
+    "w9-validation/family-corridors": {
+      "n": 3724,
+      "top": [
+        3662,
+        3704,
+        3703
+      ],
+      "nll": [
+        0.054096,
+        0.01212,
+        0.014169
+      ],
+      "parent": 2953,
+      "corrected": [
+        749,
+        755,
+        757
+      ],
+      "spoiled": [
+        40,
+        4,
+        7
+      ],
+      "route": 3647,
+      "geometries": 51,
+      "family_minus_ordinary_cluster_bootstrap_95": [
+        -0.001561,
+        0.000918
+      ]
+    },
+    "w9-validation/family-branching": {
+      "n": 3241,
+      "top": [
+        3141,
+        3200,
+        3203
+      ],
+      "nll": [
+        0.092101,
+        0.0308,
+        0.031126
+      ],
+      "parent": 2244,
+      "corrected": [
+        964,
+        972,
+        976
+      ],
+      "spoiled": [
+        67,
+        16,
+        17
+      ],
+      "route": 3106,
+      "geometries": 50,
+      "family_minus_ordinary_cluster_bootstrap_95": [
+        -0.002402,
+        0.004113
+      ]
+    },
+    "w9-validation/family-loops": {
+      "n": 3067,
+      "top": [
+        2927,
+        3022,
+        3015
+      ],
+      "nll": [
+        0.181002,
+        0.075248,
+        0.08003
+      ],
+      "parent": 2252,
+      "corrected": [
+        760,
+        788,
+        781
+      ],
+      "spoiled": [
+        85,
+        18,
+        18
+      ],
+      "route": 2491,
+      "geometries": 50,
+      "family_minus_ordinary_cluster_bootstrap_95": [
+        -0.00529,
+        0.000407
+      ]
+    },
+    "w9-validation/family-rooms": {
+      "n": 4171,
+      "top": [
+        3997,
+        4126,
+        4124
+      ],
+      "nll": [
+        0.182655,
+        0.067304,
+        0.063815
+      ],
+      "parent": 2993,
+      "corrected": [
+        1113,
+        1151,
+        1150
+      ],
+      "spoiled": [
+        109,
+        18,
+        19
+      ],
+      "route": 3924,
+      "geometries": 49,
+      "family_minus_ordinary_cluster_bootstrap_95": [
+        -0.002608,
+        0.001468
+      ]
+    },
+    "w9-validation/critical-H4": {
+      "n": 2648,
+      "top": [
+        2554,
+        2628,
+        2627
+      ],
+      "nll": [
+        0.141968,
+        0.039056,
+        0.037713
+      ],
+      "parent": 2496,
+      "corrected": [
+        127,
+        134,
+        134
+      ],
+      "spoiled": [
+        69,
+        2,
+        3
+      ],
+      "route": 2578,
+      "geometries": 50,
+      "family_minus_ordinary_cluster_bootstrap_95": [
+        -0.002234,
+        0.001294
+      ]
+    },
+    "fresh-pick/all": {
+      "n": 7866,
+      "top": [
+        7585,
+        7595,
+        7592
+      ],
+      "nll": [
+        0.092334,
+        0.078771,
+        0.084654
+      ],
+      "parent": 5264,
+      "corrected": [
+        2516,
+        2511,
+        2520
+      ],
+      "spoiled": [
+        195,
+        180,
+        192
+      ],
+      "route": 5777,
+      "geometries": 100,
+      "family_minus_ordinary_cluster_bootstrap_95": [
+        -0.006614,
+        0.005359
+      ]
+    },
+    "fresh-pick/critical": {
+      "n": 1729,
+      "top": [
+        1654,
+        1662,
+        1653
+      ],
+      "nll": [
+        0.084176,
+        0.080005,
+        0.087083
+      ],
+      "parent": 1274,
+      "corrected": [
+        435,
+        437,
+        433
+      ],
+      "spoiled": [
+        55,
+        49,
+        54
+      ],
+      "route": 1224,
+      "geometries": 96,
+      "family_minus_ordinary_cluster_bootstrap_95": [
+        -0.013475,
+        0.003177
+      ]
+    },
+    "fresh-pick/critical-H4": {
+      "n": 757,
+      "top": [
+        712,
+        714,
+        705
+      ],
+      "nll": [
+        0.101698,
+        0.104888,
+        0.113051
+      ],
+      "parent": 650,
+      "corrected": [
+        98,
+        98,
+        95
+      ],
+      "spoiled": [
+        36,
+        34,
+        40
+      ],
+      "route": 490,
+      "geometries": 23,
+      "family_minus_ordinary_cluster_bootstrap_95": [
+        -0.022964,
+        0.0
+      ]
+    },
+    "fresh-pick/critical-parent-wrong": {
+      "n": 455,
+      "top": [
+        435,
+        437,
+        433
+      ],
+      "nll": [
+        0.094718,
+        0.086415,
+        0.088178
+      ],
+      "parent": 0,
+      "corrected": [
+        435,
+        437,
+        433
+      ],
+      "spoiled": [
+        0,
+        0,
+        0
+      ],
+      "route": 328,
+      "geometries": 95,
+      "family_minus_ordinary_cluster_bootstrap_95": [
+        -0.024692,
+        0.004717
+      ]
+    },
+    "fresh-pick/critical-parent-right": {
+      "n": 1274,
+      "top": [
+        1219,
+        1225,
+        1220
+      ],
+      "nll": [
+        0.080411,
+        0.077715,
+        0.086691
+      ],
+      "parent": 1274,
+      "corrected": [
+        0,
+        0,
+        0
+      ],
+      "spoiled": [
+        55,
+        49,
+        54
+      ],
+      "route": 896,
+      "geometries": 79,
+      "family_minus_ordinary_cluster_bootstrap_95": [
+        -0.012147,
+        0.00519
+      ]
+    },
+    "fresh-pick/first-observation": {
+      "n": 276,
+      "top": [
+        217,
+        212,
+        193
+      ],
+      "nll": [
+        0.424241,
+        0.436244,
+        0.585079
+      ],
+      "parent": 216,
+      "corrected": [
+        56,
+        49,
+        43
+      ],
+      "spoiled": [
+        55,
+        53,
+        66
+      ],
+      "route": 140,
+      "geometries": 69,
+      "family_minus_ordinary_cluster_bootstrap_95": [
+        -0.15201,
+        0.0
+      ]
+    },
+    "fresh-pick/early-eight": {
+      "n": 2545,
+      "top": [
+        2395,
+        2392,
+        2376
+      ],
+      "nll": [
+        0.125135,
+        0.11938,
+        0.133712
+      ],
+      "parent": 1955,
+      "corrected": [
+        558,
+        548,
+        547
+      ],
+      "spoiled": [
+        118,
+        111,
+        126
+      ],
+      "route": 1552,
+      "geometries": 100,
+      "family_minus_ordinary_cluster_bootstrap_95": [
+        -0.02001,
+        0.007919
+      ]
+    },
+    "fresh-pick/late-after-service": {
+      "n": 2766,
+      "top": [
+        2722,
+        2737,
+        2734
+      ],
+      "nll": [
+        0.065273,
+        0.04138,
+        0.044258
+      ],
+      "parent": 1524,
+      "corrected": [
+        1219,
+        1226,
+        1225
+      ],
+      "spoiled": [
+        21,
+        13,
+        15
+      ],
+      "route": 2187,
+      "geometries": 92,
+      "family_minus_ordinary_cluster_bootstrap_95": [
+        -0.007473,
+        0.003979
+      ]
+    },
+    "fresh-pick/family-corridors": {
+      "n": 1795,
+      "top": [
+        1745,
+        1743,
+        1732
+      ],
+      "nll": [
+        0.052884,
+        0.042322,
+        0.060382
+      ],
+      "parent": 1207,
+      "corrected": [
+        580,
+        579,
+        578
+      ],
+      "spoiled": [
+        42,
+        43,
+        53
+      ],
+      "route": 1585,
+      "geometries": 25,
+      "family_minus_ordinary_cluster_bootstrap_95": [
+        -0.021467,
+        0.005795
+      ]
+    },
+    "fresh-pick/family-branching": {
+      "n": 2196,
+      "top": [
+        2134,
+        2120,
+        2136
+      ],
+      "nll": [
+        0.069854,
+        0.06491,
+        0.059043
+      ],
+      "parent": 1644,
+      "corrected": [
+        538,
+        533,
+        539
+      ],
+      "spoiled": [
+        48,
+        57,
+        47
+      ],
+      "route": 1953,
+      "geometries": 25,
+      "family_minus_ordinary_cluster_bootstrap_95": [
+        -0.004754,
+        0.020381
+      ]
+    },
+    "fresh-pick/family-loops": {
+      "n": 1956,
+      "top": [
+        1861,
+        1871,
+        1865
+      ],
+      "nll": [
+        0.105539,
+        0.093688,
+        0.102486
+      ],
+      "parent": 1256,
+      "corrected": [
+        668,
+        665,
+        666
+      ],
+      "spoiled": [
+        63,
+        50,
+        57
+      ],
+      "route": 989,
+      "geometries": 25,
+      "family_minus_ordinary_cluster_bootstrap_95": [
+        -0.017432,
+        0.008997
+      ]
+    },
+    "fresh-pick/family-rooms": {
+      "n": 1919,
+      "top": [
+        1845,
+        1861,
+        1859
+      ],
+      "nll": [
+        0.1415,
+        0.113523,
+        0.11849
+      ],
+      "parent": 1157,
+      "corrected": [
+        730,
+        734,
+        737
+      ],
+      "spoiled": [
+        42,
+        30,
+        35
+      ],
+      "route": 1250,
+      "geometries": 25,
+      "family_minus_ordinary_cluster_bootstrap_95": [
+        -0.00604,
+        0.003723
+      ]
+    },
+    "walk-validation/all": {
+      "n": 68364,
+      "top": [
+        65637,
+        65845,
+        65726
+      ],
+      "nll": [
+        0.103114,
+        0.096517,
+        0.100981
+      ],
+      "parent": 46980,
+      "corrected": [
+        20468,
+        20577,
+        20505
+      ],
+      "spoiled": [
+        1811,
+        1712,
+        1759
+      ],
+      "route": 47943,
+      "geometries": 1000,
+      "family_minus_ordinary_cluster_bootstrap_95": [
+        -0.003739,
+        0.000148
+      ]
+    },
+    "walk-validation/critical": {
+      "n": 17957,
+      "top": [
+        17232,
+        17252,
+        17193
+      ],
+      "nll": [
+        0.104444,
+        0.108521,
+        0.112903
+      ],
+      "parent": 13746,
+      "corrected": [
+        3947,
+        3970,
+        3937
+      ],
+      "spoiled": [
+        461,
+        464,
+        490
+      ],
+      "route": 11792,
+      "geometries": 970,
+      "family_minus_ordinary_cluster_bootstrap_95": [
+        -0.00728,
+        0.000929
+      ]
+    },
+    "walk-validation/critical-parent-wrong": {
+      "n": 4211,
+      "top": [
+        3947,
+        3970,
+        3937
+      ],
+      "nll": [
+        0.142465,
+        0.145912,
+        0.150869
+      ],
+      "parent": 0,
+      "corrected": [
+        3947,
+        3970,
+        3937
+      ],
+      "spoiled": [
+        0,
+        0,
+        0
+      ],
+      "route": 3019,
+      "geometries": 952,
+      "family_minus_ordinary_cluster_bootstrap_95": [
+        -0.01551,
+        0.0
+      ]
+    },
+    "walk-validation/critical-parent-right": {
+      "n": 13746,
+      "top": [
+        13285,
+        13282,
+        13256
+      ],
+      "nll": [
+        0.092796,
+        0.097067,
+        0.101273
+      ],
+      "parent": 13746,
+      "corrected": [
+        0,
+        0,
+        0
+      ],
+      "spoiled": [
+        461,
+        464,
+        490
+      ],
+      "route": 8773,
+      "geometries": 818,
+      "family_minus_ordinary_cluster_bootstrap_95": [
+        -0.005826,
+        0.001966
+      ]
+    },
+    "walk-validation/first-observation": {
+      "n": 3153,
+      "top": [
+        2435,
+        2434,
+        2311
+      ],
+      "nll": [
+        0.490789,
+        0.58857,
+        0.641364
+      ],
+      "parent": 2349,
+      "corrected": [
+        597,
+        593,
+        550
+      ],
+      "spoiled": [
+        511,
+        508,
+        588
+      ],
+      "route": 1457,
+      "geometries": 766,
+      "family_minus_ordinary_cluster_bootstrap_95": [
+        -0.067711,
+        -0.01094
+      ]
+    },
+    "walk-validation/early-eight": {
+      "n": 26703,
+      "top": [
+        25104,
+        25155,
+        25028
+      ],
+      "nll": [
+        0.138505,
+        0.145297,
+        0.155093
+      ],
+      "parent": 20751,
+      "corrected": [
+        5481,
+        5499,
+        5434
+      ],
+      "spoiled": [
+        1128,
+        1095,
+        1157
+      ],
+      "route": 15424,
+      "geometries": 1000,
+      "family_minus_ordinary_cluster_bootstrap_95": [
+        -0.009318,
+        -0.000189
+      ]
+    },
+    "walk-validation/late-after-service": {
+      "n": 20176,
+      "top": [
+        19834,
+        19929,
+        19931
+      ],
+      "nll": [
+        0.0597,
+        0.039871,
+        0.040641
+      ],
+      "parent": 11167,
+      "corrected": [
+        8829,
+        8888,
+        8901
+      ],
+      "spoiled": [
+        162,
+        126,
+        137
+      ],
+      "route": 16183,
+      "geometries": 858,
+      "family_minus_ordinary_cluster_bootstrap_95": [
+        -0.001206,
+        0.001444
+      ]
+    },
+    "walk-validation/family-corridors": {
+      "n": 15586,
+      "top": [
+        15158,
+        15164,
+        15167
+      ],
+      "nll": [
+        0.05256,
+        0.051759,
+        0.054947
+      ],
+      "parent": 10646,
+      "corrected": [
+        4802,
+        4807,
+        4798
+      ],
+      "spoiled": [
+        290,
+        289,
+        277
+      ],
+      "route": 13110,
+      "geometries": 251,
+      "family_minus_ordinary_cluster_bootstrap_95": [
+        -0.003675,
+        0.00404
+      ]
+    },
+    "walk-validation/family-branching": {
+      "n": 17722,
+      "top": [
+        17113,
+        17088,
+        17102
+      ],
+      "nll": [
+        0.072084,
+        0.06845,
+        0.074451
+      ],
+      "parent": 12664,
+      "corrected": [
+        4876,
+        4883,
+        4882
+      ],
+      "spoiled": [
+        427,
+        459,
+        444
+      ],
+      "route": 14147,
+      "geometries": 250,
+      "family_minus_ordinary_cluster_bootstrap_95": [
+        -0.003396,
+        0.004922
+      ]
+    },
+    "walk-validation/family-loops": {
+      "n": 17483,
+      "top": [
+        16555,
+        16720,
+        16624
+      ],
+      "nll": [
+        0.13128,
+        0.11845,
+        0.127458
+      ],
+      "parent": 12160,
+      "corrected": [
+        5024,
+        5086,
+        5035
+      ],
+      "spoiled": [
+        629,
+        526,
+        571
+      ],
+      "route": 8816,
+      "geometries": 250,
+      "family_minus_ordinary_cluster_bootstrap_95": [
+        -0.009631,
+        -0.001452
+      ]
+    },
+    "walk-validation/family-rooms": {
+      "n": 17573,
+      "top": [
+        16811,
+        16873,
+        16833
+      ],
+      "nll": [
+        0.151221,
+        0.142699,
+        0.142224
+      ],
+      "parent": 11510,
+      "corrected": [
+        5766,
+        5801,
+        5790
+      ],
+      "spoiled": [
+        465,
+        438,
+        467
+      ],
+      "route": 11870,
+      "geometries": 249,
+      "family_minus_ordinary_cluster_bootstrap_95": [
+        -0.005812,
+        0.001084
+      ]
+    },
+    "walk-validation/critical-H4": {
+      "n": 6668,
+      "top": [
+        6332,
+        6338,
+        6308
+      ],
+      "nll": [
+        0.119338,
+        0.135144,
+        0.144155
+      ],
+      "parent": 5663,
+      "corrected": [
+        906,
+        916,
+        896
+      ],
+      "spoiled": [
+        237,
+        241,
+        251
+      ],
+      "route": 4150,
+      "geometries": 241,
+      "family_minus_ordinary_cluster_bootstrap_95": [
+        -0.012933,
+        0.003703
+      ]
+    }
+  },
+  "fresh_router_confusion": [
+    [
+      1585,
+      185,
+      24,
+      1
+    ],
+    [
+      169,
+      1953,
+      45,
+      29
+    ],
+    [
+      356,
+      437,
+      989,
+      174
+    ],
+    [
+      418,
+      111,
+      140,
+      1250
+    ]
+  ],
+  "router_order": [
+    "corridors",
+    "branching",
+    "loops",
+    "rooms"
+  ]
+}

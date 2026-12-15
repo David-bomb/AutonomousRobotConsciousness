@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-11",
+  "target": "50/100 greedy dev E-0018",
+  "rule": "check after each frozen budget, replay first qualifying policy and stop",
+  "stage": "E-0095 all 100",
+  "donors": {
+    "grpo": "0b9bf7b682e3156fea037cc3c31e3bb078f44a4769bd1315373a3a82d7ad3d12",
+    "sarsa": "7e413046a4a6684c92c5fdf04136e3839536a2bd823e5e23a8aca8ea0561477a"
+  },
+  "seeds": [
+    95002,
+    95003
+  ],
+  "source_data": "045fff82601468fa0f05cd4442587eacd4f10d48fe9500fc95f599f88f073f40",
+  "train": "9f5327a40d440c5feaab6ed8c02cb877101fffe9d84d195e2bdbcbaa8b167db5",
+  "short": 65536,
+  "long": 262144,
+  "queue": "4eb65607e593ed7913b00d3ccb52bd7ba35719bda9b379737bd542d63b318488",
+  "reward": "log-linear-exp",
+  "cfg": {
+    "method": "grpo",
+    "lr": 0.0001,
+    "batch": 48,
+    "epsilon": [
+      0.15,
+      0.15
+    ]
+  },
+  "temperature": 0.25,
+  "epochs": 2,
+  "clipping_grad": 1,
+  "reference_kl": 0,
+  "course": "cycle stages 1,2,3,4,5,6,short,6,short,retry. Retry uniform among failed starts; otherwise short. Independent shuffled decks.",
+  "selection": "per origin among five new methods: dev wins, stage qualified, lower dev bump rate. Matched GRPO; shared winner also runner up. Continue then repeat on seed 95003.",
+  "training_device": "cuda",
+  "official_evaluation": false
+}

@@ -1,0 +1,56 @@
+{
+  "data": "90835ecfc74e4f9f7557614da30faf642620999b117e2461d93705046593dfc4",
+  "nominations": "1dd633234a9c635fa80e6bccd3c3fe03a893cfc300baeb90dd65e8da229a4fd4",
+  "script": "0e2db5ddc5d0a905489a24b6740dbe5bf858f0cea610439fdac071fae1905299",
+  "results": {
+    "donor": {
+      "weights": "202c22b66375579dbbc29aaafed88c64b43e190bfd65131616d93e227e9105c1",
+      "tape": "eea17762d63ddcb9a510ab404d836cb6b6b43fc70f6bef6d1137df332279c060",
+      "points": 2136,
+      "changed": 0,
+      "one_action_wins": 844,
+      "rescued": 0,
+      "lost": 0,
+      "possible_rescues": 291,
+      "original_wins": 844,
+      "native_maps": 240,
+      "wins_first_action_only": 47,
+      "wins_full_policy": 47,
+      "only_first_action": 0,
+      "only_full_policy": 0
+    },
+    "rollout-relative-clip": {
+      "weights": "c306e8ada48f42f060db806af7a63d3f5d6ae73c8f8c9e68f6ea332ef79d3850",
+      "tape": "2cd253c2bf9a09b4927006cf4fed9ad6835468017256a454217cbd7d68a261df",
+      "points": 2136,
+      "changed": 204,
+      "one_action_wins": 944,
+      "rescued": 100,
+      "lost": 0,
+      "possible_rescues": 291,
+      "original_wins": 844,
+      "native_maps": 240,
+      "wins_first_action_only": 49,
+      "wins_full_policy": 62,
+      "only_first_action": 4,
+      "only_full_policy": 17
+    },
+    "rollout-soft-improvement": {
+      "weights": "33be342c2cbc27482a411c480af045e32e8d8baa7dc9e8c1f6c00de91e837c97",
+      "tape": "b6c4deda0f6684e70c9a3c2ea527859bdc2396dad4edad5c2b1a1e7d6270ab63",
+      "points": 2136,
+      "changed": 531,
+      "one_action_wins": 1037,
+      "rescued": 212,
+      "lost": 19,
+      "possible_rescues": 291,
+      "original_wins": 844,
+      "native_maps": 240,
+      "wins_first_action_only": 56,
+      "wins_full_policy": 66,
+      "only_first_action": 15,
+      "only_full_policy": 25
+    }
+  },
+  "interpretation": "Single-action outcomes use actual previously measured greedy donor continuation in the same native state. Full-policy rides are new independent CPU greedy training-map episodes. These training metrics are not dev."
+}

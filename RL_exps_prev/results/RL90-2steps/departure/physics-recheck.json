@@ -1,0 +1,292 @@
+{
+  "method": "independent eight-move replay; fuel every action; health on physical even steps, replenish then terminal",
+  "unique_physical_trajectories": 2787,
+  "all_recorded_episodes": 27760,
+  "all_recorded_steps": 20177704,
+  "ledgers": {
+    "dev-combined.jsonl": {
+      "sha256": "e91ff2e8c5af018a0bbf31f82af65e46b8bc9d5109228e32b00100ba74e3a745",
+      "episodes": 100,
+      "steps": 69682,
+      "SUCCESS": 84,
+      "EMPTY": 15,
+      "BROKEN": 1
+    },
+    "dev-direct.jsonl": {
+      "sha256": "4cb5debc2cbffb4af5edd4ed03da65979fe3f75de9282e6ce73adc39d00e44e0",
+      "episodes": 100,
+      "steps": 94997,
+      "SUCCESS": 81,
+      "EMPTY": 15,
+      "LIMIT": 4
+    },
+    "dev-harmonic.jsonl": {
+      "sha256": "48d4bbea65b4c650bdd22817b23b76df59fdb86bc107aa48ac6c34284abc7e95",
+      "episodes": 100,
+      "steps": 76506,
+      "SUCCESS": 82,
+      "EMPTY": 18
+    },
+    "dev-high.jsonl": {
+      "sha256": "1bbb0e857c5f9b9574271ae565d0c3f67a37eaab23dcf1bff7112901100efd2b",
+      "episodes": 100,
+      "steps": 81538,
+      "SUCCESS": 82,
+      "EMPTY": 17,
+      "LIMIT": 1
+    },
+    "dev-hybrid.jsonl": {
+      "sha256": "2a89dca0fd0240ced6729589f7ad9c2ec1136b939ca60f2444b6114237c848d8",
+      "episodes": 100,
+      "steps": 76158,
+      "SUCCESS": 82,
+      "EMPTY": 18
+    },
+    "dev-initial.jsonl": {
+      "sha256": "e86f49d73962605878c5abc74695273111b9d299e18df1be0419f011cec54650",
+      "episodes": 100,
+      "steps": 62056,
+      "SUCCESS": 75,
+      "EMPTY": 17,
+      "BROKEN": 8
+    },
+    "dev-lattice.jsonl": {
+      "sha256": "eabc41eaca525bd6cba9b1e70b439fc5b2b349fee0871eb40716c2c7e4d896ca",
+      "episodes": 100,
+      "steps": 76094,
+      "SUCCESS": 82,
+      "EMPTY": 17,
+      "BROKEN": 1
+    },
+    "dev-middle.jsonl": {
+      "sha256": "c9f81f88f2191548065116b9e7b77724361d43152642d7f83d0cae2a5bc165e2",
+      "episodes": 100,
+      "steps": 78110,
+      "SUCCESS": 83,
+      "EMPTY": 16,
+      "BROKEN": 1
+    },
+    "dev-middle2.jsonl": {
+      "sha256": "c9f81f88f2191548065116b9e7b77724361d43152642d7f83d0cae2a5bc165e2",
+      "episodes": 100,
+      "steps": 78110,
+      "SUCCESS": 83,
+      "EMPTY": 16,
+      "BROKEN": 1
+    },
+    "dev-origin.jsonl": {
+      "sha256": "f3c5d2aec5de9165159b3404d42434750aea1d0b1bf86572af7c3de0848849d8",
+      "episodes": 100,
+      "steps": 89488,
+      "SUCCESS": 79,
+      "EMPTY": 16,
+      "LIMIT": 3,
+      "BROKEN": 2
+    },
+    "dev-pairwise.jsonl": {
+      "sha256": "8c843644e10cc084a7f833f6a76db534a9fd62e3bc9f84174f2de9faedb1b769",
+      "episodes": 100,
+      "steps": 76795,
+      "SUCCESS": 82,
+      "EMPTY": 18
+    },
+    "dev-phase.jsonl": {
+      "sha256": "b92b35c417727a9386fcba6cd3bfe85f1d56a9cdb272e66faf4fd0510615ff19",
+      "episodes": 100,
+      "steps": 70965,
+      "SUCCESS": 84,
+      "EMPTY": 15,
+      "BROKEN": 1
+    },
+    "dev-portal.jsonl": {
+      "sha256": "c5fd69c89b3a1c85e4eb70ec8ff87dea72e1fb86d42123e38140ef7192de5996",
+      "episodes": 100,
+      "steps": 76891,
+      "SUCCESS": 83,
+      "EMPTY": 17
+    },
+    "dev-posterior.jsonl": {
+      "sha256": "79d19c4c678dcc1b24455817fca102905bb56eb967301ddbc4457d3bce8c28d0",
+      "episodes": 100,
+      "steps": 76130,
+      "SUCCESS": 83,
+      "EMPTY": 17
+    },
+    "dev-reserve.jsonl": {
+      "sha256": "88de730f7f0eea9a801484c9f468ec3a72612819afc0efa8208af73a1608b7b2",
+      "episodes": 100,
+      "steps": 76130,
+      "SUCCESS": 83,
+      "EMPTY": 17
+    },
+    "dev-teacher.jsonl": {
+      "sha256": "c436b48391750c6480753bb24abc32087da3eb523cc237f8cecd01976b81c467",
+      "episodes": 100,
+      "steps": 84171,
+      "SUCCESS": 80,
+      "EMPTY": 18,
+      "LIMIT": 1,
+      "BROKEN": 1
+    },
+    "phase-transfer.jsonl": {
+      "sha256": "86c3d3e95961c188050c5293a59517a3285175449eb55206a9f8b05363c3bc62",
+      "episodes": 160,
+      "steps": 98115,
+      "SUCCESS": 127,
+      "EMPTY": 29,
+      "BROKEN": 4
+    },
+    "train-combined.jsonl": {
+      "sha256": "18ec714235cd66cce53c2f4336eba9abae00e2f043c693c5ca043fc359323654",
+      "episodes": 2560,
+      "steps": 1539956,
+      "SUCCESS": 2058,
+      "EMPTY": 434,
+      "BROKEN": 68
+    },
+    "train-harmonic.jsonl": {
+      "sha256": "8c0419bc5f473eca64dab31ffed8040a0603c9d27f18d39185b673580e7c800c",
+      "episodes": 3840,
+      "steps": 2897363,
+      "SUCCESS": 3046,
+      "EMPTY": 669,
+      "LIMIT": 3,
+      "BROKEN": 122
+    },
+    "train-high.jsonl": {
+      "sha256": "2935df08d7c983473857f2af35d7763ac59d59dfc246437bcb2803761a72b29a",
+      "episodes": 1440,
+      "steps": 1125023,
+      "SUCCESS": 1147,
+      "EMPTY": 258,
+      "LIMIT": 17,
+      "BROKEN": 18
+    },
+    "train-hybrid.jsonl": {
+      "sha256": "e9c22006487d0674bfea43461207ca22c080906e4ad894ccbd727f98431b4472",
+      "episodes": 960,
+      "steps": 702680,
+      "SUCCESS": 744,
+      "EMPTY": 199,
+      "BROKEN": 13,
+      "LIMIT": 4
+    },
+    "train-initial.jsonl": {
+      "sha256": "0a1e12d10592103f574d6937907e54eab24ce820e0ff4de13fbe91daa4f9e4c5",
+      "episodes": 480,
+      "steps": 211525,
+      "SUCCESS": 308,
+      "BROKEN": 88,
+      "EMPTY": 84
+    },
+    "train-lattice.jsonl": {
+      "sha256": "1fbb9b4a4c6dfc228aa016be3939ef3f37df6e0bfabf4605b85f6a8997c86957",
+      "episodes": 560,
+      "steps": 359482,
+      "SUCCESS": 449,
+      "EMPTY": 93,
+      "BROKEN": 18
+    },
+    "train-middle.jsonl": {
+      "sha256": "ddf859dd5ff8b31baf662595b5a567764448c2a9bc03a62ac8383aa71026d1f4",
+      "episodes": 2560,
+      "steps": 1799557,
+      "SUCCESS": 1928,
+      "BROKEN": 232,
+      "EMPTY": 400
+    },
+    "train-middle2.jsonl": {
+      "sha256": "a85c8743e0adae11960bd93b43935ce58b25276422a9e9a42f78da22fdd5f1ab",
+      "episodes": 3200,
+      "steps": 2494549,
+      "SUCCESS": 2612,
+      "EMPTY": 532,
+      "BROKEN": 56
+    },
+    "train-mixture.jsonl": {
+      "sha256": "50c5dd71402e50c8c536a87a16c0d3f63fc54d352406716d5453dcbab8188039",
+      "episodes": 1920,
+      "steps": 1260702,
+      "SUCCESS": 1559,
+      "EMPTY": 315,
+      "BROKEN": 46
+    },
+    "train-origin.jsonl": {
+      "sha256": "2bb4ed434e2ee4744dcc076d6091c2bd876a642c308e22e7528c8157e5fdb1b6",
+      "episodes": 1440,
+      "steps": 1051579,
+      "SUCCESS": 1142,
+      "EMPTY": 268,
+      "BROKEN": 21,
+      "LIMIT": 9
+    },
+    "train-pairwise.jsonl": {
+      "sha256": "1068bc07022d9d7bf66e8171887053106fd2852503cb3e8dfc50f49b9767528b",
+      "episodes": 1920,
+      "steps": 1594051,
+      "SUCCESS": 1499,
+      "LIMIT": 31,
+      "EMPTY": 323,
+      "BROKEN": 67
+    },
+    "train-phase.jsonl": {
+      "sha256": "f665724fe55499dd5605bf977ddc543433044805bc008d3e80cfe7fed99a4d1e",
+      "episodes": 640,
+      "steps": 372849,
+      "SUCCESS": 502,
+      "EMPTY": 122,
+      "BROKEN": 16
+    },
+    "train-portal-probe.jsonl": {
+      "sha256": "69057bb9011cb07f758fc54b429cde239a4888b8dd990d55cec830255079cbb9",
+      "episodes": 160,
+      "steps": 127617,
+      "SUCCESS": 125,
+      "BROKEN": 6,
+      "EMPTY": 29
+    },
+    "train-portal.jsonl": {
+      "sha256": "bf3d6286bb5538f6826f526caf7830e011f0fcfae5a0a25f87b3ba5b0bff60c7",
+      "episodes": 1440,
+      "steps": 1087837,
+      "SUCCESS": 1140,
+      "EMPTY": 238,
+      "LIMIT": 20,
+      "BROKEN": 42
+    },
+    "train-portfolio240.jsonl": {
+      "sha256": "8a567fff9c94f5a79af0a458251273b3ba2fd333fb60c8ef33438ba2a27a4b4b",
+      "episodes": 1440,
+      "steps": 1156147,
+      "SUCCESS": 1123,
+      "BROKEN": 49,
+      "EMPTY": 267,
+      "LIMIT": 1
+    },
+    "train-posterior.jsonl": {
+      "sha256": "d5d7345e5cd73cf581b70ae81e72515a50bbd8c2a7bdec2dcb843c7ad1e02a11",
+      "episodes": 800,
+      "steps": 650958,
+      "SUCCESS": 622,
+      "LIMIT": 18,
+      "EMPTY": 148,
+      "BROKEN": 12
+    },
+    "train-reserve.jsonl": {
+      "sha256": "05958d2fb3f4ba70a5b937c5bd199aa1cfb120d5ec66a046bd65883096268f1b",
+      "episodes": 560,
+      "steps": 340323,
+      "SUCCESS": 423,
+      "EMPTY": 126,
+      "BROKEN": 11
+    },
+    "train-teacher-extra.jsonl": {
+      "sha256": "1cedd3455937ffa3fa3ca02363967c190ba5ec64a4d6c4834515ff485bb48938",
+      "episodes": 80,
+      "steps": 63570,
+      "SUCCESS": 60,
+      "BROKEN": 4,
+      "EMPTY": 16
+    }
+  }
+}

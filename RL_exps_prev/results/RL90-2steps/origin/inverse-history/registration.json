@@ -1,0 +1,21 @@
+{
+  "parent_seal": "a9c29a3bdb3400cc32ac7267cbd421f6cb83b9dcf58ad8265f20d28a8f6053ca",
+  "fit_and_cal": {
+    "fit": [
+      "sequence/spatial/large.jsonl",
+      5100,
+      5600
+    ],
+    "cal": [
+      "sequence/spatial/large.jsonl",
+      6000,
+      6100
+    ]
+  },
+  "new_training_seeds": {
+    "first": 491128701,
+    "second": 491128702
+  },
+  "selection": "Fit on fit. Choose one legal controller on cal by most wins minus losses then fewer lost cases. Freeze even if adverse to give held paired counterexample. Evaluate both training hundreds once after freeze. Improvement requires nonnegative effect on both and positive on at least one.",
+  "method": "Full map, true start, true lengths and stocks are allowed for training and privileged ablations only. Deployment receives the current ordinary view and one previous pair."
+}

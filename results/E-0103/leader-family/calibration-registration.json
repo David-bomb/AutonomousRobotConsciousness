@@ -1,0 +1,10 @@
+{
+  "code": "015a168154db44d9ba2dbd8e859935eab53e625e5f9f15599bb431b316ba602e",
+  "weights": "8cf83f382bd227cb4142423e3f3c76bf3d12b3f7b77b3944fa120e39e365b0a7",
+  "bank": "de3662ad388af196c493e6ebf2e8d51c5e0527d5ee32081e6e5ae178ef6b73e5",
+  "greedy": 1,
+  "sampled": 8,
+  "T": 0.25,
+  "design": "One native greedy plus eight independent native stochastic episodes on each of all 960 released original training starts, no rotation and no substitute goals. The actor is frozen for the whole calibration. Label recoverable only when greedy failed and at least one stochastic trial actually finished. Compare all six registered policy-gradient losses under a common donor and curriculum if >=40 such tasks span >=4 map families.",
+  "accounting": "Calibration actions are additional train-data collection; do not include them in online gradient budgets."
+}

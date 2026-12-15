@@ -1,0 +1,40 @@
+{
+  "experiment": "E-0058",
+  "run": "T04a",
+  "module": "finish58.py",
+  "weights": "initial.pt",
+  "reference": "runs/T01/strict.jsonl",
+  "reference_sha256": "d3688c9f6144c879f1c85effc750cb5ea8691115c0966f0284b817ae9c13021d",
+  "runtime": {
+    "results/E-0058/finish58.py": "72a3b465bd4672d542ed54e36ba816acd09768cac5e8ec7ed16785ce929557c0",
+    "results/E-0058/itinerary_base.py": "699f538527294dee81890fc216d015c5416c05f82b37a20a89cc079d35ad31bf",
+    "results/E-0058/initial.pt": "163818f8255b869e2fdba7549e24a32af2b7943333199069090f28076c90e3e7",
+    "results/E-0018/policy.py": "7ba3f58990515b438311ffe8f4e29a269bb67523e71633712cd5ffa7adedaa2e"
+  },
+  "runner_sha256": "363c58c43d79617e048f09e6e89438beca8eb872baa28b53db2fc5b336456d4d",
+  "registered_base_sha256": "2af54dc966afba669530c439c99c49d401a46135a79ec8ceb58b01f6f01df695",
+  "seed": 58002,
+  "independently_rebuilt_tensors": 9,
+  "pilots": {
+    "strict": {
+      "pairs": 60,
+      "sampled_commands": 3655,
+      "success": 39,
+      "different_traces": 0,
+      "max_abs_advantage": 0,
+      "updates": 5,
+      "episodes_sha256": "32f49655e0a107ce60192eeea82244d3c112b15cc537a4d177d24e4b27d57bb2",
+      "updates_sha256": "ec8a3ba2cd821a05da2eba2d31643f3fa4881480f7e4b9ccd3a651cb2e928f77"
+    },
+    "soft": {
+      "pairs": 60,
+      "sampled_commands": 3655,
+      "success": 39,
+      "different_traces": 0,
+      "max_abs_advantage": 0,
+      "updates": 5,
+      "episodes_sha256": "e7d4385c6739816249eb429da61f130b26caaa4a95a14aa1bd47ad8f1967586f",
+      "updates_sha256": "ec8a3ba2cd821a05da2eba2d31643f3fa4881480f7e4b9ccd3a651cb2e928f77"
+    }
+  }
+}

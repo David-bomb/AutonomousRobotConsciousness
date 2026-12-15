@@ -1,0 +1,96 @@
+{
+  "experiment": "E-0075",
+  "run": "DP04",
+  "module": "actor75.py",
+  "weights": "runs/DP03/selected.pt",
+  "runtime": {
+    "results/E-0075/actor75.py": "04fc701ed7c95a2b6beb56a7bf1eeaab34afc3d1dc8209af5daa7a1163cd37ea",
+    "results/E-0075/paths75.py": "03f0feba6d26dc5c500bfcecf617c504f09e8d1ea42c63e97bb459614ba2978e",
+    "results/E-0073/actor73.py": "dc7507c2bed26b96d664d2df9e34622f504899d890c17430f4f81f1cda8ef7f2",
+    "results/E-0073/sampler.py": "1b59dab01db2fdce14d6dabbabaceed4cddf8a83496feb81605fed8758a47147",
+    "results/E-0073/growth73.dll": "011c2d15acba78851284d5d5d910579c2f73c173738812baf3b5796b3fbc757c",
+    "results/E-0065/policy_impl.py": "f0515ce697329d638b066a70fda58950790d06813ce9ca7ed0c2239917d86cac",
+    "results/E-0065/tree.py": "3dda466039490e235ed154551794f5f5c6f000670385006e9088c5084d5723d5",
+    "results/E-0018/policy.py": "7ba3f58990515b438311ffe8f4e29a269bb67523e71633712cd5ffa7adedaa2e",
+    "results/E-0038/exits.py": "a08516d67ab70f15f4e56b363680738d92a67e3e69b9bd3aaa5903e2096fcbf3",
+    "results/E-0021/conditional/guarded/route_base.py": "5ba8578c5382e425d5068a6c57364ec3c7bb3a99c7bdfa8242a96c6de9cf0fcd",
+    "results/E-0021/conditional/guarded/direction_base.py": "d3b03df32a7997ac8f5c56dc60cf50bc413bf0a7a53ae1db1285e40379d324d3",
+    "results/E-0021/conditional/guarded/policy_impl.py": "b39c81692f1b8dfeaa0b6e44706900ff12da2b575e29dade0d3d6c4e238c89c9",
+    "results/E-0021/conditional/runs/G05-u12.pt": "a48044255ad37f80dc8f14ab406f363513eff776e07473f276849afd06b1c980",
+    "results/E-0075/runs/DP03/selected.pt": "8390dc90c5aa530cd73cecd7da819453debf78f46b3d0f134fdd324d297d6f75"
+  },
+  "reference": "runs/DP03/P-initial.jsonl",
+  "reference_sha256": "560d2c384d7d3b39ceda6f15f54a2dd61aa482c1c1997f67eedd614f9bbbcfc4",
+  "runner_sha256": "4c518dda8e18d5ceeb823cc9b97e24c64d373c7bf3c1678240a9d9d99ef06f90",
+  "selection": {
+    "choice": "initial",
+    "rank": [
+      -61,
+      3977,
+      0
+    ],
+    "arms": {
+      "R-initial": {
+        "score": 61,
+        "successful_steps": 4032,
+        "reference_sha256": "00a1b60b15bbeb83b4e00f3fe5465dd2abd34c0536fb1bb551cfadb97b59ddc3",
+        "weight_sha256": "8390dc90c5aa530cd73cecd7da819453debf78f46b3d0f134fdd324d297d6f75"
+      },
+      "R-half": {
+        "score": 57,
+        "successful_steps": 3395,
+        "reference_sha256": "e0b16436211e07f53e97e8f1d00a2fee006bbfab276d67b52234423fb8480066",
+        "weight_sha256": "4e5b674cfbe4ffdb99eae8cae3b9514a8dce79b736581e39f9ecab640d92719d"
+      },
+      "R-final": {
+        "score": 58,
+        "successful_steps": 3480,
+        "reference_sha256": "f7295e2b7e865d1aa4ea6c5c137a5a0f4e041869481178bc0cd862e6f0ecde69",
+        "weight_sha256": "be96c9353317cc0a5ffef8c04e87fa06b46b12de330b2c8889b8b74bd0f1c965"
+      },
+      "P-initial": {
+        "score": 61,
+        "successful_steps": 3977,
+        "reference_sha256": "560d2c384d7d3b39ceda6f15f54a2dd61aa482c1c1997f67eedd614f9bbbcfc4",
+        "weight_sha256": "8390dc90c5aa530cd73cecd7da819453debf78f46b3d0f134fdd324d297d6f75"
+      },
+      "P-half": {
+        "score": 58,
+        "successful_steps": 3514,
+        "reference_sha256": "29f0ddcdce8824f14b0bc1175c586989e353ad7088df7ac9c2c109ee4e930973",
+        "weight_sha256": "5a62d22835c37c6931ca1ea84baaf6a66c6f42bb4b90d607793e06810f01485d"
+      },
+      "P-final": {
+        "score": 58,
+        "successful_steps": 3558,
+        "reference_sha256": "e646157898340096ceeb9816a88d9d92deff809f97cac7236ef45c94e9e7ab91",
+        "weight_sha256": "78330a501a9b0113d9d66f43af365f8db25234725f92c8febd1fba76968b2688"
+      }
+    },
+    "paired": {
+      "P-initial->P-final": {
+        "gain": 5,
+        "loss": 8,
+        "different_traces": 74
+      },
+      "R-final->P-final": {
+        "gain": 2,
+        "loss": 2,
+        "different_traces": 54
+      },
+      "R-initial->P-initial": {
+        "gain": 1,
+        "loss": 1,
+        "different_traces": 6
+      },
+      "R-initial->R-final": {
+        "gain": 4,
+        "loss": 7,
+        "different_traces": 63
+      }
+    },
+    "author_result_sha256": "815af8a40051cbd11b988f4c26a92786f469dc0adb9ded94b7061a29ef6e65ac",
+    "cpp_sha256": "9036ec5b0fd5ce711aaeeb829e592d2c3894df5510040128bf98b0673d350d6e",
+    "E65_source_lock_sha256": "9ed19a4895d1fd18d93a95b0dae525f06f46aabc4038158c98c9e5b5d1ea9544"
+  }
+}

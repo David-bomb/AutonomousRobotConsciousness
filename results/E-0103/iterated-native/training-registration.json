@@ -1,0 +1,25 @@
+{
+  "driver": "2691d48479e1ec84642cdc42f25adf03ebd3a5fe696946dbfefc1ec0322d4522",
+  "preparer": "47a2d3b4a6172477455e34d98e7739097703c7242b47e9d7ea38e657cf00de75",
+  "data_plan": "aeac2da8506a39d1fa9f4530ece2100a039c0743a2ea6e050a28682fdbd46df6",
+  "donor": "8cf83f382bd227cb4142423e3f3c76bf3d12b3f7b77b3944fa120e39e365b0a7",
+  "seed": 95002,
+  "batch": 96,
+  "lr": 0.0001,
+  "T": 0.25,
+  "steps": [
+    128,
+    512,
+    2048,
+    8192
+  ],
+  "device": "cuda",
+  "match": "Fresh warm start from online28 for all arms. Base 573 versus all original maps after second acquisition, one successful native route per map. When direction gate passes, take two additional copies of the full bank. In both, on half the draws from the same eligible parent replace the original tape with a verified trip on a common undirected route, using original A->B in one arm and swapped B->A in the other. The paired routes have equal length, and the same orientation and relative time draw. Preserve terminal rewards and both initial stock levels for each actual direction.",
+  "transfer": "Rank each preparation arm by held native40, d32, d16, lower update count. Each selected model gets online GRPO at G4/16 pooled starts, fresh Adam .000025 through four registered budgets. Original A,B,stocks,policy inputs and native terminal rule at dev/stage.",
+  "online": [
+    4096,
+    16384,
+    65536,
+    131072
+  ]
+}

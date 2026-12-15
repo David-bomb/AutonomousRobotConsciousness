@@ -1,0 +1,662 @@
+{
+  "all": {
+    "maps": 1260,
+    "arms": {
+      "W": {
+        "stops": {
+          "SUCCESS": 1260
+        },
+        "decisions": {
+          "W": 63593
+        },
+        "steps": 63593,
+        "unique_quantiles": [
+          10.0,
+          29.0,
+          41.0,
+          62.0,
+          233.0
+        ],
+        "median_distinct_frames": 4.0,
+        "queries": 49511
+      },
+      "L": {
+        "stops": {
+          "SUCCESS": 855,
+          "BROKEN": 185,
+          "EMPTY": 220
+        },
+        "decisions": {
+          "P": 54568,
+          "O": 20662
+        },
+        "steps": 75230,
+        "unique_quantiles": [
+          4.0,
+          29.0,
+          45.0,
+          72.0,
+          348.0
+        ],
+        "median_distinct_frames": 4.0,
+        "queries": 49552
+      }
+    },
+    "shared_initial": 1260,
+    "shared_frames": 1715,
+    "different_tapes": 1139
+  },
+  "roles": {
+    "fit": {
+      "maps": 960,
+      "arms": {
+        "W": {
+          "stops": {
+            "SUCCESS": 960
+          },
+          "decisions": {
+            "W": 48557
+          },
+          "steps": 48557,
+          "unique_quantiles": [
+            11.0,
+            29.0,
+            41.0,
+            62.0,
+            233.0
+          ],
+          "median_distinct_frames": 4.0,
+          "queries": 37743
+        },
+        "L": {
+          "stops": {
+            "SUCCESS": 671,
+            "EMPTY": 163,
+            "BROKEN": 126
+          },
+          "decisions": {
+            "P": 35765,
+            "O": 20662
+          },
+          "steps": 56427,
+          "unique_quantiles": [
+            6.0,
+            29.0,
+            44.0,
+            71.0,
+            297.0
+          ],
+          "median_distinct_frames": 4.0,
+          "queries": 37749
+        }
+      },
+      "shared_initial": 960,
+      "shared_frames": 1347,
+      "different_tapes": 857
+    },
+    "tune": {
+      "maps": 100,
+      "arms": {
+        "W": {
+          "stops": {
+            "SUCCESS": 100
+          },
+          "decisions": {
+            "W": 4664
+          },
+          "steps": 4664,
+          "unique_quantiles": [
+            11.0,
+            25.75,
+            41.5,
+            57.25,
+            174.0
+          ],
+          "median_distinct_frames": 4.0,
+          "queries": 3894
+        },
+        "L": {
+          "stops": {
+            "SUCCESS": 67,
+            "EMPTY": 18,
+            "BROKEN": 15
+          },
+          "decisions": {
+            "P": 6010
+          },
+          "steps": 6010,
+          "unique_quantiles": [
+            6.0,
+            28.0,
+            52.0,
+            73.5,
+            243.0
+          ],
+          "median_distinct_frames": 4.0,
+          "queries": 3908
+        }
+      },
+      "shared_initial": 100,
+      "shared_frames": 129,
+      "different_tapes": 92
+    },
+    "held": {
+      "maps": 200,
+      "arms": {
+        "W": {
+          "stops": {
+            "SUCCESS": 200
+          },
+          "decisions": {
+            "W": 10372
+          },
+          "steps": 10372,
+          "unique_quantiles": [
+            10.0,
+            32.0,
+            43.0,
+            62.0,
+            200.0
+          ],
+          "median_distinct_frames": 4.0,
+          "queries": 7874
+        },
+        "L": {
+          "stops": {
+            "BROKEN": 44,
+            "SUCCESS": 117,
+            "EMPTY": 39
+          },
+          "decisions": {
+            "P": 12793
+          },
+          "steps": 12793,
+          "unique_quantiles": [
+            4.0,
+            33.0,
+            48.0,
+            76.0,
+            348.0
+          ],
+          "median_distinct_frames": 4.0,
+          "queries": 7895
+        }
+      },
+      "shared_initial": 200,
+      "shared_frames": 239,
+      "different_tapes": 190
+    }
+  },
+  "families": {
+    "baffles": {
+      "maps": 126,
+      "arms": {
+        "W": {
+          "stops": {
+            "SUCCESS": 126
+          },
+          "decisions": {
+            "W": 5165
+          },
+          "steps": 5165,
+          "unique_quantiles": [
+            11.0,
+            28.0,
+            40.0,
+            52.0,
+            91.0
+          ],
+          "median_distinct_frames": 4.0,
+          "queries": 5049
+        },
+        "L": {
+          "stops": {
+            "SUCCESS": 73,
+            "EMPTY": 32,
+            "BROKEN": 21
+          },
+          "decisions": {
+            "P": 4707,
+            "O": 1795
+          },
+          "steps": 6502,
+          "unique_quantiles": [
+            9.0,
+            32.25,
+            44.0,
+            62.0,
+            128.0
+          ],
+          "median_distinct_frames": 4.0,
+          "queries": 5057
+        }
+      },
+      "shared_initial": 126,
+      "shared_frames": 127,
+      "different_tapes": 126
+    },
+    "caverns": {
+      "maps": 126,
+      "arms": {
+        "W": {
+          "stops": {
+            "SUCCESS": 126
+          },
+          "decisions": {
+            "W": 4009
+          },
+          "steps": 4009,
+          "unique_quantiles": [
+            10.0,
+            24.0,
+            31.0,
+            39.0,
+            77.0
+          ],
+          "median_distinct_frames": 4.0,
+          "queries": 5196
+        },
+        "L": {
+          "stops": {
+            "BROKEN": 18,
+            "SUCCESS": 96,
+            "EMPTY": 12
+          },
+          "decisions": {
+            "O": 1357,
+            "P": 3694
+          },
+          "steps": 5051,
+          "unique_quantiles": [
+            6.0,
+            25.25,
+            36.0,
+            49.0,
+            130.0
+          ],
+          "median_distinct_frames": 4.0,
+          "queries": 5196
+        }
+      },
+      "shared_initial": 126,
+      "shared_frames": 135,
+      "different_tapes": 125
+    },
+    "chambers": {
+      "maps": 126,
+      "arms": {
+        "W": {
+          "stops": {
+            "SUCCESS": 126
+          },
+          "decisions": {
+            "W": 4347
+          },
+          "steps": 4347,
+          "unique_quantiles": [
+            15.0,
+            26.0,
+            32.0,
+            40.0,
+            97.0
+          ],
+          "median_distinct_frames": 4.0,
+          "queries": 5064
+        },
+        "L": {
+          "stops": {
+            "SUCCESS": 86,
+            "EMPTY": 19,
+            "BROKEN": 21
+          },
+          "decisions": {
+            "P": 4001,
+            "O": 1458
+          },
+          "steps": 5459,
+          "unique_quantiles": [
+            6.0,
+            25.0,
+            34.5,
+            53.75,
+            159.0
+          ],
+          "median_distinct_frames": 4.0,
+          "queries": 5076
+        }
+      },
+      "shared_initial": 126,
+      "shared_frames": 127,
+      "different_tapes": 126
+    },
+    "estuaries": {
+      "maps": 126,
+      "arms": {
+        "W": {
+          "stops": {
+            "SUCCESS": 126
+          },
+          "decisions": {
+            "W": 4738
+          },
+          "steps": 4738,
+          "unique_quantiles": [
+            13.0,
+            25.0,
+            36.0,
+            47.75,
+            97.0
+          ],
+          "median_distinct_frames": 4.0,
+          "queries": 4878
+        },
+        "L": {
+          "stops": {
+            "SUCCESS": 98,
+            "BROKEN": 17,
+            "EMPTY": 11
+          },
+          "decisions": {
+            "P": 3497,
+            "O": 1489
+          },
+          "steps": 4986,
+          "unique_quantiles": [
+            6.0,
+            25.25,
+            35.5,
+            50.0,
+            100.0
+          ],
+          "median_distinct_frames": 4.0,
+          "queries": 4869
+        }
+      },
+      "shared_initial": 126,
+      "shared_frames": 194,
+      "different_tapes": 107
+    },
+    "hubs": {
+      "maps": 126,
+      "arms": {
+        "W": {
+          "stops": {
+            "SUCCESS": 126
+          },
+          "decisions": {
+            "W": 3816
+          },
+          "steps": 3816,
+          "unique_quantiles": [
+            11.0,
+            22.25,
+            29.0,
+            37.0,
+            64.0
+          ],
+          "median_distinct_frames": 4.0,
+          "queries": 4867
+        },
+        "L": {
+          "stops": {
+            "SUCCESS": 110,
+            "BROKEN": 7,
+            "EMPTY": 9
+          },
+          "decisions": {
+            "P": 3241,
+            "O": 1122
+          },
+          "steps": 4363,
+          "unique_quantiles": [
+            7.0,
+            23.25,
+            31.5,
+            42.0,
+            112.0
+          ],
+          "median_distinct_frames": 4.0,
+          "queries": 4865
+        }
+      },
+      "shared_initial": 126,
+      "shared_frames": 208,
+      "different_tapes": 107
+    },
+    "islands": {
+      "maps": 126,
+      "arms": {
+        "W": {
+          "stops": {
+            "SUCCESS": 126
+          },
+          "decisions": {
+            "W": 4817
+          },
+          "steps": 4817,
+          "unique_quantiles": [
+            12.0,
+            26.0,
+            35.5,
+            48.0,
+            84.0
+          ],
+          "median_distinct_frames": 4.0,
+          "queries": 5012
+        },
+        "L": {
+          "stops": {
+            "SUCCESS": 102,
+            "BROKEN": 11,
+            "EMPTY": 13
+          },
+          "decisions": {
+            "P": 4499,
+            "O": 1711
+          },
+          "steps": 6210,
+          "unique_quantiles": [
+            4.0,
+            27.0,
+            41.0,
+            58.25,
+            159.0
+          ],
+          "median_distinct_frames": 4.0,
+          "queries": 5009
+        }
+      },
+      "shared_initial": 126,
+      "shared_frames": 161,
+      "different_tapes": 118
+    },
+    "mazes": {
+      "maps": 126,
+      "arms": {
+        "W": {
+          "stops": {
+            "SUCCESS": 126
+          },
+          "decisions": {
+            "W": 11269
+          },
+          "steps": 11269,
+          "unique_quantiles": [
+            20.0,
+            61.0,
+            84.5,
+            112.75,
+            205.0
+          ],
+          "median_distinct_frames": 4.0,
+          "queries": 4960
+        },
+        "L": {
+          "stops": {
+            "EMPTY": 36,
+            "SUCCESS": 69,
+            "BROKEN": 21
+          },
+          "decisions": {
+            "P": 8694,
+            "O": 3558
+          },
+          "steps": 12252,
+          "unique_quantiles": [
+            12.0,
+            50.25,
+            84.5,
+            109.75,
+            348.0
+          ],
+          "median_distinct_frames": 4.0,
+          "queries": 4965
+        }
+      },
+      "shared_initial": 126,
+      "shared_frames": 184,
+      "different_tapes": 110
+    },
+    "rings": {
+      "maps": 126,
+      "arms": {
+        "W": {
+          "stops": {
+            "SUCCESS": 126
+          },
+          "decisions": {
+            "W": 6978
+          },
+          "steps": 6978,
+          "unique_quantiles": [
+            21.0,
+            39.25,
+            51.0,
+            66.75,
+            125.0
+          ],
+          "median_distinct_frames": 4.0,
+          "queries": 4866
+        },
+        "L": {
+          "stops": {
+            "BROKEN": 24,
+            "EMPTY": 32,
+            "SUCCESS": 70
+          },
+          "decisions": {
+            "P": 6866,
+            "O": 2363
+          },
+          "steps": 9229,
+          "unique_quantiles": [
+            6.0,
+            39.25,
+            52.0,
+            82.75,
+            233.0
+          ],
+          "median_distinct_frames": 4.0,
+          "queries": 4873
+        }
+      },
+      "shared_initial": 126,
+      "shared_frames": 193,
+      "different_tapes": 105
+    },
+    "terraces": {
+      "maps": 126,
+      "arms": {
+        "W": {
+          "stops": {
+            "SUCCESS": 126
+          },
+          "decisions": {
+            "W": 12132
+          },
+          "steps": 12132,
+          "unique_quantiles": [
+            21.0,
+            67.25,
+            85.5,
+            115.75,
+            233.0
+          ],
+          "median_distinct_frames": 4.0,
+          "queries": 4574
+        },
+        "L": {
+          "stops": {
+            "SUCCESS": 93,
+            "EMPTY": 17,
+            "BROKEN": 16
+          },
+          "decisions": {
+            "P": 9041,
+            "O": 3604
+          },
+          "steps": 12645,
+          "unique_quantiles": [
+            6.0,
+            66.25,
+            87.0,
+            124.75,
+            297.0
+          ],
+          "median_distinct_frames": 4.0,
+          "queries": 4588
+        }
+      },
+      "shared_initial": 126,
+      "shared_frames": 245,
+      "different_tapes": 92
+    },
+    "trees": {
+      "maps": 126,
+      "arms": {
+        "W": {
+          "stops": {
+            "SUCCESS": 126
+          },
+          "decisions": {
+            "W": 6322
+          },
+          "steps": 6322,
+          "unique_quantiles": [
+            15.0,
+            37.0,
+            47.5,
+            61.0,
+            100.0
+          ],
+          "median_distinct_frames": 4.0,
+          "queries": 5045
+        },
+        "L": {
+          "stops": {
+            "SUCCESS": 58,
+            "BROKEN": 29,
+            "EMPTY": 39
+          },
+          "decisions": {
+            "P": 6328,
+            "O": 2205
+          },
+          "steps": 8533,
+          "unique_quantiles": [
+            6.0,
+            38.25,
+            56.0,
+            82.0,
+            243.0
+          ],
+          "median_distinct_frames": 4.0,
+          "queries": 5054
+        }
+      },
+      "shared_initial": 126,
+      "shared_frames": 141,
+      "different_tapes": 123
+    }
+  }
+}

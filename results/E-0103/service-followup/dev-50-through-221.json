@@ -1,0 +1,53 @@
+{
+  "first": 80,
+  "last": 221,
+  "score": 50,
+  "scope": "Frozen post-RL snapshots with CPU replay, exact score. Align by dev name.",
+  "source": "9d1a65483bd3d9c7d8855aa9ad1258e0ecb668fbf2e1eeb5a75ec32f394586e9",
+  "tool": "021b940a5d49c0e9a65e6f98d6376159518578b36b1e17aa363ab71431f40be7",
+  "snapshots": 1,
+  "branches": 1,
+  "weight_sets": 1,
+  "common_success_set": true,
+  "success_sets": 1,
+  "shared_wins": 50,
+  "union_wins": 50,
+  "distinct_tapes": 1,
+  "exact_commands_all": 100,
+  "exact_commands_among_first_wins": 50,
+  "all_commands_range": [
+    9975,
+    9975
+  ],
+  "won_commands_range": [
+    2807,
+    2807
+  ],
+  "by_phase": {
+    "221": 1
+  },
+  "samples": [
+    {
+      "phase": 221,
+      "point": "runs/grpo-g4-axisstart49-east128-0-s95002-elite-transfer/1024",
+      "score": 50,
+      "branch": "grpo-g4-axisstart49-east128-0-s95002-elite-transfer",
+      "weights": "f1c97fbc299a2cb9c4553d0198368715c24dc5893050fb12cd06dce41fa630e5",
+      "tape": "5465fb6667795402c36aad30c6e235783926e69d27d3c73f07670723e57741e6",
+      "hist": {
+        "EMPTY": 25,
+        "SUCCESS": 50,
+        "BROKEN": 24,
+        "LIMIT": 1
+      },
+      "commands": 9975,
+      "stage_wins": 57,
+      "stage_credit": 52,
+      "won_commands": 2807,
+      "limit_steps": [
+        4640
+      ],
+      "set_hash": "fa267c8fc61f00fa872c5c010d3781145d31e2ef201d7514dc5049347b97c468"
+    }
+  ]
+}

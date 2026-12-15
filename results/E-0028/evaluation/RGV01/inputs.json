@@ -1,0 +1,56 @@
+{
+  "receipt": {
+    "arm": "E-0028",
+    "run": "RGV01",
+    "actor": "E-0028/policy_impl.py",
+    "weights": "E-0028/runs/RG03/frozen.pt",
+    "reference": "E-0028/runs/RG03/dev.jsonl",
+    "selected": {
+      "stage": "RG02T",
+      "fixed_update": 8
+    },
+    "inputs": {
+      "E-0018/policy.py": "7ba3f58990515b438311ffe8f4e29a269bb67523e71633712cd5ffa7adedaa2e",
+      "E-0028/policy_impl.py": "778c7044ff332ce1c7ca71db67b46a35afa228479b8c8fd8e82f66899a249f19",
+      "E-0028/contours.py": "8eb30afff6e70eda3209d08016c3965fa268edebed3cdeded1a738acdd36d540",
+      "E-0028/run.py": "54c18b6449a45c7593f4180c0287968fc554db88254742262e883c146c8caa02",
+      "E-0028/protocol.md": "24548a63bc5c149b03c6690b219a193a15fc3847f478c7befcdedbad9509a4d5",
+      "E-0028/hypothesis.md": "b25f6180a6e5d972e1bc20bd35e07ef3514cc610f3ddaec23c99512834359b6b",
+      "E-0020/itinerary/runs/I02/frozen.pt": "2af54dc966afba669530c439c99c49d401a46135a79ec8ceb58b01f6f01df695",
+      "E-0021/gating/runs/H11-r1/teacher.pt": "05b2c8d2fd6ebf51b390eb74c21ffdbc4bd4584b4969ece4865cdc41a5485194",
+      "E-0020/itinerary/policy_impl.py": "699f538527294dee81890fc216d015c5416c05f82b37a20a89cc079d35ad31bf",
+      "E-0021/gating/policy_impl.py": "635d7622919677148954e384855c6e909ef79e94c5c88c5a367130fcd6d521b2",
+      "E-0021/barriers/policy_impl.py": "17c055fad06ba8936a6fdaafc5d10c47cae741a9a90e41c8d4ff1e3ca40c4173",
+      "E-0021/barriers/structures.py": "f13902f7af5d0b8a5d7a9f8c2489d6449244929be081276e97c16adb4da3c22a",
+      "E-0028/runs/RG03/frozen.pt": "635afdf75c6bb73d9da120a8585fef77ed8a5387485849d9661de7aadcf5d6d2",
+      "E-0028/runs/RG03/dev.jsonl": "b8edcc39d14d986f50c6d76e40bef9292ff850d3e7b4fc8e764bcbd6439ca226"
+    },
+    "registration_sha256": "5145948032402561ba77d0fac4a951d00d4f10a9bf0f7789d3e6816100ab9666"
+  },
+  "driver": "a79ebe25e785c29c43432e37161d835e333de5e7da1ada59c80e8ebf1a3c14a1",
+  "python": "3.13.2",
+  "torch": "2.8.0+cu129",
+  "numpy": "2.2.6",
+  "scipy": "1.17.1",
+  "device": "cpu",
+  "threads": 1,
+  "interop_threads": 1,
+  "dev_sha256": "c4dc05ceba00c75b70904efadc36bfd6a0fbb7fc3574ae751117041fe33c3537",
+  "order": [
+    "NORTH",
+    "EAST",
+    "SOUTH",
+    "WEST",
+    "NE",
+    "SE",
+    "SW",
+    "NW"
+  ],
+  "physics": {
+    "levels": "6b100178a475715d90399ca3aa9cf32530981d94af2ceaa0b6467bb6a247a842",
+    "environment": "1c735a6ea91ef7bbcf68f17487974c42a35dc06f2fd53b2a7899bf344712372b",
+    "interface": "71009a026fe9825b31c66f416bd0ae7e8fa21f780d08e42ac5b1ab3d7aab662f",
+    "memory": "026f40914da9f29b687b181884c11dcd1ba521a8b8aa06b4292e90f1bdb67b57",
+    "grid": "e0e0e0a3bc7912a2d08f68210d980cafe78aa810bd7a68bc9d57461d9661d867"
+  }
+}

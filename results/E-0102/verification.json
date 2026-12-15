@@ -1,0 +1,250 @@
+{
+  "arms": {
+    "scratch": {
+      "training": {
+        "episodes": 49952,
+        "commands": 2616596,
+        "successes": 11359,
+        "updates": 110192,
+        "retry": 3737,
+        "groups": 12488,
+        "informative": 2989
+      },
+      "blocks": [
+        {
+          "block": 1,
+          "maps": 110,
+          "stage_finishes": 6,
+          "stage_maps": 100,
+          "mean_train_return": 0.04875079914051692
+        },
+        {
+          "block": 2,
+          "maps": 230,
+          "stage_finishes": 12,
+          "stage_maps": 100,
+          "mean_train_return": 0.10756546288471955
+        },
+        {
+          "block": 3,
+          "maps": 484,
+          "stage_finishes": 13,
+          "stage_maps": 100,
+          "mean_train_return": 0.11180890601470476
+        },
+        {
+          "block": 4,
+          "maps": 900,
+          "stage_finishes": 14,
+          "stage_maps": 100,
+          "mean_train_return": 0.12348142455893797
+        },
+        {
+          "block": 5,
+          "maps": 900,
+          "stage_finishes": 25,
+          "stage_maps": 100,
+          "mean_train_return": 0.11686240349370602
+        },
+        {
+          "block": 6,
+          "maps": 100,
+          "stage_finishes": 0,
+          "stage_maps": 10,
+          "mean_train_return": 0.17154266239905389
+        },
+        {
+          "block": 7,
+          "maps": 200,
+          "stage_finishes": 0,
+          "stage_maps": 10,
+          "mean_train_return": 0.12355205627195193
+        },
+        {
+          "block": 8,
+          "maps": 200,
+          "stage_finishes": 0,
+          "stage_maps": 10,
+          "mean_train_return": 0.20177526040966684
+        },
+        {
+          "block": 9,
+          "maps": 200,
+          "stage_finishes": 0,
+          "stage_maps": 10,
+          "mean_train_return": 0.25680352001788675
+        },
+        {
+          "block": 10,
+          "maps": 200,
+          "stage_finishes": 3,
+          "stage_maps": 10,
+          "mean_train_return": 0.33932292103816136
+        },
+        {
+          "block": 11,
+          "maps": 200,
+          "stage_finishes": 2,
+          "stage_maps": 10,
+          "mean_train_return": 0.37730033362050286
+        },
+        {
+          "block": 12,
+          "maps": 900,
+          "stage_finishes": 1,
+          "stage_maps": 10,
+          "mean_train_return": 0.4433715507581668
+        }
+      ],
+      "before": 2,
+      "dev": 23,
+      "validation": 15,
+      "matched_commands": 12398,
+      "finishes_by_family": {
+        "terraces": 2,
+        "rings": 1,
+        "chambers": 1,
+        "estuaries": 5,
+        "islands": 3,
+        "hubs": 1,
+        "baffles": 1,
+        "caverns": 1
+      },
+      "stops": {
+        "EMPTY": 47,
+        "BROKEN": 36,
+        "SUCCESS": 15,
+        "LIMIT": 2
+      },
+      "initial": "5f6d661d8cb14b63c3495b8a06c85ec2f64f0bef78c313770b827344e40be67f",
+      "weights": "0b9bf7b682e3156fea037cc3c31e3bb078f44a4769bd1315373a3a82d7ad3d12"
+    },
+    "sarsa": {
+      "training": {
+        "episodes": 49952,
+        "commands": 1576371,
+        "successes": 21358,
+        "updates": 66566,
+        "retry": 3727,
+        "groups": 12488,
+        "informative": 4513
+      },
+      "blocks": [
+        {
+          "block": 1,
+          "maps": 110,
+          "stage_finishes": 26,
+          "stage_maps": 100,
+          "mean_train_return": 0.1914539691454476
+        },
+        {
+          "block": 2,
+          "maps": 230,
+          "stage_finishes": 31,
+          "stage_maps": 100,
+          "mean_train_return": 0.3994200627841432
+        },
+        {
+          "block": 3,
+          "maps": 484,
+          "stage_finishes": 37,
+          "stage_maps": 100,
+          "mean_train_return": 0.4832277534103989
+        },
+        {
+          "block": 4,
+          "maps": 900,
+          "stage_finishes": 44,
+          "stage_maps": 100,
+          "mean_train_return": 0.41689093162378343
+        },
+        {
+          "block": 5,
+          "maps": 900,
+          "stage_finishes": 50,
+          "stage_maps": 100,
+          "mean_train_return": 0.4275572081896527
+        },
+        {
+          "block": 6,
+          "maps": 100,
+          "stage_finishes": 1,
+          "stage_maps": 10,
+          "mean_train_return": 0.49218673504075044
+        },
+        {
+          "block": 7,
+          "maps": 200,
+          "stage_finishes": 0,
+          "stage_maps": 10,
+          "mean_train_return": 0.4330569303655853
+        },
+        {
+          "block": 8,
+          "maps": 200,
+          "stage_finishes": 1,
+          "stage_maps": 10,
+          "mean_train_return": 0.41607266369243556
+        },
+        {
+          "block": 9,
+          "maps": 200,
+          "stage_finishes": 1,
+          "stage_maps": 10,
+          "mean_train_return": 0.39014880232631066
+        },
+        {
+          "block": 10,
+          "maps": 200,
+          "stage_finishes": 3,
+          "stage_maps": 10,
+          "mean_train_return": 0.4061268660735953
+        },
+        {
+          "block": 11,
+          "maps": 200,
+          "stage_finishes": 3,
+          "stage_maps": 10,
+          "mean_train_return": 0.4129033539649124
+        },
+        {
+          "block": 12,
+          "maps": 900,
+          "stage_finishes": 3,
+          "stage_maps": 10,
+          "mean_train_return": 0.41994167444719516
+        }
+      ],
+      "before": 23,
+      "dev": 15,
+      "validation": 11,
+      "matched_commands": 11371,
+      "finishes_by_family": {
+        "hubs": 1,
+        "terraces": 2,
+        "chambers": 2,
+        "estuaries": 4,
+        "islands": 1,
+        "rings": 1
+      },
+      "stops": {
+        "BROKEN": 38,
+        "EMPTY": 50,
+        "SUCCESS": 11,
+        "LIMIT": 1
+      },
+      "initial": "a52e1b854b23a86577721d9e1822f6c1cd86ec6f92f3eb8fec3d5368a362bfd2",
+      "weights": "5e52345cdddbf7331b2d5c381ac38593ef47d9c843c035694d5ace15cc088d87"
+    }
+  },
+  "paired": {
+    "finishes": {
+      "scratch": 15,
+      "sarsa": 11
+    },
+    "both": 6,
+    "scratch_only": 9,
+    "sarsa_only": 5,
+    "neither": 80
+  }
+}

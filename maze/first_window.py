@@ -9,6 +9,7 @@ from .frontier_reserve import _lengths, _optimistic
 from .grid import cell, destination, locations, wave
 from .interface import Grid, Move, Point
 from .pilot_automaton import Mode
+from .planning_resources import planning_period
 from .sight_automaton import with_wall
 from .street_trunk import StreetTrunkReserve
 
@@ -31,6 +32,7 @@ def first_events(memory: Grid, origin: Point, terminals: frozenset[Point]):
 def window_arrivals(view):
     """Пути обрываются у первого нового окна или финиша, проход через сервис пополняет запас."""
     memory = view.memory
+    period = planning_period(view)
     goal = view.position[0] + view.dx, view.position[1] + view.dy
     exits = frozenset(_frontiers(memory)) | {goal}
     stations = {p for kind in "FR" for p in locations(memory, kind)}
@@ -41,7 +43,7 @@ def window_arrivals(view):
     arrivals = {}
     while pending:
         length, _, point, fuel, health, first = heappop(pending)
-        saved = reached.setdefault(point, [])
+        saved = reached.setdefault((point, health % period), [])
         # Обход идёт в порядке длины пути. Более позднее прибытие с обоими
         # запасами не выше прежних не улучшит ни одного продолжения.
         if any(f >= fuel and h >= health for f, h in saved):
@@ -49,11 +51,12 @@ def window_arrivals(view):
         saved.append((fuel, health))
         if first is not None and point in exits:
             options = arrivals.setdefault(point, [])
-            options[:] = [a for a in options if a.length < length or a.fuel > fuel or a.health > health]
+            options[:] = [a for a in options if a.health % period != health % period
+                          or a.length < length or a.fuel > fuel or a.health > health]
             options.append(Arrival(point, length, fuel, health, first))
             continue
         for p, distance, move in first_events(memory, point, terminals):
-            stocks = _arrive("B" if p == goal else cell(memory, *p), distance, fuel, health)
+            stocks = _arrive("B" if p == goal else cell(memory, *p), distance, fuel, health, period)
             if stocks is not None:
                 heappush(pending, (length + distance, next(serial), p, *stocks, first or move))
     for options in arrivals.values():

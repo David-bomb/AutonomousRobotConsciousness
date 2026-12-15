@@ -1,0 +1,57 @@
+{
+  "train_sha256": "def95e5a3ab53a8dacf551cd67bcdbda319e6cc96178accf54c803eb730e06ea",
+  "teacher_partitions": {
+    "pilot": {
+      "maps": 20,
+      "samples": 600
+    },
+    "fit": {
+      "maps": 180,
+      "samples": 5240
+    },
+    "hold": {
+      "maps": 40,
+      "samples": 1133
+    }
+  },
+  "rl_episodes": 160,
+  "rl_geometries": 158,
+  "teacher_rl_common_ids": 0,
+  "teacher_dev_common_ids": 0,
+  "dev_teacher_imported": false,
+  "dev_project_data_files": {
+    "results/E-0018/data/dev.jsonl": 2,
+    "results/E-0036/runs/TB03t/step-10.pt": 102,
+    "results/E-0036/runs/TB04/manifest.json": 1,
+    "results/E-0036/runs/TB04/episodes.jsonl": 3,
+    "results/E-0036/runs/TB04/summary.json": 1,
+    "teacher_imported": false
+  },
+  "artifacts_checked": {
+    "runs/TB01p/pilot.jsonl": "3fc2bb3131ac32149ac88c29ccef2304539cb5c26708d82a271d234c115cf1da",
+    "runs/TB01p/pilot.npz": "d9817f67dc37897ac80f7ad855ba79cc27bb6f96f0414ac9a7fe42a470229f4d",
+    "runs/TB01d/fit.jsonl": "d287b66b68cf4726d3c7d7f8e1c619500534dd56d3cb356a1e096dccb762a8ae",
+    "runs/TB01d/fit.npz": "d1ae2b07d30b42990514c6403bbd240aa7d6107575c25c663c3b2080937c79d2",
+    "runs/TB01d/hold.jsonl": "79a215738f5ecde575cbab9592a2b27737bc70d4706dc81de45064f63fec2efd",
+    "runs/TB01d/hold.npz": "ec0c1705331c77235437f5b9884c5816bdff544dc1c0b59a012bb90e82b79a41",
+    "runs/TB03p/episodes.jsonl": "9f5443b6eca6ba71715331e026df0f96b56a4e72637fe3873e432af60ef94c1f",
+    "runs/TB03t/episodes.jsonl": "0116faef0827cb1d61cc588fc61f31c2a4a8e7d709c470c8a6fdfc1fe65e95e9"
+  },
+  "actor_inputs": [
+    "memory",
+    "window",
+    "position",
+    "dx",
+    "dy",
+    "fuel_distance",
+    "repair_distance",
+    "last_move",
+    "moved"
+  ],
+  "teacher_labels": [
+    "kind",
+    "optimal"
+  ],
+  "extra_diagnostic_label": "descend",
+  "source": "a9a74963754b3d4028bcc51a797fd0268510a2ba38ae654216c65687f9dcb8b2"
+}

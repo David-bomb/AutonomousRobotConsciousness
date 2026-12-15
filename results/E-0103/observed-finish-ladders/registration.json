@@ -1,0 +1,39 @@
+{
+  "driver": "80636de3f7b0e1d0b76e3b72d0e14e8ee7914ff072731b74d495cf41ad8fd992",
+  "train": "de3662ad388af196c493e6ebf2e8d51c5e0527d5ee32081e6e5ae178ef6b73e5",
+  "held": "033e92c2cefa4f36802817ad3cfc635c9e06013792171f91ca8f035761077f4b",
+  "pilot": "bb015582564deb75d24552d568b4990ab2c7f2be1730409d4b146bc04c7dd974",
+  "collection": "d3c0aedced19f8d3bdff497d4f03faf0e22b497fe0f5439bb183072c3a8a40ad",
+  "actor": "462eeceab9f60dbbdfc703e9108a7c7e55f676aef6730bcd3d0fbf375963bf05",
+  "tiers": [
+    [
+      6,
+      8
+    ],
+    [
+      10,
+      12
+    ],
+    [
+      14,
+      16
+    ],
+    [
+      20,
+      24
+    ],
+    [
+      26,
+      32
+    ],
+    [
+      33,
+      40
+    ],
+    [
+      41,
+      48
+    ]
+  ],
+  "design": "Keep original B, stations, grid and native initial stocks. On each of the 235 previously unresolved train geometries and all 40 disjoint held geometries use one greedy and first 16 real dev37 trips from B toward A (the same sampling stream per parent). Split each tape at returns to B. For each excursion take the first ordinary floor in each successive geometric band, requiring every earlier band. Rank excursions by depth, then fewer real moved edges at the last band. Check up to four from distinct (trial, excursion). Accept a shifted A only when its shortest physically feasible length is in the declared band and physically replaying the actual inverted moved edges terminates exactly on original B. All intermediate starts lie on the SAME successful observed suffix, in order. Fresh regular stock and memory on every graded start. Evaluate the single dev37 network directly at every retained starting point. Use map-level training data only, never the recorded witness moves as policy labels. Original A may lie off the constructed ladder, score it separately. Consider course adaptation if >=50 train and >=8 held parents have a common 8/12/16/24 chain, from >=4 and >=3 families respectively, and train 9-16 or 17-24 results show at least ten paired near-only successes."
+}

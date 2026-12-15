@@ -1,0 +1,20 @@
+{
+  "code": "aee7377349b0e51849aabda66ca8edfa375a80488a4751b8e120f7c63db48c89",
+  "population": "6d50df9f546ae3a217384f504bb389e60ff39baa282eb30448df3c4d2f74e2ec",
+  "old": "0fa2c2226cab5059269c292976588af55e95bfb0e63f1940d8d7cd95a6839a3d",
+  "families": {
+    "old": 0.5654252260661429,
+    "fresh": 0.777013693541077
+  },
+  "source": "3cd2f707d9e2cc31b965d483bdf2a35c4bff8f82375db105cea161d4f9524e43",
+  "early": "09825915607adc31e5d2dc765251f42e58de389ae9112aac9f203d027d882580",
+  "methods": "9f301d3b0bbbab39e4590b72fcba98e2ff9deb32de40895f1b067372716513a0",
+  "seed": 95002,
+  "device": "cuda",
+  "budgets": [
+    1024,
+    4096,
+    16384
+  ],
+  "design": "Freeze the same online39 start, default unmodified paper losses and budgets as early-family39. At G16 and G32 take GRPO and that group's strongest prior non-GRPO. Compare historical28 versus refreshed39 recoverability labels. Both compared arms consume the exact original native scheduler stream for ALL slots; on the four recovery slots use the original drawn family and a separate per-family shuffled deck over eligible TRAIN parents. Old/fresh decks use a common deterministic hash priority keyed by task, family and epoch, preserving relative order on shared tasks. Original archived early39 is a second control for any impact of deck order alone. All other slot draws match given identical failure feedback. Keep normal own failed-task retry. Use natural 1024/4096/16384 budget cuts. If a refreshed arm exceeds 39 and BOTH paired controls at the same budget, extend that method and matched old to 65536, then repeat fresh versus matched old on second seed up to the best first-seed budget. Stop on independently verified dev50. Report calibrating episodes separately from optimizer interactions."
+}

@@ -1,0 +1,243 @@
+{
+  "maps": 100,
+  "canonical_commands": {
+    "wave9": 67111,
+    "zero": 67049,
+    "dense": 66790
+  },
+  "blocked_commands_in_logged_trajectories": {
+    "wave9": 0,
+    "zero": 0,
+    "dense": 0
+  },
+  "all_outcomes_and_terminal_stocks_agree": true,
+  "discordant_cases": [
+    {
+      "index": 51,
+      "geometry": "5848a0e40f45321efc3ebc5406519e058b8888a0b72cd3505fde24ef2f18f926",
+      "tier": "H3",
+      "discordant": [
+        "dense"
+      ],
+      "first_divergence": {
+        "dense": 0
+      },
+      "paths": {
+        "wave9": {
+          "first_irreversible": null,
+          "first_divergence_states": {
+            "0": {
+              "step": 0,
+              "position": [
+                15,
+                28
+              ],
+              "fuel": 35,
+              "health": 26,
+              "F": 32,
+              "R": 22,
+              "fuel_gap": 3,
+              "stage": "early",
+              "actual": 0,
+              "viable_actions": [
+                true,
+                false,
+                true,
+                false,
+                false,
+                false,
+                false,
+                false
+              ],
+              "true_curve_bits": [
+                7,
+                0,
+                3,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "final": {
+            "outcome": "SUCCESS",
+            "length": 286,
+            "fuel": 48,
+            "health": 79,
+            "refuels": 3,
+            "repairs": 6
+          }
+        },
+        "dense": {
+          "first_irreversible": {
+            "step": 5,
+            "position": [
+              15,
+              25
+            ],
+            "fuel": 30,
+            "health": 24,
+            "F": 29,
+            "R": 19,
+            "fuel_gap": 1,
+            "stage": "early",
+            "actual": 3,
+            "viable_actions": [
+              false,
+              true,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false
+            ],
+            "true_curve_bits": [
+              0,
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "first_divergence_states": {
+            "0": {
+              "step": 0,
+              "position": [
+                15,
+                28
+              ],
+              "fuel": 35,
+              "health": 26,
+              "F": 32,
+              "R": 22,
+              "fuel_gap": 3,
+              "stage": "early",
+              "actual": 2,
+              "viable_actions": [
+                true,
+                false,
+                true,
+                false,
+                false,
+                false,
+                false,
+                false
+              ],
+              "true_curve_bits": [
+                7,
+                0,
+                3,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "final": {
+            "outcome": "EMPTY",
+            "length": 35,
+            "fuel": 0,
+            "health": 96,
+            "refuels": 0,
+            "repairs": 1
+          }
+        }
+      }
+    }
+  ],
+  "first_interventions": [
+    {
+      "arm": "dense",
+      "index": 17,
+      "geometry": "7b78ba75eddd5477be456f7adacdf75aaa67ec7b14f7ab4b5d5477512e62be66",
+      "outcome": "SUCCESS",
+      "parent_outcome": "SUCCESS",
+      "step": 16,
+      "stage": "early",
+      "fuel_gap": 13,
+      "repair_gap": 3,
+      "parent": 2,
+      "chosen": 0,
+      "parent_viable": true,
+      "chosen_viable": true,
+      "parent_delay_count": 3,
+      "chosen_delay_count": 3
+    },
+    {
+      "arm": "zero",
+      "index": 48,
+      "geometry": "5aca0c97ad6d80c8a66434d15de3f00d60102a5601a0e9b3f3325b098f0339e0",
+      "outcome": "SUCCESS",
+      "parent_outcome": "SUCCESS",
+      "step": 16,
+      "stage": "early",
+      "fuel_gap": 2,
+      "repair_gap": 49,
+      "parent": 1,
+      "chosen": 3,
+      "parent_viable": true,
+      "chosen_viable": true,
+      "parent_delay_count": 1,
+      "chosen_delay_count": 3
+    },
+    {
+      "arm": "dense",
+      "index": 48,
+      "geometry": "5aca0c97ad6d80c8a66434d15de3f00d60102a5601a0e9b3f3325b098f0339e0",
+      "outcome": "SUCCESS",
+      "parent_outcome": "SUCCESS",
+      "step": 16,
+      "stage": "early",
+      "fuel_gap": 2,
+      "repair_gap": 49,
+      "parent": 1,
+      "chosen": 3,
+      "parent_viable": true,
+      "chosen_viable": true,
+      "parent_delay_count": 1,
+      "chosen_delay_count": 3
+    },
+    {
+      "arm": "dense",
+      "index": 51,
+      "geometry": "5848a0e40f45321efc3ebc5406519e058b8888a0b72cd3505fde24ef2f18f926",
+      "outcome": "EMPTY",
+      "parent_outcome": "SUCCESS",
+      "step": 0,
+      "stage": "early",
+      "fuel_gap": 3,
+      "repair_gap": 30,
+      "parent": 0,
+      "chosen": 2,
+      "parent_viable": true,
+      "chosen_viable": true,
+      "parent_delay_count": 3,
+      "chosen_delay_count": 2
+    },
+    {
+      "arm": "zero",
+      "index": 58,
+      "geometry": "4610f7bb2bc1a21893c32729a4b889f9f06eb01e00ba25d1715f80908b8f1dff",
+      "outcome": "SUCCESS",
+      "parent_outcome": "SUCCESS",
+      "step": 0,
+      "stage": "early",
+      "fuel_gap": 19,
+      "repair_gap": 14,
+      "parent": 3,
+      "chosen": 1,
+      "parent_viable": true,
+      "chosen_viable": true,
+      "parent_delay_count": 3,
+      "chosen_delay_count": 2
+    }
+  ]
+}

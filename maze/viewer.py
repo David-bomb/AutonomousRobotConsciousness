@@ -20,8 +20,9 @@ TICK_MS = 500
 
 class Viewer:
     def __init__(self, root: tk.Tk, levels: dict[str, Level], initial: str | None,
-                 controller_factory: Callable[[], Controller]):
+                 controller_factory: Callable[[], Controller], *, health_period: int = 2):
         self.root = root
+        self.health_period = health_period
         self.controller_factory = controller_factory
         self.levels = list(levels.values())
         self.timer = None
@@ -69,7 +70,7 @@ class Viewer:
         if self.timer is not None:
             self.root.after_cancel(self.timer)
         self.timer = None
-        self.env = Environment(self.levels[self.selector.current()])
+        self.env = Environment(self.levels[self.selector.current()], health_period=self.health_period)
         self.bot = self.controller_factory()
         self.play.configure(text="Пуск", state="normal")
         self.draw()
@@ -131,7 +132,7 @@ class Viewer:
                       f"Длина пути до заправки  {fuel}     до мастерской  {repair}")
 
 
-def show(levels: dict[str, Level], initial: str | None, controller_factory: Callable[[], Controller]):
+def show(levels: dict[str, Level], initial: str | None, controller_factory: Callable[[], Controller], *, health_period: int = 2):
     root = tk.Tk()
-    Viewer(root, levels, initial, controller_factory)
+    Viewer(root, levels, initial, controller_factory, health_period=health_period)
     root.mainloop()

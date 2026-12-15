@@ -1,0 +1,597 @@
+{
+  "outcomes": {
+    "J00": {
+      "success": 59,
+      "n": 100,
+      "successful_steps": 3796,
+      "reasons": {
+        "SUCCESS": 59,
+        "BROKEN": 17,
+        "EMPTY": 24
+      },
+      "families": {
+        "baffles": 4,
+        "caverns": 10,
+        "chambers": 7,
+        "estuaries": 8,
+        "hubs": 7,
+        "islands": 5,
+        "mazes": 1,
+        "rings": 7,
+        "terraces": 5,
+        "trees": 5
+      }
+    },
+    "J01s/epoch-04": {
+      "success": 47,
+      "n": 100,
+      "successful_steps": 3325,
+      "reasons": {
+        "SUCCESS": 47,
+        "BROKEN": 21,
+        "EMPTY": 32
+      },
+      "families": {
+        "baffles": 2,
+        "caverns": 5,
+        "chambers": 5,
+        "estuaries": 7,
+        "hubs": 5,
+        "islands": 6,
+        "mazes": 1,
+        "rings": 6,
+        "terraces": 6,
+        "trees": 4
+      }
+    },
+    "J01s/epoch-08": {
+      "success": 56,
+      "n": 100,
+      "successful_steps": 3824,
+      "reasons": {
+        "SUCCESS": 56,
+        "BROKEN": 19,
+        "EMPTY": 25
+      },
+      "families": {
+        "baffles": 4,
+        "caverns": 7,
+        "chambers": 7,
+        "estuaries": 7,
+        "hubs": 6,
+        "islands": 6,
+        "mazes": 1,
+        "rings": 7,
+        "terraces": 6,
+        "trees": 5
+      }
+    },
+    "J01s/epoch-12": {
+      "success": 54,
+      "n": 100,
+      "successful_steps": 3501,
+      "reasons": {
+        "SUCCESS": 54,
+        "BROKEN": 18,
+        "EMPTY": 28
+      },
+      "families": {
+        "baffles": 2,
+        "caverns": 7,
+        "chambers": 8,
+        "estuaries": 7,
+        "hubs": 8,
+        "islands": 6,
+        "mazes": 1,
+        "rings": 6,
+        "terraces": 5,
+        "trees": 4
+      }
+    },
+    "J02/update-04": {
+      "success": 56,
+      "n": 100,
+      "successful_steps": 3694,
+      "reasons": {
+        "SUCCESS": 56,
+        "BROKEN": 18,
+        "EMPTY": 26
+      },
+      "families": {
+        "baffles": 3,
+        "caverns": 7,
+        "chambers": 7,
+        "estuaries": 7,
+        "hubs": 7,
+        "islands": 6,
+        "mazes": 1,
+        "rings": 7,
+        "terraces": 6,
+        "trees": 5
+      }
+    },
+    "J02/update-08": {
+      "success": 57,
+      "n": 100,
+      "successful_steps": 3894,
+      "reasons": {
+        "SUCCESS": 57,
+        "BROKEN": 17,
+        "EMPTY": 26
+      },
+      "families": {
+        "baffles": 4,
+        "caverns": 7,
+        "chambers": 6,
+        "estuaries": 7,
+        "hubs": 7,
+        "islands": 6,
+        "mazes": 1,
+        "rings": 7,
+        "terraces": 7,
+        "trees": 5
+      }
+    },
+    "J02/update-16": {
+      "success": 56,
+      "n": 100,
+      "successful_steps": 3904,
+      "reasons": {
+        "SUCCESS": 56,
+        "BROKEN": 17,
+        "EMPTY": 27
+      },
+      "families": {
+        "baffles": 3,
+        "caverns": 7,
+        "chambers": 6,
+        "estuaries": 7,
+        "hubs": 7,
+        "islands": 6,
+        "mazes": 1,
+        "rings": 7,
+        "terraces": 7,
+        "trees": 5
+      }
+    }
+  },
+  "paired": {
+    "J01s/epoch-04": {
+      "acquired": [
+        "e18-dev-islands-002",
+        "e18-dev-terraces-001",
+        "e18-dev-terraces-002"
+      ],
+      "lost": [
+        "e18-dev-baffles-007",
+        "e18-dev-baffles-010",
+        "e18-dev-caverns-001",
+        "e18-dev-caverns-002",
+        "e18-dev-caverns-005",
+        "e18-dev-caverns-008",
+        "e18-dev-caverns-010",
+        "e18-dev-chambers-007",
+        "e18-dev-chambers-008",
+        "e18-dev-estuaries-002",
+        "e18-dev-hubs-003",
+        "e18-dev-hubs-006",
+        "e18-dev-rings-006",
+        "e18-dev-terraces-008",
+        "e18-dev-trees-007"
+      ],
+      "net": -12,
+      "exact_traces": 18,
+      "first_acquired": {
+        "name": "e18-dev-islands-002",
+        "family": "islands",
+        "old_status": "BROKEN",
+        "new_status": "SUCCESS",
+        "old_steps": 14,
+        "new_steps": 92,
+        "first_changed_command": 3
+      },
+      "first_lost": {
+        "name": "e18-dev-baffles-007",
+        "family": "baffles",
+        "old_status": "SUCCESS",
+        "new_status": "EMPTY",
+        "old_steps": 90,
+        "new_steps": 120,
+        "first_changed_command": 5
+      }
+    },
+    "J01s/epoch-08": {
+      "acquired": [
+        "e18-dev-baffles-001",
+        "e18-dev-chambers-009",
+        "e18-dev-islands-002",
+        "e18-dev-terraces-001",
+        "e18-dev-terraces-002"
+      ],
+      "lost": [
+        "e18-dev-baffles-010",
+        "e18-dev-caverns-001",
+        "e18-dev-caverns-005",
+        "e18-dev-caverns-008",
+        "e18-dev-chambers-007",
+        "e18-dev-estuaries-002",
+        "e18-dev-hubs-006",
+        "e18-dev-terraces-008"
+      ],
+      "net": -3,
+      "exact_traces": 19,
+      "first_acquired": {
+        "name": "e18-dev-baffles-001",
+        "family": "baffles",
+        "old_status": "EMPTY",
+        "new_status": "SUCCESS",
+        "old_steps": 41,
+        "new_steps": 143,
+        "first_changed_command": 13
+      },
+      "first_lost": {
+        "name": "e18-dev-baffles-010",
+        "family": "baffles",
+        "old_status": "SUCCESS",
+        "new_status": "BROKEN",
+        "old_steps": 76,
+        "new_steps": 12,
+        "first_changed_command": 2
+      }
+    },
+    "J01s/epoch-12": {
+      "acquired": [
+        "e18-dev-chambers-009",
+        "e18-dev-hubs-008",
+        "e18-dev-islands-002",
+        "e18-dev-islands-006",
+        "e18-dev-rings-004",
+        "e18-dev-terraces-001"
+      ],
+      "lost": [
+        "e18-dev-baffles-007",
+        "e18-dev-baffles-010",
+        "e18-dev-caverns-001",
+        "e18-dev-caverns-005",
+        "e18-dev-caverns-010",
+        "e18-dev-estuaries-002",
+        "e18-dev-islands-009",
+        "e18-dev-rings-002",
+        "e18-dev-rings-006",
+        "e18-dev-terraces-008",
+        "e18-dev-trees-007"
+      ],
+      "net": -5,
+      "exact_traces": 15,
+      "first_acquired": {
+        "name": "e18-dev-chambers-009",
+        "family": "chambers",
+        "old_status": "EMPTY",
+        "new_status": "SUCCESS",
+        "old_steps": 24,
+        "new_steps": 36,
+        "first_changed_command": 8
+      },
+      "first_lost": {
+        "name": "e18-dev-baffles-007",
+        "family": "baffles",
+        "old_status": "SUCCESS",
+        "new_status": "EMPTY",
+        "old_steps": 90,
+        "new_steps": 119,
+        "first_changed_command": 5
+      }
+    },
+    "J02/update-04": {
+      "acquired": [
+        "e18-dev-hubs-006"
+      ],
+      "lost": [
+        "e18-dev-baffles-001"
+      ],
+      "net": 0,
+      "exact_traces": 83,
+      "first_acquired": {
+        "name": "e18-dev-hubs-006",
+        "family": "hubs",
+        "old_status": "BROKEN",
+        "new_status": "SUCCESS",
+        "old_steps": 10,
+        "new_steps": 26,
+        "first_changed_command": 6
+      },
+      "first_lost": {
+        "name": "e18-dev-baffles-001",
+        "family": "baffles",
+        "old_status": "SUCCESS",
+        "new_status": "EMPTY",
+        "old_steps": 143,
+        "new_steps": 41,
+        "first_changed_command": 15
+      }
+    },
+    "J02/update-08": {
+      "acquired": [
+        "e18-dev-hubs-006",
+        "e18-dev-terraces-008"
+      ],
+      "lost": [
+        "e18-dev-chambers-009"
+      ],
+      "net": 1,
+      "exact_traces": 71,
+      "first_acquired": {
+        "name": "e18-dev-hubs-006",
+        "family": "hubs",
+        "old_status": "BROKEN",
+        "new_status": "SUCCESS",
+        "old_steps": 10,
+        "new_steps": 26,
+        "first_changed_command": 6
+      },
+      "first_lost": {
+        "name": "e18-dev-chambers-009",
+        "family": "chambers",
+        "old_status": "SUCCESS",
+        "new_status": "EMPTY",
+        "old_steps": 36,
+        "new_steps": 24,
+        "first_changed_command": 16
+      }
+    },
+    "J02/update-16": {
+      "acquired": [
+        "e18-dev-hubs-006",
+        "e18-dev-terraces-008"
+      ],
+      "lost": [
+        "e18-dev-baffles-001",
+        "e18-dev-chambers-009"
+      ],
+      "net": 0,
+      "exact_traces": 67,
+      "first_acquired": {
+        "name": "e18-dev-hubs-006",
+        "family": "hubs",
+        "old_status": "BROKEN",
+        "new_status": "SUCCESS",
+        "old_steps": 10,
+        "new_steps": 26,
+        "first_changed_command": 6
+      },
+      "first_lost": {
+        "name": "e18-dev-baffles-001",
+        "family": "baffles",
+        "old_status": "SUCCESS",
+        "new_status": "EMPTY",
+        "old_steps": 143,
+        "new_steps": 136,
+        "first_changed_command": 15
+      }
+    },
+    "selected_RL_vs_J00": {
+      "acquired": [
+        "e18-dev-baffles-001",
+        "e18-dev-islands-002",
+        "e18-dev-terraces-001",
+        "e18-dev-terraces-002"
+      ],
+      "lost": [
+        "e18-dev-baffles-010",
+        "e18-dev-caverns-001",
+        "e18-dev-caverns-005",
+        "e18-dev-caverns-008",
+        "e18-dev-chambers-007",
+        "e18-dev-estuaries-002"
+      ],
+      "net": -2,
+      "exact_traces": 21,
+      "first_acquired": {
+        "name": "e18-dev-baffles-001",
+        "family": "baffles",
+        "old_status": "EMPTY",
+        "new_status": "SUCCESS",
+        "old_steps": 41,
+        "new_steps": 109,
+        "first_changed_command": 13
+      },
+      "first_lost": {
+        "name": "e18-dev-baffles-010",
+        "family": "baffles",
+        "old_status": "SUCCESS",
+        "new_status": "BROKEN",
+        "old_steps": 76,
+        "new_steps": 12,
+        "first_changed_command": 2
+      }
+    }
+  },
+  "selected": {
+    "J01s": {
+      "tag": "epoch-08",
+      "epoch": 8,
+      "n": 100,
+      "success": 56,
+      "families": {
+        "terraces": 6,
+        "chambers": 7,
+        "trees": 5,
+        "caverns": 7,
+        "hubs": 6,
+        "estuaries": 7,
+        "rings": 7,
+        "baffles": 4,
+        "islands": 6,
+        "mazes": 1
+      },
+      "success_steps": 3824,
+      "statuses": {
+        "SUCCESS": 56,
+        "BROKEN": 19,
+        "EMPTY": 25
+      },
+      "weights_sha256": "480a933d527d859869969a10bb67d9a142107797184146e319935fd444c2c5f8"
+    },
+    "J02": {
+      "tag": "update-08",
+      "epoch": 8,
+      "n": 100,
+      "success": 57,
+      "families": {
+        "terraces": 7,
+        "chambers": 6,
+        "trees": 5,
+        "caverns": 7,
+        "hubs": 7,
+        "estuaries": 7,
+        "rings": 7,
+        "baffles": 4,
+        "islands": 6,
+        "mazes": 1
+      },
+      "success_steps": 3894,
+      "statuses": {
+        "SUCCESS": 57,
+        "BROKEN": 17,
+        "EMPTY": 26
+      },
+      "weights_sha256": "306ffd87eaf860ff72b5efa846225628d7cad5105a6766fb9e7c6d852143b0cf"
+    }
+  },
+  "verification": {
+    "J01s": {
+      "weights_sha256": "480a933d527d859869969a10bb67d9a142107797184146e319935fd444c2c5f8",
+      "base": "10d8f1ff06023788c1ecbfaf24765940e757af75e423bf3b36de3916c55b1cf4",
+      "peak_reserved_bytes": 96468992,
+      "seconds": 104.5550925731659
+    },
+    "J02": {
+      "weights_sha256": "306ffd87eaf860ff72b5efa846225628d7cad5105a6766fb9e7c6d852143b0cf",
+      "base": "10d8f1ff06023788c1ecbfaf24765940e757af75e423bf3b36de3916c55b1cf4",
+      "peak_reserved_bytes": 98566144,
+      "seconds": 98.51849722862244
+    }
+  },
+  "train": {
+    "success": 84,
+    "n": 160,
+    "successful_steps": 5670,
+    "reasons": {
+      "SUCCESS": 84,
+      "EMPTY": 48,
+      "BROKEN": 28
+    },
+    "families": {
+      "baffles": 4,
+      "caverns": 9,
+      "chambers": 5,
+      "estuaries": 15,
+      "hubs": 13,
+      "islands": 11,
+      "mazes": 5,
+      "rings": 9,
+      "terraces": 9,
+      "trees": 4
+    }
+  },
+  "teacher_rollouts": {
+    "n": 1000,
+    "samples": 27938,
+    "statuses": {
+      "SUCCESS": 820,
+      "EMPTY": 112,
+      "BROKEN": 68
+    },
+    "families": {
+      "trees": 83,
+      "islands": 93,
+      "baffles": 78,
+      "chambers": 79,
+      "hubs": 89,
+      "rings": 86,
+      "estuaries": 87,
+      "mazes": 69,
+      "terraces": 72,
+      "caverns": 84
+    }
+  },
+  "first_update": {
+    "step": 1,
+    "grad_norm": 3.798614740371704,
+    "parameter_max_delta": {
+      "local_tower.0.weight": 0.00015079975128173828,
+      "local_tower.0.bias": 0.00015010684728622437,
+      "local_tower.2.weight": 0.00015050172805786133,
+      "local_tower.2.bias": 0.0001501515507698059,
+      "local_tower.4.weight": 0.00015041232109069824,
+      "local_tower.4.bias": 0.00015012919902801514,
+      "local_tower.6.weight": 0.0001506507396697998,
+      "local_tower.6.bias": 0.00015008822083473206,
+      "global_tower.0.weight": 0.0001506805419921875,
+      "global_tower.0.bias": 0.00015015900135040283,
+      "global_tower.2.weight": 0.00015041232109069824,
+      "global_tower.2.bias": 0.00015010684728622437,
+      "global_tower.4.weight": 0.00015047192573547363,
+      "global_tower.4.bias": 0.00015005841851234436,
+      "global_tower.6.weight": 0.00015053153038024902,
+      "global_tower.6.bias": 0.00015014410018920898,
+      "context.0.weight": 0.00015115737915039062,
+      "context.0.bias": 0.00015012919902801514,
+      "action.0.weight": 0.00015091896057128906,
+      "action.0.bias": 0.00015016645193099976,
+      "action.2.weight": 0.00015085935592651367,
+      "action.2.bias": 9.891390800476074e-05,
+      "service.weight": 0.0,
+      "service.bias": 0.0
+    },
+    "changed_argmax": 1,
+    "changed_distributions": 119,
+    "max_probability_delta": 0.02474379539489746,
+    "max_logit_delta": 0.2811601161956787,
+    "panel": 120,
+    "allocated": 60491776,
+    "reserved": 96468992
+  },
+  "inventory": {
+    "J00": {
+      "dev.jsonl": "2b8377ee5d2624b99b8d924eeee3384b0cb28a9076e3ee16bc935f2ff99b5da9",
+      "initial.pt": "fa54459e27ed5ef70a623d9d5fa83a8046bfc5b17aee9c4dc5efd5936165bbf4",
+      "inputs.json": "b296a06afbf614fb2577c6d889d93d4f28afc7a26d23819c8256d0e98f55afef",
+      "summary.json": "3e8b97b773c798eb9ffd7b66e6fb8da2ab8e13a81ced8227a2928065419a59d7"
+    },
+    "J01s": {
+      "epoch-04.jsonl": "1129bf8c37567f36ae30ed55d20d88365e4824de3844bb9424776e59664f03b7",
+      "epoch-04.pt": "bc373d48a1cde0b8edb83eda216fbad7c2694205e151174ea83cfb1b0e1f9439",
+      "epoch-08.jsonl": "b14467daf0a9f318111f1d2d90b4568f97b72e0d0b9ed63220b080609752014a",
+      "epoch-08.pt": "480a933d527d859869969a10bb67d9a142107797184146e319935fd444c2c5f8",
+      "epoch-12.jsonl": "0b1690e5cc48371d8b5a078f61a92be2a561462318f599ef457a5a858a953f48",
+      "epoch-12.pt": "48a35a997b7427317207e4a0e19798853e4a0d94dabd4c08787d2fca044d40f9",
+      "frozen.pt": "480a933d527d859869969a10bb67d9a142107797184146e319935fd444c2c5f8",
+      "initial.pt": "fa54459e27ed5ef70a623d9d5fa83a8046bfc5b17aee9c4dc5efd5936165bbf4",
+      "manifest.json": "ce6a335d0782b7ce6172aee89d0ee568918e6fe04fcd293fbe4e0715e30c6bef",
+      "pilot.json": "0474b937f134beffa8d276f96105672c3bb5a89b90f7fc41646182baa4253bd0",
+      "scores.jsonl": "65956d075d83b1bcc6984ca3d588bf0a7f726ae7e8c1f231de3bdc8419167127",
+      "selected.json": "72d2a9f5d347ca56c8e63eaba0b93e6902c44a5a33a57607cd9427f29ee88e84",
+      "shards.json": "6fe4e753b44f547249648b49d663a38a41f88745c136c95b1f637586fa15fc52",
+      "summary.json": "35097cb86e26d19c4a36872756c2df5caa5e28fb399fd80306dd41b16718ecdf",
+      "training.jsonl": "660ad34c188a6199cdc40522a774aaf8c54c8ae85226e136a3adcb83d1b836ec"
+    },
+    "J02": {
+      "episodes.jsonl": "8998c3a0c372ed2a327d08ad767eefb69a622d7cd6311a8dee7fbace09ad2eed",
+      "first-panel.npz": "9e0f069690b28ebebf63269667018dffa09f4ae9394d65726a009dcac17f6c97",
+      "frozen.pt": "306ffd87eaf860ff72b5efa846225628d7cad5105a6766fb9e7c6d852143b0cf",
+      "initial.pt": "d04438e33b3d4eab8440fde616b1e2049d45b13ff2a35f91379a848de7c5e35d",
+      "manifest.json": "a4d9185bf5ea5ab7a3e40853889b85dd463c518f82fe2605c83e4c4fc4b0fb67",
+      "scores.jsonl": "b6417b8d8fcb8a3cf3c0eae0364e7eeecee9708446895d01d4dc07fa12bb5b49",
+      "selected.json": "72ae8798e6e17272aa88e1150f892ad4c72e64780b173ecbd55bfbc9be13ff12",
+      "summary.json": "0f6b7303391358f54d60c27e8e4c7c79e7e217d2eb9066623553d0aae4380e3c",
+      "update-04.jsonl": "1070657afb5aa03f820f1e13f5082a20618d45edbd35207748cd7dd38a7d7d8c",
+      "update-04.pt": "41b8e484d604b83294f410fba689b34383e971b0e78b929c91341ecf27a42a42",
+      "update-08.jsonl": "54a6978f934a39893f9f0fbe5a81f37f35f7884f718fd896da7cfc080d1a97cc",
+      "update-08.pt": "306ffd87eaf860ff72b5efa846225628d7cad5105a6766fb9e7c6d852143b0cf",
+      "update-16.jsonl": "ce6b5fd2f2b18eb39c50c427abb34dda505558a56c38a3911cf1a154fa5004fd",
+      "update-16.pt": "c953486e49afeb3d727c876f6dfdfafe76f5e31d3dfd55656450c2946e2b6ebb",
+      "updates.jsonl": "7ad433047e85aabac3b24df91415734fc8ae52a4d2d009bbd3f4c23ea95cdfb2"
+    }
+  }
+}

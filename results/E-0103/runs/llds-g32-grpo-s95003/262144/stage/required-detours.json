@@ -1,0 +1,78 @@
+{
+  "tape": "5404eed5fe9bc7664e953189ff358df626cd385b92199dc5e09ee22bdcb1a739",
+  "script": "0d790a832a491218644a53ee0578f102b7bca6542d5e8039e00a445de596673f",
+  "stage_required": 30,
+  "stage_required_finishes": 4,
+  "proven_forced_detours": 3,
+  "successes": [
+    {
+      "name": "c95-stage-s4-013",
+      "required": "F",
+      "visited": "F",
+      "geometric": 18,
+      "geometric_via_required_order": 22,
+      "feasible": 22,
+      "without_service": {
+        "F": null
+      },
+      "forced_detour": true,
+      "steps": 22,
+      "commands": "0001133000000000000000",
+      "bumps": 0,
+      "fuel": 5,
+      "health": 100
+    },
+    {
+      "name": "c95-stage-s5-004",
+      "required": "R",
+      "visited": "R",
+      "geometric": 23,
+      "geometric_via_required_order": 27,
+      "feasible": 27,
+      "without_service": {
+        "R": null
+      },
+      "forced_detour": true,
+      "steps": 27,
+      "commands": "000113300000000000000000000",
+      "bumps": 0,
+      "fuel": 100,
+      "health": 3
+    },
+    {
+      "name": "c95-stage-s5-007",
+      "required": "F",
+      "visited": "FR",
+      "geometric": 21,
+      "geometric_via_required_order": 25,
+      "feasible": 25,
+      "without_service": {
+        "F": null
+      },
+      "forced_detour": false,
+      "steps": 29,
+      "commands": "00033110000000113300000000000",
+      "bumps": 0,
+      "fuel": 5,
+      "health": 100
+    },
+    {
+      "name": "c95-stage-s5-013",
+      "required": "FR",
+      "visited": "FR",
+      "geometric": 27,
+      "geometric_via_required_order": 35,
+      "feasible": 35,
+      "without_service": {
+        "F": null,
+        "R": null
+      },
+      "forced_detour": true,
+      "steps": 35,
+      "commands": "00033110000000001133000000000000000",
+      "bumps": 0,
+      "fuel": 5,
+      "health": 9
+    }
+  ]
+}

@@ -1,0 +1,598 @@
+{
+  "physical": {
+    "R": {
+      "train": {
+        "arm": "R",
+        "N": 128,
+        "seed": 7513,
+        "seconds": 90.22895449999487,
+        "device": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+        "success": 42,
+        "steps": 16460,
+        "gradient": 0.2562955617904663,
+        "physical": 0.040145546197891235,
+        "peak_reserved": 46137344,
+        "adam": 532,
+        "coverage": {
+          "eligible_steps": 2988,
+          "positive": 12234,
+          "sum_ess": 12234.0,
+          "no_positive": 567,
+          "fallback_steps": 13381,
+          "fallback_changed": 156,
+          "reasons": {
+            "oversize": 7649,
+            "incompatible": 1997,
+            "ambiguous": 2519,
+            "zero_weight": 567,
+            "sample": 2460,
+            "fixed": 619,
+            "cycle": 649
+          },
+          "search": {
+            "none": 16460
+          }
+        }
+      },
+      "dev": {
+        "initial": {
+          "success": 61,
+          "win_steps": 4032,
+          "steps": 8733,
+          "seconds": 86.72378779995051,
+          "sha": "8390dc90c5aa530cd73cecd7da819453debf78f46b3d0f134fdd324d297d6f75",
+          "family": {
+            "baffles": 6,
+            "caverns": 10,
+            "chambers": 6,
+            "estuaries": 8,
+            "hubs": 7,
+            "islands": 6,
+            "mazes": 3,
+            "rings": 6,
+            "terraces": 6,
+            "trees": 3
+          },
+          "coverage": {
+            "eligible_steps": 1723,
+            "positive": 11435,
+            "sum_ess": 11435.0,
+            "no_positive": 134,
+            "fallback_steps": 5803,
+            "fallback_changed": 0,
+            "reasons": {
+              "incompatible": 4209,
+              "oversize": 885,
+              "fixed": 1338,
+              "sample": 1592,
+              "zero_weight": 134,
+              "ambiguous": 575
+            },
+            "search": {
+              "none": 8733
+            }
+          }
+        },
+        "half": {
+          "success": 57,
+          "win_steps": 3395,
+          "steps": 6234,
+          "seconds": 81.97243650002201,
+          "sha": "4e5b674cfbe4ffdb99eae8cae3b9514a8dce79b736581e39f9ecab640d92719d",
+          "family": {
+            "baffles": 5,
+            "caverns": 9,
+            "chambers": 6,
+            "estuaries": 8,
+            "hubs": 8,
+            "islands": 6,
+            "mazes": 2,
+            "rings": 5,
+            "terraces": 6,
+            "trees": 2
+          },
+          "coverage": {
+            "eligible_steps": 496,
+            "positive": 1526,
+            "sum_ess": 1526.0,
+            "no_positive": 140,
+            "fallback_steps": 5783,
+            "fallback_changed": 288,
+            "reasons": {
+              "incompatible": 4332,
+              "oversize": 815,
+              "fixed": 92,
+              "sample": 359,
+              "zero_weight": 140,
+              "ambiguous": 474,
+              "cycle": 22
+            },
+            "search": {
+              "none": 6234
+            }
+          }
+        },
+        "final": {
+          "success": 58,
+          "win_steps": 3480,
+          "steps": 8590,
+          "seconds": 79.1974979000297,
+          "sha": "be96c9353317cc0a5ffef8c04e87fa06b46b12de330b2c8889b8b74bd0f1c965",
+          "family": {
+            "baffles": 5,
+            "caverns": 9,
+            "chambers": 7,
+            "estuaries": 8,
+            "hubs": 8,
+            "islands": 6,
+            "mazes": 1,
+            "rings": 5,
+            "terraces": 6,
+            "trees": 3
+          },
+          "coverage": {
+            "eligible_steps": 1670,
+            "positive": 11362,
+            "sum_ess": 11362.0,
+            "no_positive": 135,
+            "fallback_steps": 5729,
+            "fallback_changed": 335,
+            "reasons": {
+              "incompatible": 4337,
+              "oversize": 761,
+              "fixed": 1323,
+              "sample": 1538,
+              "zero_weight": 135,
+              "ambiguous": 474,
+              "cycle": 22
+            },
+            "search": {
+              "none": 8590
+            }
+          }
+        }
+      }
+    },
+    "P": {
+      "train": {
+        "arm": "P",
+        "N": 128,
+        "seed": 7513,
+        "seconds": 133.47339669999928,
+        "device": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+        "success": 48,
+        "steps": 16457,
+        "gradient": 0.28067877888679504,
+        "physical": 0.04324764013290405,
+        "peak_reserved": 46137344,
+        "adam": 526,
+        "coverage": {
+          "eligible_steps": 2934,
+          "positive": 14085,
+          "sum_ess": 13646.106616716123,
+          "no_positive": 497,
+          "fallback_steps": 13178,
+          "fallback_changed": 215,
+          "reasons": {
+            "oversize": 7575,
+            "incompatible": 1986,
+            "ambiguous": 2520,
+            "zero_weight": 473,
+            "sample": 2471,
+            "fixed": 808,
+            "cycle": 600,
+            "empty_path_set": 24
+          },
+          "search": {
+            "none": 13523,
+            "prefix_cap": 73,
+            "length_cap": 17,
+            "path_cap": 97,
+            "complete": 2747
+          }
+        }
+      },
+      "dev": {
+        "initial": {
+          "success": 61,
+          "win_steps": 3977,
+          "steps": 8773,
+          "seconds": 94.57673230000364,
+          "sha": "8390dc90c5aa530cd73cecd7da819453debf78f46b3d0f134fdd324d297d6f75",
+          "family": {
+            "baffles": 6,
+            "caverns": 10,
+            "chambers": 6,
+            "estuaries": 8,
+            "hubs": 7,
+            "islands": 6,
+            "mazes": 3,
+            "rings": 6,
+            "terraces": 6,
+            "trees": 3
+          },
+          "coverage": {
+            "eligible_steps": 1716,
+            "positive": 12032,
+            "sum_ess": 11903.118848410433,
+            "no_positive": 82,
+            "fallback_steps": 5806,
+            "fallback_changed": 0,
+            "reasons": {
+              "incompatible": 4209,
+              "oversize": 885,
+              "fixed": 1330,
+              "sample": 1637,
+              "ambiguous": 575,
+              "zero_weight": 82,
+              "cycle": 55
+            },
+            "search": {
+              "none": 7057,
+              "complete": 1697,
+              "length_cap": 3,
+              "prefix_cap": 14,
+              "path_cap": 2
+            }
+          }
+        },
+        "half": {
+          "success": 58,
+          "win_steps": 3514,
+          "steps": 6064,
+          "seconds": 97.39888089995657,
+          "sha": "5a62d22835c37c6931ca1ea84baaf6a66c6f42bb4b90d607793e06810f01485d",
+          "family": {
+            "baffles": 6,
+            "caverns": 9,
+            "chambers": 7,
+            "estuaries": 8,
+            "hubs": 8,
+            "islands": 6,
+            "mazes": 1,
+            "rings": 5,
+            "terraces": 5,
+            "trees": 3
+          },
+          "coverage": {
+            "eligible_steps": 506,
+            "positive": 2021,
+            "sum_ess": 1882.32739772918,
+            "no_positive": 108,
+            "fallback_steps": 5605,
+            "fallback_changed": 446,
+            "reasons": {
+              "incompatible": 4353,
+              "oversize": 654,
+              "fixed": 57,
+              "sample": 402,
+              "zero_weight": 108,
+              "ambiguous": 490
+            },
+            "search": {
+              "none": 5558,
+              "complete": 498,
+              "length_cap": 3,
+              "prefix_cap": 5
+            }
+          }
+        },
+        "final": {
+          "success": 58,
+          "win_steps": 3558,
+          "steps": 13635,
+          "seconds": 101.1507421000133,
+          "sha": "78330a501a9b0113d9d66f43af365f8db25234725f92c8febd1fba76968b2688",
+          "family": {
+            "baffles": 6,
+            "caverns": 10,
+            "chambers": 7,
+            "estuaries": 8,
+            "hubs": 8,
+            "islands": 6,
+            "mazes": 0,
+            "rings": 5,
+            "terraces": 5,
+            "trees": 3
+          },
+          "coverage": {
+            "eligible_steps": 1676,
+            "positive": 11876,
+            "sum_ess": 11750.18278132145,
+            "no_positive": 94,
+            "fallback_steps": 10733,
+            "fallback_changed": 524,
+            "reasons": {
+              "incompatible": 4450,
+              "oversize": 5673,
+              "fixed": 1317,
+              "sample": 1585,
+              "ambiguous": 494,
+              "zero_weight": 94,
+              "cycle": 22
+            },
+            "search": {
+              "none": 11959,
+              "complete": 1660,
+              "length_cap": 4,
+              "prefix_cap": 12
+            }
+          }
+        }
+      }
+    }
+  },
+  "selection": {
+    "candidates": {
+      "R-initial": {
+        "success": 61,
+        "win_steps": 4032,
+        "steps": 8733,
+        "seconds": 86.72378779995051,
+        "sha": "8390dc90c5aa530cd73cecd7da819453debf78f46b3d0f134fdd324d297d6f75"
+      },
+      "R-half": {
+        "success": 57,
+        "win_steps": 3395,
+        "steps": 6234,
+        "seconds": 81.97243650002201,
+        "sha": "4e5b674cfbe4ffdb99eae8cae3b9514a8dce79b736581e39f9ecab640d92719d"
+      },
+      "R-final": {
+        "success": 58,
+        "win_steps": 3480,
+        "steps": 8590,
+        "seconds": 79.1974979000297,
+        "sha": "be96c9353317cc0a5ffef8c04e87fa06b46b12de330b2c8889b8b74bd0f1c965"
+      },
+      "P-initial": {
+        "success": 61,
+        "win_steps": 3977,
+        "steps": 8773,
+        "seconds": 94.57673230000364,
+        "sha": "8390dc90c5aa530cd73cecd7da819453debf78f46b3d0f134fdd324d297d6f75"
+      },
+      "P-half": {
+        "success": 58,
+        "win_steps": 3514,
+        "steps": 6064,
+        "seconds": 97.39888089995657,
+        "sha": "5a62d22835c37c6931ca1ea84baaf6a66c6f42bb4b90d607793e06810f01485d"
+      },
+      "P-final": {
+        "success": 58,
+        "win_steps": 3558,
+        "steps": 13635,
+        "seconds": 101.1507421000133,
+        "sha": "78330a501a9b0113d9d66f43af365f8db25234725f92c8febd1fba76968b2688"
+      }
+    },
+    "selected": "initial",
+    "sha": "8390dc90c5aa530cd73cecd7da819453debf78f46b3d0f134fdd324d297d6f75"
+  },
+  "paired": {
+    "after_P_minus_R": {
+      "gained": 2,
+      "lost": 2,
+      "changed": 54
+    },
+    "before_P_minus_R": {
+      "gained": 1,
+      "lost": 1,
+      "changed": 6
+    },
+    "P_change": {
+      "gained": 5,
+      "lost": 8,
+      "changed": 74
+    },
+    "R_change": {
+      "gained": 4,
+      "lost": 7,
+      "changed": 63
+    }
+  },
+  "inference": {
+    "all": {
+      "n": 192,
+      "R8": {
+        "mass": 0.7966191985954841,
+        "mixture_mass": 0.8367349637361864,
+        "positive": 1.203125,
+        "ess": 1.203125,
+        "accuracy": 0.8125,
+        "seconds": 0.00140890729195083,
+        "full_seconds": 0.015377931249948537,
+        "zeros": 144,
+        "reasons": {
+          "fixed": 21,
+          "zero_weight": 15,
+          "sample": 48,
+          "ambiguous": 39,
+          "oversize": 68,
+          "cycle": 1
+        },
+        "searches": {
+          "none": 192
+        }
+      },
+      "R16": {
+        "mass": 0.7978983820260813,
+        "mixture_mass": 0.837310595670715,
+        "positive": 2.375,
+        "ess": 2.375,
+        "accuracy": 0.8020833333333334,
+        "seconds": 0.0027369770834108445,
+        "full_seconds": 0.014487726562341171,
+        "zeros": 139,
+        "reasons": {
+          "fixed": 21,
+          "sample": 53,
+          "ambiguous": 39,
+          "oversize": 68,
+          "zero_weight": 10,
+          "cycle": 1
+        },
+        "searches": {
+          "none": 192
+        }
+      },
+      "P8": {
+        "mass": 0.8101354100896666,
+        "mixture_mass": 0.8428172583226115,
+        "positive": 1.578125,
+        "ess": 1.5376853731314324,
+        "accuracy": 0.828125,
+        "seconds": 0.002110368229220209,
+        "full_seconds": 0.013799597916848446,
+        "zeros": 141,
+        "reasons": {
+          "fixed": 21,
+          "sample": 51,
+          "ambiguous": 39,
+          "oversize": 68,
+          "zero_weight": 12,
+          "cycle": 1
+        },
+        "searches": {
+          "none": 131,
+          "complete": 59,
+          "prefix_cap": 1,
+          "length_cap": 1
+        }
+      },
+      "delta_P_R8": {
+        "mass": 0.013516211494182473,
+        "positive": 0.375,
+        "ess": 0.3345603731314324,
+        "accuracy": 0.015625
+      }
+    },
+    "eligible": {
+      "n": 61,
+      "R8": {
+        "mass": 0.6131218727983412,
+        "mixture_mass": 0.7465589537483747,
+        "positive": 3.5245901639344264,
+        "ess": 3.5245901639344264,
+        "accuracy": 0.6065573770491803,
+        "seconds": 0.004277326230085684,
+        "full_seconds": 0.018862196721649942,
+        "zeros": 15,
+        "reasons": {
+          "zero_weight": 15,
+          "sample": 46
+        },
+        "searches": {
+          "none": 61
+        }
+      },
+      "R16": {
+        "mass": 0.6202219255634995,
+        "mixture_mass": 0.7497539759659376,
+        "positive": 6.950819672131147,
+        "ess": 6.950819672131147,
+        "accuracy": 0.5737704918032787,
+        "seconds": 0.00834405245893963,
+        "full_seconds": 0.01983142786883066,
+        "zeros": 10,
+        "reasons": {
+          "sample": 51,
+          "zero_weight": 10
+        },
+        "searches": {
+          "none": 61
+        }
+      },
+      "P8": {
+        "mass": 0.6556647024193748,
+        "mixture_mass": 0.7657032252335157,
+        "positive": 4.704918032786885,
+        "ess": 4.577632649856311,
+        "accuracy": 0.6557377049180327,
+        "seconds": 0.006475295082114438,
+        "full_seconds": 0.01807954590078195,
+        "zeros": 12,
+        "reasons": {
+          "sample": 49,
+          "zero_weight": 12
+        },
+        "searches": {
+          "complete": 59,
+          "prefix_cap": 1,
+          "length_cap": 1
+        }
+      },
+      "delta_P_R8": {
+        "mass": 0.04254282962103362,
+        "positive": 1.180327868852459,
+        "ess": 1.053042485921885,
+        "accuracy": 0.0491803278688524
+      }
+    },
+    "full_path_search": {
+      "n": 59,
+      "R8": {
+        "mass": 0.6000073600118443,
+        "mixture_mass": 0.73796773184154,
+        "positive": 3.6440677966101696,
+        "ess": 3.6440677966101696,
+        "accuracy": 0.5932203389830508,
+        "seconds": 0.004291196610735161,
+        "full_seconds": 0.018992130508719375,
+        "zeros": 13,
+        "reasons": {
+          "zero_weight": 13,
+          "sample": 46
+        },
+        "searches": {
+          "none": 59
+        }
+      },
+      "R16": {
+        "mass": 0.6073480925317538,
+        "mixture_mass": 0.7412710598969864,
+        "positive": 7.186440677966102,
+        "ess": 7.186440677966102,
+        "accuracy": 0.559322033898305,
+        "seconds": 0.008382952542209967,
+        "full_seconds": 0.019808615254232328,
+        "zeros": 8,
+        "reasons": {
+          "sample": 51,
+          "zero_weight": 8
+        },
+        "searches": {
+          "none": 59
+        }
+      },
+      "P8": {
+        "mass": 0.64399231945054,
+        "mixture_mass": 0.7577609616821095,
+        "positive": 4.864406779661017,
+        "ess": 4.732806637987035,
+        "accuracy": 0.6440677966101694,
+        "seconds": 0.006507391525532111,
+        "full_seconds": 0.018096452541659206,
+        "zeros": 10,
+        "reasons": {
+          "sample": 49,
+          "zero_weight": 10
+        },
+        "searches": {
+          "complete": 59
+        }
+      },
+      "delta_P_R8": {
+        "mass": 0.04398495943869574,
+        "positive": 1.2203389830508478,
+        "ess": 1.0887388413768653,
+        "accuracy": 0.05084745762711862
+      }
+    },
+    "time_K": 16
+  },
+  "time_K": 16,
+  "dp00": 4.440892098500626e-16,
+  "dp00s": 0.018619791666666663
+}

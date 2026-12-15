@@ -1,0 +1,915 @@
+{
+  "spec": [
+    "hard",
+    "grpo",
+    4,
+    95002
+  ],
+  "comparison": {
+    "ordinary": [
+      {
+        "folder": "runs/grpo-g4-svc-hard-ordinary-s95002-service-bridge/4096",
+        "config": {
+          "origin": "svc-hard-ordinary",
+          "method": "grpo",
+          "group": 4,
+          "seed": 95002,
+          "budget": 4096,
+          "lesson": "mixed",
+          "size": 0,
+          "arm": "ordinary",
+          "course": "service-bridge",
+          "temperature": 0.25,
+          "starts_per_batch": 16,
+          "learning_rate": 2.5e-05,
+          "selection_sha": "65f433708c17829de012ba6969bd81d618cd9ef1c4ccf897de3bd43c9347d9c4",
+          "selection_file": "uniform-diagnostic.json",
+          "source_weights": "ec3a16ad4348a643889de8b47a20899c6d0c9d96ebf37c3a9008576423ddcfbb",
+          "family_bank": "de3662ad388af196c493e6ebf2e8d51c5e0527d5ee32081e6e5ae178ef6b73e5",
+          "study": "17d9fd6a29a007a22a895195f3ae1bc4db254ed837d9d8c5f5d5391f923866e8"
+        },
+        "metrics": {
+          "groups": {
+            "4-0": {
+              "total": 5,
+              "wins": 0,
+              "qualified": 0,
+              "visited": 0,
+              "steps": 30,
+              "bumps": 0,
+              "order-none": 5,
+              "terminal-EMPTY": 5,
+              "first_turn": 0,
+              "reached": 5,
+              "decisions": 5,
+              "turned": 0,
+              "first_site": 0,
+              "returned": 0,
+              "correct_order": 0,
+              "returned_and_won": 0
+            },
+            "4-1": {
+              "total": 5,
+              "wins": 0,
+              "qualified": 0,
+              "visited": 0,
+              "steps": 32,
+              "bumps": 0,
+              "order-none": 5,
+              "terminal-BROKEN": 5,
+              "first_turn": 0,
+              "reached": 5,
+              "decisions": 5,
+              "turned": 0,
+              "first_site": 0,
+              "returned": 0,
+              "correct_order": 0,
+              "returned_and_won": 0
+            },
+            "4-2": {
+              "total": 5,
+              "wins": 5,
+              "qualified": 5,
+              "visited": 0,
+              "steps": 97,
+              "bumps": 0,
+              "order-none": 5,
+              "terminal-SUCCESS": 5,
+              "unnecessary": 0
+            },
+            "4-3": {
+              "total": 5,
+              "wins": 5,
+              "qualified": 5,
+              "visited": 0,
+              "steps": 104,
+              "bumps": 0,
+              "order-none": 5,
+              "terminal-SUCCESS": 5,
+              "unnecessary": 0
+            },
+            "5-0": {
+              "total": 5,
+              "wins": 0,
+              "qualified": 0,
+              "visited": 0,
+              "steps": 29,
+              "bumps": 0,
+              "order-none": 5,
+              "terminal-EMPTY": 5,
+              "first_turn": 0,
+              "reached": 5,
+              "decisions": 5,
+              "turned": 0,
+              "first_site": 0,
+              "returned": 0,
+              "correct_order": 0,
+              "returned_and_won": 0
+            },
+            "5-1": {
+              "total": 5,
+              "wins": 0,
+              "qualified": 0,
+              "visited": 0,
+              "steps": 30,
+              "bumps": 0,
+              "order-none": 5,
+              "terminal-BROKEN": 5,
+              "first_turn": 0,
+              "reached": 5,
+              "decisions": 5,
+              "turned": 0,
+              "first_site": 0,
+              "returned": 0,
+              "correct_order": 0,
+              "returned_and_won": 0
+            },
+            "5-2": {
+              "total": 5,
+              "wins": 0,
+              "qualified": 0,
+              "visited": 0,
+              "steps": 28,
+              "bumps": 0,
+              "order-none": 5,
+              "terminal-EMPTY": 5,
+              "first_turn": 0,
+              "reached": 5,
+              "decisions": 5,
+              "turned": 0,
+              "first_site": 0,
+              "returned": 0,
+              "correct_order": 0,
+              "returned_and_won": 0
+            },
+            "5-3": {
+              "total": 5,
+              "wins": 0,
+              "qualified": 0,
+              "visited": 0,
+              "steps": 34,
+              "bumps": 0,
+              "order-none": 5,
+              "terminal-BROKEN": 5,
+              "first_turn": 0,
+              "reached": 5,
+              "decisions": 5,
+              "turned": 0,
+              "first_site": 0,
+              "returned": 0,
+              "correct_order": 0,
+              "returned_and_won": 0
+            }
+          },
+          "gates": {
+            "4": false,
+            "5": false
+          }
+        },
+        "probe": {
+          "inline": {
+            "n": 30,
+            "wins": 30,
+            "order": 30
+          },
+          "turn1": {
+            "n": 30,
+            "wins": 0,
+            "order": 0
+          },
+          "turn2": {
+            "n": 30,
+            "wins": 0,
+            "order": 0
+          },
+          "turn3": {
+            "n": 20,
+            "wins": 0,
+            "order": 0
+          },
+          "two": {
+            "n": 10,
+            "wins": 0,
+            "order": 0
+          }
+        },
+        "training": {
+          "groups": 49,
+          "failed": 6,
+          "retries": 4,
+          "visits": 196,
+          "wins": 138,
+          "capped": 5,
+          "reward": 136.816446990847,
+          "by_type": {
+            "background": 40,
+            "1": 1,
+            "retry": 4,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1
+          },
+          "starts": 45,
+          "geometries": 43
+        },
+        "dev": 27,
+        "skills": [
+          9,
+          16,
+          12,
+          10,
+          0,
+          2
+        ],
+        "commands": 4118,
+        "updates": 98,
+        "bumps": 0.325558013271667,
+        "weights": "19f3af17f51a08ce6cd2186464c2ddf6907cbee6fad2975ef11efab6b81a0c9e"
+      },
+      {
+        "folder": "runs/grpo-g4-svc-hard-ordinary-s95002-service-bridge/16384",
+        "config": {
+          "origin": "svc-hard-ordinary",
+          "method": "grpo",
+          "group": 4,
+          "seed": 95002,
+          "budget": 16384,
+          "lesson": "mixed",
+          "size": 0,
+          "arm": "ordinary",
+          "course": "service-bridge",
+          "temperature": 0.25,
+          "starts_per_batch": 16,
+          "learning_rate": 2.5e-05,
+          "selection_sha": "65f433708c17829de012ba6969bd81d618cd9ef1c4ccf897de3bd43c9347d9c4",
+          "selection_file": "uniform-diagnostic.json",
+          "source_weights": "ec3a16ad4348a643889de8b47a20899c6d0c9d96ebf37c3a9008576423ddcfbb",
+          "family_bank": "de3662ad388af196c493e6ebf2e8d51c5e0527d5ee32081e6e5ae178ef6b73e5",
+          "study": "17d9fd6a29a007a22a895195f3ae1bc4db254ed837d9d8c5f5d5391f923866e8"
+        },
+        "metrics": {
+          "groups": {
+            "4-0": {
+              "total": 5,
+              "wins": 0,
+              "qualified": 0,
+              "visited": 0,
+              "steps": 30,
+              "bumps": 0,
+              "order-none": 5,
+              "terminal-EMPTY": 5,
+              "first_turn": 0,
+              "reached": 5,
+              "decisions": 5,
+              "turned": 0,
+              "first_site": 0,
+              "returned": 0,
+              "correct_order": 0,
+              "returned_and_won": 0
+            },
+            "4-1": {
+              "total": 5,
+              "wins": 0,
+              "qualified": 0,
+              "visited": 0,
+              "steps": 32,
+              "bumps": 0,
+              "order-none": 5,
+              "terminal-BROKEN": 5,
+              "first_turn": 0,
+              "reached": 5,
+              "decisions": 5,
+              "turned": 0,
+              "first_site": 0,
+              "returned": 0,
+              "correct_order": 0,
+              "returned_and_won": 0
+            },
+            "4-2": {
+              "total": 5,
+              "wins": 5,
+              "qualified": 5,
+              "visited": 0,
+              "steps": 97,
+              "bumps": 0,
+              "order-none": 5,
+              "terminal-SUCCESS": 5,
+              "unnecessary": 0
+            },
+            "4-3": {
+              "total": 5,
+              "wins": 5,
+              "qualified": 5,
+              "visited": 0,
+              "steps": 104,
+              "bumps": 0,
+              "order-none": 5,
+              "terminal-SUCCESS": 5,
+              "unnecessary": 0
+            },
+            "5-0": {
+              "total": 5,
+              "wins": 0,
+              "qualified": 0,
+              "visited": 0,
+              "steps": 29,
+              "bumps": 0,
+              "order-none": 5,
+              "terminal-EMPTY": 5,
+              "first_turn": 0,
+              "reached": 5,
+              "decisions": 5,
+              "turned": 0,
+              "first_site": 0,
+              "returned": 0,
+              "correct_order": 0,
+              "returned_and_won": 0
+            },
+            "5-1": {
+              "total": 5,
+              "wins": 0,
+              "qualified": 0,
+              "visited": 0,
+              "steps": 30,
+              "bumps": 0,
+              "order-none": 5,
+              "terminal-BROKEN": 5,
+              "first_turn": 0,
+              "reached": 5,
+              "decisions": 5,
+              "turned": 0,
+              "first_site": 0,
+              "returned": 0,
+              "correct_order": 0,
+              "returned_and_won": 0
+            },
+            "5-2": {
+              "total": 5,
+              "wins": 0,
+              "qualified": 0,
+              "visited": 0,
+              "steps": 28,
+              "bumps": 0,
+              "order-none": 5,
+              "terminal-EMPTY": 5,
+              "first_turn": 0,
+              "reached": 5,
+              "decisions": 5,
+              "turned": 0,
+              "first_site": 0,
+              "returned": 0,
+              "correct_order": 0,
+              "returned_and_won": 0
+            },
+            "5-3": {
+              "total": 5,
+              "wins": 0,
+              "qualified": 0,
+              "visited": 0,
+              "steps": 34,
+              "bumps": 0,
+              "order-none": 5,
+              "terminal-BROKEN": 5,
+              "first_turn": 0,
+              "reached": 5,
+              "decisions": 5,
+              "turned": 0,
+              "first_site": 0,
+              "returned": 0,
+              "correct_order": 0,
+              "returned_and_won": 0
+            }
+          },
+          "gates": {
+            "4": false,
+            "5": false
+          }
+        },
+        "probe": {
+          "inline": {
+            "n": 30,
+            "wins": 30,
+            "order": 30
+          },
+          "turn1": {
+            "n": 30,
+            "wins": 0,
+            "order": 0
+          },
+          "turn2": {
+            "n": 30,
+            "wins": 0,
+            "order": 0
+          },
+          "turn3": {
+            "n": 20,
+            "wins": 0,
+            "order": 0
+          },
+          "two": {
+            "n": 10,
+            "wins": 0,
+            "order": 0
+          }
+        },
+        "training": {
+          "groups": 146,
+          "failed": 20,
+          "retries": 14,
+          "visits": 584,
+          "wins": 404,
+          "capped": 20,
+          "reward": 399.0761305113454,
+          "by_type": {
+            "background": 118,
+            "1": 3,
+            "retry": 14,
+            "2": 3,
+            "3": 3,
+            "4": 3,
+            "5": 2
+          },
+          "starts": 132,
+          "geometries": 128
+        },
+        "dev": 29,
+        "skills": [
+          9,
+          16,
+          11,
+          10,
+          0,
+          2
+        ],
+        "commands": 16444,
+        "updates": 292,
+        "bumps": 0.2110603029436982,
+        "weights": "864959309be6ac49f41290ebd50b3f1bde0bac0a84dd0d87d46f21f20d2f2247"
+      }
+    ],
+    "expand": [
+      {
+        "folder": "runs/grpo-g4-svc-hard-expand-s95002-service-bridge/4096",
+        "config": {
+          "origin": "svc-hard-expand",
+          "method": "grpo",
+          "group": 4,
+          "seed": 95002,
+          "budget": 4096,
+          "lesson": "4",
+          "size": 20,
+          "arm": "expand",
+          "course": "service-bridge",
+          "temperature": 0.25,
+          "starts_per_batch": 16,
+          "learning_rate": 2.5e-05,
+          "selection_sha": "65f433708c17829de012ba6969bd81d618cd9ef1c4ccf897de3bd43c9347d9c4",
+          "selection_file": "uniform-diagnostic.json",
+          "source_weights": "ec3a16ad4348a643889de8b47a20899c6d0c9d96ebf37c3a9008576423ddcfbb",
+          "family_bank": "de3662ad388af196c493e6ebf2e8d51c5e0527d5ee32081e6e5ae178ef6b73e5",
+          "study": "17d9fd6a29a007a22a895195f3ae1bc4db254ed837d9d8c5f5d5391f923866e8"
+        },
+        "metrics": {
+          "groups": {
+            "4-0": {
+              "total": 5,
+              "wins": 0,
+              "qualified": 0,
+              "visited": 0,
+              "steps": 30,
+              "bumps": 0,
+              "order-none": 5,
+              "terminal-EMPTY": 5,
+              "first_turn": 0,
+              "reached": 5,
+              "decisions": 5,
+              "turned": 0,
+              "first_site": 0,
+              "returned": 0,
+              "correct_order": 0,
+              "returned_and_won": 0
+            },
+            "4-1": {
+              "total": 5,
+              "wins": 0,
+              "qualified": 0,
+              "visited": 0,
+              "steps": 32,
+              "bumps": 0,
+              "order-none": 5,
+              "terminal-BROKEN": 5,
+              "first_turn": 0,
+              "reached": 5,
+              "decisions": 5,
+              "turned": 0,
+              "first_site": 0,
+              "returned": 0,
+              "correct_order": 0,
+              "returned_and_won": 0
+            },
+            "4-2": {
+              "total": 5,
+              "wins": 5,
+              "qualified": 5,
+              "visited": 0,
+              "steps": 97,
+              "bumps": 0,
+              "order-none": 5,
+              "terminal-SUCCESS": 5,
+              "unnecessary": 0
+            },
+            "4-3": {
+              "total": 5,
+              "wins": 5,
+              "qualified": 5,
+              "visited": 0,
+              "steps": 104,
+              "bumps": 0,
+              "order-none": 5,
+              "terminal-SUCCESS": 5,
+              "unnecessary": 0
+            },
+            "5-0": {
+              "total": 5,
+              "wins": 0,
+              "qualified": 0,
+              "visited": 0,
+              "steps": 29,
+              "bumps": 0,
+              "order-none": 5,
+              "terminal-EMPTY": 5,
+              "first_turn": 0,
+              "reached": 5,
+              "decisions": 5,
+              "turned": 0,
+              "first_site": 0,
+              "returned": 0,
+              "correct_order": 0,
+              "returned_and_won": 0
+            },
+            "5-1": {
+              "total": 5,
+              "wins": 0,
+              "qualified": 0,
+              "visited": 0,
+              "steps": 30,
+              "bumps": 0,
+              "order-none": 5,
+              "terminal-BROKEN": 5,
+              "first_turn": 0,
+              "reached": 5,
+              "decisions": 5,
+              "turned": 0,
+              "first_site": 0,
+              "returned": 0,
+              "correct_order": 0,
+              "returned_and_won": 0
+            },
+            "5-2": {
+              "total": 5,
+              "wins": 0,
+              "qualified": 0,
+              "visited": 0,
+              "steps": 28,
+              "bumps": 0,
+              "order-none": 5,
+              "terminal-EMPTY": 5,
+              "first_turn": 0,
+              "reached": 5,
+              "decisions": 5,
+              "turned": 0,
+              "first_site": 0,
+              "returned": 0,
+              "correct_order": 0,
+              "returned_and_won": 0
+            },
+            "5-3": {
+              "total": 5,
+              "wins": 0,
+              "qualified": 0,
+              "visited": 0,
+              "steps": 34,
+              "bumps": 0,
+              "order-none": 5,
+              "terminal-BROKEN": 5,
+              "first_turn": 0,
+              "reached": 5,
+              "decisions": 5,
+              "turned": 0,
+              "first_site": 0,
+              "returned": 0,
+              "correct_order": 0,
+              "returned_and_won": 0
+            }
+          },
+          "gates": {
+            "4": false,
+            "5": false
+          }
+        },
+        "probe": {
+          "inline": {
+            "n": 30,
+            "wins": 30,
+            "order": 30
+          },
+          "turn1": {
+            "n": 30,
+            "wins": 0,
+            "order": 0
+          },
+          "turn2": {
+            "n": 30,
+            "wins": 0,
+            "order": 0
+          },
+          "turn3": {
+            "n": 20,
+            "wins": 0,
+            "order": 0
+          },
+          "two": {
+            "n": 10,
+            "wins": 0,
+            "order": 0
+          }
+        },
+        "training": {
+          "groups": 111,
+          "failed": 58,
+          "retries": 33,
+          "visits": 444,
+          "wins": 152,
+          "capped": 0,
+          "reward": 151.6209034294909,
+          "by_type": {
+            "inline": 8,
+            "turn1": 8,
+            "retry": 33,
+            "turn2": 8,
+            "turn3": 8,
+            "s4-g0": 12,
+            "s4-g1": 12,
+            "s4-g2": 11,
+            "s4-g3": 11
+          },
+          "starts": 50,
+          "geometries": 20
+        },
+        "dev": 27,
+        "skills": [
+          9,
+          16,
+          11,
+          10,
+          0,
+          2
+        ],
+        "commands": 4152,
+        "updates": 222,
+        "bumps": 0.2096487631542982,
+        "weights": "d9ac0c1cf18fc593ae208474dabaa264b4ec0e1660dd19e26ab7e5fde539fcdd"
+      },
+      {
+        "folder": "runs/grpo-g4-svc-hard-expand-s95002-service-bridge/16384",
+        "config": {
+          "origin": "svc-hard-expand",
+          "method": "grpo",
+          "group": 4,
+          "seed": 95002,
+          "budget": 16384,
+          "lesson": "4",
+          "size": 40,
+          "arm": "expand",
+          "course": "service-bridge",
+          "temperature": 0.25,
+          "starts_per_batch": 16,
+          "learning_rate": 2.5e-05,
+          "selection_sha": "65f433708c17829de012ba6969bd81d618cd9ef1c4ccf897de3bd43c9347d9c4",
+          "selection_file": "uniform-diagnostic.json",
+          "source_weights": "ec3a16ad4348a643889de8b47a20899c6d0c9d96ebf37c3a9008576423ddcfbb",
+          "family_bank": "de3662ad388af196c493e6ebf2e8d51c5e0527d5ee32081e6e5ae178ef6b73e5",
+          "study": "17d9fd6a29a007a22a895195f3ae1bc4db254ed837d9d8c5f5d5391f923866e8"
+        },
+        "metrics": {
+          "groups": {
+            "4-0": {
+              "total": 5,
+              "wins": 1,
+              "qualified": 1,
+              "visited": 2,
+              "steps": 147,
+              "bumps": 89,
+              "order-none": 3,
+              "terminal-EMPTY": 4,
+              "first_turn": 2,
+              "reached": 5,
+              "decisions": 5,
+              "turned": 2,
+              "first_site": 2,
+              "returned": 2,
+              "correct_order": 2,
+              "returned_and_won": 1,
+              "order-FR": 1,
+              "order-F": 1,
+              "terminal-SUCCESS": 1
+            },
+            "4-1": {
+              "total": 5,
+              "wins": 1,
+              "qualified": 1,
+              "visited": 1,
+              "steps": 47,
+              "bumps": 0,
+              "order-none": 4,
+              "terminal-BROKEN": 4,
+              "first_turn": 1,
+              "reached": 5,
+              "decisions": 5,
+              "turned": 1,
+              "first_site": 1,
+              "returned": 1,
+              "correct_order": 1,
+              "returned_and_won": 1,
+              "order-R": 1,
+              "terminal-SUCCESS": 1
+            },
+            "4-2": {
+              "total": 5,
+              "wins": 3,
+              "qualified": 1,
+              "visited": 4,
+              "steps": 268,
+              "bumps": 171,
+              "order-F": 2,
+              "terminal-SUCCESS": 3,
+              "unnecessary": 4,
+              "order-R": 2,
+              "terminal-EMPTY": 2,
+              "order-none": 1
+            },
+            "4-3": {
+              "total": 5,
+              "wins": 4,
+              "qualified": 1,
+              "visited": 4,
+              "steps": 227,
+              "bumps": 101,
+              "order-F": 3,
+              "terminal-SUCCESS": 4,
+              "unnecessary": 4,
+              "order-none": 1,
+              "order-RF": 1,
+              "terminal-EMPTY": 1
+            },
+            "5-0": {
+              "total": 5,
+              "wins": 0,
+              "qualified": 0,
+              "visited": 0,
+              "steps": 29,
+              "bumps": 0,
+              "order-none": 5,
+              "terminal-EMPTY": 5,
+              "first_turn": 0,
+              "reached": 5,
+              "decisions": 5,
+              "turned": 0,
+              "first_site": 0,
+              "returned": 0,
+              "correct_order": 0,
+              "returned_and_won": 0
+            },
+            "5-1": {
+              "total": 5,
+              "wins": 0,
+              "qualified": 0,
+              "visited": 1,
+              "steps": 45,
+              "bumps": 1,
+              "order-none": 4,
+              "terminal-BROKEN": 4,
+              "first_turn": 1,
+              "reached": 5,
+              "decisions": 5,
+              "turned": 1,
+              "first_site": 1,
+              "returned": 1,
+              "correct_order": 0,
+              "returned_and_won": 0,
+              "order-R": 1,
+              "terminal-EMPTY": 1
+            },
+            "5-2": {
+              "total": 5,
+              "wins": 3,
+              "qualified": 3,
+              "visited": 3,
+              "steps": 97,
+              "bumps": 2,
+              "order-F": 3,
+              "terminal-SUCCESS": 3,
+              "first_turn": 3,
+              "reached": 5,
+              "decisions": 5,
+              "turned": 3,
+              "first_site": 3,
+              "returned": 3,
+              "correct_order": 3,
+              "returned_and_won": 3,
+              "order-none": 2,
+              "terminal-EMPTY": 2
+            },
+            "5-3": {
+              "total": 5,
+              "wins": 1,
+              "qualified": 1,
+              "visited": 1,
+              "steps": 55,
+              "bumps": 0,
+              "order-R": 1,
+              "terminal-SUCCESS": 1,
+              "first_turn": 1,
+              "reached": 5,
+              "decisions": 5,
+              "turned": 1,
+              "first_site": 1,
+              "returned": 1,
+              "correct_order": 1,
+              "returned_and_won": 1,
+              "order-none": 4,
+              "terminal-BROKEN": 4
+            }
+          },
+          "gates": {
+            "4": false,
+            "5": false
+          }
+        },
+        "probe": {
+          "inline": {
+            "n": 30,
+            "wins": 30,
+            "order": 30
+          },
+          "turn1": {
+            "n": 30,
+            "wins": 16,
+            "order": 17
+          },
+          "turn2": {
+            "n": 30,
+            "wins": 16,
+            "order": 16
+          },
+          "turn3": {
+            "n": 20,
+            "wins": 6,
+            "order": 6
+          },
+          "two": {
+            "n": 10,
+            "wins": 0,
+            "order": 0
+          }
+        },
+        "training": {
+          "groups": 359,
+          "failed": 132,
+          "retries": 107,
+          "visits": 1436,
+          "wins": 620,
+          "capped": 1,
+          "reward": 617.3994882071304,
+          "by_type": {
+            "inline": 26,
+            "turn1": 26,
+            "retry": 107,
+            "turn2": 26,
+            "turn3": 26,
+            "s4-g0": 38,
+            "s4-g1": 38,
+            "s4-g2": 36,
+            "s4-g3": 36
+          },
+          "starts": 112,
+          "geometries": 40
+        },
+        "dev": 16,
+        "skills": [
+          8,
+          15,
+          8,
+          4,
+          4,
+          3
+        ],
+        "commands": 16456,
+        "updates": 718,
+        "bumps": 0.2711260637245201,
+        "weights": "351d9237b9535ab72a13643f6744015133d00d1962f5224ed7bc5e9231e11cb5"
+      }
+    ]
+  }
+}

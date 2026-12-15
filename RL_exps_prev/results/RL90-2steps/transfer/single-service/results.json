@@ -1,0 +1,424 @@
+{
+  "candidate": "risk-tight.json",
+  "registration_sha256": "b9c04297c7d9f1aad75a2517d2acb1af174df80ab3f7610d161a7e801d9520a5",
+  "freeze_sha256": "188bde4cfa6d26e43c597c44fa0912d595b007b4b2bea72260ec96f4d978c92b",
+  "proof_check": {
+    "fit-branches.jsonl": {
+      "states": 9,
+      "actions": 33,
+      "physical_finishes": 13,
+      "actually_reachable_distances": 13,
+      "impossible_actions": 18
+    },
+    "teacher-branches.jsonl": {
+      "states": 1220,
+      "actions": 5080,
+      "physical_finishes": 2005,
+      "actually_reachable_distances": 2042,
+      "impossible_actions": 1542
+    }
+  },
+  "contact_check": {
+    "F_single_steps": 3536,
+    "F_stock_gate": 2617,
+    "F_extended_gate": 3506,
+    "F_all_certified_steps": 96358,
+    "R_all_certified_steps": 92233,
+    "R_single_steps": 1527,
+    "R_stock_gate": 1527,
+    "R_extended_gate": 1527
+  },
+  "raw": {
+    "wave4": {
+      "maps": 67,
+      "states": 225,
+      "actions": 620,
+      "mixed": 13
+    },
+    "teacher": {
+      "maps": 4000,
+      "states": 4979,
+      "actions": 20900,
+      "mixed": 1248
+    },
+    "goal": {
+      "maps": 1200,
+      "states": 5719,
+      "actions": 19232,
+      "mixed": 118,
+      "mixed_direct": 181
+    }
+  },
+  "final_columns": [
+    "wave4",
+    "candidate",
+    "rescued",
+    "lost",
+    "both",
+    "direct_F",
+    "precontact_changes"
+  ],
+  "final": {
+    "fresh_train": [
+      80,
+      81,
+      1,
+      0,
+      87,
+      0,
+      0
+    ],
+    "dev": [
+      89,
+      88,
+      0,
+      1,
+      90,
+      0,
+      0
+    ]
+  },
+  "runs": {
+    "pick-finalists.summary.json": {
+      "maps": 100,
+      "scores": {
+        "wave4": [
+          90,
+          0,
+          0
+        ],
+        "risk-tight.json": [
+          91,
+          1,
+          0
+        ],
+        "proof-guard.json": [
+          90,
+          0,
+          0
+        ],
+        "combined-sparse-simple.json": [
+          91,
+          1,
+          0
+        ],
+        "combined-hybrid-tight.json": [
+          90,
+          1,
+          1
+        ]
+      }
+    },
+    "pick-sign.summary.json": {
+      "maps": 100,
+      "scores": {
+        "wave4": [
+          90,
+          0,
+          0
+        ],
+        "pathrank-r.json@0.25": [
+          90,
+          1,
+          1
+        ],
+        "pathrank-r.json@0.75": [
+          91,
+          1,
+          0
+        ],
+        "pathrank-b.json@0.5": [
+          90,
+          1,
+          1
+        ],
+        "pathrank-wide.json@0.5": [
+          90,
+          1,
+          1
+        ]
+      }
+    },
+    "pick-sign2.summary.json": {
+      "maps": 100,
+      "scores": {
+        "wave4": [
+          90,
+          0,
+          0
+        ],
+        "pathrank2-r.json@0.75": [
+          91,
+          1,
+          0
+        ],
+        "pathrank2-latent-r.json@0.3": [
+          91,
+          1,
+          0
+        ],
+        "pathrank2-latent-r.json@0.75": [
+          91,
+          1,
+          0
+        ],
+        "pathrank2-latent-b.json@0.75": [
+          91,
+          1,
+          0
+        ]
+      }
+    },
+    "pick1.summary.json": {
+      "maps": 100,
+      "scores": {
+        "wave4": [
+          90,
+          0,
+          0
+        ],
+        "option1-broad.json": [
+          90,
+          0,
+          0
+        ],
+        "q1-all.json@0.5": [
+          83,
+          0,
+          7
+        ],
+        "q1-all.json@1.2": [
+          86,
+          0,
+          4
+        ],
+        "q1-repair.json@0.6": [
+          85,
+          0,
+          5
+        ],
+        "q1-both.json@1.2": [
+          86,
+          0,
+          4
+        ]
+      }
+    },
+    "sealed-dev.summary.json": {
+      "maps": 100,
+      "scores": {
+        "wave4": [
+          89,
+          0,
+          0
+        ],
+        "sealed": [
+          88,
+          0,
+          1
+        ]
+      }
+    },
+    "sealed-seq2.summary.json": {
+      "maps": 100,
+      "scores": {
+        "wave4": [
+          80,
+          0,
+          0
+        ],
+        "sealed": [
+          81,
+          1,
+          0
+        ]
+      }
+    },
+    "seq-finalists.summary.json": {
+      "maps": 200,
+      "scores": {
+        "wave4": [
+          170,
+          0,
+          0
+        ],
+        "combined-sparse-simple.json": [
+          167,
+          0,
+          3
+        ]
+      }
+    },
+    "seq-pathrank.summary.json": {
+      "maps": 200,
+      "scores": {
+        "wave4": [
+          170,
+          0,
+          0
+        ],
+        "pathrank-r.json@0.75": [
+          169,
+          0,
+          1
+        ]
+      }
+    },
+    "seq-risk.summary.json": {
+      "maps": 200,
+      "scores": {
+        "wave4": [
+          170,
+          0,
+          0
+        ],
+        "risk-tight.json": [
+          170,
+          0,
+          0
+        ],
+        "risk-guard.json": [
+          170,
+          0,
+          0
+        ],
+        "risk-late.json": [
+          169,
+          0,
+          1
+        ],
+        "combined-fuel-simple.json": [
+          170,
+          1,
+          1
+        ],
+        "proof-guard.json": [
+          170,
+          0,
+          0
+        ]
+      }
+    },
+    "station-goal.summary.json": {
+      "maps": 67,
+      "scores": {
+        "wave4": [
+          47,
+          0,
+          0
+        ],
+        "svc-emergency": [
+          47,
+          0,
+          0
+        ],
+        "svc-return": [
+          47,
+          0,
+          0
+        ],
+        "svc-direct": [
+          47,
+          0,
+          0
+        ],
+        "svc-all": [
+          47,
+          0,
+          0
+        ],
+        "svc-goal50": [
+          48,
+          1,
+          0
+        ],
+        "svc-goal80": [
+          48,
+          1,
+          0
+        ],
+        "svc-goal95": [
+          47,
+          0,
+          0
+        ],
+        "svc-goal-home": [
+          48,
+          1,
+          0
+        ],
+        "svc-goal": [
+          44,
+          0,
+          3
+        ]
+      }
+    },
+    "station-options.summary.json": {
+      "maps": 67,
+      "scores": {
+        "wave4": [
+          47,
+          0,
+          0
+        ],
+        "seek": [
+          47,
+          2,
+          2
+        ],
+        "hybrid": [
+          44,
+          1,
+          4
+        ],
+        "exit": [
+          17,
+          1,
+          31
+        ],
+        "excursion": [
+          20,
+          1,
+          28
+        ]
+      }
+    },
+    "warm-fuel.summary.json": {
+      "maps": 15,
+      "scores": {
+        "wave4": [
+          14,
+          0,
+          0
+        ],
+        "seek": [
+          14,
+          0,
+          0
+        ],
+        "svc-goal-atlas85": [
+          13,
+          0,
+          1
+        ],
+        "svc-return": [
+          14,
+          0,
+          0
+        ],
+        "svc-goal50": [
+          11,
+          0,
+          3
+        ],
+        "svc-goal80": [
+          13,
+          0,
+          1
+        ]
+      }
+    }
+  },
+  "transfer": "По заранее установленному правилу сохраняю wave4 как рекомендуемую основную политику."
+}

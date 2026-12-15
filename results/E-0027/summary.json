@@ -1,0 +1,496 @@
+{
+  "hold": {
+    "requested": 446,
+    "n_observed": 391,
+    "admitting_optimal": 388,
+    "prehist": [
+      0,
+      304,
+      52,
+      35,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "posthist": [
+      3,
+      305,
+      50,
+      33,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "teacher_pilot": {
+    "weight_delta": 0.0009999994654208422,
+    "probability_delta": 0.000283658504486084,
+    "changed": 0,
+    "panel": 128,
+    "peak_allocated": 21187584,
+    "peak_reserved": 23068672,
+    "gpu": "NVIDIA GeForce RTX 3050 Ti Laptop GPU"
+  },
+  "rl_pilot": {
+    "weight_delta": 0.00300472229719162,
+    "probability_delta": 0.09283798933029175,
+    "changed": 3,
+    "panel": 174,
+    "peak_allocated": 18627584,
+    "peak_reserved": 23068672,
+    "gpu": "NVIDIA GeForce RTX 3050 Ti Laptop GPU"
+  },
+  "teacher": {
+    "epoch": 8,
+    "n": 391,
+    "reachable": 388,
+    "correct": 361,
+    "base": 340,
+    "nll": 0.20516349375247955,
+    "correct_before_mask": 513,
+    "correct_after_mask": 504
+  },
+  "phases": {
+    "Q00-r1": {
+      "success": 62,
+      "families": {
+        "baffles": {
+          "wins": 7,
+          "admitted_steps": 3,
+          "switched_steps": 0,
+          "switched_maps": 0,
+          "admitted_maps": 2,
+          "revisits": 37
+        },
+        "caverns": {
+          "wins": 10,
+          "admitted_steps": 1,
+          "switched_steps": 0,
+          "switched_maps": 0,
+          "admitted_maps": 1,
+          "revisits": 1
+        },
+        "chambers": {
+          "wins": 7,
+          "admitted_steps": 323,
+          "switched_steps": 0,
+          "switched_maps": 0,
+          "admitted_maps": 9,
+          "revisits": 0
+        },
+        "estuaries": {
+          "wins": 8,
+          "admitted_steps": 0,
+          "switched_steps": 0,
+          "switched_maps": 0,
+          "admitted_maps": 0,
+          "revisits": 51
+        },
+        "hubs": {
+          "wins": 7,
+          "admitted_steps": 18,
+          "switched_steps": 0,
+          "switched_maps": 0,
+          "admitted_maps": 2,
+          "revisits": 0
+        },
+        "islands": {
+          "wins": 5,
+          "admitted_steps": 452,
+          "switched_steps": 0,
+          "switched_maps": 0,
+          "admitted_maps": 10,
+          "revisits": 0
+        },
+        "mazes": {
+          "wins": 1,
+          "admitted_steps": 0,
+          "switched_steps": 0,
+          "switched_maps": 0,
+          "admitted_maps": 0,
+          "revisits": 0
+        },
+        "rings": {
+          "wins": 7,
+          "admitted_steps": 0,
+          "switched_steps": 0,
+          "switched_maps": 0,
+          "admitted_maps": 0,
+          "revisits": 0
+        },
+        "terraces": {
+          "wins": 5,
+          "admitted_steps": 14,
+          "switched_steps": 0,
+          "switched_maps": 0,
+          "admitted_maps": 1,
+          "revisits": 191
+        },
+        "trees": {
+          "wins": 5,
+          "admitted_steps": 0,
+          "switched_steps": 0,
+          "switched_maps": 0,
+          "admitted_maps": 0,
+          "revisits": 23
+        }
+      },
+      "weights": "ac732810d6489ae9e99b22078e5a3a6828b236fa4f0ee3fd9492edc6efe759c9",
+      "illegal": 0
+    },
+    "Q03": {
+      "success": 62,
+      "families": {
+        "baffles": {
+          "wins": 6,
+          "admitted_steps": 3,
+          "switched_steps": 2,
+          "switched_maps": 2,
+          "admitted_maps": 2,
+          "revisits": 37
+        },
+        "caverns": {
+          "wins": 10,
+          "admitted_steps": 1,
+          "switched_steps": 0,
+          "switched_maps": 0,
+          "admitted_maps": 1,
+          "revisits": 1
+        },
+        "chambers": {
+          "wins": 8,
+          "admitted_steps": 287,
+          "switched_steps": 97,
+          "switched_maps": 9,
+          "admitted_maps": 9,
+          "revisits": 0
+        },
+        "estuaries": {
+          "wins": 8,
+          "admitted_steps": 0,
+          "switched_steps": 0,
+          "switched_maps": 0,
+          "admitted_maps": 0,
+          "revisits": 51
+        },
+        "hubs": {
+          "wins": 7,
+          "admitted_steps": 18,
+          "switched_steps": 0,
+          "switched_maps": 0,
+          "admitted_maps": 2,
+          "revisits": 0
+        },
+        "islands": {
+          "wins": 5,
+          "admitted_steps": 629,
+          "switched_steps": 69,
+          "switched_maps": 8,
+          "admitted_maps": 10,
+          "revisits": 82
+        },
+        "mazes": {
+          "wins": 1,
+          "admitted_steps": 0,
+          "switched_steps": 0,
+          "switched_maps": 0,
+          "admitted_maps": 0,
+          "revisits": 0
+        },
+        "rings": {
+          "wins": 7,
+          "admitted_steps": 0,
+          "switched_steps": 0,
+          "switched_maps": 0,
+          "admitted_maps": 0,
+          "revisits": 0
+        },
+        "terraces": {
+          "wins": 5,
+          "admitted_steps": 14,
+          "switched_steps": 0,
+          "switched_maps": 0,
+          "admitted_maps": 1,
+          "revisits": 191
+        },
+        "trees": {
+          "wins": 5,
+          "admitted_steps": 0,
+          "switched_steps": 0,
+          "switched_maps": 0,
+          "admitted_maps": 0,
+          "revisits": 23
+        }
+      },
+      "weights": "1a4e97aac5ea7e0648f5754b5c16ce627fc378919d26641b612ee03e4ca34278",
+      "illegal": 0
+    },
+    "Q05/u6": {
+      "success": 62,
+      "families": {
+        "baffles": {
+          "wins": 6,
+          "admitted_steps": 3,
+          "switched_steps": 3,
+          "switched_maps": 2,
+          "admitted_maps": 2,
+          "revisits": 37
+        },
+        "caverns": {
+          "wins": 10,
+          "admitted_steps": 1,
+          "switched_steps": 0,
+          "switched_maps": 0,
+          "admitted_maps": 1,
+          "revisits": 1
+        },
+        "chambers": {
+          "wins": 8,
+          "admitted_steps": 297,
+          "switched_steps": 100,
+          "switched_maps": 9,
+          "admitted_maps": 9,
+          "revisits": 0
+        },
+        "estuaries": {
+          "wins": 8,
+          "admitted_steps": 0,
+          "switched_steps": 0,
+          "switched_maps": 0,
+          "admitted_maps": 0,
+          "revisits": 51
+        },
+        "hubs": {
+          "wins": 7,
+          "admitted_steps": 18,
+          "switched_steps": 0,
+          "switched_maps": 0,
+          "admitted_maps": 2,
+          "revisits": 0
+        },
+        "islands": {
+          "wins": 5,
+          "admitted_steps": 612,
+          "switched_steps": 65,
+          "switched_maps": 8,
+          "admitted_maps": 10,
+          "revisits": 82
+        },
+        "mazes": {
+          "wins": 1,
+          "admitted_steps": 0,
+          "switched_steps": 0,
+          "switched_maps": 0,
+          "admitted_maps": 0,
+          "revisits": 0
+        },
+        "rings": {
+          "wins": 7,
+          "admitted_steps": 0,
+          "switched_steps": 0,
+          "switched_maps": 0,
+          "admitted_maps": 0,
+          "revisits": 0
+        },
+        "terraces": {
+          "wins": 5,
+          "admitted_steps": 14,
+          "switched_steps": 0,
+          "switched_maps": 0,
+          "admitted_maps": 1,
+          "revisits": 191
+        },
+        "trees": {
+          "wins": 5,
+          "admitted_steps": 0,
+          "switched_steps": 0,
+          "switched_maps": 0,
+          "admitted_maps": 0,
+          "revisits": 23
+        }
+      },
+      "weights": "12c587c07782311580ed5f2d66e3fb80841583e8619b9a02f32aa501028ec647",
+      "illegal": 0
+    },
+    "Q05/u12": {
+      "success": 62,
+      "families": {
+        "baffles": {
+          "wins": 6,
+          "admitted_steps": 3,
+          "switched_steps": 3,
+          "switched_maps": 2,
+          "admitted_maps": 2,
+          "revisits": 37
+        },
+        "caverns": {
+          "wins": 10,
+          "admitted_steps": 1,
+          "switched_steps": 0,
+          "switched_maps": 0,
+          "admitted_maps": 1,
+          "revisits": 1
+        },
+        "chambers": {
+          "wins": 8,
+          "admitted_steps": 282,
+          "switched_steps": 98,
+          "switched_maps": 9,
+          "admitted_maps": 9,
+          "revisits": 0
+        },
+        "estuaries": {
+          "wins": 8,
+          "admitted_steps": 0,
+          "switched_steps": 0,
+          "switched_maps": 0,
+          "admitted_maps": 0,
+          "revisits": 51
+        },
+        "hubs": {
+          "wins": 7,
+          "admitted_steps": 18,
+          "switched_steps": 0,
+          "switched_maps": 0,
+          "admitted_maps": 2,
+          "revisits": 0
+        },
+        "islands": {
+          "wins": 5,
+          "admitted_steps": 505,
+          "switched_steps": 42,
+          "switched_maps": 7,
+          "admitted_maps": 10,
+          "revisits": 1
+        },
+        "mazes": {
+          "wins": 1,
+          "admitted_steps": 0,
+          "switched_steps": 0,
+          "switched_maps": 0,
+          "admitted_maps": 0,
+          "revisits": 0
+        },
+        "rings": {
+          "wins": 7,
+          "admitted_steps": 0,
+          "switched_steps": 0,
+          "switched_maps": 0,
+          "admitted_maps": 0,
+          "revisits": 0
+        },
+        "terraces": {
+          "wins": 5,
+          "admitted_steps": 14,
+          "switched_steps": 0,
+          "switched_maps": 0,
+          "admitted_maps": 1,
+          "revisits": 191
+        },
+        "trees": {
+          "wins": 5,
+          "admitted_steps": 0,
+          "switched_steps": 0,
+          "switched_maps": 0,
+          "admitted_maps": 0,
+          "revisits": 23
+        }
+      },
+      "weights": "fa148e831e62c0b9999aa8bf8186eec5d7707bf360983d67a32ddcb511759247",
+      "illegal": 0
+    },
+    "Q06": {
+      "success": 59,
+      "families": {
+        "baffles": {
+          "wins": 6,
+          "admitted_steps": 2,
+          "switched_steps": 1,
+          "switched_maps": 1,
+          "admitted_maps": 2,
+          "revisits": 37
+        },
+        "caverns": {
+          "wins": 10,
+          "admitted_steps": 1,
+          "switched_steps": 0,
+          "switched_maps": 0,
+          "admitted_maps": 1,
+          "revisits": 1
+        },
+        "chambers": {
+          "wins": 5,
+          "admitted_steps": 402,
+          "switched_steps": 91,
+          "switched_maps": 8,
+          "admitted_maps": 9,
+          "revisits": 0
+        },
+        "estuaries": {
+          "wins": 8,
+          "admitted_steps": 0,
+          "switched_steps": 0,
+          "switched_maps": 0,
+          "admitted_maps": 0,
+          "revisits": 51
+        },
+        "hubs": {
+          "wins": 7,
+          "admitted_steps": 18,
+          "switched_steps": 0,
+          "switched_maps": 0,
+          "admitted_maps": 2,
+          "revisits": 0
+        },
+        "islands": {
+          "wins": 5,
+          "admitted_steps": 502,
+          "switched_steps": 50,
+          "switched_maps": 8,
+          "admitted_maps": 10,
+          "revisits": 3
+        },
+        "mazes": {
+          "wins": 1,
+          "admitted_steps": 0,
+          "switched_steps": 0,
+          "switched_maps": 0,
+          "admitted_maps": 0,
+          "revisits": 0
+        },
+        "rings": {
+          "wins": 7,
+          "admitted_steps": 0,
+          "switched_steps": 0,
+          "switched_maps": 0,
+          "admitted_maps": 0,
+          "revisits": 0
+        },
+        "terraces": {
+          "wins": 5,
+          "admitted_steps": 14,
+          "switched_steps": 0,
+          "switched_maps": 0,
+          "admitted_maps": 1,
+          "revisits": 191
+        },
+        "trees": {
+          "wins": 5,
+          "admitted_steps": 0,
+          "switched_steps": 0,
+          "switched_maps": 0,
+          "admitted_maps": 0,
+          "revisits": 23
+        }
+      },
+      "weights": "12c587c07782311580ed5f2d66e3fb80841583e8619b9a02f32aa501028ec647",
+      "illegal": 0
+    }
+  },
+  "train_episodes": 120,
+  "held_maps_in_rl": 0
+}

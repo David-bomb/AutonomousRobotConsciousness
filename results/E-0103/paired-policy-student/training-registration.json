@@ -1,0 +1,29 @@
+{
+  "driver": "3530ae6faf33769eb754c83bfdfc9a9c78e3c8406352221633125ad675e75f94",
+  "collected": "6b12846ebf346d44fcdde31a6d4d4cad0d958d15c211675f13b77f6922a60fdd",
+  "donor": "ef553989adad6bc49eab7bdd51a97afaa8a98441559c5373a734d5df33ffac3a",
+  "native": "62fd9969681f4d47654ae2427bab5d9f71fd4153d13792d2fc5a0cd7455897f0",
+  "preparer": "47a2d3b4a6172477455e34d98e7739097703c7242b47e9d7ea38e657cf00de75",
+  "transfer": "e73c433f1ae68e3efc3c243cbf8b4912abd7857fe59b39acd59a14b183b0e886",
+  "seed": 95002,
+  "device": "cuda",
+  "steps": [
+    32,
+    128,
+    512,
+    2048
+  ],
+  "online": [
+    4096,
+    16384,
+    65536,
+    131072
+  ],
+  "arms": [
+    "prior",
+    "chosen",
+    "hard"
+  ],
+  "design": "Start all three students from independently replayed online34, fresh Adam .0001, T=.25. Matched 96-example batches: 48 original return-weighted successes on the fixed 428-map bank; 24 unchanged teacher34 soft labels on native states of its own greedy occupancy; 12 certified disagreement states where the older actor's full suffix won, and 12 where the newer actor's won. Sample family, parent and recorded state uniformly within each stratum. On disagreement states use the unchanged 34 prior, successful teacher distribution, or successful teacher's one-hot greedy action in the respective arms, with the observed positive return as common weight. One shared cross-entropy objective and identical input tensors for all three. No teacher lookup, family id or switch at inference.",
+  "transfer_rule": "Per arm rank by held native40, d32, d16, lower budget and transfer all nominees to actual online G4/16-start GRPO. Count preparation and new native optimizer interactions separately."
+}

@@ -1,0 +1,79 @@
+{
+  "counts": {
+    "A": {
+      "worlds": 8192,
+      "view_addresses": 256,
+      "mask_membership_varies": 64,
+      "disjoint_nonempty": 64,
+      "both_reachable_and_unreachable": 184
+    },
+    "B": {
+      "worlds": 1024,
+      "view_addresses": 1760,
+      "mask_membership_varies": 96,
+      "disjoint_nonempty": 8,
+      "both_reachable_and_unreachable": 40
+    },
+    "C": {
+      "worlds": 1024,
+      "view_addresses": 1344,
+      "mask_membership_varies": 88,
+      "disjoint_nonempty": 4,
+      "both_reachable_and_unreachable": 172
+    },
+    "D": {
+      "worlds": 4096,
+      "view_addresses": 1344,
+      "mask_membership_varies": 152,
+      "disjoint_nonempty": 8,
+      "both_reachable_and_unreachable": 56
+    }
+  },
+  "corners": {
+    "mirror": [
+      {
+        "board": [
+          "#######",
+          "#.....#",
+          "#F###.#",
+          "#.###B#",
+          "#R###.#",
+          "#..#..#",
+          "#######"
+        ],
+        "address_distance": 8,
+        "shortest_mask": 1,
+        "sensors": [
+          1,
+          1
+        ]
+      },
+      {
+        "board": [
+          "#######",
+          "#..#..#",
+          "#F###.#",
+          "#.###B#",
+          "#R###.#",
+          "#.....#",
+          "#######"
+        ],
+        "address_distance": 8,
+        "shortest_mask": 4,
+        "sensors": [
+          1,
+          1
+        ]
+      }
+    ],
+    "equal_blind_fields": 9,
+    "sensor_through_finish": 3,
+    "terminal_station_unreachable": true,
+    "diagonal_with_finish_support": 32,
+    "unobservable_island": [
+      6,
+      1
+    ]
+  },
+  "views_sha256": "62b17d40b08da7c4d7f9029bd9d71d2bf580327a29458a97386758ff20b6febe"
+}

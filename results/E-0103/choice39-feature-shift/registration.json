@@ -1,0 +1,41 @@
+{
+  "code": "2a72ad050e1c71ce874f263eea519dd4e18e7288f5871ebef552ad752c545183",
+  "weights": {
+    "hard-rotated": "419e16d3904ab3cc68a4f27faf58ebec337002904179ef340e8ce015d0d6a972",
+    "margin-native": "81fca78fdcbdb6f91cf679c5e9c27a8e65566b413bce9e42c77bd8f9e44c03dc",
+    "margin-rotated": "80e9c785e02e4c9b4c34385d82bf1551582e4a60ece2018ebd725a82b015b773",
+    "prior-native": "68d68f541901548bb5acbb8bca6a023ce314931dae9c9b8b9c057a2e0febeec6",
+    "prior-rotated": "7c6e6c454ccaa38a18056ff173f7c01ecafefc6f70ae245cd27cd696d6268445",
+    "source": "3cd2f707d9e2cc31b965d483bdf2a35c4bff8f82375db105cea161d4f9524e43"
+  },
+  "data": "b2c8190a68a8d71af18246e02e1ec2764b74744405dd75584532221d08f62e61",
+  "pairs": [
+    [
+      "source",
+      "prior-native"
+    ],
+    [
+      "source",
+      "margin-native"
+    ],
+    [
+      "prior-native",
+      "margin-native"
+    ],
+    [
+      "prior-rotated",
+      "margin-rotated"
+    ],
+    [
+      "prior-rotated",
+      "hard-rotated"
+    ]
+  ],
+  "blocks": [
+    "regions",
+    "agent",
+    "local",
+    "head"
+  ],
+  "design": "Evaluate eight physically verified views for each of the 301 original train decisions. For the logit difference (winning minus losing action) / .25 compare exact changes with the mean marginal change over all 24 orders of replacing four blocks. Each input block includes its own model's features and its corresponding first-layer weights. Head includes first bias and the output affine map. CNN weights are shared upstream, so this attributes changes at the head inputs, not independent causal effects of CNN parameters. No hybrid policy plays a ride. Native-only training arms have not seen these seven extra orientations as paired correction examples. Relative to matched prior, consider a restricted update when native argmax gain exceeds mean gain on the seven variants by >=20 percentage points and regions carry >=50 percent of the signed mean native logit shift on helpful decisions."
+}

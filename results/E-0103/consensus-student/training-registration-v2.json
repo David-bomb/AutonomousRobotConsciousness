@@ -1,0 +1,30 @@
+{
+  "driver": "d9a4993de34a355db0841009f2deca1e3c9f6f0db59ec44abbd01f46e6316974",
+  "preparer": "47a2d3b4a6172477455e34d98e7739097703c7242b47e9d7ea38e657cf00de75",
+  "data_plan": "dac38c9744672f6e32a6aa5277cccac58502bafa1a28f2698286c4c307ae9bce",
+  "confirmation": "94699fee8f928adde6f22b020c4f6b3829865943eda555cf9448f2534766a2a5",
+  "positive": "3f6f06e534f1569be7a1ac96885e301b118d56213e51d9668ffcfd7d2ea3e47d",
+  "positive_check": "f95d7fbf8d3b7ba0b20635baa65f4275715b4f4706e99528625793c1cb6b6e84",
+  "donor": "8cf83f382bd227cb4142423e3f3c76bf3d12b3f7b77b3944fa120e39e365b0a7",
+  "seed": 95002,
+  "device": "cuda",
+  "arms": [
+    "single",
+    "consensus"
+  ],
+  "steps": [
+    128,
+    512,
+    2048,
+    8192
+  ],
+  "batch": 96,
+  "lr": 0.0001,
+  "T": 0.25,
+  "design": "Half of each matched batch uses actual rewarded successful moves on the 500 maps of the repeated-ride study, sampling the multiple-trajectory arm. Half uses unique native states visited under the frozen teacher on all 960 training maps. The standard one-view student matches either the original teacher probabilities or the probabilities averaged over the eight equivalent physical views. Same seed, input tensors, sampling, initial weights, Adam and update budgets. Student inference always uses the unmodified single Navigator.",
+  "objective": "Mean categorical cross entropy. Own positive move has its recorded return as weight; teacher target has unit weight. Each half contributes 48 of 96 records. Teacher and student use T=.25; no auxiliary head or inference-time ensemble.",
+  "transfer": "Rank each arm on native40/d32/d16/earlier step. Both go through fresh online GRPO at G4, 16 pooled starts, .000025 and 4096/16384/65536/131072 commands. Compare scores and independent native trajectories of real online checkpoints.",
+  "previous_registration": "edc7d54ac0ef3cad1ebafe89b355c8a7e319b585dfdec596591c9f60c4ff152b",
+  "online_transfer": "e73c433f1ae68e3efc3c243cbf8b4912abd7857fe59b39acd59a14b183b0e886",
+  "nominee_order": "e59aa4462a3b0005f75007ad0c928f39e92a8db836e30b5f31a2c007347a5e68"
+}

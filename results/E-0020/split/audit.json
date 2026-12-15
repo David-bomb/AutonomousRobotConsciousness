@@ -1,0 +1,103 @@
+{
+  "run": "V00",
+  "clean": true,
+  "within_validation_duplicates": 0,
+  "banks": {
+    "diverse_v2": {
+      "records": 100,
+      "sha256": "76ade35e9e76a6e03f7fc053aa2eb3d037c9a7c4c8d4d95f2eac10b41de36990",
+      "overlap": 0
+    },
+    "historical_I": {
+      "records": 100,
+      "sha256": "ea09b467f486a64ffcabe20086c632da27c9c431e55d017be2732174971ef899",
+      "overlap": 0
+    },
+    "historical_II": {
+      "records": 100,
+      "sha256": "ed26050bcb1cd455e9fad8a19bd522e82426615ededac10dbf244e91d8c79e64",
+      "overlap": 0
+    },
+    "historical_III": {
+      "records": 100,
+      "sha256": "daf93cb623f52361a60c89dac63ba29ee99bc6ec6a7231d4effd1ee48d73f9e3",
+      "overlap": 0
+    },
+    "old_train": {
+      "records": 90,
+      "sha256": "9e18643967598d4b0ab2c192510e921efdbf8d9a7dd7204fdada70aa2dddce6e",
+      "overlap": 0
+    },
+    "old_val": {
+      "records": 36,
+      "sha256": "07d6060cb73172bdbd059b086a3589d4a049424188b68c78606393556c7877c7",
+      "overlap": 0
+    },
+    "old_dev_E0017": {
+      "records": 100,
+      "sha256": "4ce3fcd9106332497bf6a6e6ad26040aae303fc297a77dc7606828c5edabe8a6",
+      "overlap": 0
+    },
+    "catalog": {
+      "records": 10,
+      "sha256": "bb4fddd349c5c0b68aa3bfa968f9aacb02d545e320651edeab680308175051c1",
+      "overlap": 0
+    },
+    "E0002_first": {
+      "records": 112,
+      "sha256": "599822fa4978a2f92f55604d1473d63c5780e0a1c488025a454b6aaaee8f0db1",
+      "overlap": 0
+    },
+    "E0002_confirmation": {
+      "records": 112,
+      "sha256": "89992f498cf3c1c5c240ada970846b95cfd3b2900699ead9d6feafc99e2ba820",
+      "overlap": 0
+    },
+    "E0003": {
+      "records": 112,
+      "sha256": "07f10fea4fb2212cabd800231fbee5f99846bab648d2da8f84d970146931c709",
+      "overlap": 0
+    },
+    "E0004": {
+      "records": 100,
+      "sha256": "c98297c98ff1a50497955904ff109af902083c459adce4b2b01976bcdb839073",
+      "overlap": 0
+    },
+    "E0005": {
+      "records": 100,
+      "sha256": "e7ff1c935089e07f57141061a915e5bd83f552634886202d5112cef45e8772fc",
+      "overlap": 0
+    },
+    "E0006": {
+      "records": 100,
+      "sha256": "88ab49c367c0ed89b417ff25c995eaba9c07f9a08ea72d656fc92e78e0896768",
+      "overlap": 0
+    },
+    "e18_train": {
+      "records": 500,
+      "sha256": "e219d33909baff8134ad24dd7023ff5c9e851e8911ed26eef3fed9782b05ee65",
+      "overlap": 0
+    },
+    "e18_dev": {
+      "records": 100,
+      "sha256": "c4dc05ceba00c75b70904efadc36bfd6a0fbb7fc3574ae751117041fe33c3537",
+      "overlap": 0
+    },
+    "e19_holdout": {
+      "records": 100,
+      "sha256": "c72fb2a75ff26e5183831b370b542c7b2977aae76e12ad11801bd7cacddbc06a",
+      "overlap": 0
+    }
+  },
+  "canonicalization": "Ignore A/B/F/R, crop outer all-wall rows and columns, add a one-wall border, D4 min, SHA-256",
+  "positive_and_negative_controls": {
+    "equivalent_variants": 384,
+    "different_road_count_distinguished": true
+  },
+  "limits": "Для шести прежних банков без сеток сверены опубликованные D4-отпечатки с нормализованной рамкой исходного E-0018. Проверка касается точных совпадений геометрии.",
+  "rejected_batches": 0,
+  "native_witnesses": 100,
+  "witness_success": 100,
+  "previous_bank_rollouts": 0,
+  "policy_rollouts": 0
+}

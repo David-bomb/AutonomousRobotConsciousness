@@ -1,0 +1,45 @@
+{
+  "origin": "mean22",
+  "weights": "c6a8672aa39328a9933a11f18e1d0b3560389934b993c258211e139743e5b10b",
+  "parents": [
+    "f5c2cd73287a002b6bedd38057f3acd5f1a78aa72235543ae85fb73f89bdb295",
+    "42ef81f78ff742050d094cce8057c46649461af54a605e85a92aff5d6aad127f"
+  ],
+  "pretrain": {
+    "distance": 494,
+    "gradient": 493,
+    "mean": 501,
+    "first_exclusive_and_mean": 12,
+    "second_exclusive_and_mean": 17,
+    "mean_only": 5
+  },
+  "start_dev": 22,
+  "start_stage": 49,
+  "variants": [
+    "grpo",
+    "llds"
+  ],
+  "group": 32,
+  "seed": 95002,
+  "T": 0.25,
+  "epochs": 2,
+  "lr": 0.0001,
+  "device": "cuda",
+  "optimizer": "fresh Adam",
+  "matched": "same E-0102 mixed course and budget as distance24 transfer; only starting weights differ",
+  "budgets": [
+    65536,
+    262144
+  ],
+  "extension": "run both short, if either reaches 24 continue both long and use the registered leader-transfer second-seed rule",
+  "dependencies": {
+    "leader_transfer.py": "b84989bdaf17789003693e50ea4ac93d6803f8cea7f7f5399ea07aa19ea0a76a",
+    "mean_transfer.py": "5d1d0a01bc87cd05f1783d93ee0b0d709df9aedb7915d45735e76803a6871d46",
+    "night.py": "fb6bea40f5f4cbcecbb6f9d196a522c2e0a13220f431d4a0e2edee9c48a3c039",
+    "objectives.py": "9f301d3b0bbbab39e4590b72fcba98e2ff9deb32de40895f1b067372716513a0",
+    "measure.py": "a6f58122fe17837e1bd42b7449eeff58e87937b379df705a08434e4d1692f285"
+  },
+  "training": "9f5327a40d440c5feaab6ed8c02cb877101fffe9d84d195e2bdbcbaa8b167db5",
+  "source": "bfa24acd61d4d2c3cbc570fe6eb86868dfb54eb781f70666ee525c88b49f7bf2",
+  "replay": "f37f16a52c2204c6536ce902687648e48cec52afee95a9ab9f12dc4b4d7b6002"
+}

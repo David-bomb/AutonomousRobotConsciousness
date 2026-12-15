@@ -1,0 +1,2190 @@
+{
+  "new800": {
+    "geometries": 800,
+    "rows": 21484,
+    "models": {
+      "small-zero": {
+        "all": {
+          "rows": 21484,
+          "geometries": 800,
+          "by_delay": [
+            {
+              "k": 0,
+              "actions": 54180,
+              "accuracy": 0.957641196013289,
+              "brier": 0.03530394285917282,
+              "mixed_states": 4440,
+              "top_on_mixed": 0.93490990990991
+            },
+            {
+              "k": 2,
+              "actions": 54180,
+              "accuracy": 0.8558324104835733,
+              "brier": 0.13499285280704498,
+              "mixed_states": 1507,
+              "top_on_mixed": 0.8745852687458527
+            },
+            {
+              "k": 8,
+              "actions": 54180,
+              "accuracy": 0.7207272056109265,
+              "brier": 0.26929083466529846,
+              "mixed_states": 595,
+              "top_on_mixed": 0.6369747899159663
+            },
+            {
+              "k": 16,
+              "actions": 54180,
+              "accuracy": 0.6507013658176449,
+              "brier": 0.3390548527240753,
+              "mixed_states": 239,
+              "top_on_mixed": 0.6108786610878661
+            },
+            {
+              "k": 48,
+              "actions": 54180,
+              "accuracy": 0.465374677002584,
+              "brier": 0.5242518186569214,
+              "mixed_states": 243,
+              "top_on_mixed": 0.48148148148148145
+            }
+          ],
+          "mixed_k0": 4440,
+          "selected_legal_viable_on_mixed": 4151,
+          "base_bad_but_recoverable": 686,
+          "selected_viable_on_base_bad": 609,
+          "base_viable": 20060,
+          "selected_kills_viable": 212,
+          "different_margin": 9978,
+          "average_margin_regret": 0.2223892563640008
+        },
+        "early-wide": {
+          "rows": 1171,
+          "geometries": 299,
+          "by_delay": [
+            {
+              "k": 0,
+              "actions": 3074,
+              "accuracy": 0.8968770331815225,
+              "brier": 0.09015826135873795,
+              "mixed_states": 167,
+              "top_on_mixed": 0.8143712574850299
+            },
+            {
+              "k": 2,
+              "actions": 3074,
+              "accuracy": 0.8519843851659076,
+              "brier": 0.13313032686710358,
+              "mixed_states": 87,
+              "top_on_mixed": 0.8850574712643678
+            },
+            {
+              "k": 8,
+              "actions": 3074,
+              "accuracy": 0.649316851008458,
+              "brier": 0.3336890935897827,
+              "mixed_states": 121,
+              "top_on_mixed": 0.6694214876033058
+            },
+            {
+              "k": 16,
+              "actions": 3074,
+              "accuracy": 0.3074170461938842,
+              "brier": 0.6753132939338684,
+              "mixed_states": 67,
+              "top_on_mixed": 0.6865671641791045
+            },
+            {
+              "k": 48,
+              "actions": 3074,
+              "accuracy": 0.1402081977878985,
+              "brier": 0.842520534992218,
+              "mixed_states": 0,
+              "top_on_mixed": null
+            }
+          ],
+          "mixed_k0": 167,
+          "selected_legal_viable_on_mixed": 136,
+          "base_bad_but_recoverable": 51,
+          "selected_viable_on_base_bad": 41,
+          "base_viable": 1067,
+          "selected_kills_viable": 21,
+          "different_margin": 758,
+          "average_margin_regret": 0.2638522427440633
+        },
+        "early-narrow": {
+          "rows": 4358,
+          "geometries": 558,
+          "by_delay": [
+            {
+              "k": 0,
+              "actions": 11130,
+              "accuracy": 0.9188679245283019,
+              "brier": 0.0685093104839325,
+              "mixed_states": 2355,
+              "top_on_mixed": 0.9456475583864119
+            },
+            {
+              "k": 2,
+              "actions": 11130,
+              "accuracy": 0.6637017070979335,
+              "brier": 0.3209003806114197,
+              "mixed_states": 723,
+              "top_on_mixed": 0.8921161825726142
+            },
+            {
+              "k": 8,
+              "actions": 11130,
+              "accuracy": 0.3856244384546271,
+              "brier": 0.5991706848144531,
+              "mixed_states": 115,
+              "top_on_mixed": 0.5304347826086957
+            },
+            {
+              "k": 16,
+              "actions": 11130,
+              "accuracy": 0.37484276729559746,
+              "brier": 0.6099523305892944,
+              "mixed_states": 0,
+              "top_on_mixed": null
+            },
+            {
+              "k": 48,
+              "actions": 11130,
+              "accuracy": 0.37484276729559746,
+              "brier": 0.6099523305892944,
+              "mixed_states": 0,
+              "top_on_mixed": null
+            }
+          ],
+          "mixed_k0": 2355,
+          "selected_legal_viable_on_mixed": 2227,
+          "base_bad_but_recoverable": 237,
+          "selected_viable_on_base_bad": 212,
+          "base_viable": 3889,
+          "selected_kills_viable": 103,
+          "different_margin": 4113,
+          "average_margin_regret": 0.16557257476294676
+        },
+        "after-service": {
+          "rows": 15955,
+          "geometries": 764,
+          "by_delay": [
+            {
+              "k": 0,
+              "actions": 39976,
+              "accuracy": 0.9731088653191915,
+              "brier": 0.02184092067182064,
+              "mixed_states": 1918,
+              "top_on_mixed": 0.9322210636079249
+            },
+            {
+              "k": 2,
+              "actions": 39976,
+              "accuracy": 0.9096207724634781,
+              "brier": 0.08337627351284027,
+              "mixed_states": 697,
+              "top_on_mixed": 0.8550932568149211
+            },
+            {
+              "k": 8,
+              "actions": 39976,
+              "accuracy": 0.8195167100260156,
+              "brier": 0.17249467968940735,
+              "mixed_states": 359,
+              "top_on_mixed": 0.6601671309192201
+            },
+            {
+              "k": 16,
+              "actions": 39976,
+              "accuracy": 0.7539023414048429,
+              "brier": 0.23777540028095245,
+              "mixed_states": 172,
+              "top_on_mixed": 0.5813953488372093
+            },
+            {
+              "k": 48,
+              "actions": 39976,
+              "accuracy": 0.5155843506103662,
+              "brier": 0.475917786359787,
+              "mixed_states": 243,
+              "top_on_mixed": 0.48148148148148145
+            }
+          ],
+          "mixed_k0": 1918,
+          "selected_legal_viable_on_mixed": 1788,
+          "base_bad_but_recoverable": 398,
+          "selected_viable_on_base_bad": 356,
+          "base_viable": 15104,
+          "selected_kills_viable": 88,
+          "different_margin": 5107,
+          "average_margin_regret": 0.26199334247111805
+        },
+        "H4": {
+          "rows": 4760,
+          "geometries": 200,
+          "by_delay": [
+            {
+              "k": 0,
+              "actions": 11931,
+              "accuracy": 0.9247338865141229,
+              "brier": 0.06386057287454605,
+              "mixed_states": 1986,
+              "top_on_mixed": 0.9330312185297079
+            },
+            {
+              "k": 2,
+              "actions": 11931,
+              "accuracy": 0.7532478417567681,
+              "brier": 0.23175278306007385,
+              "mixed_states": 397,
+              "top_on_mixed": 0.9118387909319899
+            },
+            {
+              "k": 8,
+              "actions": 11931,
+              "accuracy": 0.6701030927835051,
+              "brier": 0.31442990899086,
+              "mixed_states": 92,
+              "top_on_mixed": 0.5978260869565217
+            },
+            {
+              "k": 16,
+              "actions": 11931,
+              "accuracy": 0.6099237281032605,
+              "brier": 0.3746161162853241,
+              "mixed_states": 46,
+              "top_on_mixed": 0.6086956521739131
+            },
+            {
+              "k": 48,
+              "actions": 11931,
+              "accuracy": 0.46668342972089516,
+              "brier": 0.5177268981933594,
+              "mixed_states": 39,
+              "top_on_mixed": 0.6923076923076923
+            }
+          ],
+          "mixed_k0": 1986,
+          "selected_legal_viable_on_mixed": 1853,
+          "base_bad_but_recoverable": 185,
+          "selected_viable_on_base_bad": 158,
+          "base_viable": 4309,
+          "selected_kills_viable": 106,
+          "different_margin": 2950,
+          "average_margin_regret": 0.151864406779661
+        }
+      },
+      "small-dense": {
+        "all": {
+          "rows": 21484,
+          "geometries": 800,
+          "by_delay": [
+            {
+              "k": 0,
+              "actions": 54180,
+              "accuracy": 0.9611111111111111,
+              "brier": 0.03165091574192047,
+              "mixed_states": 4440,
+              "top_on_mixed": 0.9434684684684684
+            },
+            {
+              "k": 2,
+              "actions": 54180,
+              "accuracy": 0.9656515319306017,
+              "brier": 0.027966134250164032,
+              "mixed_states": 1507,
+              "top_on_mixed": 0.9515593895155939
+            },
+            {
+              "k": 8,
+              "actions": 54180,
+              "accuracy": 0.9755444813584349,
+              "brier": 0.018675094470381737,
+              "mixed_states": 595,
+              "top_on_mixed": 0.9478991596638655
+            },
+            {
+              "k": 16,
+              "actions": 54180,
+              "accuracy": 0.9810262089331857,
+              "brier": 0.014251898042857647,
+              "mixed_states": 239,
+              "top_on_mixed": 0.9288702928870293
+            },
+            {
+              "k": 48,
+              "actions": 54180,
+              "accuracy": 0.9770579549649318,
+              "brier": 0.01690727472305298,
+              "mixed_states": 243,
+              "top_on_mixed": 0.897119341563786
+            }
+          ],
+          "mixed_k0": 4440,
+          "selected_legal_viable_on_mixed": 4197,
+          "base_bad_but_recoverable": 686,
+          "selected_viable_on_base_bad": 624,
+          "base_viable": 20060,
+          "selected_kills_viable": 181,
+          "different_margin": 9978,
+          "average_margin_regret": 0.07757065544197234
+        },
+        "early-wide": {
+          "rows": 1171,
+          "geometries": 299,
+          "by_delay": [
+            {
+              "k": 0,
+              "actions": 3074,
+              "accuracy": 0.8998048145738452,
+              "brier": 0.08282392472028732,
+              "mixed_states": 167,
+              "top_on_mixed": 0.8682634730538922
+            },
+            {
+              "k": 2,
+              "actions": 3074,
+              "accuracy": 0.8685751463890696,
+              "brier": 0.11323864012956619,
+              "mixed_states": 87,
+              "top_on_mixed": 0.8735632183908046
+            },
+            {
+              "k": 8,
+              "actions": 3074,
+              "accuracy": 0.8487312947299935,
+              "brier": 0.12203614413738251,
+              "mixed_states": 121,
+              "top_on_mixed": 0.9338842975206612
+            },
+            {
+              "k": 16,
+              "actions": 3074,
+              "accuracy": 0.936890045543266,
+              "brier": 0.04987792298197746,
+              "mixed_states": 67,
+              "top_on_mixed": 0.9253731343283582
+            },
+            {
+              "k": 48,
+              "actions": 3074,
+              "accuracy": 1.0,
+              "brier": 1.2215132301207632e-06,
+              "mixed_states": 0,
+              "top_on_mixed": null
+            }
+          ],
+          "mixed_k0": 167,
+          "selected_legal_viable_on_mixed": 151,
+          "base_bad_but_recoverable": 51,
+          "selected_viable_on_base_bad": 44,
+          "base_viable": 1067,
+          "selected_kills_viable": 9,
+          "different_margin": 758,
+          "average_margin_regret": 0.11741424802110818
+        },
+        "early-narrow": {
+          "rows": 4358,
+          "geometries": 558,
+          "by_delay": [
+            {
+              "k": 0,
+              "actions": 11130,
+              "accuracy": 0.9263252470799641,
+              "brier": 0.06158279627561569,
+              "mixed_states": 2355,
+              "top_on_mixed": 0.9481953290870488
+            },
+            {
+              "k": 2,
+              "actions": 11130,
+              "accuracy": 0.945193171608266,
+              "brier": 0.04650472104549408,
+              "mixed_states": 723,
+              "top_on_mixed": 0.9598893499308437
+            },
+            {
+              "k": 8,
+              "actions": 11130,
+              "accuracy": 0.9935309973045822,
+              "brier": 0.004400784149765968,
+              "mixed_states": 115,
+              "top_on_mixed": 0.9478260869565217
+            },
+            {
+              "k": 16,
+              "actions": 11130,
+              "accuracy": 1.0,
+              "brier": 1.051530762197217e-05,
+              "mixed_states": 0,
+              "top_on_mixed": null
+            },
+            {
+              "k": 48,
+              "actions": 11130,
+              "accuracy": 1.0,
+              "brier": 5.986984794738861e-18,
+              "mixed_states": 0,
+              "top_on_mixed": null
+            }
+          ],
+          "mixed_k0": 2355,
+          "selected_legal_viable_on_mixed": 2236,
+          "base_bad_but_recoverable": 237,
+          "selected_viable_on_base_bad": 217,
+          "base_viable": 3889,
+          "selected_kills_viable": 99,
+          "different_margin": 4113,
+          "average_margin_regret": 0.0688062241672745
+        },
+        "after-service": {
+          "rows": 15955,
+          "geometries": 764,
+          "by_delay": [
+            {
+              "k": 0,
+              "actions": 39976,
+              "accuracy": 0.9755103061837103,
+              "brier": 0.019382357597351074,
+              "mixed_states": 1918,
+              "top_on_mixed": 0.9442127215849844
+            },
+            {
+              "k": 2,
+              "actions": 39976,
+              "accuracy": 0.9788122873724234,
+              "brier": 0.016247551888227463,
+              "mixed_states": 697,
+              "top_on_mixed": 0.9526542324246772
+            },
+            {
+              "k": 8,
+              "actions": 39976,
+              "accuracy": 0.9802881729037423,
+              "brier": 0.014701241627335548,
+              "mixed_states": 359,
+              "top_on_mixed": 0.9526462395543176
+            },
+            {
+              "k": 16,
+              "actions": 39976,
+              "accuracy": 0.9791374824894937,
+              "brier": 0.0154774384573102,
+              "mixed_states": 172,
+              "top_on_mixed": 0.9302325581395349
+            },
+            {
+              "k": 48,
+              "actions": 39976,
+              "accuracy": 0.9689063438062838,
+              "brier": 0.02291455678641796,
+              "mixed_states": 243,
+              "top_on_mixed": 0.897119341563786
+            }
+          ],
+          "mixed_k0": 1918,
+          "selected_legal_viable_on_mixed": 1810,
+          "base_bad_but_recoverable": 398,
+          "selected_viable_on_base_bad": 363,
+          "base_viable": 15104,
+          "selected_kills_viable": 73,
+          "different_margin": 5107,
+          "average_margin_regret": 0.07871548854513413
+        },
+        "H4": {
+          "rows": 4760,
+          "geometries": 200,
+          "by_delay": [
+            {
+              "k": 0,
+              "actions": 11931,
+              "accuracy": 0.9287570195289582,
+              "brier": 0.05795394256711006,
+              "mixed_states": 1986,
+              "top_on_mixed": 0.9360523665659617
+            },
+            {
+              "k": 2,
+              "actions": 11931,
+              "accuracy": 0.9533987092448244,
+              "brier": 0.038025420159101486,
+              "mixed_states": 397,
+              "top_on_mixed": 0.9622166246851386
+            },
+            {
+              "k": 8,
+              "actions": 11931,
+              "accuracy": 0.9759450171821306,
+              "brier": 0.018916958943009377,
+              "mixed_states": 92,
+              "top_on_mixed": 0.9782608695652174
+            },
+            {
+              "k": 16,
+              "actions": 11931,
+              "accuracy": 0.9783756600452602,
+              "brier": 0.016070816665887833,
+              "mixed_states": 46,
+              "top_on_mixed": 0.8913043478260869
+            },
+            {
+              "k": 48,
+              "actions": 11931,
+              "accuracy": 0.9863381108037884,
+              "brier": 0.009703317657113075,
+              "mixed_states": 39,
+              "top_on_mixed": 0.9230769230769231
+            }
+          ],
+          "mixed_k0": 1986,
+          "selected_legal_viable_on_mixed": 1860,
+          "base_bad_but_recoverable": 185,
+          "selected_viable_on_base_bad": 161,
+          "base_viable": 4309,
+          "selected_kills_viable": 102,
+          "different_margin": 2950,
+          "average_margin_regret": 0.08949152542372882
+        }
+      },
+      "large-zero": {
+        "all": {
+          "rows": 21484,
+          "geometries": 800,
+          "by_delay": [
+            {
+              "k": 0,
+              "actions": 54180,
+              "accuracy": 0.9638612033960872,
+              "brier": 0.026792477816343307,
+              "mixed_states": 4440,
+              "top_on_mixed": 0.9547297297297297
+            },
+            {
+              "k": 2,
+              "actions": 54180,
+              "accuracy": 0.8557401255075674,
+              "brier": 0.1296800971031189,
+              "mixed_states": 1507,
+              "top_on_mixed": 0.8579960185799602
+            },
+            {
+              "k": 8,
+              "actions": 54180,
+              "accuracy": 0.7228866740494647,
+              "brier": 0.26039135456085205,
+              "mixed_states": 595,
+              "top_on_mixed": 0.6941176470588235
+            },
+            {
+              "k": 16,
+              "actions": 54180,
+              "accuracy": 0.6527131782945736,
+              "brier": 0.32947221398353577,
+              "mixed_states": 239,
+              "top_on_mixed": 0.6108786610878661
+            },
+            {
+              "k": 48,
+              "actions": 54180,
+              "accuracy": 0.46705426356589147,
+              "brier": 0.5145676732063293,
+              "mixed_states": 243,
+              "top_on_mixed": 0.4691358024691358
+            }
+          ],
+          "mixed_k0": 4440,
+          "selected_legal_viable_on_mixed": 4239,
+          "base_bad_but_recoverable": 686,
+          "selected_viable_on_base_bad": 640,
+          "base_viable": 20060,
+          "selected_kills_viable": 155,
+          "different_margin": 9978,
+          "average_margin_regret": 0.20545199438765283
+        },
+        "early-wide": {
+          "rows": 1171,
+          "geometries": 299,
+          "by_delay": [
+            {
+              "k": 0,
+              "actions": 3074,
+              "accuracy": 0.8679245283018868,
+              "brier": 0.10164067149162292,
+              "mixed_states": 167,
+              "top_on_mixed": 0.9281437125748503
+            },
+            {
+              "k": 2,
+              "actions": 3074,
+              "accuracy": 0.8458035133376708,
+              "brier": 0.12563186883926392,
+              "mixed_states": 87,
+              "top_on_mixed": 0.9080459770114943
+            },
+            {
+              "k": 8,
+              "actions": 3074,
+              "accuracy": 0.7016916070266753,
+              "brier": 0.2643325924873352,
+              "mixed_states": 121,
+              "top_on_mixed": 0.7851239669421488
+            },
+            {
+              "k": 16,
+              "actions": 3074,
+              "accuracy": 0.3760572543916721,
+              "brier": 0.5861331224441528,
+              "mixed_states": 67,
+              "top_on_mixed": 0.746268656716418
+            },
+            {
+              "k": 48,
+              "actions": 3074,
+              "accuracy": 0.21210149642160053,
+              "brier": 0.7499479055404663,
+              "mixed_states": 0,
+              "top_on_mixed": null
+            }
+          ],
+          "mixed_k0": 167,
+          "selected_legal_viable_on_mixed": 155,
+          "base_bad_but_recoverable": 51,
+          "selected_viable_on_base_bad": 47,
+          "base_viable": 1067,
+          "selected_kills_viable": 8,
+          "different_margin": 758,
+          "average_margin_regret": 0.16754617414248021
+        },
+        "early-narrow": {
+          "rows": 4358,
+          "geometries": 558,
+          "by_delay": [
+            {
+              "k": 0,
+              "actions": 11130,
+              "accuracy": 0.9305480682839173,
+              "brier": 0.05087931081652641,
+              "mixed_states": 2355,
+              "top_on_mixed": 0.9520169851380043
+            },
+            {
+              "k": 2,
+              "actions": 11130,
+              "accuracy": 0.654177897574124,
+              "brier": 0.31347063183784485,
+              "mixed_states": 723,
+              "top_on_mixed": 0.8672199170124482
+            },
+            {
+              "k": 8,
+              "actions": 11130,
+              "accuracy": 0.38238993710691827,
+              "brier": 0.5841683745384216,
+              "mixed_states": 115,
+              "top_on_mixed": 0.6173913043478261
+            },
+            {
+              "k": 16,
+              "actions": 11130,
+              "accuracy": 0.3716082659478886,
+              "brier": 0.5949417948722839,
+              "mixed_states": 0,
+              "top_on_mixed": null
+            },
+            {
+              "k": 48,
+              "actions": 11130,
+              "accuracy": 0.3716082659478886,
+              "brier": 0.5949417948722839,
+              "mixed_states": 0,
+              "top_on_mixed": null
+            }
+          ],
+          "mixed_k0": 2355,
+          "selected_legal_viable_on_mixed": 2242,
+          "base_bad_but_recoverable": 237,
+          "selected_viable_on_base_bad": 214,
+          "base_viable": 3889,
+          "selected_kills_viable": 90,
+          "different_margin": 4113,
+          "average_margin_regret": 0.16192560175054704
+        },
+        "after-service": {
+          "rows": 15955,
+          "geometries": 764,
+          "by_delay": [
+            {
+              "k": 0,
+              "actions": 39976,
+              "accuracy": 0.9805133079847909,
+              "brier": 0.014330756850540638,
+              "mixed_states": 1918,
+              "top_on_mixed": 0.9603753910323254
+            },
+            {
+              "k": 2,
+              "actions": 39976,
+              "accuracy": 0.9126225735441265,
+              "brier": 0.07882095873355865,
+              "mixed_states": 697,
+              "top_on_mixed": 0.8421807747489239
+            },
+            {
+              "k": 8,
+              "actions": 39976,
+              "accuracy": 0.8193165899539724,
+              "brier": 0.1699431985616684,
+              "mixed_states": 359,
+              "top_on_mixed": 0.6880222841225627
+            },
+            {
+              "k": 16,
+              "actions": 39976,
+              "accuracy": 0.7522513508104863,
+              "brier": 0.23582477867603302,
+              "mixed_states": 172,
+              "top_on_mixed": 0.5581395348837209
+            },
+            {
+              "k": 48,
+              "actions": 39976,
+              "accuracy": 0.5132329397638583,
+              "brier": 0.4740903675556183,
+              "mixed_states": 243,
+              "top_on_mixed": 0.4691358024691358
+            }
+          ],
+          "mixed_k0": 1918,
+          "selected_legal_viable_on_mixed": 1842,
+          "base_bad_but_recoverable": 398,
+          "selected_viable_on_base_bad": 379,
+          "base_viable": 15104,
+          "selected_kills_viable": 57,
+          "different_margin": 5107,
+          "average_margin_regret": 0.24613275895829254
+        },
+        "H4": {
+          "rows": 4760,
+          "geometries": 200,
+          "by_delay": [
+            {
+              "k": 0,
+              "actions": 11931,
+              "accuracy": 0.9342050121532143,
+              "brier": 0.047664616256952286,
+              "mixed_states": 1986,
+              "top_on_mixed": 0.946122860020141
+            },
+            {
+              "k": 2,
+              "actions": 11931,
+              "accuracy": 0.7504819378090688,
+              "brier": 0.22166641056537628,
+              "mixed_states": 397,
+              "top_on_mixed": 0.8967254408060453
+            },
+            {
+              "k": 8,
+              "actions": 11931,
+              "accuracy": 0.6710250607660716,
+              "brier": 0.3002687990665436,
+              "mixed_states": 92,
+              "top_on_mixed": 0.7065217391304348
+            },
+            {
+              "k": 16,
+              "actions": 11931,
+              "accuracy": 0.611516218254966,
+              "brier": 0.35896599292755127,
+              "mixed_states": 46,
+              "top_on_mixed": 0.6739130434782609
+            },
+            {
+              "k": 48,
+              "actions": 11931,
+              "accuracy": 0.4691140725840248,
+              "brier": 0.5011778473854065,
+              "mixed_states": 39,
+              "top_on_mixed": 0.6923076923076923
+            }
+          ],
+          "mixed_k0": 1986,
+          "selected_legal_viable_on_mixed": 1879,
+          "base_bad_but_recoverable": 185,
+          "selected_viable_on_base_bad": 165,
+          "base_viable": 4309,
+          "selected_kills_viable": 87,
+          "different_margin": 2950,
+          "average_margin_regret": 0.14033898305084747
+        }
+      },
+      "large-dense": {
+        "all": {
+          "rows": 21484,
+          "geometries": 800,
+          "by_delay": [
+            {
+              "k": 0,
+              "actions": 54180,
+              "accuracy": 0.9623292727943891,
+              "brier": 0.02924617938697338,
+              "mixed_states": 4440,
+              "top_on_mixed": 0.9556306306306306
+            },
+            {
+              "k": 2,
+              "actions": 54180,
+              "accuracy": 0.9648394241417497,
+              "brier": 0.027482524514198303,
+              "mixed_states": 1507,
+              "top_on_mixed": 0.9555408095554081
+            },
+            {
+              "k": 8,
+              "actions": 54180,
+              "accuracy": 0.9794573643410853,
+              "brier": 0.015345553867518902,
+              "mixed_states": 595,
+              "top_on_mixed": 0.946218487394958
+            },
+            {
+              "k": 16,
+              "actions": 54180,
+              "accuracy": 0.9830380214101144,
+              "brier": 0.012506403960287571,
+              "mixed_states": 239,
+              "top_on_mixed": 0.9414225941422594
+            },
+            {
+              "k": 48,
+              "actions": 54180,
+              "accuracy": 0.978202288667405,
+              "brier": 0.015759648755192757,
+              "mixed_states": 243,
+              "top_on_mixed": 0.8847736625514403
+            }
+          ],
+          "mixed_k0": 4440,
+          "selected_legal_viable_on_mixed": 4243,
+          "base_bad_but_recoverable": 686,
+          "selected_viable_on_base_bad": 635,
+          "base_viable": 20060,
+          "selected_kills_viable": 146,
+          "different_margin": 9978,
+          "average_margin_regret": 0.06744838645019043
+        },
+        "early-wide": {
+          "rows": 1171,
+          "geometries": 299,
+          "by_delay": [
+            {
+              "k": 0,
+              "actions": 3074,
+              "accuracy": 0.8591411841249187,
+              "brier": 0.11519724875688553,
+              "mixed_states": 167,
+              "top_on_mixed": 0.9520958083832335
+            },
+            {
+              "k": 2,
+              "actions": 3074,
+              "accuracy": 0.802537410540013,
+              "brier": 0.15931449830532074,
+              "mixed_states": 87,
+              "top_on_mixed": 0.9195402298850575
+            },
+            {
+              "k": 8,
+              "actions": 3074,
+              "accuracy": 0.8555627846454131,
+              "brier": 0.11198524385690689,
+              "mixed_states": 121,
+              "top_on_mixed": 0.9256198347107438
+            },
+            {
+              "k": 16,
+              "actions": 3074,
+              "accuracy": 0.9401431359791802,
+              "brier": 0.046218544244766235,
+              "mixed_states": 67,
+              "top_on_mixed": 0.9402985074626866
+            },
+            {
+              "k": 48,
+              "actions": 3074,
+              "accuracy": 1.0,
+              "brier": 7.414644187520025e-07,
+              "mixed_states": 0,
+              "top_on_mixed": null
+            }
+          ],
+          "mixed_k0": 167,
+          "selected_legal_viable_on_mixed": 159,
+          "base_bad_but_recoverable": 51,
+          "selected_viable_on_base_bad": 47,
+          "base_viable": 1067,
+          "selected_kills_viable": 4,
+          "different_margin": 758,
+          "average_margin_regret": 0.0870712401055409
+        },
+        "early-narrow": {
+          "rows": 4358,
+          "geometries": 558,
+          "by_delay": [
+            {
+              "k": 0,
+              "actions": 11130,
+              "accuracy": 0.9245283018867925,
+              "brier": 0.05797087401151657,
+              "mixed_states": 2355,
+              "top_on_mixed": 0.9562632696390658
+            },
+            {
+              "k": 2,
+              "actions": 11130,
+              "accuracy": 0.9408805031446541,
+              "brier": 0.04691942036151886,
+              "mixed_states": 723,
+              "top_on_mixed": 0.9543568464730291
+            },
+            {
+              "k": 8,
+              "actions": 11130,
+              "accuracy": 0.9947888589398023,
+              "brier": 0.0038972957991063595,
+              "mixed_states": 115,
+              "top_on_mixed": 0.9391304347826087
+            },
+            {
+              "k": 16,
+              "actions": 11130,
+              "accuracy": 1.0,
+              "brier": 9.630939530325122e-06,
+              "mixed_states": 0,
+              "top_on_mixed": null
+            },
+            {
+              "k": 48,
+              "actions": 11130,
+              "accuracy": 1.0,
+              "brier": 1.389696517584138e-12,
+              "mixed_states": 0,
+              "top_on_mixed": null
+            }
+          ],
+          "mixed_k0": 2355,
+          "selected_legal_viable_on_mixed": 2253,
+          "base_bad_but_recoverable": 237,
+          "selected_viable_on_base_bad": 215,
+          "base_viable": 3889,
+          "selected_kills_viable": 80,
+          "different_margin": 4113,
+          "average_margin_regret": 0.06515925115487478
+        },
+        "after-service": {
+          "rows": 15955,
+          "geometries": 764,
+          "by_delay": [
+            {
+              "k": 0,
+              "actions": 39976,
+              "accuracy": 0.9807884730838503,
+              "brier": 0.014639429748058319,
+              "mixed_states": 1918,
+              "top_on_mixed": 0.9551616266944735
+            },
+            {
+              "k": 2,
+              "actions": 39976,
+              "accuracy": 0.9839903942365419,
+              "brier": 0.011933591216802597,
+              "mixed_states": 697,
+              "top_on_mixed": 0.9612625538020086
+            },
+            {
+              "k": 8,
+              "actions": 39976,
+              "accuracy": 0.9847158294976986,
+              "brier": 0.011101724579930305,
+              "mixed_states": 359,
+              "top_on_mixed": 0.9554317548746518
+            },
+            {
+              "k": 16,
+              "actions": 39976,
+              "accuracy": 0.9816139683810287,
+              "brier": 0.013393386267125607,
+              "mixed_states": 172,
+              "top_on_mixed": 0.9418604651162791
+            },
+            {
+              "k": 48,
+              "actions": 39976,
+              "accuracy": 0.9704572743646188,
+              "brier": 0.02135920152068138,
+              "mixed_states": 243,
+              "top_on_mixed": 0.8847736625514403
+            }
+          ],
+          "mixed_k0": 1918,
+          "selected_legal_viable_on_mixed": 1831,
+          "base_bad_but_recoverable": 398,
+          "selected_viable_on_base_bad": 373,
+          "base_viable": 15104,
+          "selected_kills_viable": 62,
+          "different_margin": 5107,
+          "average_margin_regret": 0.06637947914626982
+        },
+        "H4": {
+          "rows": 4760,
+          "geometries": 200,
+          "by_delay": [
+            {
+              "k": 0,
+              "actions": 11931,
+              "accuracy": 0.9321934456457966,
+              "brier": 0.0519522950053215,
+              "mixed_states": 1986,
+              "top_on_mixed": 0.9491440080563948
+            },
+            {
+              "k": 2,
+              "actions": 11931,
+              "accuracy": 0.9535663397871093,
+              "brier": 0.037328582257032394,
+              "mixed_states": 397,
+              "top_on_mixed": 0.964735516372796
+            },
+            {
+              "k": 8,
+              "actions": 11931,
+              "accuracy": 0.9790461822143994,
+              "brier": 0.01654634438455105,
+              "mixed_states": 92,
+              "top_on_mixed": 0.9565217391304348
+            },
+            {
+              "k": 16,
+              "actions": 11931,
+              "accuracy": 0.9830693152292348,
+              "brier": 0.013197584077715874,
+              "mixed_states": 46,
+              "top_on_mixed": 0.9130434782608695
+            },
+            {
+              "k": 48,
+              "actions": 11931,
+              "accuracy": 0.985416142821222,
+              "brier": 0.00997852347791195,
+              "mixed_states": 39,
+              "top_on_mixed": 0.8717948717948718
+            }
+          ],
+          "mixed_k0": 1986,
+          "selected_legal_viable_on_mixed": 1886,
+          "base_bad_but_recoverable": 185,
+          "selected_viable_on_base_bad": 163,
+          "base_viable": 4309,
+          "selected_kills_viable": 78,
+          "different_margin": 2950,
+          "average_margin_regret": 0.07898305084745763
+        }
+      }
+    }
+  },
+  "logged399": {
+    "geometries": 399,
+    "rows": 23505,
+    "models": {
+      "small-zero": {
+        "all": {
+          "rows": 23505,
+          "geometries": 399,
+          "by_delay": [
+            {
+              "k": 0,
+              "actions": 56565,
+              "accuracy": 0.977866171660921,
+              "brier": 0.018096772953867912,
+              "mixed_states": 6340,
+              "top_on_mixed": 0.9900630914826498
+            },
+            {
+              "k": 2,
+              "actions": 56565,
+              "accuracy": 0.8403606470432247,
+              "brier": 0.15437087416648865,
+              "mixed_states": 1250,
+              "top_on_mixed": 0.8792
+            },
+            {
+              "k": 8,
+              "actions": 56565,
+              "accuracy": 0.7456907981967648,
+              "brier": 0.24861840903759003,
+              "mixed_states": 486,
+              "top_on_mixed": 0.602880658436214
+            },
+            {
+              "k": 16,
+              "actions": 56565,
+              "accuracy": 0.6779280473791214,
+              "brier": 0.3163512051105499,
+              "mixed_states": 336,
+              "top_on_mixed": 0.47619047619047616
+            },
+            {
+              "k": 48,
+              "actions": 56565,
+              "accuracy": 0.4397065323079643,
+              "brier": 0.5543851256370544,
+              "mixed_states": 330,
+              "top_on_mixed": 0.48787878787878786
+            }
+          ],
+          "mixed_k0": 6340,
+          "selected_legal_viable_on_mixed": 6277,
+          "base_bad_but_recoverable": 46,
+          "selected_viable_on_base_bad": 15,
+          "base_viable": 23344,
+          "selected_kills_viable": 32,
+          "different_margin": 11250,
+          "average_margin_regret": 0.16577777777777777
+        },
+        "early-wide": {
+          "rows": 795,
+          "geometries": 179,
+          "by_delay": [
+            {
+              "k": 0,
+              "actions": 2069,
+              "accuracy": 0.9420009666505558,
+              "brier": 0.04915551468729973,
+              "mixed_states": 38,
+              "top_on_mixed": 0.9210526315789473
+            },
+            {
+              "k": 2,
+              "actions": 2069,
+              "accuracy": 0.9212179797003384,
+              "brier": 0.0724482610821724,
+              "mixed_states": 55,
+              "top_on_mixed": 0.9454545454545454
+            },
+            {
+              "k": 8,
+              "actions": 2069,
+              "accuracy": 0.721604639922668,
+              "brier": 0.2656973600387573,
+              "mixed_states": 86,
+              "top_on_mixed": 0.686046511627907
+            },
+            {
+              "k": 16,
+              "actions": 2069,
+              "accuracy": 0.35621072982116964,
+              "brier": 0.6295819878578186,
+              "mixed_states": 51,
+              "top_on_mixed": 0.49019607843137253
+            },
+            {
+              "k": 48,
+              "actions": 2069,
+              "accuracy": 0.05799903334944417,
+              "brier": 0.9274423718452454,
+              "mixed_states": 0,
+              "top_on_mixed": null
+            }
+          ],
+          "mixed_k0": 38,
+          "selected_legal_viable_on_mixed": 35,
+          "base_bad_but_recoverable": 3,
+          "selected_viable_on_base_bad": 2,
+          "base_viable": 791,
+          "selected_kills_viable": 2,
+          "different_margin": 443,
+          "average_margin_regret": 0.25733634311512416
+        },
+        "early-narrow": {
+          "rows": 1507,
+          "geometries": 242,
+          "by_delay": [
+            {
+              "k": 0,
+              "actions": 3762,
+              "accuracy": 0.9213184476342371,
+              "brier": 0.06584993749856949,
+              "mixed_states": 669,
+              "top_on_mixed": 0.953662182361734
+            },
+            {
+              "k": 2,
+              "actions": 3762,
+              "accuracy": 0.6972355130249868,
+              "brier": 0.2838849723339081,
+              "mixed_states": 278,
+              "top_on_mixed": 0.8920863309352518
+            },
+            {
+              "k": 8,
+              "actions": 3762,
+              "accuracy": 0.3434343434343434,
+              "brier": 0.6372027397155762,
+              "mixed_states": 47,
+              "top_on_mixed": 0.6170212765957447
+            },
+            {
+              "k": 16,
+              "actions": 3762,
+              "accuracy": 0.33067517278043596,
+              "brier": 0.6499619483947754,
+              "mixed_states": 0,
+              "top_on_mixed": null
+            },
+            {
+              "k": 48,
+              "actions": 3762,
+              "accuracy": 0.33067517278043596,
+              "brier": 0.6499619483947754,
+              "mixed_states": 0,
+              "top_on_mixed": null
+            }
+          ],
+          "mixed_k0": 669,
+          "selected_legal_viable_on_mixed": 638,
+          "base_bad_but_recoverable": 30,
+          "selected_viable_on_base_bad": 11,
+          "base_viable": 1413,
+          "selected_kills_viable": 12,
+          "different_margin": 1440,
+          "average_margin_regret": 0.1736111111111111
+        },
+        "after-service": {
+          "rows": 21203,
+          "geometries": 374,
+          "by_delay": [
+            {
+              "k": 0,
+              "actions": 50734,
+              "accuracy": 0.9835218985295857,
+              "brier": 0.013289188034832478,
+              "mixed_states": 5633,
+              "top_on_mixed": 0.9948517663767087
+            },
+            {
+              "k": 2,
+              "actions": 50734,
+              "accuracy": 0.847676114637127,
+              "brier": 0.14810813963413239,
+              "mixed_states": 917,
+              "top_on_mixed": 0.871319520174482
+            },
+            {
+              "k": 8,
+              "actions": 50734,
+              "accuracy": 0.7765009658217369,
+              "brier": 0.21910780668258667,
+              "mixed_states": 353,
+              "top_on_mixed": 0.5807365439093485
+            },
+            {
+              "k": 16,
+              "actions": 50734,
+              "accuracy": 0.7167974139630229,
+              "brier": 0.27883949875831604,
+              "mixed_states": 285,
+              "top_on_mixed": 0.47368421052631576
+            },
+            {
+              "k": 48,
+              "actions": 50734,
+              "accuracy": 0.46335790594078924,
+              "brier": 0.5320842266082764,
+              "mixed_states": 330,
+              "top_on_mixed": 0.48787878787878786
+            }
+          ],
+          "mixed_k0": 5633,
+          "selected_legal_viable_on_mixed": 5604,
+          "base_bad_but_recoverable": 13,
+          "selected_viable_on_base_bad": 2,
+          "base_viable": 21140,
+          "selected_kills_viable": 18,
+          "different_margin": 9367,
+          "average_margin_regret": 0.16024340770791076
+        },
+        "H4": {
+          "rows": 5810,
+          "geometries": 100,
+          "by_delay": [
+            {
+              "k": 0,
+              "actions": 13811,
+              "accuracy": 0.9622040402577655,
+              "brier": 0.031121959909796715,
+              "mixed_states": 2263,
+              "top_on_mixed": 0.9809986743261158
+            },
+            {
+              "k": 2,
+              "actions": 13811,
+              "accuracy": 0.7756136413004127,
+              "brier": 0.21623755991458893,
+              "mixed_states": 372,
+              "top_on_mixed": 0.9166666666666666
+            },
+            {
+              "k": 8,
+              "actions": 13811,
+              "accuracy": 0.7046557092172906,
+              "brier": 0.2873308062553406,
+              "mixed_states": 99,
+              "top_on_mixed": 0.6464646464646465
+            },
+            {
+              "k": 16,
+              "actions": 13811,
+              "accuracy": 0.6402867279704584,
+              "brier": 0.35163772106170654,
+              "mixed_states": 70,
+              "top_on_mixed": 0.5428571428571428
+            },
+            {
+              "k": 48,
+              "actions": 13811,
+              "accuracy": 0.435956845992325,
+              "brier": 0.5557334423065186,
+              "mixed_states": 43,
+              "top_on_mixed": 0.6046511627906976
+            }
+          ],
+          "mixed_k0": 2263,
+          "selected_legal_viable_on_mixed": 2220,
+          "base_bad_but_recoverable": 33,
+          "selected_viable_on_base_bad": 11,
+          "base_viable": 5689,
+          "selected_kills_viable": 21,
+          "different_margin": 3286,
+          "average_margin_regret": 0.12081558125380401
+        }
+      },
+      "small-dense": {
+        "all": {
+          "rows": 23505,
+          "geometries": 399,
+          "by_delay": [
+            {
+              "k": 0,
+              "actions": 56565,
+              "accuracy": 0.9793511888977283,
+              "brier": 0.016059190034866333,
+              "mixed_states": 6340,
+              "top_on_mixed": 0.9892744479495268
+            },
+            {
+              "k": 2,
+              "actions": 56565,
+              "accuracy": 0.9733757623972421,
+              "brier": 0.021907487884163857,
+              "mixed_states": 1250,
+              "top_on_mixed": 0.968
+            },
+            {
+              "k": 8,
+              "actions": 56565,
+              "accuracy": 0.9748607796340494,
+              "brier": 0.019877800717949867,
+              "mixed_states": 486,
+              "top_on_mixed": 0.9650205761316872
+            },
+            {
+              "k": 16,
+              "actions": 56565,
+              "accuracy": 0.9734995138336427,
+              "brier": 0.020708125084638596,
+              "mixed_states": 336,
+              "top_on_mixed": 0.9285714285714286
+            },
+            {
+              "k": 48,
+              "actions": 56565,
+              "accuracy": 0.9681958808450455,
+              "brier": 0.023390529677271843,
+              "mixed_states": 330,
+              "top_on_mixed": 0.9363636363636364
+            }
+          ],
+          "mixed_k0": 6340,
+          "selected_legal_viable_on_mixed": 6236,
+          "base_bad_but_recoverable": 46,
+          "selected_viable_on_base_bad": 22,
+          "base_viable": 23344,
+          "selected_kills_viable": 80,
+          "different_margin": 11250,
+          "average_margin_regret": 0.0616
+        },
+        "early-wide": {
+          "rows": 795,
+          "geometries": 179,
+          "by_delay": [
+            {
+              "k": 0,
+              "actions": 2069,
+              "accuracy": 0.9458675688738521,
+              "brier": 0.04362437501549721,
+              "mixed_states": 38,
+              "top_on_mixed": 0.868421052631579
+            },
+            {
+              "k": 2,
+              "actions": 2069,
+              "accuracy": 0.8989850169163848,
+              "brier": 0.08705466240644455,
+              "mixed_states": 55,
+              "top_on_mixed": 0.9818181818181818
+            },
+            {
+              "k": 8,
+              "actions": 2069,
+              "accuracy": 0.8289028516191397,
+              "brier": 0.1383238285779953,
+              "mixed_states": 86,
+              "top_on_mixed": 0.9767441860465116
+            },
+            {
+              "k": 16,
+              "actions": 2069,
+              "accuracy": 0.8835186080231996,
+              "brier": 0.09293617308139801,
+              "mixed_states": 51,
+              "top_on_mixed": 0.9019607843137255
+            },
+            {
+              "k": 48,
+              "actions": 2069,
+              "accuracy": 1.0,
+              "brier": 7.063460927270171e-10,
+              "mixed_states": 0,
+              "top_on_mixed": null
+            }
+          ],
+          "mixed_k0": 38,
+          "selected_legal_viable_on_mixed": 34,
+          "base_bad_but_recoverable": 3,
+          "selected_viable_on_base_bad": 3,
+          "base_viable": 791,
+          "selected_kills_viable": 4,
+          "different_margin": 443,
+          "average_margin_regret": 0.07674943566591422
+        },
+        "early-narrow": {
+          "rows": 1507,
+          "geometries": 242,
+          "by_delay": [
+            {
+              "k": 0,
+              "actions": 3762,
+              "accuracy": 0.9298245614035088,
+              "brier": 0.0561240017414093,
+              "mixed_states": 669,
+              "top_on_mixed": 0.9506726457399103
+            },
+            {
+              "k": 2,
+              "actions": 3762,
+              "accuracy": 0.9465709728867624,
+              "brier": 0.044579796493053436,
+              "mixed_states": 278,
+              "top_on_mixed": 0.9532374100719424
+            },
+            {
+              "k": 8,
+              "actions": 3762,
+              "accuracy": 0.9936204146730463,
+              "brier": 0.004929492250084877,
+              "mixed_states": 47,
+              "top_on_mixed": 0.9574468085106383
+            },
+            {
+              "k": 16,
+              "actions": 3762,
+              "accuracy": 0.9994683678894205,
+              "brier": 0.00023711525136604905,
+              "mixed_states": 0,
+              "top_on_mixed": null
+            },
+            {
+              "k": 48,
+              "actions": 3762,
+              "accuracy": 1.0,
+              "brier": 8.683459055698183e-15,
+              "mixed_states": 0,
+              "top_on_mixed": null
+            }
+          ],
+          "mixed_k0": 669,
+          "selected_legal_viable_on_mixed": 637,
+          "base_bad_but_recoverable": 30,
+          "selected_viable_on_base_bad": 17,
+          "base_viable": 1413,
+          "selected_kills_viable": 19,
+          "different_margin": 1440,
+          "average_margin_regret": 0.06597222222222222
+        },
+        "after-service": {
+          "rows": 21203,
+          "geometries": 374,
+          "by_delay": [
+            {
+              "k": 0,
+              "actions": 50734,
+              "accuracy": 0.9843891670280286,
+              "brier": 0.011964180506765842,
+              "mixed_states": 5633,
+              "top_on_mixed": 0.9946742410793538
+            },
+            {
+              "k": 2,
+              "actions": 50734,
+              "accuracy": 0.9783971301296961,
+              "brier": 0.017569513991475105,
+              "mixed_states": 917,
+              "top_on_mixed": 0.9716466739367503
+            },
+            {
+              "k": 8,
+              "actions": 50734,
+              "accuracy": 0.979422083809674,
+              "brier": 0.016155852004885674,
+              "mixed_states": 353,
+              "top_on_mixed": 0.9631728045325779
+            },
+            {
+              "k": 16,
+              "actions": 50734,
+              "accuracy": 0.9752434264989948,
+              "brier": 0.01928052306175232,
+              "mixed_states": 285,
+              "top_on_mixed": 0.9333333333333333
+            },
+            {
+              "k": 48,
+              "actions": 50734,
+              "accuracy": 0.9645405448023022,
+              "brier": 0.02607886865735054,
+              "mixed_states": 330,
+              "top_on_mixed": 0.9363636363636364
+            }
+          ],
+          "mixed_k0": 5633,
+          "selected_legal_viable_on_mixed": 5565,
+          "base_bad_but_recoverable": 13,
+          "selected_viable_on_base_bad": 2,
+          "base_viable": 21140,
+          "selected_kills_viable": 57,
+          "different_margin": 9367,
+          "average_margin_regret": 0.060211380377922494
+        },
+        "H4": {
+          "rows": 5810,
+          "geometries": 100,
+          "by_delay": [
+            {
+              "k": 0,
+              "actions": 13811,
+              "accuracy": 0.9643038157990008,
+              "brier": 0.02761930786073208,
+              "mixed_states": 2263,
+              "top_on_mixed": 0.9801148917366328
+            },
+            {
+              "k": 2,
+              "actions": 13811,
+              "accuracy": 0.9640141915864167,
+              "brier": 0.03042229264974594,
+              "mixed_states": 372,
+              "top_on_mixed": 0.956989247311828
+            },
+            {
+              "k": 8,
+              "actions": 13811,
+              "accuracy": 0.973137354282818,
+              "brier": 0.020910639315843582,
+              "mixed_states": 99,
+              "top_on_mixed": 0.9393939393939394
+            },
+            {
+              "k": 16,
+              "actions": 13811,
+              "accuracy": 0.9744406632394468,
+              "brier": 0.020518150180578232,
+              "mixed_states": 70,
+              "top_on_mixed": 0.8714285714285714
+            },
+            {
+              "k": 48,
+              "actions": 13811,
+              "accuracy": 0.9757439721960756,
+              "brier": 0.017238570377230644,
+              "mixed_states": 43,
+              "top_on_mixed": 0.9534883720930233
+            }
+          ],
+          "mixed_k0": 2263,
+          "selected_legal_viable_on_mixed": 2212,
+          "base_bad_but_recoverable": 33,
+          "selected_viable_on_base_bad": 17,
+          "base_viable": 5689,
+          "selected_kills_viable": 35,
+          "different_margin": 3286,
+          "average_margin_regret": 0.06086427267194157
+        }
+      },
+      "large-zero": {
+        "all": {
+          "rows": 23505,
+          "geometries": 399,
+          "by_delay": [
+            {
+              "k": 0,
+              "actions": 56565,
+              "accuracy": 0.9784672500662954,
+              "brier": 0.01604771800339222,
+              "mixed_states": 6340,
+              "top_on_mixed": 0.9922712933753943
+            },
+            {
+              "k": 2,
+              "actions": 56565,
+              "accuracy": 0.8412799434279148,
+              "brier": 0.15060198307037354,
+              "mixed_states": 1250,
+              "top_on_mixed": 0.8672
+            },
+            {
+              "k": 8,
+              "actions": 56565,
+              "accuracy": 0.7495094139485547,
+              "brier": 0.2420957386493683,
+              "mixed_states": 486,
+              "top_on_mixed": 0.6481481481481481
+            },
+            {
+              "k": 16,
+              "actions": 56565,
+              "accuracy": 0.6829134623884027,
+              "brier": 0.30840760469436646,
+              "mixed_states": 336,
+              "top_on_mixed": 0.5267857142857143
+            },
+            {
+              "k": 48,
+              "actions": 56565,
+              "accuracy": 0.44539909838239194,
+              "brier": 0.5452557802200317,
+              "mixed_states": 330,
+              "top_on_mixed": 0.4727272727272727
+            }
+          ],
+          "mixed_k0": 6340,
+          "selected_legal_viable_on_mixed": 6291,
+          "base_bad_but_recoverable": 46,
+          "selected_viable_on_base_bad": 18,
+          "base_viable": 23344,
+          "selected_kills_viable": 21,
+          "different_margin": 11250,
+          "average_margin_regret": 0.1607111111111111
+        },
+        "early-wide": {
+          "rows": 795,
+          "geometries": 179,
+          "by_delay": [
+            {
+              "k": 0,
+              "actions": 2069,
+              "accuracy": 0.8960850652489125,
+              "brier": 0.07835691422224045,
+              "mixed_states": 38,
+              "top_on_mixed": 0.9473684210526315
+            },
+            {
+              "k": 2,
+              "actions": 2069,
+              "accuracy": 0.9062348960850652,
+              "brier": 0.07278818637132645,
+              "mixed_states": 55,
+              "top_on_mixed": 0.9454545454545454
+            },
+            {
+              "k": 8,
+              "actions": 2069,
+              "accuracy": 0.7723537941034316,
+              "brier": 0.20975084602832794,
+              "mixed_states": 86,
+              "top_on_mixed": 0.8372093023255814
+            },
+            {
+              "k": 16,
+              "actions": 2069,
+              "accuracy": 0.416626389560174,
+              "brier": 0.5563663840293884,
+              "mixed_states": 51,
+              "top_on_mixed": 0.7450980392156863
+            },
+            {
+              "k": 48,
+              "actions": 2069,
+              "accuracy": 0.12324794586756888,
+              "brier": 0.8482054471969604,
+              "mixed_states": 0,
+              "top_on_mixed": null
+            }
+          ],
+          "mixed_k0": 38,
+          "selected_legal_viable_on_mixed": 36,
+          "base_bad_but_recoverable": 3,
+          "selected_viable_on_base_bad": 2,
+          "base_viable": 791,
+          "selected_kills_viable": 1,
+          "different_margin": 443,
+          "average_margin_regret": 0.16478555304740405
+        },
+        "early-narrow": {
+          "rows": 1507,
+          "geometries": 242,
+          "by_delay": [
+            {
+              "k": 0,
+              "actions": 3762,
+              "accuracy": 0.9340776182881446,
+              "brier": 0.04557147994637489,
+              "mixed_states": 669,
+              "top_on_mixed": 0.9581464872944694
+            },
+            {
+              "k": 2,
+              "actions": 3762,
+              "accuracy": 0.6887293992557151,
+              "brier": 0.2791653275489807,
+              "mixed_states": 278,
+              "top_on_mixed": 0.8633093525179856
+            },
+            {
+              "k": 8,
+              "actions": 3762,
+              "accuracy": 0.33811802232854865,
+              "brier": 0.626578688621521,
+              "mixed_states": 47,
+              "top_on_mixed": 0.723404255319149
+            },
+            {
+              "k": 16,
+              "actions": 3762,
+              "accuracy": 0.3253588516746411,
+              "brier": 0.6393378376960754,
+              "mixed_states": 0,
+              "top_on_mixed": null
+            },
+            {
+              "k": 48,
+              "actions": 3762,
+              "accuracy": 0.3253588516746411,
+              "brier": 0.6393378376960754,
+              "mixed_states": 0,
+              "top_on_mixed": null
+            }
+          ],
+          "mixed_k0": 669,
+          "selected_legal_viable_on_mixed": 641,
+          "base_bad_but_recoverable": 30,
+          "selected_viable_on_base_bad": 13,
+          "base_viable": 1413,
+          "selected_kills_viable": 11,
+          "different_margin": 1440,
+          "average_margin_regret": 0.17222222222222222
+        },
+        "after-service": {
+          "rows": 21203,
+          "geometries": 374,
+          "by_delay": [
+            {
+              "k": 0,
+              "actions": 50734,
+              "accuracy": 0.9851184609926282,
+              "brier": 0.011317435652017593,
+              "mixed_states": 5633,
+              "top_on_mixed": 0.9966270193502574
+            },
+            {
+              "k": 2,
+              "actions": 50734,
+              "accuracy": 0.8499428391216935,
+              "brier": 0.14424215257167816,
+              "mixed_states": 917,
+              "top_on_mixed": 0.8636859323882224
+            },
+            {
+              "k": 8,
+              "actions": 50734,
+              "accuracy": 0.7790830606693736,
+              "brier": 0.21490482985973358,
+              "mixed_states": 353,
+              "top_on_mixed": 0.5920679886685553
+            },
+            {
+              "k": 16,
+              "actions": 50734,
+              "accuracy": 0.7202861986044862,
+              "brier": 0.2737565338611603,
+              "mixed_states": 285,
+              "top_on_mixed": 0.48771929824561405
+            },
+            {
+              "k": 48,
+              "actions": 50734,
+              "accuracy": 0.46743801001300905,
+              "brier": 0.525924801826477,
+              "mixed_states": 330,
+              "top_on_mixed": 0.4727272727272727
+            }
+          ],
+          "mixed_k0": 5633,
+          "selected_legal_viable_on_mixed": 5614,
+          "base_bad_but_recoverable": 13,
+          "selected_viable_on_base_bad": 3,
+          "base_viable": 21140,
+          "selected_kills_viable": 9,
+          "different_margin": 9367,
+          "average_margin_regret": 0.15874879897512545
+        },
+        "H4": {
+          "rows": 5810,
+          "geometries": 100,
+          "by_delay": [
+            {
+              "k": 0,
+              "actions": 13811,
+              "accuracy": 0.964593440011585,
+              "brier": 0.026231996715068817,
+              "mixed_states": 2263,
+              "top_on_mixed": 0.9854175872735307
+            },
+            {
+              "k": 2,
+              "actions": 13811,
+              "accuracy": 0.7793063500108609,
+              "brier": 0.20689137279987335,
+              "mixed_states": 372,
+              "top_on_mixed": 0.8897849462365591
+            },
+            {
+              "k": 8,
+              "actions": 13811,
+              "accuracy": 0.7116790963724567,
+              "brier": 0.2747313380241394,
+              "mixed_states": 99,
+              "top_on_mixed": 0.696969696969697
+            },
+            {
+              "k": 16,
+              "actions": 13811,
+              "accuracy": 0.6490478604011295,
+              "brier": 0.3375004827976227,
+              "mixed_states": 70,
+              "top_on_mixed": 0.6142857142857143
+            },
+            {
+              "k": 48,
+              "actions": 13811,
+              "accuracy": 0.4466005358047933,
+              "brier": 0.5394690036773682,
+              "mixed_states": 43,
+              "top_on_mixed": 0.6046511627906976
+            }
+          ],
+          "mixed_k0": 2263,
+          "selected_legal_viable_on_mixed": 2230,
+          "base_bad_but_recoverable": 33,
+          "selected_viable_on_base_bad": 13,
+          "base_viable": 5689,
+          "selected_kills_viable": 13,
+          "different_margin": 3286,
+          "average_margin_regret": 0.11290322580645161
+        }
+      },
+      "large-dense": {
+        "all": {
+          "rows": 23505,
+          "geometries": 399,
+          "by_delay": [
+            {
+              "k": 0,
+              "actions": 56565,
+              "accuracy": 0.9751436400601078,
+              "brier": 0.01876685954630375,
+              "mixed_states": 6340,
+              "top_on_mixed": 0.9908517350157728
+            },
+            {
+              "k": 2,
+              "actions": 56565,
+              "accuracy": 0.9673826571201273,
+              "brier": 0.02459627389907837,
+              "mixed_states": 1250,
+              "top_on_mixed": 0.9592
+            },
+            {
+              "k": 8,
+              "actions": 56565,
+              "accuracy": 0.9748431008574207,
+              "brier": 0.018950175493955612,
+              "mixed_states": 486,
+              "top_on_mixed": 0.9526748971193416
+            },
+            {
+              "k": 16,
+              "actions": 56565,
+              "accuracy": 0.9719614602669495,
+              "brier": 0.020879043266177177,
+              "mixed_states": 336,
+              "top_on_mixed": 0.9315476190476191
+            },
+            {
+              "k": 48,
+              "actions": 56565,
+              "accuracy": 0.964872270838858,
+              "brier": 0.025715500116348267,
+              "mixed_states": 330,
+              "top_on_mixed": 0.9363636363636364
+            }
+          ],
+          "mixed_k0": 6340,
+          "selected_legal_viable_on_mixed": 6274,
+          "base_bad_but_recoverable": 46,
+          "selected_viable_on_base_bad": 16,
+          "base_viable": 23344,
+          "selected_kills_viable": 36,
+          "different_margin": 11250,
+          "average_margin_regret": 0.060444444444444446
+        },
+        "early-wide": {
+          "rows": 795,
+          "geometries": 179,
+          "by_delay": [
+            {
+              "k": 0,
+              "actions": 2069,
+              "accuracy": 0.874335427742871,
+              "brier": 0.09589102119207382,
+              "mixed_states": 38,
+              "top_on_mixed": 0.9210526315789473
+            },
+            {
+              "k": 2,
+              "actions": 2069,
+              "accuracy": 0.7858869018849686,
+              "brier": 0.15885044634342194,
+              "mixed_states": 55,
+              "top_on_mixed": 0.9636363636363636
+            },
+            {
+              "k": 8,
+              "actions": 2069,
+              "accuracy": 0.8303528274528758,
+              "brier": 0.13092896342277527,
+              "mixed_states": 86,
+              "top_on_mixed": 0.9418604651162791
+            },
+            {
+              "k": 16,
+              "actions": 2069,
+              "accuracy": 0.8709521507974867,
+              "brier": 0.10112880915403366,
+              "mixed_states": 51,
+              "top_on_mixed": 0.9019607843137255
+            },
+            {
+              "k": 48,
+              "actions": 2069,
+              "accuracy": 1.0,
+              "brier": 2.4330340409051132e-08,
+              "mixed_states": 0,
+              "top_on_mixed": null
+            }
+          ],
+          "mixed_k0": 38,
+          "selected_legal_viable_on_mixed": 35,
+          "base_bad_but_recoverable": 3,
+          "selected_viable_on_base_bad": 2,
+          "base_viable": 791,
+          "selected_kills_viable": 2,
+          "different_margin": 443,
+          "average_margin_regret": 0.0835214446952596
+        },
+        "early-narrow": {
+          "rows": 1507,
+          "geometries": 242,
+          "by_delay": [
+            {
+              "k": 0,
+              "actions": 3762,
+              "accuracy": 0.9221158958001063,
+              "brier": 0.05614637956023216,
+              "mixed_states": 669,
+              "top_on_mixed": 0.9476831091180867
+            },
+            {
+              "k": 2,
+              "actions": 3762,
+              "accuracy": 0.9311536416799575,
+              "brier": 0.05421270802617073,
+              "mixed_states": 278,
+              "top_on_mixed": 0.960431654676259
+            },
+            {
+              "k": 8,
+              "actions": 3762,
+              "accuracy": 0.9936204146730463,
+              "brier": 0.00449808593839407,
+              "mixed_states": 47,
+              "top_on_mixed": 0.9574468085106383
+            },
+            {
+              "k": 16,
+              "actions": 3762,
+              "accuracy": 1.0,
+              "brier": 1.864990828437385e-08,
+              "mixed_states": 0,
+              "top_on_mixed": null
+            },
+            {
+              "k": 48,
+              "actions": 3762,
+              "accuracy": 1.0,
+              "brier": 1.047090921098466e-18,
+              "mixed_states": 0,
+              "top_on_mixed": null
+            }
+          ],
+          "mixed_k0": 669,
+          "selected_legal_viable_on_mixed": 635,
+          "base_bad_but_recoverable": 30,
+          "selected_viable_on_base_bad": 11,
+          "base_viable": 1413,
+          "selected_kills_viable": 15,
+          "different_margin": 1440,
+          "average_margin_regret": 0.059027777777777776
+        },
+        "after-service": {
+          "rows": 21203,
+          "geometries": 374,
+          "by_delay": [
+            {
+              "k": 0,
+              "actions": 50734,
+              "accuracy": 0.9831868175188236,
+              "brier": 0.012849886901676655,
+              "mixed_states": 5633,
+              "top_on_mixed": 0.9964494940529025
+            },
+            {
+              "k": 2,
+              "actions": 50734,
+              "accuracy": 0.9774707296881776,
+              "brier": 0.016925107687711716,
+              "mixed_states": 917,
+              "top_on_mixed": 0.9585605234460196
+            },
+            {
+              "k": 8,
+              "actions": 50734,
+              "accuracy": 0.9793432412189065,
+              "brier": 0.015455171465873718,
+              "mixed_states": 353,
+              "top_on_mixed": 0.9546742209631728
+            },
+            {
+              "k": 16,
+              "actions": 50734,
+              "accuracy": 0.9740016556944061,
+              "brier": 0.019154559820890427,
+              "mixed_states": 285,
+              "top_on_mixed": 0.9368421052631579
+            },
+            {
+              "k": 48,
+              "actions": 50734,
+              "accuracy": 0.9608349430362282,
+              "brier": 0.02867105044424534,
+              "mixed_states": 330,
+              "top_on_mixed": 0.9363636363636364
+            }
+          ],
+          "mixed_k0": 5633,
+          "selected_legal_viable_on_mixed": 5604,
+          "base_bad_but_recoverable": 13,
+          "selected_viable_on_base_bad": 3,
+          "base_viable": 21140,
+          "selected_kills_viable": 19,
+          "different_margin": 9367,
+          "average_margin_regret": 0.05957083377815736
+        },
+        "H4": {
+          "rows": 5810,
+          "geometries": 100,
+          "by_delay": [
+            {
+              "k": 0,
+              "actions": 13811,
+              "accuracy": 0.9608283252479908,
+              "brier": 0.030170965939760208,
+              "mixed_states": 2263,
+              "top_on_mixed": 0.9818824569155987
+            },
+            {
+              "k": 2,
+              "actions": 13811,
+              "accuracy": 0.9582217073347332,
+              "brier": 0.032492607831954956,
+              "mixed_states": 372,
+              "top_on_mixed": 0.9596774193548387
+            },
+            {
+              "k": 8,
+              "actions": 13811,
+              "accuracy": 0.9737890087611324,
+              "brier": 0.019906315952539444,
+              "mixed_states": 99,
+              "top_on_mixed": 0.9393939393939394
+            },
+            {
+              "k": 16,
+              "actions": 13811,
+              "accuracy": 0.9706031424227065,
+              "brier": 0.02127174474298954,
+              "mixed_states": 70,
+              "top_on_mixed": 0.8857142857142857
+            },
+            {
+              "k": 48,
+              "actions": 13811,
+              "accuracy": 0.973064948229672,
+              "brier": 0.019869951531291008,
+              "mixed_states": 43,
+              "top_on_mixed": 0.9767441860465116
+            }
+          ],
+          "mixed_k0": 2263,
+          "selected_legal_viable_on_mixed": 2220,
+          "base_bad_but_recoverable": 33,
+          "selected_viable_on_base_bad": 11,
+          "base_viable": 5689,
+          "selected_kills_viable": 21,
+          "different_margin": 3286,
+          "average_margin_regret": 0.05538648813146683
+        }
+      }
+    }
+  }
+}

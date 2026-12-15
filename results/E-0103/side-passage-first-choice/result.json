@@ -1,0 +1,2197 @@
+{
+  "registration": "49857ddaba41b3dbbd2a1d34ed8ed361850152459560778615db4961fbf8bc32",
+  "stats": {
+    "held": {
+      "both": {
+        "n": 4,
+        "identical": 4
+      },
+      "all": {
+        "n": 7,
+        "identical": 6,
+        "command": 1,
+        "largest-window": 1,
+        "changed-memory": 1,
+        "alone-memory": 0,
+        "changed-services": 0,
+        "alone-services": 0,
+        "changed-window": 1,
+        "alone-window": 1
+      },
+      "tight-only": {
+        "n": 1,
+        "command": 1,
+        "largest-window": 1,
+        "changed-memory": 1,
+        "alone-memory": 0,
+        "changed-services": 0,
+        "alone-services": 0,
+        "changed-window": 1,
+        "alone-window": 1
+      },
+      "neither": {
+        "n": 2,
+        "identical": 2
+      }
+    },
+    "train": {
+      "both": {
+        "n": 37,
+        "identical": 29,
+        "command": 8,
+        "largest-window": 7,
+        "changed-memory": 8,
+        "alone-memory": 2,
+        "changed-services": 0,
+        "alone-services": 0,
+        "changed-window": 7,
+        "alone-window": 7,
+        "largest-memory": 1
+      },
+      "all": {
+        "n": 105,
+        "identical": 64,
+        "command": 40,
+        "largest-window": 34,
+        "changed-memory": 40,
+        "alone-memory": 16,
+        "changed-services": 1,
+        "alone-services": 0,
+        "changed-window": 34,
+        "alone-window": 34,
+        "largest-memory": 6,
+        "physics": 1
+      },
+      "tight-only": {
+        "n": 20,
+        "command": 20,
+        "largest-window": 20,
+        "changed-memory": 20,
+        "alone-memory": 7,
+        "changed-services": 1,
+        "alone-services": 0,
+        "changed-window": 20,
+        "alone-window": 20
+      },
+      "neither": {
+        "n": 47,
+        "identical": 35,
+        "command": 11,
+        "largest-window": 7,
+        "changed-memory": 11,
+        "alone-memory": 6,
+        "changed-services": 0,
+        "alone-services": 0,
+        "changed-window": 7,
+        "alone-window": 7,
+        "largest-memory": 4,
+        "physics": 1
+      },
+      "native-only": {
+        "n": 1,
+        "command": 1,
+        "largest-memory": 1,
+        "changed-memory": 1,
+        "alone-memory": 1,
+        "changed-services": 0,
+        "alone-services": 0,
+        "changed-window": 0,
+        "alone-window": 0
+      }
+    }
+  },
+  "cases": {
+    "held": {
+      "3bca0086f50febb3ade58d01013c1ac639a9e6a7e5c30563b25f3c1f28098415": {
+        "outcome": "both",
+        "kind": "identical",
+        "steps": 123
+      },
+      "6bbc645d13c83a1680a6ed6e39ad3e0dae56cea43b24425e0a0d6943bc2511ee": {
+        "outcome": "both",
+        "kind": "identical",
+        "steps": 18
+      },
+      "798ac0f5148e874a758c1cbb787b8524bdf79fd06f5fe960812ac2a082d482bc": {
+        "outcome": "both",
+        "kind": "identical",
+        "steps": 43
+      },
+      "87bf3d74f5972810722905cf1b82016644e44e744d70431a92117f9e95d5c492": {
+        "outcome": "tight-only",
+        "kind": "command",
+        "step": 20,
+        "xy": [
+          14,
+          4
+        ],
+        "original": 3,
+        "tight": 1,
+        "changed": {
+          "memory": true,
+          "services": false,
+          "window": true
+        },
+        "choices": [
+          3,
+          3,
+          3,
+          3,
+          1,
+          1,
+          1,
+          1
+        ],
+        "margin": [
+          -0.2491828203201294,
+          -0.20474320650100708,
+          -0.2491828203201294,
+          -0.20474320650100708,
+          1.4226064682006836,
+          1.4551020860671997,
+          1.4226064682006836,
+          1.4551020860671997
+        ],
+        "contribution": {
+          "memory": 0.038467615842819214,
+          "services": 0.0,
+          "window": 1.66581729054451
+        },
+        "largest": "window"
+      },
+      "9a0dd067e52c7cd474b1a97d3ed6f597f5c14fcd9ce154cc115a91d39f40f75f": {
+        "outcome": "both",
+        "kind": "identical",
+        "steps": 30
+      },
+      "e312f689ba61592f6ede88a8a7ce8654341efeccec9e24967388d7d095d13227": {
+        "outcome": "neither",
+        "kind": "identical",
+        "steps": 20
+      },
+      "e8b4f515d3e0d41a651582804c4996f1d0d91eaf2dd1fe03d4265a324a46c813": {
+        "outcome": "neither",
+        "kind": "identical",
+        "steps": 34
+      }
+    },
+    "train": {
+      "018ef48ed9830e32e1d3c7d20052a435c9fae317b7e54a30b4e1a6c6e5a314c0": {
+        "outcome": "both",
+        "kind": "identical",
+        "steps": 45
+      },
+      "046de8a125721127ab85792460736eec879be8535fad3259c06914579d5ee5a8": {
+        "outcome": "tight-only",
+        "kind": "command",
+        "step": 33,
+        "xy": [
+          14,
+          10
+        ],
+        "original": 0,
+        "tight": 1,
+        "changed": {
+          "memory": true,
+          "services": false,
+          "window": true
+        },
+        "choices": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "margin": [
+          -0.3543872833251953,
+          0.1832897663116455,
+          -0.3543872833251953,
+          0.1832897663116455,
+          0.8965983986854553,
+          1.4158254861831665,
+          0.8965983986854553,
+          1.4158254861831665
+        ],
+        "contribution": {
+          "memory": 0.528452068567276,
+          "services": 0.0,
+          "window": 1.2417607009410858
+        },
+        "largest": "window"
+      },
+      "075c3f0a275825ac768a99403ad841deb0d9a341736776c81e99fdb1384004eb": {
+        "outcome": "tight-only",
+        "kind": "command",
+        "step": 33,
+        "xy": [
+          18,
+          9
+        ],
+        "original": 3,
+        "tight": 1,
+        "changed": {
+          "memory": true,
+          "services": false,
+          "window": true
+        },
+        "choices": [
+          3,
+          1,
+          3,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "margin": [
+          -0.058630943298339844,
+          0.19259464740753174,
+          -0.058630943298339844,
+          0.19259464740753174,
+          1.5487995147705078,
+          1.8063663244247437,
+          1.5487995147705078,
+          1.8063663244247437
+        ],
+        "contribution": {
+          "memory": 0.2543962001800537,
+          "services": 0.0,
+          "window": 1.6106010675430296
+        },
+        "largest": "window"
+      },
+      "079da84256680480620c73b1dcf9cd116a9f4b8efd1ddc1e255de222fef16715": {
+        "outcome": "neither",
+        "kind": "identical",
+        "steps": 2688
+      },
+      "0a02e91ab107d16496aa620d4b223f52dfc7dd0e796a66fc4e47efccfa6db0e2": {
+        "outcome": "neither",
+        "kind": "identical",
+        "steps": 40
+      },
+      "0a8c4e3a271ee522cae94b4f37fb2b9bf5edde337721432ebeb60df343036733": {
+        "outcome": "tight-only",
+        "kind": "command",
+        "step": 1,
+        "xy": [
+          20,
+          11
+        ],
+        "original": 0,
+        "tight": 2,
+        "changed": {
+          "memory": true,
+          "services": false,
+          "window": true
+        },
+        "choices": [
+          0,
+          2,
+          0,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "margin": [
+          -0.18310189247131348,
+          0.1324295997619629,
+          -0.18310189247131348,
+          0.1324295997619629,
+          1.316359043121338,
+          1.5854560136795044,
+          1.316359043121338,
+          1.5854560136795044
+        ],
+        "contribution": {
+          "memory": 0.29231423139572144,
+          "services": 0.0,
+          "window": 1.4762436747550964
+        },
+        "largest": "window"
+      },
+      "0c088e79eb936b3384f4034e07e512286c4dc0aa463ea4d72d98c89a4e704375": {
+        "outcome": "neither",
+        "kind": "identical",
+        "steps": 125
+      },
+      "0c61e4e45aa186ac2ee598e92dacd6818b0a67942782a016da48613794337eb5": {
+        "outcome": "neither",
+        "kind": "identical",
+        "steps": 59
+      },
+      "0daee469c82e72a4b5d5c43e4d981592a0c3d16d57adaae78621ca9f27d20692": {
+        "outcome": "neither",
+        "kind": "identical",
+        "steps": 16
+      },
+      "0e7df413ffa00bd5c9ec9054371ac9040ebb92f62e7a8643657f4d16dcc993bf": {
+        "outcome": "neither",
+        "kind": "identical",
+        "steps": 31
+      },
+      "10a2623cdf5e6da25d10af8d86f4157b790262da2adb9b6e806c1af88aa43603": {
+        "outcome": "both",
+        "kind": "identical",
+        "steps": 36
+      },
+      "12a4e1db5c626a117e75ea5307789998e50c78b9a45bb257c868e530a9115508": {
+        "outcome": "both",
+        "kind": "identical",
+        "steps": 36
+      },
+      "1773bee52418d6802371eddc09506a75fe1a00d9ffb65434bc5f3b2162342547": {
+        "outcome": "both",
+        "kind": "command",
+        "step": 39,
+        "xy": [
+          10,
+          22
+        ],
+        "original": 1,
+        "tight": 0,
+        "changed": {
+          "memory": true,
+          "services": false,
+          "window": true
+        },
+        "choices": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "margin": [
+          -0.14315378665924072,
+          -0.08319342136383057,
+          -0.14315378665924072,
+          -0.08319342136383057,
+          1.3370903730392456,
+          1.3798595666885376,
+          1.3370903730392456,
+          1.3798595666885376
+        ],
+        "contribution": {
+          "memory": 0.05136477947235108,
+          "services": 0.0,
+          "window": 1.4716485738754272
+        },
+        "largest": "window"
+      },
+      "17a716594ed01296429db5f9c1dab8cca711501c04aae82261a6c742dfaffb56": {
+        "outcome": "both",
+        "kind": "identical",
+        "steps": 54
+      },
+      "18cd7409e124ac7406e8925ba3d61c428b7f22a05f300ae8c1c6755470d305c2": {
+        "outcome": "neither",
+        "kind": "command",
+        "step": 24,
+        "xy": [
+          11,
+          23
+        ],
+        "original": 3,
+        "tight": 1,
+        "changed": {
+          "memory": true,
+          "services": false,
+          "window": true
+        },
+        "choices": [
+          3,
+          3,
+          3,
+          3,
+          1,
+          1,
+          1,
+          1
+        ],
+        "margin": [
+          -0.22308707237243652,
+          -0.06964635848999023,
+          -0.22308707237243652,
+          -0.06964635848999023,
+          1.4871026277542114,
+          1.631519079208374,
+          1.4871026277542114,
+          1.631519079208374
+        ],
+        "contribution": {
+          "memory": 0.14892858266830444,
+          "services": 0.0,
+          "window": 1.705677568912506
+        },
+        "largest": "window"
+      },
+      "19b2cbcb250641972c13193febcde4c4fcab08aa55a0750548b22c795144586e": {
+        "outcome": "neither",
+        "kind": "identical",
+        "steps": 7
+      },
+      "1f43a51d05c438e02dea8be70757a4ee7764e8a5a21141370367a09a2d125913": {
+        "outcome": "native-only",
+        "kind": "command",
+        "step": 30,
+        "xy": [
+          18,
+          4
+        ],
+        "original": 2,
+        "tight": 0,
+        "changed": {
+          "memory": true,
+          "services": false,
+          "window": false
+        },
+        "choices": [
+          2,
+          0,
+          2,
+          0,
+          2,
+          0,
+          2,
+          0
+        ],
+        "margin": [
+          -0.052267253398895264,
+          0.0006162524223327637,
+          -0.052267253398895264,
+          0.0006162524223327637,
+          -0.052267253398895264,
+          0.0006162524223327637,
+          -0.052267253398895264,
+          0.0006162524223327637
+        ],
+        "contribution": {
+          "memory": 0.05288350582122803,
+          "services": 0.0,
+          "window": 0.0
+        },
+        "largest": "memory"
+      },
+      "20497c05caf16cf710c5c38b9adb97ab18a48e8c88d8a8f84ae7dbd130a9cc65": {
+        "outcome": "neither",
+        "kind": "identical",
+        "steps": 52
+      },
+      "207971435605957fd6778872c106d2b3a7388d6bbda251358abf422cb39886b4": {
+        "outcome": "both",
+        "kind": "identical",
+        "steps": 24
+      },
+      "20eec80f370dabf84c5005f4b297385583ce288eb363a635265645b836dae0c0": {
+        "outcome": "neither",
+        "kind": "identical",
+        "steps": 129
+      },
+      "24d8af9099e3d9c0c3ede3f2a15da1e9ba4474020cbb849d28e40e2714a998e4": {
+        "outcome": "neither",
+        "kind": "identical",
+        "steps": 18
+      },
+      "268d9b32c2b64e5f941f31f585825e1a36d01ec0ed58d1c40edbad0fafd7be8c": {
+        "outcome": "neither",
+        "kind": "command",
+        "step": 19,
+        "xy": [
+          2,
+          8
+        ],
+        "original": 2,
+        "tight": 0,
+        "changed": {
+          "memory": true,
+          "services": false,
+          "window": false
+        },
+        "choices": [
+          2,
+          0,
+          2,
+          0,
+          2,
+          0,
+          2,
+          0
+        ],
+        "margin": [
+          -0.002259671688079834,
+          0.003951847553253174,
+          -0.002259671688079834,
+          0.003951847553253174,
+          -0.002259671688079834,
+          0.003951847553253174,
+          -0.002259671688079834,
+          0.003951847553253174
+        ],
+        "contribution": {
+          "memory": 0.006211519241333009,
+          "services": 0.0,
+          "window": 0.0
+        },
+        "largest": "memory"
+      },
+      "26b94ca638b43c826f4eaf7b2669de1345c43e51a3c7b167785f1d3283c8aa05": {
+        "outcome": "neither",
+        "kind": "command",
+        "step": 4,
+        "xy": [
+          12,
+          9
+        ],
+        "original": 2,
+        "tight": 1,
+        "changed": {
+          "memory": true,
+          "services": false,
+          "window": true
+        },
+        "choices": [
+          2,
+          1,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "margin": [
+          -0.047008395195007324,
+          0.3038187026977539,
+          -0.047008395195007324,
+          0.3038187026977539,
+          1.2095129489898682,
+          1.5111430883407593,
+          1.2095129489898682,
+          1.5111430883407593
+        ],
+        "contribution": {
+          "memory": 0.32622861862182617,
+          "services": 0.0,
+          "window": 1.2319228649139404
+        },
+        "largest": "window"
+      },
+      "297b76ee02294b365ee1004ecc8e31c0a3d042a9fd6d30e23bcd52be4b774841": {
+        "outcome": "neither",
+        "kind": "identical",
+        "steps": 28
+      },
+      "2a07c00b78ea81bcd2babe9f0e9917511248a028d9c082ec61c1434bdbb7bfed": {
+        "outcome": "both",
+        "kind": "identical",
+        "steps": 88
+      },
+      "2a1046bc0c811ffcb251b6ecf1423050d2e42710cc4090e010ca85d0338890a6": {
+        "outcome": "neither",
+        "kind": "identical",
+        "steps": 82
+      },
+      "2a176b9d5fd7ba3d42ff74418f27e904c1e1656ae28881f2a5ae8d8f528565cc": {
+        "outcome": "neither",
+        "kind": "identical",
+        "steps": 20
+      },
+      "2ce4dac7470f240f4eeb3c68d59c8fb1e3029aa1ccbe32bd3d7f942ba1bc3920": {
+        "outcome": "both",
+        "kind": "identical",
+        "steps": 35
+      },
+      "2d1c23d691ba1731ba7ceb21662acb4f8d61d984b456c2a7e18f756cba331fb8": {
+        "outcome": "neither",
+        "kind": "identical",
+        "steps": 52
+      },
+      "2f6abb995558fe7f3e58c6064896f7140ce5d4450bb19e08a7e31ed18f99b70c": {
+        "outcome": "neither",
+        "kind": "identical",
+        "steps": 19
+      },
+      "2f8f732943a3986e4c005c51787a2cd983545ee1bee7414150e4b7d36a11a697": {
+        "outcome": "tight-only",
+        "kind": "command",
+        "step": 5,
+        "xy": [
+          6,
+          24
+        ],
+        "original": 0,
+        "tight": 1,
+        "changed": {
+          "memory": true,
+          "services": false,
+          "window": true
+        },
+        "choices": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        "margin": [
+          -1.0572172403335571,
+          -0.6384112238883972,
+          -1.0572172403335571,
+          -0.6384112238883972,
+          0.45090800523757935,
+          0.8280638456344604,
+          0.45090800523757935,
+          0.8280638456344604
+        ],
+        "contribution": {
+          "memory": 0.39798092842102056,
+          "services": 0.0,
+          "window": 1.4873001575469968
+        },
+        "largest": "window"
+      },
+      "31ac3007a86564873e20deaaef8d0fcc3938709facea7b9b969be465b210246f": {
+        "outcome": "neither",
+        "kind": "identical",
+        "steps": 82
+      },
+      "32bc928cb8fb5ebe523ae0b1c1ff355b60d960d040ad1fd1bd6927b608174ffd": {
+        "outcome": "both",
+        "kind": "identical",
+        "steps": 59
+      },
+      "330d807a00968a10db3ae06ac41f16fe436d76235af8cc274a0bb18d96aee074": {
+        "outcome": "tight-only",
+        "kind": "command",
+        "step": 1,
+        "xy": [
+          5,
+          16
+        ],
+        "original": 0,
+        "tight": 2,
+        "changed": {
+          "memory": true,
+          "services": false,
+          "window": true
+        },
+        "choices": [
+          0,
+          2,
+          0,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "margin": [
+          -0.030444979667663574,
+          0.4783211946487427,
+          -0.030444979667663574,
+          0.4783211946487427,
+          1.2610119581222534,
+          1.721928358078003,
+          1.2610119581222534,
+          1.721928358078003
+        ],
+        "contribution": {
+          "memory": 0.48484128713607794,
+          "services": 0.0,
+          "window": 1.2675320506095886
+        },
+        "largest": "window"
+      },
+      "34540fe7ae2b8b0a73ded762672f35abc087070800f48626398ceafa4b8d2731": {
+        "outcome": "both",
+        "kind": "identical",
+        "steps": 21
+      },
+      "3721431a4d74543d129dfb7691ae8fab9195bfe269fb5a42e2ea1b312ee713c4": {
+        "outcome": "neither",
+        "kind": "identical",
+        "steps": 6
+      },
+      "46619cc755d159814ea5de201206cd960dbd1248d4aa41dbe39774f52ce29bbd": {
+        "outcome": "tight-only",
+        "kind": "command",
+        "step": 27,
+        "xy": [
+          22,
+          10
+        ],
+        "original": 1,
+        "tight": 2,
+        "changed": {
+          "memory": true,
+          "services": false,
+          "window": true
+        },
+        "choices": [
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2
+        ],
+        "margin": [
+          -0.577404260635376,
+          -0.4969489574432373,
+          -0.577404260635376,
+          -0.4969489574432373,
+          1.1167981624603271,
+          1.1685094833374023,
+          1.1167981624603271,
+          1.1685094833374023
+        ],
+        "contribution": {
+          "memory": 0.06608331203460693,
+          "services": 0.0,
+          "window": 1.6798304319381712
+        },
+        "largest": "window"
+      },
+      "47253456045ca5c6d66f1e42056320ab592580ea1069a40361775c0f9478110f": {
+        "outcome": "neither",
+        "kind": "identical",
+        "steps": 47
+      },
+      "4df2fe288265a0a65b3085c3998dadf1a183af1cd06bd650366abdb650dc0adb": {
+        "outcome": "tight-only",
+        "kind": "command",
+        "step": 9,
+        "xy": [
+          9,
+          0
+        ],
+        "original": 2,
+        "tight": 1,
+        "changed": {
+          "memory": true,
+          "services": false,
+          "window": true
+        },
+        "choices": [
+          2,
+          2,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1
+        ],
+        "margin": [
+          -0.5549083948135376,
+          -0.1751554012298584,
+          -0.5549083948135376,
+          -0.1751554012298584,
+          0.771068811416626,
+          1.1478546857833862,
+          0.771068811416626,
+          1.1478546857833862
+        ],
+        "contribution": {
+          "memory": 0.3782694339752198,
+          "services": 0.0,
+          "window": 1.324493646621704
+        },
+        "largest": "window"
+      },
+      "55038055a109a6aa14b19bb8174a69fa5a38957d1cf667af5ed15d184a86fd05": {
+        "outcome": "tight-only",
+        "kind": "command",
+        "step": 5,
+        "xy": [
+          6,
+          7
+        ],
+        "original": 3,
+        "tight": 1,
+        "changed": {
+          "memory": true,
+          "services": false,
+          "window": true
+        },
+        "choices": [
+          3,
+          3,
+          3,
+          3,
+          1,
+          1,
+          1,
+          1
+        ],
+        "margin": [
+          -0.39028745889663696,
+          -0.2788379192352295,
+          -0.39028745889663696,
+          -0.2788379192352295,
+          1.0434843301773071,
+          1.1616160869598389,
+          1.0434843301773071,
+          1.1616160869598389
+        ],
+        "contribution": {
+          "memory": 0.11479064822196959,
+          "services": 0.0,
+          "window": 1.4371128976345062
+        },
+        "largest": "window"
+      },
+      "55901cc04bf1396f007e8114c900cbd39dda7f0d81c1e98c761af546482ad7cd": {
+        "outcome": "both",
+        "kind": "command",
+        "step": 28,
+        "xy": [
+          9,
+          8
+        ],
+        "original": 2,
+        "tight": 0,
+        "changed": {
+          "memory": true,
+          "services": false,
+          "window": true
+        },
+        "choices": [
+          2,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "margin": [
+          -0.4027945399284363,
+          0.18886196613311768,
+          -0.4027945399284363,
+          0.18886196613311768,
+          0.9862825870513916,
+          1.5208762884140015,
+          0.9862825870513916,
+          1.5208762884140015
+        ],
+        "contribution": {
+          "memory": 0.5631251037120819,
+          "services": 0.0,
+          "window": 1.3605457246303558
+        },
+        "largest": "window"
+      },
+      "5dbd5fae7c6ccef27bc60a6c7c297b168f56c7b27886ba2c9ff46509949f90ae": {
+        "outcome": "neither",
+        "kind": "identical",
+        "steps": 28
+      },
+      "5ddbc62e6d3f2fd2f4a0c60595a200eb14b2974a3c18e4237ce92a5296da5115": {
+        "outcome": "neither",
+        "kind": "command",
+        "step": 46,
+        "xy": [
+          17,
+          11
+        ],
+        "original": 3,
+        "tight": 1,
+        "changed": {
+          "memory": true,
+          "services": false,
+          "window": true
+        },
+        "choices": [
+          3,
+          3,
+          3,
+          3,
+          1,
+          1,
+          1,
+          1
+        ],
+        "margin": [
+          -0.6300384402275085,
+          -0.34471750259399414,
+          -0.6300384402275085,
+          -0.34471750259399414,
+          1.0355494022369385,
+          1.327702522277832,
+          1.0355494022369385,
+          1.327702522277832
+        ],
+        "contribution": {
+          "memory": 0.288737028837204,
+          "services": 0.0,
+          "window": 1.6690039336681368
+        },
+        "largest": "window"
+      },
+      "5fe1e5ce51a5ecca2a10b1b8a1726d2ab367ea94d01b330553667d10d1f3e93c": {
+        "outcome": "neither",
+        "kind": "command",
+        "step": 2,
+        "xy": [
+          14,
+          6
+        ],
+        "original": 1,
+        "tight": 0,
+        "changed": {
+          "memory": true,
+          "services": false,
+          "window": true
+        },
+        "choices": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "margin": [
+          -0.007965326309204102,
+          -0.12097513675689697,
+          -0.007965326309204102,
+          -0.12097513675689697,
+          1.5216313600540161,
+          1.4417098760604858,
+          1.5216313600540161,
+          1.4417098760604858
+        ],
+        "contribution": {
+          "memory": -0.09646564722061159,
+          "services": 0.0,
+          "window": 1.5461408495903013
+        },
+        "largest": "window"
+      },
+      "616a3fc7bcdc8f35657819ae300cc05ae882ba42975a47d5af41042ae5689a43": {
+        "outcome": "neither",
+        "kind": "identical",
+        "steps": 97
+      },
+      "629fe404bb82fbc5b20388bd3ae205deee1b0289b503702856c42aeef605a2cb": {
+        "outcome": "both",
+        "kind": "command",
+        "step": 29,
+        "xy": [
+          15,
+          24
+        ],
+        "original": 0,
+        "tight": 2,
+        "changed": {
+          "memory": true,
+          "services": false,
+          "window": true
+        },
+        "choices": [
+          0,
+          0,
+          0,
+          0,
+          2,
+          2,
+          2,
+          2
+        ],
+        "margin": [
+          -0.3086360692977905,
+          -0.01626420021057129,
+          -0.3086360692977905,
+          -0.01626420021057129,
+          0.9867030382156372,
+          1.2525819540023804,
+          0.9867030382156372,
+          1.2525819540023804
+        ],
+        "contribution": {
+          "memory": 0.2791253924369812,
+          "services": 0.0,
+          "window": 1.2820926308631897
+        },
+        "largest": "window"
+      },
+      "68a9cc1f704aaa89203281e54400e8db1357095a3a1be9db7f9c27e2fcf6a9ae": {
+        "outcome": "neither",
+        "kind": "identical",
+        "steps": 39
+      },
+      "6ce38767f898d5cf460754fca8a3061582c96802a7204871e49fa0bc18a65852": {
+        "outcome": "neither",
+        "kind": "identical",
+        "steps": 47
+      },
+      "6eb9bfb4105659475481f555695db4ef6c1da11a84af5556414e6c910bf55aa2": {
+        "outcome": "tight-only",
+        "kind": "command",
+        "step": 1,
+        "xy": [
+          3,
+          8
+        ],
+        "original": 2,
+        "tight": 0,
+        "changed": {
+          "memory": true,
+          "services": false,
+          "window": true
+        },
+        "choices": [
+          2,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "margin": [
+          -0.053455471992492676,
+          0.5042001008987427,
+          -0.053455471992492676,
+          0.5042001008987427,
+          1.278987169265747,
+          1.7398592233657837,
+          1.278987169265747,
+          1.7398592233657837
+        ],
+        "contribution": {
+          "memory": 0.509263813495636,
+          "services": 0.0,
+          "window": 1.2840508818626404
+        },
+        "largest": "window"
+      },
+      "6fca7fdc4e78f22ffe4e254497340d5df134e2cf8757fa7fb06ebc0d691b7fb5": {
+        "outcome": "both",
+        "kind": "identical",
+        "steps": 39
+      },
+      "7101273e6e840b478c36ba554a67b407f321796701a778c28c2a8b869295daf0": {
+        "outcome": "tight-only",
+        "kind": "command",
+        "step": 18,
+        "xy": [
+          15,
+          15
+        ],
+        "original": 2,
+        "tight": 0,
+        "changed": {
+          "memory": true,
+          "services": false,
+          "window": true
+        },
+        "choices": [
+          2,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "margin": [
+          -0.21487164497375488,
+          0.37533700466156006,
+          -0.21487164497375488,
+          0.37533700466156006,
+          1.0761854648590088,
+          1.5772420167922974,
+          1.0761854648590088,
+          1.5772420167922974
+        ],
+        "contribution": {
+          "memory": 0.5456326007843018,
+          "services": 0.0,
+          "window": 1.2464810609817505
+        },
+        "largest": "window"
+      },
+      "7b852672b145a1296a7e4b5b22ffa68a25830c4d60fbb04dac84e87ea583dd43": {
+        "outcome": "both",
+        "kind": "identical",
+        "steps": 69
+      },
+      "7c6694fb30f78c821436e96698a1d9f2ee17f7028f329519955c41011aef5188": {
+        "outcome": "neither",
+        "kind": "identical",
+        "steps": 52
+      },
+      "7eba425dbcac0a895dde0f05cbb32095e898b6e990577f96d82643942700965c": {
+        "outcome": "both",
+        "kind": "identical",
+        "steps": 49
+      },
+      "7f2b01593a5391f54affbb17ba64327ca7b6958dbce560cbf79819b3fb4731c8": {
+        "outcome": "neither",
+        "kind": "command",
+        "step": 21,
+        "xy": [
+          2,
+          12
+        ],
+        "original": 2,
+        "tight": 0,
+        "changed": {
+          "memory": true,
+          "services": false,
+          "window": false
+        },
+        "choices": [
+          2,
+          0,
+          2,
+          0,
+          2,
+          0,
+          2,
+          0
+        ],
+        "margin": [
+          -0.019817590713500977,
+          0.04135674238204956,
+          -0.019817590713500977,
+          0.04135674238204956,
+          -0.019817590713500977,
+          0.04135674238204956,
+          -0.019817590713500977,
+          0.04135674238204956
+        ],
+        "contribution": {
+          "memory": 0.061174333095550544,
+          "services": 0.0,
+          "window": 0.0
+        },
+        "largest": "memory"
+      },
+      "80dae4c08523798590f843da6317a2346f1c5c6a9e76447c99045cf7fce30edc": {
+        "outcome": "neither",
+        "kind": "identical",
+        "steps": 2448
+      },
+      "82aa2b11f79428f7cca42e39edf10ea3a6215706775dc891f31dba51476728ff": {
+        "outcome": "neither",
+        "kind": "identical",
+        "steps": 102
+      },
+      "84032cb91c38d2368b71b5bf17fadcf830df04855c8f4eaf2b5d750c127db544": {
+        "outcome": "neither",
+        "kind": "identical",
+        "steps": 18
+      },
+      "869cadb8cbdb0e38b29138f2644cb2b7735c865ffdd02cc159d755f93d22d35b": {
+        "outcome": "neither",
+        "kind": "command",
+        "step": 1,
+        "xy": [
+          34,
+          7
+        ],
+        "original": 3,
+        "tight": 0,
+        "changed": {
+          "memory": true,
+          "services": false,
+          "window": true
+        },
+        "choices": [
+          3,
+          3,
+          3,
+          3,
+          0,
+          0,
+          0,
+          0
+        ],
+        "margin": [
+          -0.569299578666687,
+          -0.37897777557373047,
+          -0.569299578666687,
+          -0.37897777557373047,
+          0.8905632495880127,
+          1.0473859310150146,
+          0.8905632495880127,
+          1.0473859310150146
+        ],
+        "contribution": {
+          "memory": 0.17357224225997925,
+          "services": 0.0,
+          "window": 1.4431132674217224
+        },
+        "largest": "window"
+      },
+      "8aea57bf80ae326909aa4b076887f00fd914f750338ec1542b64a0c1e2ea279f": {
+        "outcome": "both",
+        "kind": "command",
+        "step": 1,
+        "xy": [
+          16,
+          18
+        ],
+        "original": 2,
+        "tight": 0,
+        "changed": {
+          "memory": true,
+          "services": false,
+          "window": true
+        },
+        "choices": [
+          2,
+          2,
+          2,
+          2,
+          0,
+          0,
+          0,
+          0
+        ],
+        "margin": [
+          -0.5991448760032654,
+          -0.08490991592407227,
+          -0.5991448760032654,
+          -0.08490991592407227,
+          0.7797961235046387,
+          1.2278239727020264,
+          0.7797961235046387,
+          1.2278239727020264
+        ],
+        "contribution": {
+          "memory": 0.48113140463829046,
+          "services": 0.0,
+          "window": 1.3458374440670013
+        },
+        "largest": "window"
+      },
+      "9250e38136146f66b382159f169fd69ba26f211c209e0d18240b4516fe7b6a47": {
+        "outcome": "both",
+        "kind": "identical",
+        "steps": 28
+      },
+      "92cbae2ee869cf32890a98ec20657ecfabf372e6befe749e4cd5fa3530b9f7b4": {
+        "outcome": "tight-only",
+        "kind": "command",
+        "step": 2,
+        "xy": [
+          18,
+          14
+        ],
+        "original": 0,
+        "tight": 2,
+        "changed": {
+          "memory": true,
+          "services": false,
+          "window": true
+        },
+        "choices": [
+          0,
+          0,
+          0,
+          0,
+          2,
+          2,
+          2,
+          2
+        ],
+        "margin": [
+          -1.1747733354568481,
+          -0.6817377805709839,
+          -1.1747733354568481,
+          -0.6817377805709839,
+          0.04904741048812866,
+          0.5224173069000244,
+          0.04904741048812866,
+          0.5224173069000244
+        ],
+        "contribution": {
+          "memory": 0.48320272564888006,
+          "services": 0.0,
+          "window": 1.2139879167079926
+        },
+        "largest": "window"
+      },
+      "988d1af8fd4a1335c28b3e53c275c6326bb47781780c70adf4d1b7aa7ad36aee": {
+        "outcome": "both",
+        "kind": "command",
+        "step": 13,
+        "xy": [
+          6,
+          11
+        ],
+        "original": 3,
+        "tight": 1,
+        "changed": {
+          "memory": true,
+          "services": false,
+          "window": false
+        },
+        "choices": [
+          3,
+          1,
+          3,
+          1,
+          3,
+          1,
+          3,
+          1
+        ],
+        "margin": [
+          -0.15407168865203857,
+          0.0003813505172729492,
+          -0.15407168865203857,
+          0.0003813505172729492,
+          -0.15407168865203857,
+          0.0003813505172729492,
+          -0.15407168865203857,
+          0.0003813505172729492
+        ],
+        "contribution": {
+          "memory": 0.15445303916931152,
+          "services": 0.0,
+          "window": 0.0
+        },
+        "largest": "memory"
+      },
+      "9f444e5eac6feb536580277425c7fdce8d64c842fe7248959b983893aeb65fe8": {
+        "outcome": "neither",
+        "kind": "command",
+        "step": 1,
+        "xy": [
+          4,
+          9
+        ],
+        "original": 0,
+        "tight": 2,
+        "changed": {
+          "memory": true,
+          "services": false,
+          "window": true
+        },
+        "choices": [
+          0,
+          2,
+          0,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "margin": [
+          -0.18429076671600342,
+          0.17699134349822998,
+          -0.18429076671600342,
+          0.17699134349822998,
+          1.1840413808822632,
+          1.5325682163238525,
+          1.1840413808822632,
+          1.5325682163238525
+        ],
+        "contribution": {
+          "memory": 0.3549044728279114,
+          "services": 0.0,
+          "window": 1.3619545102119446
+        },
+        "largest": "window"
+      },
+      "9fd424bf3cc01d15bda13fd14f39c76f88a28a1e7ef718f25f62bd9a78decec0": {
+        "outcome": "neither",
+        "kind": "identical",
+        "steps": 49
+      },
+      "a0a058e9d489b730d37fbda42668ca835d77965faea0533958ffb9b97d007fc6": {
+        "outcome": "tight-only",
+        "kind": "command",
+        "step": 25,
+        "xy": [
+          8,
+          27
+        ],
+        "original": 3,
+        "tight": 2,
+        "changed": {
+          "memory": true,
+          "services": false,
+          "window": true
+        },
+        "choices": [
+          3,
+          3,
+          3,
+          3,
+          2,
+          2,
+          2,
+          2
+        ],
+        "margin": [
+          -0.4485194683074951,
+          -0.22524011135101318,
+          -0.4485194683074951,
+          -0.22524011135101318,
+          1.315434455871582,
+          1.5372220277786255,
+          1.315434455871582,
+          1.5372220277786255
+        ],
+        "contribution": {
+          "memory": 0.2225334644317627,
+          "services": 0.0,
+          "window": 1.7632080316543581
+        },
+        "largest": "window"
+      },
+      "a6938c66b74967817c4f1bd4c1dc9fd34d3997121c73d260f9d54333137fd68c": {
+        "outcome": "tight-only",
+        "kind": "command",
+        "step": 6,
+        "xy": [
+          4,
+          22
+        ],
+        "original": 0,
+        "tight": 1,
+        "changed": {
+          "memory": true,
+          "services": false,
+          "window": true
+        },
+        "choices": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        "margin": [
+          -0.6273631453514099,
+          -0.32375961542129517,
+          -0.6273631453514099,
+          -0.32375961542129517,
+          0.8034170866012573,
+          1.0500872135162354,
+          0.8034170866012573,
+          1.0500872135162354
+        ],
+        "contribution": {
+          "memory": 0.2751368284225464,
+          "services": 0.0,
+          "window": 1.4023135304450989
+        },
+        "largest": "window"
+      },
+      "a8305a25e066f6dc5bfeb4aab4edb1b80491f029f2fef14efd8f02e6533dbed1": {
+        "outcome": "both",
+        "kind": "command",
+        "step": 26,
+        "xy": [
+          18,
+          15
+        ],
+        "original": 1,
+        "tight": 0,
+        "changed": {
+          "memory": true,
+          "services": false,
+          "window": true
+        },
+        "choices": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "margin": [
+          -0.35424286127090454,
+          -0.3601425290107727,
+          -0.35424286127090454,
+          -0.3601425290107727,
+          1.3500499725341797,
+          1.3778600692749023,
+          1.3500499725341797,
+          1.3778600692749023
+        ],
+        "contribution": {
+          "memory": 0.010955214500427246,
+          "services": 0.0,
+          "window": 1.7211477160453799
+        },
+        "largest": "window"
+      },
+      "a8a56facce7c29d3c2c015bf906bbca123587c0a95f00a96b33fd0dd3f1a0245": {
+        "outcome": "both",
+        "kind": "identical",
+        "steps": 35
+      },
+      "b07fe87ba793fc91774d8ea2ca6b119ac7cdee1003a3f56c5f16c719aa93904c": {
+        "outcome": "both",
+        "kind": "identical",
+        "steps": 69
+      },
+      "b32d86f549f92d0e6f612fd5997eb3c320cad56d80c506434c92b98642d61a0c": {
+        "outcome": "both",
+        "kind": "identical",
+        "steps": 30
+      },
+      "b5764b35f945e554aabe3c5905ce63c4655cb1e99a0d9cc90bbdbd7c650e2f34": {
+        "outcome": "tight-only",
+        "kind": "command",
+        "step": 12,
+        "xy": [
+          6,
+          18
+        ],
+        "original": 2,
+        "tight": 3,
+        "changed": {
+          "memory": true,
+          "services": false,
+          "window": true
+        },
+        "choices": [
+          2,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3,
+          3
+        ],
+        "margin": [
+          -0.32009339332580566,
+          -0.19980084896087646,
+          -0.32009339332580566,
+          -0.19980084896087646,
+          1.1330088376998901,
+          1.237900733947754,
+          1.1330088376998901,
+          1.237900733947754
+        ],
+        "contribution": {
+          "memory": 0.11259222030639648,
+          "services": 0.0,
+          "window": 1.445401906967163
+        },
+        "largest": "window"
+      },
+      "b6125d289eaa7f557dbf73f9c0e8901a1636d235b935f381a80a3ad9e90b7b0d": {
+        "outcome": "both",
+        "kind": "identical",
+        "steps": 44
+      },
+      "ba7f678ede0483159d3369366cea5e55d8f53a246b1db9bf4c4950c0c30b5ef1": {
+        "outcome": "neither",
+        "kind": "identical",
+        "steps": 3248
+      },
+      "bae5c3ed41e85445b8e6278854c1f0b777c7261a3d8087cdef07fa3d159d56c7": {
+        "outcome": "tight-only",
+        "kind": "command",
+        "step": 25,
+        "xy": [
+          14,
+          2
+        ],
+        "original": 2,
+        "tight": 0,
+        "changed": {
+          "memory": true,
+          "services": false,
+          "window": true
+        },
+        "choices": [
+          2,
+          2,
+          2,
+          2,
+          0,
+          0,
+          0,
+          0
+        ],
+        "margin": [
+          -0.4893888831138611,
+          -0.06318408250808716,
+          -0.4893888831138611,
+          -0.06318408250808716,
+          0.8408480286598206,
+          1.2282764911651611,
+          0.8408480286598206,
+          1.2282764911651611
+        ],
+        "contribution": {
+          "memory": 0.40681663155555725,
+          "services": 0.0,
+          "window": 1.310848742723465
+        },
+        "largest": "window"
+      },
+      "bb15ca8317518f011e503613fd34d3b6108b598bd8b17274ac346fab7cbe6b7d": {
+        "outcome": "neither",
+        "kind": "physics",
+        "step": 9,
+        "command": 3,
+        "arrived": [
+          [
+            34,
+            3
+          ],
+          [
+            35,
+            3
+          ]
+        ]
+      },
+      "bd459a96b33d0e290ed1bb934f47d8693f5ea3a5c2aa3f57effe72fe4b421727": {
+        "outcome": "neither",
+        "kind": "command",
+        "step": 4,
+        "xy": [
+          4,
+          7
+        ],
+        "original": 2,
+        "tight": 1,
+        "changed": {
+          "memory": true,
+          "services": false,
+          "window": true
+        },
+        "choices": [
+          2,
+          2,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1
+        ],
+        "margin": [
+          -0.4338783025741577,
+          -0.1552211046218872,
+          -0.4338783025741577,
+          -0.1552211046218872,
+          0.929734468460083,
+          1.1818134784698486,
+          0.929734468460083,
+          1.1818134784698486
+        ],
+        "contribution": {
+          "memory": 0.26536810398101807,
+          "services": 0.0,
+          "window": 1.3503236770629883
+        },
+        "largest": "window"
+      },
+      "be7bd72f003e7efaa2d6bda11d67933facf75b8a60e5b01b09145cf86c86df32": {
+        "outcome": "neither",
+        "kind": "command",
+        "step": 18,
+        "xy": [
+          9,
+          25
+        ],
+        "original": 2,
+        "tight": 3,
+        "changed": {
+          "memory": true,
+          "services": false,
+          "window": false
+        },
+        "choices": [
+          2,
+          3,
+          2,
+          3,
+          2,
+          3,
+          2,
+          3
+        ],
+        "margin": [
+          -0.11993646621704102,
+          0.040141940116882324,
+          -0.11993646621704102,
+          0.040141940116882324,
+          -0.11993646621704102,
+          0.040141940116882324,
+          -0.11993646621704102,
+          0.040141940116882324
+        ],
+        "contribution": {
+          "memory": 0.16007840633392334,
+          "services": 0.0,
+          "window": 0.0
+        },
+        "largest": "memory"
+      },
+      "c003b109cd564948eb529fa73067c7c176fe950151daf76260ea10d4ab3b1a15": {
+        "outcome": "tight-only",
+        "kind": "command",
+        "step": 43,
+        "xy": [
+          8,
+          6
+        ],
+        "original": 3,
+        "tight": 0,
+        "changed": {
+          "memory": true,
+          "services": false,
+          "window": true
+        },
+        "choices": [
+          3,
+          3,
+          3,
+          3,
+          0,
+          0,
+          0,
+          0
+        ],
+        "margin": [
+          -0.3106803297996521,
+          -0.10217046737670898,
+          -0.3106803297996521,
+          -0.10217046737670898,
+          1.43755304813385,
+          1.606196403503418,
+          1.43755304813385,
+          1.606196403503418
+        ],
+        "contribution": {
+          "memory": 0.1885766088962555,
+          "services": 0.0,
+          "window": 1.7283001244068144
+        },
+        "largest": "window"
+      },
+      "c4c597c65532f1313a94d89f450cb824721896b16c96809ed95838cbdef6b8c8": {
+        "outcome": "both",
+        "kind": "identical",
+        "steps": 86
+      },
+      "c5566fd5940ef49d18b1e941bb58fc0b1b28af6ee1c7f57bd29f2646aaaf9ed0": {
+        "outcome": "both",
+        "kind": "identical",
+        "steps": 68
+      },
+      "c5a91e9ba15908c78f6415dfd088f2f90be8ab47e7e9692185a4edb6124239b7": {
+        "outcome": "both",
+        "kind": "identical",
+        "steps": 197
+      },
+      "c60940b499c31911ea6fed6c4fc0c1f4879c08fb47bde47facafac1226f6115d": {
+        "outcome": "neither",
+        "kind": "command",
+        "step": 87,
+        "xy": [
+          12,
+          5
+        ],
+        "original": 1,
+        "tight": 2,
+        "changed": {
+          "memory": true,
+          "services": false,
+          "window": false
+        },
+        "choices": [
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2
+        ],
+        "margin": [
+          -0.011718511581420898,
+          0.044271230697631836,
+          -0.011718511581420898,
+          0.044271230697631836,
+          -0.011718511581420898,
+          0.044271230697631836,
+          -0.011718511581420898,
+          0.044271230697631836
+        ],
+        "contribution": {
+          "memory": 0.05598974227905273,
+          "services": 0.0,
+          "window": 0.0
+        },
+        "largest": "memory"
+      },
+      "c69c0ea4736a4a9f76de896c1c45df05d4df3c3812a04aad1707486d3f02ee44": {
+        "outcome": "tight-only",
+        "kind": "command",
+        "step": 1,
+        "xy": [
+          14,
+          29
+        ],
+        "original": 0,
+        "tight": 3,
+        "changed": {
+          "memory": true,
+          "services": false,
+          "window": true
+        },
+        "choices": [
+          0,
+          3,
+          0,
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        "margin": [
+          -0.294342041015625,
+          0.19312667846679688,
+          -0.294342041015625,
+          0.19312667846679688,
+          0.946133553981781,
+          1.352102518081665,
+          0.946133553981781,
+          1.352102518081665
+        ],
+        "contribution": {
+          "memory": 0.44671884179115295,
+          "services": 0.0,
+          "window": 1.199725717306137
+        },
+        "largest": "window"
+      },
+      "c7ec790635321e0bd9268b51ccfe1058beb874fadcddfbd035d689eb1f4fc80b": {
+        "outcome": "tight-only",
+        "kind": "command",
+        "step": 2,
+        "xy": [
+          13,
+          19
+        ],
+        "original": 2,
+        "tight": 1,
+        "changed": {
+          "memory": true,
+          "services": false,
+          "window": true
+        },
+        "choices": [
+          2,
+          2,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1
+        ],
+        "margin": [
+          -0.6181514263153076,
+          -0.26361382007598877,
+          -0.6181514263153076,
+          -0.26361382007598877,
+          0.8885010480880737,
+          1.2172224521636963,
+          0.8885010480880737,
+          1.2172224521636963
+        ],
+        "contribution": {
+          "memory": 0.3416295051574707,
+          "services": 0.0,
+          "window": 1.4937443733215334
+        },
+        "largest": "window"
+      },
+      "c9144dd3a475f86df0462b8ca697e98f12e7d6192bebe9cf8d9e83ce2f1a2814": {
+        "outcome": "neither",
+        "kind": "identical",
+        "steps": 158
+      },
+      "c927e6043f6770a47db3e0dd48185f41459527c8f75b2a7c87f5a208c5a84953": {
+        "outcome": "neither",
+        "kind": "identical",
+        "steps": 114
+      },
+      "caae93370fb4abbc7769c4e17da069999883ff943ea8b455c4184a119ba76432": {
+        "outcome": "both",
+        "kind": "identical",
+        "steps": 37
+      },
+      "cb5f2e76d53c135b26d23a2466bfacacfbb653512ae4b7f28b7b06fd73866390": {
+        "outcome": "neither",
+        "kind": "identical",
+        "steps": 74
+      },
+      "ce19c6ed74f2e2364f5934bfcf83fa91c476a4d966038aef217b232a1a42c9f8": {
+        "outcome": "both",
+        "kind": "identical",
+        "steps": 47
+      },
+      "d9b7c1a7be18ea7dc223e2c2b5c7218f258545e83d6f392104166908d0829a5b": {
+        "outcome": "both",
+        "kind": "identical",
+        "steps": 75
+      },
+      "db9392946c172a398b9d85beb193767b6982410b6ad75556ebc42968a6ba56a3": {
+        "outcome": "neither",
+        "kind": "identical",
+        "steps": 76
+      },
+      "dbf05b9d5b32b0c137fa8c5dcd06176843cf8de7a82344a69fcaa6cd24557683": {
+        "outcome": "tight-only",
+        "kind": "command",
+        "step": 8,
+        "xy": [
+          9,
+          7
+        ],
+        "original": 2,
+        "tight": 3,
+        "changed": {
+          "memory": true,
+          "services": false,
+          "window": true
+        },
+        "choices": [
+          2,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3,
+          3
+        ],
+        "margin": [
+          -0.387866735458374,
+          -0.1576768159866333,
+          -0.387866735458374,
+          -0.1576768159866333,
+          1.193047285079956,
+          1.4277522563934326,
+          1.193047285079956,
+          1.4277522563934326
+        ],
+        "contribution": {
+          "memory": 0.23244744539260861,
+          "services": 0.0,
+          "window": 1.583171546459198
+        },
+        "largest": "window"
+      },
+      "dc05270f23a8e1dfe6899cdae45297f218e532a3f228f86d36015802596dae05": {
+        "outcome": "both",
+        "kind": "command",
+        "step": 34,
+        "xy": [
+          11,
+          35
+        ],
+        "original": 1,
+        "tight": 2,
+        "changed": {
+          "memory": true,
+          "services": false,
+          "window": true
+        },
+        "choices": [
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2
+        ],
+        "margin": [
+          -0.23909002542495728,
+          -0.4504183530807495,
+          -0.23909002542495728,
+          -0.4504183530807495,
+          1.542001485824585,
+          1.397903561592102,
+          1.542001485824585,
+          1.397903561592102
+        ],
+        "contribution": {
+          "memory": -0.17771312594413757,
+          "services": 0.0,
+          "window": 1.8147067129611967
+        },
+        "largest": "window"
+      },
+      "dc2aec1effcfbec16e36aa8652fda0bf297b040b728e1ff779aaaed7b90f6a80": {
+        "outcome": "both",
+        "kind": "identical",
+        "steps": 27
+      },
+      "dd9623bf8a6ed62cd160fa0ee675befb3f6a2fd2282acbd4602883a79b3084ac": {
+        "outcome": "neither",
+        "kind": "identical",
+        "steps": 11
+      },
+      "de7813e190e071bb9130c41e7b03128d74146d077e1fefa56aba6001bf587418": {
+        "outcome": "both",
+        "kind": "identical",
+        "steps": 19
+      },
+      "ebe93e4adefc05ad376bb22f18788279b003a789ead3b6b2f2e542cc9c09ca02": {
+        "outcome": "both",
+        "kind": "identical",
+        "steps": 35
+      },
+      "ecbf4ee7e8f33c2255e85385b72f463c17a35dfb035ab6f22f03127a53f1ddeb": {
+        "outcome": "both",
+        "kind": "identical",
+        "steps": 103
+      },
+      "ef5551e2c065cfaf057ed28494ffcbf8efdb4578f3b0a6e31b86773ad9c8d9cd": {
+        "outcome": "neither",
+        "kind": "identical",
+        "steps": 28
+      },
+      "ef77f9d34d669d08b2c4a0831b64ffec95cbb9b45b49e98b23026b14e8ce93bf": {
+        "outcome": "neither",
+        "kind": "identical",
+        "steps": 30
+      },
+      "f2b7aa7b9936f81aa511077e12710668aaef1f7a40e26345cca6442fea139a38": {
+        "outcome": "tight-only",
+        "kind": "command",
+        "step": 10,
+        "xy": [
+          11,
+          6
+        ],
+        "original": 3,
+        "tight": 2,
+        "changed": {
+          "memory": true,
+          "services": true,
+          "window": true
+        },
+        "choices": [
+          3,
+          3,
+          3,
+          3,
+          2,
+          2,
+          2,
+          2
+        ],
+        "margin": [
+          -0.3742271661758423,
+          -0.4234294891357422,
+          -0.37301206588745117,
+          -0.422210693359375,
+          1.414839744567871,
+          1.3665447235107422,
+          1.4099407196044922,
+          1.3620882034301758
+        ],
+        "contribution": {
+          "memory": -0.04860055446624756,
+          "services": -0.0016938447952270508,
+          "window": 1.7866097688674927
+        },
+        "largest": "window"
+      },
+      "f979a6ab0d7ebd63a0ab36df711d548b807d7b861462c2132c6ef1b4d39e62f6": {
+        "outcome": "both",
+        "kind": "identical",
+        "steps": 57
+      },
+      "fb10160df003f1783ed2b14db0e2a39daea8bdb89ebaf5e37755a060018676b3": {
+        "outcome": "both",
+        "kind": "command",
+        "step": 17,
+        "xy": [
+          7,
+          17
+        ],
+        "original": 2,
+        "tight": 1,
+        "changed": {
+          "memory": true,
+          "services": false,
+          "window": true
+        },
+        "choices": [
+          2,
+          2,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1
+        ],
+        "margin": [
+          -0.7064366936683655,
+          -0.4037899971008301,
+          -0.7064366936683655,
+          -0.4037899971008301,
+          0.8386898040771484,
+          1.1005933284759521,
+          0.8386898040771484,
+          1.1005933284759521
+        ],
+        "contribution": {
+          "memory": 0.28227511048316956,
+          "services": 0.0,
+          "window": 1.5247549116611478
+        },
+        "largest": "window"
+      },
+      "fb842916ee556cb93091e01ed14f76adddeffc21b1a6cad86bb93c98b06c7be5": {
+        "outcome": "both",
+        "kind": "identical",
+        "steps": 122
+      }
+    }
+  }
+}

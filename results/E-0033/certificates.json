@@ -1,0 +1,57 @@
+{
+  "maps": 1000,
+  "snapshots": 4999,
+  "by_status": {
+    "EXISTS": {
+      "total": 6330,
+      "true_downhill": 4151
+    },
+    "NO": {
+      "total": 13082,
+      "true_downhill": 0,
+      "additional": 109
+    },
+    "WITNESS": {
+      "total": 5197,
+      "true_downhill": 5197
+    },
+    "MAYBE": {
+      "total": 5597,
+      "true_downhill": 1945
+    }
+  },
+  "examples": {
+    "exists_wrong_in_actual": {
+      "map": "e20-t00-train-trees-297",
+      "step": 0,
+      "position": [
+        13,
+        8
+      ],
+      "service": "F",
+      "action": 3,
+      "reading": 13,
+      "optimistic": 4,
+      "known": 100000000,
+      "status": "EXISTS",
+      "nodes": 11,
+      "actual_next_distance": 14
+    },
+    "interval_missed": {
+      "map": "e20-t00-train-chambers-272",
+      "step": 27,
+      "position": [
+        4,
+        7
+      ],
+      "service": "F",
+      "action": 0,
+      "reading": 6,
+      "optimistic": 6,
+      "known": 16,
+      "status": "NO",
+      "nodes": 15,
+      "actual_next_distance": 6
+    }
+  }
+}

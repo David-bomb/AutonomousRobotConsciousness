@@ -1,0 +1,116 @@
+{
+  "rank_test": {
+    "n": 17,
+    "endpoint_pairs": 289,
+    "start_masses": {
+      "(0, 1)": "302/3825",
+      "(1, 1)": "377/5100",
+      "(2, 1)": "31/450",
+      "(3, 1)": "31/450",
+      "(4, 1)": "223/5100",
+      "(5, 1)": "103/3060",
+      "(6, 0)": "148/3825",
+      "(6, 1)": "23/1700",
+      "(6, 2)": "1/17",
+      "(6, 3)": "302/3825",
+      "(7, 1)": "148/3825",
+      "(8, 1)": "223/5100",
+      "(9, 1)": "977/15300",
+      "(10, 1)": "31/450",
+      "(11, 1)": "377/5100",
+      "(12, 1)": "377/5100",
+      "(13, 1)": "302/3825"
+    }
+  },
+  "stock_test": {
+    "cases": [
+      {
+        "name": "empty_needed_interval",
+        "gate": false,
+        "reason": "interval_F",
+        "status": "SUCCESS",
+        "steps": 20
+      },
+      {
+        "name": "B_before_intended_station",
+        "gate": false,
+        "reason": "early_B",
+        "status": "SUCCESS",
+        "steps": 10
+      },
+      {
+        "name": "F_gap_99",
+        "gate": true,
+        "reason": "admitted",
+        "status": "SUCCESS",
+        "steps": 119
+      },
+      {
+        "name": "F_gap_100",
+        "gate": false,
+        "reason": "gap_F",
+        "status": "SUCCESS",
+        "steps": 120
+      },
+      {
+        "name": "F_gap_101",
+        "gate": false,
+        "reason": "gap_F",
+        "status": "EMPTY",
+        "steps": 120
+      },
+      {
+        "name": "R_at_20_gap_199",
+        "gate": true,
+        "reason": "admitted",
+        "status": "SUCCESS",
+        "steps": 219
+      },
+      {
+        "name": "R_at_20_gap_200",
+        "gate": false,
+        "reason": "gap_R",
+        "status": "SUCCESS",
+        "steps": 220
+      },
+      {
+        "name": "R_at_20_gap_201",
+        "gate": false,
+        "reason": "gap_R",
+        "status": "BROKEN",
+        "steps": 220
+      },
+      {
+        "name": "R_at_21_gap_199",
+        "gate": true,
+        "reason": "admitted",
+        "status": "SUCCESS",
+        "steps": 220
+      },
+      {
+        "name": "R_at_21_gap_200",
+        "gate": false,
+        "reason": "gap_R",
+        "status": "BROKEN",
+        "steps": 220
+      },
+      {
+        "name": "R_at_21_gap_201",
+        "gate": false,
+        "reason": "gap_R",
+        "status": "BROKEN",
+        "steps": 220
+      },
+      {
+        "name": "incidental_F_splits_gap",
+        "gate": true,
+        "reason": "admitted",
+        "status": "SUCCESS",
+        "steps": 121
+      }
+    ],
+    "missing_known_q": 0,
+    "stock100_L95": "1/8",
+    "stock100_L99": "1/2"
+  }
+}

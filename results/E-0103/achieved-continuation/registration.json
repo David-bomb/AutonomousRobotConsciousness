@@ -1,0 +1,21 @@
+{
+  "driver": "15c3f8b36546e9d0cab473c1d0f073d6a41922f2921c69c8c8dee5cc71a91e08",
+  "parent": "c8680af60e6e6f917ad7eeef6ee7fea061966a65e5ef59f4c88e3a2056e013a8",
+  "proof": "7dffd54fa06003a06408600607c3ec6f868eff09deb6b412d849b3955d69852b",
+  "seed": 95002,
+  "device": "cuda",
+  "rates": {
+    "control": 2.5e-05,
+    "half": 1.25e-05,
+    "quarter": 6.25e-06
+  },
+  "budgets": [
+    131072,
+    262144,
+    524288,
+    1048576
+  ],
+  "common": "3eb07197acec3259c8544132efd714e4779f1973cef73076aa10eb41c20a3392",
+  "design": "Continue the original online GRPO from 65550 native commands, with identical frozen weights, Adam moments, curriculum position, roll-out and minibatch RNG. Compare unchanged, half and quarter learning rates. Original-rate control reuses and continues its actual source branch. Changed-rate branches count only their newly generated physical commands and Adam calls, omitting all parent costs. Compare each at total target minus the archived command offset. First 16 starts and all 64 native action tapes must match before the first changed update.",
+  "extend": "Run all three to cumulative 131072 and 262144. Continue the stronger slower rate and the control to 524288. Continue both to 1048576 when either retains 34 by 524288 or reaches 36 at any earlier branch point. If a slow rate beats the same-budget original and exceeds its 34 parent, repeat the slow rate and original from the same weights and Adam moments on a new seed with fresh sampler through the winning budget. Stop on independently reproduced dev >=50."
+}

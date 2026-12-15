@@ -1,0 +1,66 @@
+{
+  "driver": "2f90fa49c38b5367caa8c5dacc71d6bb3e0b6f895112c387367953afcae6dd62",
+  "entry": "ece1ec193057dff4d7443a6b512257f78fe2def57ae841e7858612b9c4c3f5f0",
+  "boundary": "achieved-continuation/complete.json",
+  "checks": {
+    "service-goal-holdout/schedule-check.json": "41181af391f2b4c4f395ef7a9e87612d0658f02799817374514767488ff0e0ed",
+    "service-goal-holdout/report-check.json": "bfc24e0868bbd6e551024b4071ca1747d1dfc29542fb58c75ebb3634563bf62b",
+    "achieved-goal-diversity/training-check.json": "08c1aedf2963374085a2e541b64e65ee2ac0043372a6018c9b1ec7cca20e2340",
+    "long-achieved/schedule-check.json": "a1e6ce8afcb398822a616604bbb35cb3a01aff4e173e647cfb5623a6beb50ba5",
+    "shared-prefix-signal/training-check.json": "2bbdcae57f324dfbdb256d301536617b23aa82653656608a0a5c24170558f308",
+    "service-decision-student/check.json": "59780a4f625870a47b46e0f98e609a4691d79a090ad7579237b450bd0265e04f",
+    "native-archive-256/training-check.json": "10ba11499cad5429d857193709ca3754d167cad5d306aa03af66365cbd435561"
+  },
+  "phases": [
+    {
+      "script": "early_service_goals.py",
+      "code": "02bcd8fde8072279a28353d459df917b524f4df645efd30504e2c3eb2c1420fa",
+      "registration": "service-goal-holdout/first-budget-registration.json",
+      "receipt": "3f3058b77318fac1f25837fdd363e7f4b5bc54a660242f24f14b69a8e54f4a0e",
+      "marker": "service-goal-holdout/first-budget.json"
+    },
+    {
+      "script": "achieved_diversity_training.py",
+      "code": "3f47da4837c0ac652fa12679d1c88c311556dfac0c070d2b952093670cd979db",
+      "registration": "achieved-goal-diversity/training-registration.json",
+      "receipt": "c661da48cd1c2ff8e06b7cb0f485c8732e8cb4ad1c6dff98c748401ae2942401",
+      "marker": "achieved-goal-diversity/complete.json"
+    },
+    {
+      "script": "long_achieved_study.py",
+      "code": "cd12281d77ee14e15c9d567214dc74fdc399520ced3d7875ace323bb1a0cd260",
+      "registration": "long-achieved/training-registration.json",
+      "receipt": "75dc1977a6b67b8de095214fd34ca79ad66cdeb5ef5415d0b3bb7f3446b36c48",
+      "marker": "long-achieved/complete.json"
+    },
+    {
+      "script": "service_goal_course.py",
+      "code": "8f194074ce416bc02f964406361f97e9e2dbddd6427cc9be4547900c3a35076f",
+      "registration": "service-goal-holdout/training-registration.json",
+      "receipt": "0d915fa951982e33a7263ba3e76302ffdeff387694c5138e137bf9a20272a786",
+      "marker": "service-goal-holdout/complete.json"
+    },
+    {
+      "script": "shared_prefix_training.py",
+      "code": "9bbe1281935f2b853bfcfebd56fdda96506bf70f1c3c697357dcdfc4b680d286",
+      "registration": "shared-prefix-signal/training-registration.json",
+      "receipt": "ddb2934a71adbb05b113c085414dfa949ff6b179ac910f3d7205b6f62a66c980",
+      "marker": "shared-prefix-signal/complete.json"
+    },
+    {
+      "script": "service_decision_student.py",
+      "code": "f1c8d9833b0d56932f00359c2f49d9a3c41a4a0cfd255b52fb6a6d54170f0f25",
+      "registration": "service-decision-student/training-registration.json",
+      "receipt": "1d66e500f9b9ddf7ce3a595bc9025e8a176a60909da0c0d5e0a47e941dbc7161",
+      "marker": "service-decision-student/complete.json"
+    },
+    {
+      "script": "refresh_native_training.py",
+      "code": "7c5d390eb04a53939bb93e10e78186979b8a399c4a386d9f2379d6773337fcc6",
+      "registration": "native-archive-256/training-registration.json",
+      "receipt": "2338c17147ed085392265f02e0111dd4d75084e2ca1d621d13d35b4209d92100",
+      "marker": "native-archive-256/complete.json"
+    }
+  ],
+  "rule": "The active coordinator keeps its exclusive file lock. Admit sequential subprocesses after the exact-Adam continuation has finished, at the entry to the distance course. Replay frozen leaders after each phase. Stop immediately for a verified dev target."
+}

@@ -1,0 +1,387 @@
+{
+  "verified_at": "2026-12-12T04:16:06+03:00",
+  "status": "paused",
+  "reason": "Пауза по запросу пользователя. Диспетчер остановлен перед следующей фазой. Последняя фаза сохранила complete.json, в transitions.jsonl есть только begin.",
+  "target_dev": 50,
+  "dev_maps": 100,
+  "stage_maps": 100,
+  "source_audit": {
+    "inventory": "9bb7c48017f78f0fc8d5c0382136e45a561ca18d181c26a9a634ae055a326607",
+    "audit": "a17cdba1bd65ee943cab35d2e95d8af7a882162e5c2de967b2de037dc11f8e35",
+    "snapshots": 650,
+    "branches": 255,
+    "dev": 39,
+    "interruption": {
+      "commands": 45095,
+      "rides": 896,
+      "groups": 224,
+      "updates": 2126
+    },
+    "physical_including_interruption": {
+      "commands": 38095190,
+      "rides": 897044,
+      "updates": 1090264
+    },
+    "dev_episodes": 65000,
+    "stage_episodes": 65000,
+    "scope": "Online physical learning only; auxiliary data collection and preparation are registered separately."
+  },
+  "peak_measurements": [
+    {
+      "folder": "runs/dapo-g16-early-online39-s95002-leader-native-frontier/1024",
+      "weights": "3cd2f707d9e2cc31b965d483bdf2a35c4bff8f82375db105cea161d4f9524e43",
+      "stage": 49,
+      "dev": 39,
+      "dev_commands": 4853,
+      "tape": "cf3cdbd205f141d93107dd8da9c495e42128f1be12c93a29c4577c748200e5de",
+      "shared_with_reference": 39,
+      "replay": "76b5e61d0c9a0cb27b7ff9f46c47176abe8a3b60208f377aad312c80002e5144"
+    },
+    {
+      "folder": "runs/dcpo-g16-early-online39-s95002-leader-native-frontier/1024",
+      "weights": "3cd2f707d9e2cc31b965d483bdf2a35c4bff8f82375db105cea161d4f9524e43",
+      "stage": 49,
+      "dev": 39,
+      "dev_commands": 4853,
+      "tape": "cf3cdbd205f141d93107dd8da9c495e42128f1be12c93a29c4577c748200e5de",
+      "shared_with_reference": 39,
+      "replay": "6e1e7c09b564287bb6e09c6b598b6d584e63495c114f7ae0473906bf74236677"
+    },
+    {
+      "folder": "runs/grpo-g16-early-online39-s95002-leader-native-frontier/1024",
+      "weights": "3cd2f707d9e2cc31b965d483bdf2a35c4bff8f82375db105cea161d4f9524e43",
+      "stage": 49,
+      "dev": 39,
+      "dev_commands": 4853,
+      "tape": "cf3cdbd205f141d93107dd8da9c495e42128f1be12c93a29c4577c748200e5de",
+      "shared_with_reference": 39,
+      "replay": "6fe896906f9304d0e7167a3b533a3d7deb2e71dc45f146ac93d45c17807df4ef"
+    },
+    {
+      "folder": "runs/grpo-g4-route39-gap-close-128-s95002-elite-transfer/1024",
+      "weights": "8488f01a64f60bd6171877dc854b21c6f5a94ed582ced0481805870df7632a6b",
+      "stage": 49,
+      "dev": 39,
+      "dev_commands": 5196,
+      "tape": "d8e56721c4777289c2ce6a7555389d99b6153b690d9c290f67ad37a3a376c557",
+      "shared_with_reference": 36,
+      "replay": "35b62223f80cd13bbbbb0d80c49d660437cd760fb47d1711489952328e386a64"
+    },
+    {
+      "folder": "runs/grpo-g4-side-choice-prior-2048-s95002-elite-transfer/4096",
+      "weights": "3cd2f707d9e2cc31b965d483bdf2a35c4bff8f82375db105cea161d4f9524e43",
+      "stage": 49,
+      "dev": 39,
+      "dev_commands": 4853,
+      "tape": "cf3cdbd205f141d93107dd8da9c495e42128f1be12c93a29c4577c748200e5de",
+      "shared_with_reference": 39,
+      "replay": "0dceca92e761ec4e45011f6d43b5187b4118cff562cb868d7162d2bb576191d9"
+    },
+    {
+      "folder": "runs/gspo-g16-early-online39-s95002-leader-native-frontier/1024",
+      "weights": "3cd2f707d9e2cc31b965d483bdf2a35c4bff8f82375db105cea161d4f9524e43",
+      "stage": 49,
+      "dev": 39,
+      "dev_commands": 4853,
+      "tape": "cf3cdbd205f141d93107dd8da9c495e42128f1be12c93a29c4577c748200e5de",
+      "shared_with_reference": 39,
+      "replay": "681dda97e603fd2361608b6c188551a7f53bf4fb100bd516e443f5bf4ebdb4cb"
+    },
+    {
+      "folder": "runs/gspo-g32-recovery39-fresh-s95002-leader-native-frontier/1024",
+      "weights": "93a285b9c1d2f8ee441b7a9091cd8aabc09a34ab5ace9852413bd92757eacaca",
+      "stage": 49,
+      "dev": 39,
+      "dev_commands": 4956,
+      "tape": "9421264c4f934881705a50cba76cdb89fa5647eb8639f3cd6128da445fd8ae40",
+      "shared_with_reference": 38,
+      "replay": "9c06569d0e90c5a099720e785121b0ff1024196976a503863f1aa214eb9090e2"
+    },
+    {
+      "folder": "runs/gspo-g32-recovery39-fresh-s95002-leader-native-frontier/4096",
+      "weights": "93a285b9c1d2f8ee441b7a9091cd8aabc09a34ab5ace9852413bd92757eacaca",
+      "stage": 49,
+      "dev": 39,
+      "dev_commands": 4956,
+      "tape": "9421264c4f934881705a50cba76cdb89fa5647eb8639f3cd6128da445fd8ae40",
+      "shared_with_reference": 38,
+      "replay": "061257569b3ce64eeaa855506c8da3ba52edfb072012feab9d82cbd8bb2a6e9e"
+    },
+    {
+      "folder": "runs/gspo-g32-recovery39-old-s95002-leader-native-frontier/1024",
+      "weights": "bb49f33944df9b69fb5171f3bf811bcf3e20fe35dddb9a8052234a49c1c01969",
+      "stage": 49,
+      "dev": 39,
+      "dev_commands": 4956,
+      "tape": "9421264c4f934881705a50cba76cdb89fa5647eb8639f3cd6128da445fd8ae40",
+      "shared_with_reference": 38,
+      "replay": "2f8781d9105390cd75b73103b4eeb4140eacdf02d736e00038cad57618e8908c"
+    },
+    {
+      "folder": "runs/gspo-g32-recovery39-old-s95002-leader-native-frontier/4096",
+      "weights": "bb49f33944df9b69fb5171f3bf811bcf3e20fe35dddb9a8052234a49c1c01969",
+      "stage": 49,
+      "dev": 39,
+      "dev_commands": 4956,
+      "tape": "9421264c4f934881705a50cba76cdb89fa5647eb8639f3cd6128da445fd8ae40",
+      "shared_with_reference": 38,
+      "replay": "4028d2eae6d5a8d773b62d564c28812cf1fcec9c211dd4ed0c206fe8d71b090a"
+    },
+    {
+      "folder": "runs/gspo-g32-recovery39-old-s95002-leader-native-frontier/16384",
+      "weights": "c3d465d875bf4a659ee6f0d3c735f7c16d7af74e58625520c00ff105565336f3",
+      "stage": 49,
+      "dev": 39,
+      "dev_commands": 8055,
+      "tape": "cf0446a648de7b450c3835bd27a1e4d85b8a34b371250d6afc8f188c004381ec",
+      "shared_with_reference": 38,
+      "replay": "9d6b1ddb8e8fb160fa0d820027161b4c90cce6a79fd779cc86b277d28110a6b0"
+    },
+    {
+      "folder": "runs/llds-g16-early-online39-s95002-leader-native-frontier/1024",
+      "weights": "2a264fa7385b860df002ed2c5055ed7d5b2a64c7e2ba0781a108b1a267ff5543",
+      "stage": 49,
+      "dev": 39,
+      "dev_commands": 4853,
+      "tape": "cf3cdbd205f141d93107dd8da9c495e42128f1be12c93a29c4577c748200e5de",
+      "shared_with_reference": 39,
+      "replay": "b8c80fb379ee7b3d9f436cedab634f6ea72b153f413ed0d1eeeabd3d65fdba8e"
+    },
+    {
+      "folder": "runs/sapo-g16-early-online39-s95002-leader-native-frontier/1024",
+      "weights": "3cd2f707d9e2cc31b965d483bdf2a35c4bff8f82375db105cea161d4f9524e43",
+      "stage": 49,
+      "dev": 39,
+      "dev_commands": 4853,
+      "tape": "cf3cdbd205f141d93107dd8da9c495e42128f1be12c93a29c4577c748200e5de",
+      "shared_with_reference": 39,
+      "replay": "350ef3dd4ed088a15703aadf72704e1ae72d66094a2a40c5881bb723d40fc724"
+    }
+  ],
+  "distinct_peak_success_sets": 4,
+  "reference": "runs/grpo-g4-side-choice-prior-2048-s95002-elite-transfer/4096",
+  "reference_weights": "3cd2f707d9e2cc31b965d483bdf2a35c4bff8f82375db105cea161d4f9524e43",
+  "last_measurement": {
+    "time": "2026-12-12T01:12:09.972055+00:00",
+    "folder": "runs/grpo-g4-route39-gap-uniform-128-s95002-elite-transfer/16384",
+    "event": "measured",
+    "dev": 32,
+    "stage": 51,
+    "skills": [
+      9,
+      16,
+      12,
+      10,
+      1,
+      3
+    ],
+    "bumps": 0.16869881710646042,
+    "dev_status": {
+      "EMPTY": 37,
+      "BROKEN": 31,
+      "SUCCESS": 32
+    },
+    "weights": "2ae9d0d67e86f4fb7e71e698a2f50e6b96f2042cb25016da5cfca74522d90ae7",
+    "config": {
+      "method": "grpo",
+      "group": 4,
+      "origin": "route39-gap-uniform-128",
+      "course": "elite-transfer",
+      "seed": 95002,
+      "budget": 16384,
+      "starts_per_batch": 16,
+      "learning_rate": 2.5e-05,
+      "family_bank": "de3662ad388af196c493e6ebf2e8d51c5e0527d5ee32081e6e5ae178ef6b73e5",
+      "selection_file": "uniform-diagnostic.json",
+      "selection_sha": "65f433708c17829de012ba6969bd81d618cd9ef1c4ccf897de3bd43c9347d9c4",
+      "source_weights": "6015abba14d13ffee527f8aa238a9c9da4fc130cad1c7f8173c34584cf63c5d4"
+    },
+    "commands": 16455,
+    "updates": 310,
+    "groups": 155,
+    "elapsed": 41.58,
+    "initial_dev": 38
+  },
+  "last_phase": "route39-training/complete.json",
+  "final_route_branches": {
+    "route39-ce-uniform-32": {
+      "state": "runs/grpo-g4-route39-ce-uniform-32-s95002-elite-transfer/state.pt",
+      "sha256": "1c49caf8ff7e6ee6356c269c5c1f8a4326caa28c15be9c3cebe2d4f63710da59",
+      "weights": "6546b2c81135df14126584ce38985e6223d48b5ad648128bd7ac91d8c7ed0af0",
+      "dev": 33,
+      "stage": 49
+    },
+    "route39-ce-close-512": {
+      "state": "runs/grpo-g4-route39-ce-close-512-s95002-elite-transfer/state.pt",
+      "sha256": "b46d42e399134fc540521aae96c5b6c3132c9357a4fd2dc6f1a1346955e80abf",
+      "weights": "b15b049c975b9306126cf0449cf0dca9f69d6fbf15a81a6b33623a630d3ddc2a",
+      "dev": 29,
+      "stage": 49
+    },
+    "route39-gap-uniform-512": {
+      "state": "runs/grpo-g4-route39-gap-uniform-512-s95002-elite-transfer/state.pt",
+      "sha256": "3c601712d2c03cb869ef0b25a16a1d1ebbfda15ed15d3c6d0943798c27dc4acd",
+      "weights": "c5336c52f41509d6b190b1cea8f7e9be1df60e2808d5d295519af1079ca71250",
+      "dev": 31,
+      "stage": 50
+    },
+    "route39-gap-close-128": {
+      "state": "runs/grpo-g4-route39-gap-close-128-s95002-elite-transfer/state.pt",
+      "sha256": "b4df0c8af075e90b2753d1d37913111b244dd909d21ed513399ad83ad32eb407",
+      "weights": "8f6de9f5334d0d82d52a66557a4747fad834d09076f72da5cf68c8dfc5227e11",
+      "dev": 34,
+      "stage": 49
+    },
+    "route39-gap-uniform-128": {
+      "state": "runs/grpo-g4-route39-gap-uniform-128-s95002-elite-transfer/state.pt",
+      "sha256": "3cb5fb33e87f79e26a7c91e74a28c8ecfaea4fd0e888e5299b310b8af91984e7",
+      "weights": "2ae9d0d67e86f4fb7e71e698a2f50e6b96f2042cb25016da5cfca74522d90ae7",
+      "dev": 32,
+      "stage": 51
+    }
+  },
+  "route39_peak_training": {
+    "rides": 60,
+    "wins": 52,
+    "mean": 0.8515303427429796,
+    "varying": 10,
+    "mixed": 7
+  },
+  "locks_verified_free": 213,
+  "queue": {
+    "total": 71,
+    "closed": 52,
+    "remaining": 19,
+    "next_index_one_based": 47,
+    "pending": [
+      [
+        "Продолжение подготовки 38 и повтор цикла из онлайн-весов 39",
+        "leader39-retention/complete.json",
+        "leader39_retention.py"
+      ],
+      [
+        "Вес длины среди успешных поездок в GRPO",
+        "length-scale-grpo/complete.json",
+        "length_scale_grpo.py"
+      ],
+      [
+        "GRPO на одинаковых поездках с одной или десяти карт за обновление",
+        "cohort39/complete.json",
+        "cohort39_training.py"
+      ],
+      [
+        "Перенос проверенных сервисных и общих весов",
+        "service-source-transfer/complete.json",
+        "service_source_transfer.py"
+      ],
+      [
+        "Повтор 22 новых финишей на исходных учебных картах",
+        "remaining-native-training/complete.json",
+        "remaining_native_training.py"
+      ],
+      [
+        "Исходные финиши после прямого и обратного сбора",
+        "reverse-native-expansion/complete.json",
+        "reverse_native_training.py"
+      ],
+      [
+        "Первый доступный переход курса на дальние цели",
+        "distance-after-gate/complete.json",
+        "distance_after_gate.py"
+      ],
+      [
+        "Ранняя передача управления на исходных поездках",
+        "release-curriculum/complete.json",
+        "release_curriculum.py"
+      ],
+      [
+        "Шаг Adam при точно нулевом градиенте",
+        "flat-adam/complete.json",
+        "flat_adam_training.py"
+      ],
+      [
+        "Обучаемые доли трёх источников весов",
+        "learn-source-weights/complete.json",
+        "learn_source_weights.py"
+      ],
+      [
+        "Сервисные объезды при подготовке начальных весов",
+        "service-positive-preparation/complete.json",
+        "service_positive_preparation.py"
+      ],
+      [
+        "Подготовка на дальних и ближних финишах",
+        "long-achieved-preparation/complete.json",
+        "long_achieved_preparation_study.py"
+      ],
+      [
+        "Непротиворечивые учебные действия",
+        "trace-loops/complete.json",
+        "trace_clean_training.py"
+      ],
+      [
+        "Одна и несколько собственных удачных поездок",
+        "repeated-rides/complete.json",
+        "repeated_ride_training.py"
+      ],
+      [
+        "Перенос оценок ориентаций в одну сеть",
+        "consensus-student/complete.json",
+        "consensus_student.py"
+      ],
+      [
+        "Выход из повтора при первом наблюдении",
+        "first-visit-student/complete.json",
+        "first_visit_student.py"
+      ],
+      [
+        "Новые исходные карты и обратное направление",
+        "iterated-native/complete.json",
+        "iterated_native.py"
+      ],
+      [
+        "Доля поворотов в исходных поездках",
+        "turn-sampling/complete.json",
+        "turn_sampling.py"
+      ],
+      [
+        "Длительный онлайн-GRPO с повторением действий",
+        "online-positive-replay/complete.json",
+        "online_positive_replay.py"
+      ]
+    ]
+  },
+  "next_step": {
+    "script": "leader39_retention.py",
+    "continued38": {
+      "state": "side-passage-student/prior/models/warm/state.pt",
+      "sha256": "dcc519900eb805f1f8e667de9f8020b21b07dbbc89fb0bc510b1e2259345239d",
+      "weights": "740149c9a5de8a6ea3e34fbe9403f3724324c5fda981866391401f83badeeae3",
+      "dev": 38,
+      "stage": 49
+    },
+    "previous_prep_updates": 2048,
+    "planned_cumulative_updates": [
+      4096,
+      8192
+    ],
+    "seed": 95002,
+    "device": "cuda",
+    "first_run_not_started": true
+  },
+  "sha256": {
+    "phase-roster.json": "c4ed9560eb252be0648d1b3e9bc6b6daea3744495fadb06fc0cdb5b19188eae8",
+    "resume_program.py": "0d73b238959eb2ab7a1cd4a01573245e2356f4ce68b6eaaebaa4195c0dc9f5b4",
+    "leader39_retention.py": "03d19503f4251566c8d0a1c5c2ab422dcd90caa9e74b345136193b98150fc665",
+    "route39-training/complete.json": "1b0f24b46e692fb99a3fb55090f340f79a33f49fbda988db6c1d41ddad7d4b01",
+    "route39-training/online39.json": "1b5b8e231e589380afb94a5d6942de6b75d74f4cc7e1dd733ee08f5a6dca1593",
+    "leader39-retention/registration.json": "404f5ab519681b2a2cb3a4efe8bb068fcf19763e1a08fe47ca6a6f71a49b59e5",
+    "leader39-retention/check.json": "b770e272545b6af994899397855e52a9e0e29491a5bcc66e7bdb4a5ff654d387",
+    "leader39-choice-student/complete.json": "4f6923759a9ee8304108caa45c406cf30ef7f1230001d25c9b29c0440251fdc0",
+    "through-route39-training/receipt.json": "d1d2a61e9c8100221b779cc44d68b15a1aa007b86e6455707a41c56b826e0002",
+    "cohort39/data.json": "fe19ab317cbc698c6906d059a7a355275d4a783134c96095ec3100089ef25afe",
+    "choice39-attribution/result.json": "41e2951f009c4fc2689c5d0af33fe587d87ead92b3bbcd25fb8000313653388d",
+    "early39-forks/result.json": "1d1a1fcab82cc82153f211f322c944deb7ca175fd6b35e9cb366d920e12fb4e5",
+    "route39-free/result.json": "b939e6bb4b33f632272f1b53be5a2be78e223f9f1455452f23f3a8dc105c5b71"
+  }
+}

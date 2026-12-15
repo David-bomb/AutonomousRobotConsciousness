@@ -1,0 +1,462 @@
+{
+  "held_sign": {
+    "eligible": 21227,
+    "finite_signs": 42019,
+    "prior": 0.19882275478556918,
+    "conditional": 0.20132116849919712,
+    "improvement": -0.0024984137136279394,
+    "prior_acc": 0.93588614674314,
+    "conditional_acc": 0.8483781146624146,
+    "mask_cover": 0.9720167710934188,
+    "pair_cover": 1.0,
+    "mean_hypotheses": 9.962689028124558,
+    "different_distribution": 9839,
+    "different_command": 0
+  },
+  "held_by_kind": {
+    "F": {
+      "prior": 0.1660689568390459,
+      "conditional": 0.1648368519648261
+    },
+    "R": {
+      "prior": 0.23215057377442427,
+      "conditional": 0.2384448846366908
+    }
+  },
+  "held_macro_gain": -0.001016823994607607,
+  "behavior": {
+    "calibration_temperatures": [
+      0.5,
+      1.0,
+      2.0
+    ],
+    "calibration_nll": [
+      0.5875324010848999,
+      0.5219519138336182,
+      0.6492211818695068
+    ],
+    "temperature": 1.0,
+    "held_commands": 11675,
+    "held_command_accuracy": 0.5720770955085754,
+    "held_command_nll": 0.9615305662155151,
+    "weights_sha256": "222772eb352368f360b977cff304b358fcc927362e185b8f04e5d9968566b0d0"
+  },
+  "selection": {
+    "batch": 8,
+    "score": 1,
+    "successful_steps": 49,
+    "weight_sha256": "ebe4c9133401d791e22bd4490ca13af8884a2f6bbc3eac467bd9d4aae60d33a8"
+  },
+  "physical": {
+    "g05": {
+      "maps": 100,
+      "successful_steps": 4159,
+      "lost": 0,
+      "BROKEN": 13,
+      "SUCCESS": 63,
+      "different": 0,
+      "LIMIT": 1,
+      "EMPTY": 23,
+      "wins": 63,
+      "reward_sum": 56.638999999999996,
+      "gained": 0
+    },
+    "prior": {
+      "maps": 100,
+      "successful_steps": 49,
+      "lost": 62,
+      "BROKEN": 45,
+      "SUCCESS": 1,
+      "different": 90,
+      "LIMIT": 5,
+      "EMPTY": 49,
+      "wins": 1,
+      "reward_sum": -4.970000000000001,
+      "gained": 0
+    },
+    "conditional": {
+      "maps": 100,
+      "successful_steps": 49,
+      "lost": 62,
+      "BROKEN": 45,
+      "SUCCESS": 1,
+      "different": 90,
+      "LIMIT": 5,
+      "EMPTY": 49,
+      "wins": 1,
+      "reward_sum": -4.970000000000001,
+      "gained": 0
+    },
+    "rl-08": {
+      "successful_steps": 49,
+      "LIMIT": 5,
+      "gained": 0,
+      "maps": 100,
+      "EMPTY": 49,
+      "different": 90,
+      "wins": 1,
+      "lost": 62,
+      "SUCCESS": 1,
+      "reward_sum": -4.970000000000001,
+      "BROKEN": 45
+    }
+  },
+  "families": {
+    "terraces": {
+      "g05": 6,
+      "prior": 0,
+      "conditional": 0,
+      "rl-08": 0
+    },
+    "chambers": {
+      "g05": 6,
+      "prior": 0,
+      "conditional": 0,
+      "rl-08": 0
+    },
+    "trees": {
+      "g05": 4,
+      "prior": 0,
+      "conditional": 0,
+      "rl-08": 0
+    },
+    "caverns": {
+      "g05": 10,
+      "prior": 0,
+      "conditional": 0,
+      "rl-08": 0
+    },
+    "hubs": {
+      "g05": 7,
+      "prior": 0,
+      "conditional": 0,
+      "rl-08": 0
+    },
+    "estuaries": {
+      "g05": 8,
+      "prior": 0,
+      "conditional": 0,
+      "rl-08": 0
+    },
+    "rings": {
+      "g05": 6,
+      "prior": 1,
+      "conditional": 1,
+      "rl-08": 1
+    },
+    "baffles": {
+      "g05": 6,
+      "prior": 0,
+      "conditional": 0,
+      "rl-08": 0
+    },
+    "islands": {
+      "g05": 6,
+      "prior": 0,
+      "conditional": 0,
+      "rl-08": 0
+    },
+    "mazes": {
+      "g05": 4,
+      "prior": 0,
+      "conditional": 0,
+      "rl-08": 0
+    }
+  },
+  "choice_effect": {
+    "maps": 100,
+    "successful_steps": 49,
+    "lost": 0,
+    "BROKEN": 45,
+    "SUCCESS": 1,
+    "different": 0,
+    "LIMIT": 5,
+    "EMPTY": 49,
+    "wins": 1,
+    "reward_sum": -4.970000000000001,
+    "gained": 0
+  },
+  "changed_finish": [],
+  "transfer": {
+    "prior": {
+      "all": {
+        "eligible": 29985,
+        "finite_signs": 59554,
+        "prior": 0.0297740985772025,
+        "conditional": 0.029856784955768153,
+        "improvement": -8.2686378565653e-05,
+        "prior_acc": 0.9722940524565941,
+        "conditional_acc": 0.9722940524565941,
+        "mask_cover": 0.9971652492913123,
+        "pair_cover": 1.0,
+        "mean_hypotheses": 4.8364182091045524,
+        "different_distribution": 2308,
+        "different_command": 0
+      },
+      "prev_equal": {
+        "eligible": 12652,
+        "finite_signs": 24893,
+        "prior": 0.05328137762958835,
+        "conditional": 0.053459462508662764,
+        "improvement": -0.00017808487907441245,
+        "prior_acc": 0.9444823846061142,
+        "conditional_acc": 0.9516329891937493,
+        "mask_cover": 0.99359785014227,
+        "pair_cover": 1.0,
+        "mean_hypotheses": 5.460164400885236,
+        "different_distribution": 1726,
+        "different_command": 0
+      },
+      "no_prior_override": {
+        "eligible": 481,
+        "finite_signs": 888,
+        "prior": 0.4314939939939962,
+        "conditional": 0.4320280914392694,
+        "improvement": -0.0005340974452732183,
+        "prior_acc": 0.4346846846846847,
+        "conditional_acc": 0.6452702702702703,
+        "mask_cover": 0.9397089397089398,
+        "pair_cover": 1.0,
+        "mean_hypotheses": 17.904365904365903,
+        "different_distribution": 401,
+        "different_command": 0
+      },
+      "any_prior_override": {
+        "eligible": 29504,
+        "finite_signs": 58666,
+        "prior": 0.023693451061944173,
+        "conditional": 0.023769304640809927,
+        "improvement": -7.585357886575467e-05,
+        "prior_acc": 0.9804315958135887,
+        "conditional_acc": 0.9772440595915862,
+        "mask_cover": 0.9981019522776573,
+        "pair_cover": 1.0,
+        "mean_hypotheses": 4.623373101952278,
+        "different_distribution": 1907,
+        "different_command": 0
+      },
+      "prev_different": {
+        "eligible": 17333,
+        "finite_signs": 34661,
+        "prior": 0.012891530346306693,
+        "conditional": 0.012905702981093512,
+        "improvement": -1.4172634786818392e-05,
+        "prior_acc": 0.9922679668792014,
+        "conditional_acc": 0.9871325120452381,
+        "mask_cover": 0.9997692263312756,
+        "pair_cover": 1.0,
+        "mean_hypotheses": 4.381122713898344,
+        "different_distribution": 582,
+        "different_command": 0
+      }
+    },
+    "conditional": {
+      "all": {
+        "eligible": 29985,
+        "finite_signs": 59554,
+        "prior": 0.0297740985772025,
+        "conditional": 0.029856784955768153,
+        "improvement": -8.2686378565653e-05,
+        "prior_acc": 0.9722940524565941,
+        "conditional_acc": 0.9722940524565941,
+        "mask_cover": 0.9971652492913123,
+        "pair_cover": 1.0,
+        "mean_hypotheses": 4.8364182091045524,
+        "different_distribution": 2308,
+        "different_command": 0
+      },
+      "prev_equal": {
+        "eligible": 12652,
+        "finite_signs": 24893,
+        "prior": 0.05328137762958835,
+        "conditional": 0.053459462508662764,
+        "improvement": -0.00017808487907441245,
+        "prior_acc": 0.9444823846061142,
+        "conditional_acc": 0.9516329891937493,
+        "mask_cover": 0.99359785014227,
+        "pair_cover": 1.0,
+        "mean_hypotheses": 5.460164400885236,
+        "different_distribution": 1726,
+        "different_command": 0
+      },
+      "no_prior_override": {
+        "eligible": 481,
+        "finite_signs": 888,
+        "prior": 0.4314939939939962,
+        "conditional": 0.4320280914392694,
+        "improvement": -0.0005340974452732183,
+        "prior_acc": 0.4346846846846847,
+        "conditional_acc": 0.6452702702702703,
+        "mask_cover": 0.9397089397089398,
+        "pair_cover": 1.0,
+        "mean_hypotheses": 17.904365904365903,
+        "different_distribution": 401,
+        "different_command": 0
+      },
+      "any_prior_override": {
+        "eligible": 29504,
+        "finite_signs": 58666,
+        "prior": 0.023693451061944173,
+        "conditional": 0.023769304640809927,
+        "improvement": -7.585357886575467e-05,
+        "prior_acc": 0.9804315958135887,
+        "conditional_acc": 0.9772440595915862,
+        "mask_cover": 0.9981019522776573,
+        "pair_cover": 1.0,
+        "mean_hypotheses": 4.623373101952278,
+        "different_distribution": 1907,
+        "different_command": 0
+      },
+      "prev_different": {
+        "eligible": 17333,
+        "finite_signs": 34661,
+        "prior": 0.012891530346306693,
+        "conditional": 0.012905702981093512,
+        "improvement": -1.4172634786818392e-05,
+        "prior_acc": 0.9922679668792014,
+        "conditional_acc": 0.9871325120452381,
+        "mask_cover": 0.9997692263312756,
+        "pair_cover": 1.0,
+        "mean_hypotheses": 4.381122713898344,
+        "different_distribution": 582,
+        "different_command": 0
+      }
+    },
+    "rl-08": {
+      "all": {
+        "eligible": 29985,
+        "finite_signs": 59554,
+        "prior": 0.0297740985772025,
+        "conditional": 0.029856784955768153,
+        "improvement": -8.2686378565653e-05,
+        "prior_acc": 0.9722940524565941,
+        "conditional_acc": 0.9722940524565941,
+        "mask_cover": 0.9971652492913123,
+        "pair_cover": 1.0,
+        "mean_hypotheses": 4.8364182091045524,
+        "different_distribution": 2308,
+        "different_command": 0
+      },
+      "prev_equal": {
+        "eligible": 12652,
+        "finite_signs": 24893,
+        "prior": 0.05328137762958835,
+        "conditional": 0.053459462508662764,
+        "improvement": -0.00017808487907441245,
+        "prior_acc": 0.9444823846061142,
+        "conditional_acc": 0.9516329891937493,
+        "mask_cover": 0.99359785014227,
+        "pair_cover": 1.0,
+        "mean_hypotheses": 5.460164400885236,
+        "different_distribution": 1726,
+        "different_command": 0
+      },
+      "no_prior_override": {
+        "eligible": 481,
+        "finite_signs": 888,
+        "prior": 0.4314939939939962,
+        "conditional": 0.4320280914392694,
+        "improvement": -0.0005340974452732183,
+        "prior_acc": 0.4346846846846847,
+        "conditional_acc": 0.6452702702702703,
+        "mask_cover": 0.9397089397089398,
+        "pair_cover": 1.0,
+        "mean_hypotheses": 17.904365904365903,
+        "different_distribution": 401,
+        "different_command": 0
+      },
+      "any_prior_override": {
+        "eligible": 29504,
+        "finite_signs": 58666,
+        "prior": 0.023693451061944173,
+        "conditional": 0.023769304640809927,
+        "improvement": -7.585357886575467e-05,
+        "prior_acc": 0.9804315958135887,
+        "conditional_acc": 0.9772440595915862,
+        "mask_cover": 0.9981019522776573,
+        "pair_cover": 1.0,
+        "mean_hypotheses": 4.623373101952278,
+        "different_distribution": 1907,
+        "different_command": 0
+      },
+      "prev_different": {
+        "eligible": 17333,
+        "finite_signs": 34661,
+        "prior": 0.012891530346306693,
+        "conditional": 0.012905702981093512,
+        "improvement": -1.4172634786818392e-05,
+        "prior_acc": 0.9922679668792014,
+        "conditional_acc": 0.9871325120452381,
+        "mask_cover": 0.9997692263312756,
+        "pair_cover": 1.0,
+        "mean_hypotheses": 4.381122713898344,
+        "different_distribution": 582,
+        "different_command": 0
+      }
+    }
+  },
+  "snapshots_vs_initial": {
+    "8": {
+      "successful_steps": 49,
+      "LIMIT": 5,
+      "gained": 0,
+      "maps": 100,
+      "EMPTY": 49,
+      "different": 0,
+      "wins": 1,
+      "lost": 0,
+      "SUCCESS": 1,
+      "reward_sum": -4.970000000000001,
+      "BROKEN": 45
+    },
+    "16": {
+      "successful_steps": 49,
+      "LIMIT": 5,
+      "gained": 0,
+      "maps": 100,
+      "EMPTY": 49,
+      "different": 0,
+      "wins": 1,
+      "lost": 0,
+      "SUCCESS": 1,
+      "reward_sum": -4.970000000000001,
+      "BROKEN": 45
+    },
+    "24": {
+      "successful_steps": 49,
+      "LIMIT": 5,
+      "gained": 0,
+      "maps": 100,
+      "EMPTY": 49,
+      "different": 0,
+      "wins": 1,
+      "lost": 0,
+      "SUCCESS": 1,
+      "reward_sum": -4.970000000000001,
+      "BROKEN": 45
+    }
+  },
+  "training": {
+    "episodes": 192,
+    "commands": 16224,
+    "wins": 38,
+    "control_wins": 2,
+    "nonzero_advantages": 80,
+    "peak_reserved": 69206016,
+    "pilot": {
+      "batch": 1,
+      "gradient_norm": 8.61427116394043,
+      "weight_delta": 0.004000000189989805,
+      "probability_delta": 0.01807314157485962,
+      "probe": {
+        "name": "e20-t01-train-hubs-797",
+        "t": 98,
+        "action": 1,
+        "p_before": 0.1933213621377945,
+        "p_after": 0.2113945037126541
+      },
+      "device": "cuda:0",
+      "peak_reserved": 69206016
+    }
+  }
+}

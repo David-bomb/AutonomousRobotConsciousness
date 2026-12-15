@@ -1,0 +1,84 @@
+# These simulator and policy inputs are hashed in the RL experiment registrations.
+maze/__init__.py text eol=lf
+maze/environment.py text eol=lf
+maze/grid.py text eol=lf
+maze/interface.py text eol=lf
+maze/levels.py text eol=lf
+maze/memory.py text eol=lf
+RL_exps_prev/results/E-0016/critical_policy.py text eol=lf
+RL_exps_prev/results/E-0016/data/dev.jsonl text eol=lf
+RL_exps_prev/results/E-0016/policy.py text eol=lf
+RL_exps_prev/results/E-0016/rich_policy.py text eol=lf
+RL_exps_prev/results/E-0016/prev-two/adapter.py text eol=lf
+RL_exps_prev/results/E-0016/prev-two/cautious_policy.py text eol=lf
+RL_exps_prev/results/E-0016/prev-two/early_policy.py text eol=lf
+RL_exps_prev/results/E-0016/sequence/alt_model.py text eol=lf
+RL_exps_prev/results/E-0016/sequence/model.py text eol=lf
+RL_exps_prev/results/E-0016/sequence/belief/features.py text eol=lf
+RL_exps_prev/results/E-0016/sequence/belief/itineraries.py text eol=lf
+RL_exps_prev/results/E-0016/sequence/belief/joint_model.py text eol=lf
+RL_exps_prev/results/E-0016/sequence/belief/safety_net.py text eol=lf
+results/E-0017/dev-bank/dev.jsonl text eol=lf
+
+# These E-0103 inputs have byte-level checksums, including line endings.
+results/E-0018/audit/audit_splits.py text eol=lf
+results/E-0018/policy.py text eol=lf
+results/E-0018/data/dev.jsonl text eol=lf
+results/E-0093/data/train.jsonl text eol=lf
+results/E-0094/episodes.py text eol=lf
+results/E-0094/policy_impl.py text eol=lf
+results/E-0095/data/train.jsonl text eol=lf
+results/E-0095/data/stage.jsonl text eol=lf
+results/E-0095/common.py text eol=lf
+results/E-0095/learning.py text eol=lf
+results/E-0095/runtime.py text eol=lf
+results/E-0095/series.py text eol=lf
+results/E-0095/historical/*.py text eol=lf
+results/E-0096/compare.py text eol=lf
+results/E-0096/historical_replay.py text eol=lf
+results/E-0096/open_field.py text eol=lf
+results/E-0096/registration.json text eol=crlf
+results/E-0096/replay-revision.json text eol=lf
+results/E-0097/log_sarsa.py text eol=lf
+results/E-0097/registration.json text eol=crlf
+results/E-0098/study.py text eol=lf
+results/E-0098/registration.json text eol=crlf
+results/E-0098/replay-revision.json text eol=crlf
+results/E-0099/sampling.py text eol=lf
+results/E-0099/run.py text eol=lf
+results/E-0099/registration.json text eol=crlf
+results/E-0099/replay-revision.json text eol=crlf
+results/E-0100/open_stage.py text eol=lf
+results/E-0101/alternatives.py text eol=lf
+results/E-0101/course.py text eol=lf
+results/E-0101/families.py text eol=lf
+results/E-0101/route_length.py text eol=lf
+results/E-0101/grpo-mixed-low/b*/plan.json text eol=crlf
+results/E-0101/grpo-mixed-low/b*/short-maps.json text eol=crlf
+results/E-0101/grpo-mixed-low/b001-s0-n110-r0/short-maps.json text eol=lf
+results/E-0101/grpo-adaptive-distance/b*/plan.json text eol=crlf
+results/E-0101/grpo-adaptive-distance/b*/*-maps.json text eol=crlf
+results/E-0102/compare.py text eol=lf
+results/E-0102/paired_curriculum.py text eol=lf
+results/E-0102/registration.json text eol=crlf
+results/E-0102/source-revision.json text eol=lf
+results/E-0102/source-revision-v2.json text eol=crlf
+
+# Preserve the checksums of the December 15 review and the archived journal sections.
+results/E-0095/decision-recheck.json text eol=lf
+results/E-0096/seed-revision.json text eol=lf
+results/E-0098/seed-audit.json text eol=lf
+results/E-0102/short-navigation-audit.json text eol=lf
+results/E-0102/source-revision-v3.json text eol=lf
+docs/experiments/E-0103-journal-20261214.md text eol=lf
+docs/experiments/E-0103-journal-20261215.md text eol=lf
+
+# The frozen series mixes LF and CRLF even within the same extension.
+results/E-0103/** -text whitespace=cr-at-eol
+results/E-0103/**/*.md text eol=lf
+
+# Keep generated measurements collapsed in GitHub diffs.
+results/E-0103/**/*.json linguist-generated=true
+results/E-0103/**/*.jsonl linguist-generated=true
+results/E-0103/**/*.pt binary linguist-generated=true
+docs/experiments/E-0103-blocks.md linguist-generated=true

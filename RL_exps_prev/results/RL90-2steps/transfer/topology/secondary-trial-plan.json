@@ -1,0 +1,48 @@
+{
+  "families": [
+    "familyPlan",
+    "familyStrong",
+    "sitePlan",
+    "siteWitness",
+    "siteFuel",
+    "siteEarly",
+    "siteStrong",
+    "probeBase",
+    "probeRisk",
+    "probeAdapt",
+    "probePlan",
+    "probePlanRisk",
+    "probePlanAdapt"
+  ],
+  "matched_ablations": [
+    [
+      "probeBase",
+      "probeRisk",
+      "probeAdapt"
+    ],
+    [
+      "probePlan",
+      "probePlanRisk",
+      "probePlanAdapt"
+    ]
+  ],
+  "original_reserved": {
+    "offset": 24,
+    "count": 80,
+    "controls": [
+      "control",
+      "jointPlan"
+    ]
+  },
+  "ranking": "terminal successes, then both services, then fewer altered actions. Keep strongest positive candidate per family; compare with primary frozen jointPlan on new sequence block offset 50. First two sequence blocks remain solely primary confirmation. Select final trained candidate on whole training evidence, freeze before dev; do not use dev for new choices.",
+  "files": {
+    "family.dll": "96e9dcc15f5b1f3e450015be206caa6a491ca855b7b2801c3876c8788166ca82",
+    "station.dll": "d959ed7632202e86857afc5bdeed966e1531d5180b1670b849f19e19a42bad30",
+    "probe.dll": "e6b5973a6d53cda8bf0b8fa1d9afe7543f5634e92ac88fb0792638f472d6d7a4",
+    "joint.dll": "c8f61dc9da0103a3078ef7ad5c21488547589efdd0be707b88dd1c80debbe5f5",
+    "station.npz": "ee963314f9d34868b8aa4d5b0f02c551a8d76918831eacabf60a8555b1cf1efd",
+    "maps.bin": "da0bdeab3cbc2dc0dd4b5f3ea0a50a6346f6dc0f88ddb3506d5935c1690f1d6d",
+    "topology.py": "2e41d3d02a668828c3db0bc38e5c509d77d7d71f562c44f28e02838c9b0ee5fe",
+    "station_model.py": "4d4fa01fb2b43475d9c910b427dfb4a972857e810cc5317442d48bfc26b26faa"
+  }
+}

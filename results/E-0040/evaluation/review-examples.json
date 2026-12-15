@@ -1,0 +1,108 @@
+{
+  "common_completion": {
+    "rows": [
+      "A.?F.R",
+      ".##...",
+      "...B.."
+    ],
+    "start": [
+      0,
+      0
+    ],
+    "possible_reading_pairs": [
+      [
+        7,
+        7
+      ],
+      [
+        3,
+        5
+      ]
+    ],
+    "individually_possible_but_jointly_impossible": [
+      3,
+      7
+    ]
+  },
+  "nearest_tie_and_unreachable": {
+    "rows": [
+      "F.A.F",
+      "#####",
+      "R...B"
+    ],
+    "start": [
+      2,
+      0
+    ],
+    "expected": {
+      "F": {
+        "distance": 2,
+        "first": {
+          "3": 1,
+          "1": 1
+        }
+      },
+      "R": {
+        "distance": null,
+        "first": {}
+      }
+    }
+  },
+  "at_service": {
+    "rows": [
+      "F.A.R"
+    ],
+    "start": [
+      0,
+      0
+    ],
+    "expected": {
+      "F": {
+        "distance": 0,
+        "first": {
+          "start": 1
+        }
+      },
+      "R": {
+        "distance": 4,
+        "first": {
+          "1": 1
+        }
+      }
+    }
+  },
+  "diagonal_support": {
+    "rows": [
+      "A#",
+      "?F"
+    ],
+    "start": [
+      0,
+      0
+    ],
+    "expected": [
+      {
+        "F": {
+          "distance": null,
+          "first": {}
+        },
+        "R": {
+          "distance": null,
+          "first": {}
+        }
+      },
+      {
+        "F": {
+          "distance": 2,
+          "first": {
+            "2": 1
+          }
+        },
+        "R": {
+          "distance": null,
+          "first": {}
+        }
+      }
+    ]
+  }
+}

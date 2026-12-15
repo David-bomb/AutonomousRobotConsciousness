@@ -1,0 +1,35 @@
+{
+  "driver": "cd2fd214fef8b42209481a542db7723f98746c973318dbc1f74d5b756f06c708",
+  "mix": "df24a878cb29df537707f51c57af12cdde52834ad56ac9d90c4ca641f1733382",
+  "sources": {
+    "ancestor": "runs/grpo-g4-own-achieved-more-s95002-achieved-elite-transfer/65536",
+    "service": "runs/grpo-g4-goal-count-all-extra-s95002-elite-transfer/65536",
+    "broad": "runs/grpo-g4-suffix-policy-hard-s95002-elite-transfer/4096"
+  },
+  "weights": {
+    "ancestor": "ef553989adad6bc49eab7bdd51a97afaa8a98441559c5373a734d5df33ffac3a",
+    "service": "dd6a04f3f3bbb3391fdc361b84ed7b33af6751aefb41aca9075b3d604f375d9c",
+    "broad": "3dbe88f31cc512cb38f5da7ccb2872481c4ebdaf096a02cdbcd94420aa6085e2"
+  },
+  "fixed": "1edbc087ddc98ff4de401ab661c15c55a2ccc68df2a7e23d0369fd440ea11840",
+  "data": "62fd9969681f4d47654ae2427bab5d9f71fd4153d13792d2fc5a0cd7455897f0",
+  "bank": "de3662ad388af196c493e6ebf2e8d51c5e0527d5ee32081e6e5ae178ef6b73e5",
+  "held": "033e92c2cefa4f36802817ad3cfc635c9e06013792171f91ca8f035761077f4b",
+  "seed": 95002,
+  "device": "cuda",
+  "prep": [
+    32,
+    128,
+    512,
+    2048
+  ],
+  "online": [
+    4096,
+    16384,
+    65536,
+    131072
+  ],
+  "lr": 0.02,
+  "batch": 96,
+  "design": "Start exactly at the independently replayed equal mixture of the three named online policies. Freeze each source tensor. Learn only two independent softmax logits globally or two for each of the three existing modules (all convolutions, hidden affine, output affine). The third logit is fixed at zero. Xavier weights or expert actions are not used. Single loss is native return-weighted action cross-entropy at temperature .25, on the same original 428-map successful native archive with all eight valid orientations. Use identical 96-example draws by family, parent, orientation and time in both arms. Adam lr .02 on mixing coefficients only. Export ordinary single Navigator at 32/128/512/2048 updates; holdout native40, d32, d16, then lower preparation budget chooses each nominee. Freeze before dev. Transfer each to standard G4/16-start GRPO on the same released course and seed as the fixed mean. Compare both to that exact fixed-mean control through 65536; extend the best and the fixed mean through 131072. If new net >34 and beats fixed at matched budget, repeat both from saved initializers on the second seed. All return counts are genuine native rides."
+}

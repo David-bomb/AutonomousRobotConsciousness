@@ -1,0 +1,76 @@
+{
+  "driver": "f49f74b52227ea3b47eae362abe070fc7cd9b4abf62bf2d9d0e7de09722e5ca7",
+  "device": "cuda",
+  "seed": 95002,
+  "seeds": [
+    95002,
+    95003
+  ],
+  "methods": [
+    "grpo"
+  ],
+  "weights": {
+    "winner": "ec478d3d4923e1b2f0175e7acb3e3595caa14b28f3b238ad127444dea9f7faee",
+    "early": "e31510045932aa290fb3df802c90d738e9d5f28d4076eca19422f830fc820bc6"
+  },
+  "short_checks": "c7b12c1a983a40b66ae05bddf788b338b9a1c47553d95a744b4a30cbb6c6b5ca",
+  "baseline": "0832e31fc2d665153888c2c4091a3f273302205f44f6f30db9cea96d12f38ea5",
+  "train": "de3662ad388af196c493e6ebf2e8d51c5e0527d5ee32081e6e5ae178ef6b73e5",
+  "orders": "13b2e87c898aa40b73da5eb06c05cbd59b979ba3acb6d7e8be7d336493aa900f",
+  "banks": {
+    "short": "63ef759ff2368e89b5f1b8da1c6bdb0c20713371f88cd07a97b21b684db7a659",
+    "long": "114b397a543836d8e4a28feb3b1d322ae958e8cd113314ded6944f95d1744a92"
+  },
+  "validation": {
+    "short": "5e65d07daacb695f084a289b88052c08b606bc998ff02cac7c3c153758ea4255",
+    "long": "a5148826121d52dc5c3235a878016dbfaac1b2de87ef7ae33b29ce15a6e087eb"
+  },
+  "code": {
+    "service_shortdetours.py": "f8b8917daaffc6acdd6a3bb27ea0dee414e778e6e8ec9ba1cc86e96563b71c5c",
+    "service_shortdetours_v2.py": "57a3ef1b90b39785b40b0ea9c94f4a6ee5caff8241708584d882409ab755671f",
+    "service_short_reference.py": "9d516a272365df185fcbbbfbc8e5422206d54479f27f7f36c323e9b4b90a0219",
+    "service_countpool49.py": "5e99c4237ddfbf32f3f72219da8116f66c9ca198cc76abf4412c637c3657ec2d",
+    "service_wakeonline48.py": "982740c9a3f2e485d854d6cb1b771a8ac40cf6d4fb78777a3b2a596ed6b676f2",
+    "service_window_training.py": "213a6b6dc12a8838e2271f9205268c00d401ad29e51b31898aeea8fd88d6f158",
+    "service_skillshift48.py": "314604f6368146d23e88ca0b21b03bfb31dd15902fd713fae10397c883bc9889",
+    "night.py": "4a15394282be89c56ca8a370cc0111c06005c101b61770f97458e03fdc39b42d",
+    "objectives.py": "9f301d3b0bbbab39e4590b72fcba98e2ff9deb32de40895f1b067372716513a0",
+    "pooled_groups.py": "3eb07197acec3259c8544132efd714e4779f1973cef73076aa10eb41c20a3392",
+    "family_report.py": "db7254ccb72aaea426992ea95d2cd778576ed2e7d83abb843e274447f9b8e71e",
+    "measure.py": "a6f58122fe17837e1bd42b7449eeff58e87937b379df705a08434e4d1692f285"
+  },
+  "columns": [
+    564,
+    592,
+    606,
+    578,
+    571,
+    613,
+    599,
+    557,
+    565,
+    593,
+    607,
+    579,
+    572,
+    614,
+    600,
+    558,
+    585,
+    586,
+    548,
+    550
+  ],
+  "temperature": 0.25,
+  "groups": [
+    4
+  ],
+  "starts": 16,
+  "group_budget": [
+    32,
+    128
+  ],
+  "lr": 2.5e-05,
+  "epochs": 2,
+  "design": "Two actors: phase 176 GRPO leader, phase 205 all4 before GRPO. Compare original large detours with new small ones on the same pair of length bands. Every 16 consecutive starts are 6 identical native train tasks plus one of each type per band. Matched by required services and order, direction, side, spur subtype, position in schedule and step count. Different maps. No validation in fitting. Group width 4, two updates per group pooled over 16 starts, variable command cost. Use unchanged 100 dev and 100 stage plus both additional panels of 100 recorded separately. Two seeds. Stop at verified 50."
+}

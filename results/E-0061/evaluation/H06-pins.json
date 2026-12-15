@@ -1,0 +1,44 @@
+{
+  "experiment": "E-0061",
+  "run": "H06",
+  "module": "actor61.py",
+  "weights": "runs/H05/selected.pt",
+  "reference": "runs/H05/rl-2048.jsonl",
+  "reference_sha256": "780df6724e356dd74e6bdd416a43dcb37f79bd50211d8695b7a84fc2ad613f51",
+  "runtime": {
+    "results/E-0061/actor61.py": "5d31dc572674aa8ac6f75143b18d7da183e04ee0fcf2a3cb464e75da10de7196",
+    "results/E-0018/policy.py": "7ba3f58990515b438311ffe8f4e29a269bb67523e71633712cd5ffa7adedaa2e",
+    "results/E-0061/runs/H05/selected.pt": "f703e95b34289f6c23149cf3dcefc293e75e924bc3414628b204aebaf633525c"
+  },
+  "selection": {
+    "winner": {
+      "count": 2048,
+      "score": 57,
+      "weights": "f703e95b34289f6c23149cf3dcefc293e75e924bc3414628b204aebaf633525c",
+      "source": "runs/H04t/u-02048.pt",
+      "reference": "runs/H05/rl-2048.jsonl",
+      "trace_hash": "780df6724e356dd74e6bdd416a43dcb37f79bd50211d8695b7a84fc2ad613f51"
+    },
+    "ranking": [
+      [
+        -50,
+        3804,
+        0
+      ],
+      [
+        -57,
+        3807,
+        2048
+      ],
+      [
+        -56,
+        3787,
+        4096
+      ]
+    ],
+    "selected_successful_steps": 3807,
+    "code_lock_sha256": "91b27dff9064081373b3f9c1d9d07273691df2ef70912bc8848cee4147757864",
+    "author_selection_sha256": "35a357c6eb0a9da7cfdd76f936dee721f6b05ff44b257c974fa428e41b24d19c"
+  },
+  "runner_sha256": "363c58c43d79617e048f09e6e89438beca8eb872baa28b53db2fc5b336456d4d"
+}

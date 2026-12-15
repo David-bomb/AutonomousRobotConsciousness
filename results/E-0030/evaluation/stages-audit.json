@@ -1,0 +1,127 @@
+{
+  "checked_per_resource_labels": 45962,
+  "observations": 22981,
+  "maps": 1200,
+  "held": 100,
+  "extra": 200,
+  "fit": 1100,
+  "rl_episodes": 240,
+  "rl_distinct_maps": 231,
+  "train_held_overlap": 0,
+  "u01_marginal": {
+    "epoch": 0,
+    "logloss": 1.859351634979248,
+    "loss_by_resource": [
+      1.8333936929702759,
+      1.8853096961975098
+    ],
+    "mae": [
+      25.541181564331055,
+      64.81700897216797
+    ],
+    "brier": {
+      "10": [
+        0.038929518312215805,
+        0.03662222623825073
+      ],
+      "25": [
+        0.13820406794548035,
+        0.11192658543586731
+      ],
+      "50": [
+        0.23011189699172974,
+        0.19147154688835144
+      ]
+    }
+  },
+  "u01_selected": {
+    "epoch": 20,
+    "logloss": 1.0901644229888916,
+    "loss_by_resource": [
+      1.1357388496398926,
+      1.044589877128601
+    ],
+    "mae": [
+      10.26476001739502,
+      16.42021942138672
+    ],
+    "brier": {
+      "10": [
+        0.03485700115561485,
+        0.03108065389096737
+      ],
+      "25": [
+        0.10298331826925278,
+        0.07225610315799713
+      ],
+      "50": [
+        0.0867091566324234,
+        0.08717644959688187
+      ]
+    }
+  },
+  "phases": {
+    "U00": 59,
+    "U02": {
+      "tag": "strength-0.5",
+      "score": 57
+    },
+    "U04": {
+      "tag": "rl-04",
+      "score": 57
+    }
+  },
+  "u04a": 56,
+  "u00_to_u02": {
+    "changed_moves": 19,
+    "changed_status": 4,
+    "gains": 1,
+    "losses": 3
+  },
+  "u02_to_u04": {
+    "changed_moves": 2,
+    "changed_status": 0,
+    "gains": 0,
+    "losses": 0
+  },
+  "u04_to_marginal": {
+    "changed_moves": 20,
+    "changed_status": 6,
+    "gains": 2,
+    "losses": 3
+  },
+  "u03_first": {
+    "update": 1,
+    "weights": 0.002000093460083008,
+    "logits": 0.3649890422821045,
+    "probabilities": 0.12459564208984375,
+    "flips": 4,
+    "norm": 0.37436220049858093,
+    "device": "cuda",
+    "gpu": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+    "peak": 19239936
+  },
+  "total_panel_argmax_changes": 5,
+  "peak_allocated_bytes": 20176896,
+  "u05": {
+    "run": "U05",
+    "maps": 100,
+    "score": 57,
+    "matches": 100,
+    "differences": [],
+    "by_family": {
+      "terraces": 6,
+      "chambers": 7,
+      "trees": 4,
+      "caverns": 9,
+      "hubs": 7,
+      "estuaries": 7,
+      "rings": 7,
+      "baffles": 4,
+      "islands": 5,
+      "mazes": 1
+    },
+    "distribution_action_checks": 0,
+    "outcomes_sha256": "3a098d9920e0ba35b290efbfd92d68527bdff15cc13467d7dabe1a8d5c3ea4bd"
+  }
+}

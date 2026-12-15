@@ -1,0 +1,57 @@
+{
+  "code": "9041e54ec84566e3f638170feab9c24d3a4f849836f9978fd5d226a93974583a",
+  "bank": "db7848f190fb6e3ec69892ed3203a15e32997b5564c9795498c68f5d0162dcd7",
+  "weights": "3cd2f707d9e2cc31b965d483bdf2a35c4bff8f82375db105cea161d4f9524e43",
+  "seed": 95002,
+  "device": "cuda",
+  "arms": [
+    [
+      200,
+      16,
+      "grouped"
+    ],
+    [
+      200,
+      16,
+      "mixed"
+    ],
+    [
+      200,
+      32,
+      "grouped"
+    ],
+    [
+      200,
+      32,
+      "mixed"
+    ],
+    [
+      10,
+      32,
+      "mixed"
+    ],
+    [
+      50,
+      32,
+      "mixed"
+    ]
+  ],
+  "steps": [
+    20,
+    100,
+    400
+  ],
+  "online": [
+    1024,
+    4096,
+    16384,
+    65536
+  ],
+  "lr": 2.5e-05,
+  "clip": [
+    0.8,
+    1.2
+  ],
+  "temperature": 0.25,
+  "design": "Fixed-collector clipped GRPO preparation, followed by new physical online GRPO. Nested banks of 10,50,200 original train geometries, same seed and fresh Adam from authenticated 39. Blocks contain 10 parents with 32 complete trajectories each. Normalize the actual terminal returns within each original contiguous G=16 or G=32 collection group. In every 20 Adam steps each of 320 trajectories occurs exactly once. Grouped steps use 16 paths from one original group. Mixed steps use exactly 16 whole paths across ten parents; original advantages kept. Equal 1/16 weight per ride and 1/T per command, clip once per sign before summing identical state/action contributions. No cross-map normalization. Same source data, same 320 path uses, same Adam count at every full block; collecting a larger bank costs more and is charged separately. Compare G at 200 parents and compare 10,50,200 in the G32 mixed arm. The first draw sweeps a shuffled deck without replacement before reseeding epochs. Restore at complete blocks. Nominate each arm by held native40, d32, d16, then lower step; add highest prep dev. Compare their fresh online G4x16 to direct39 at 1024,4096,16384. Continue best held-nominated and direct39 to 65536. Repeat best and direct on seed+1 up to peak budget if best exceeds both 39 and direct at equal budget. Only independently verified online 50 meets target."
+}

@@ -1,0 +1,24 @@
+Traceback (most recent call last):
+  File "C:\Users\David\University\Diplom\results\E-0068\run68.py", line 72, in main
+    with ProcessPoolExecutor(max_workers=3) as pool:r=run(tag,out,pool)
+                                                      ~~~^^^^^^^^^^^^^^
+  File "C:\Users\David\University\Diplom\results\E-0068\run68.py", line 42, in run
+    rr=stream(pool,collect,[(c,str(out)) for c in fit(names)],out/"maps.jsonl")
+  File "C:\Users\David\University\Diplom\results\E-0068\common68.py", line 66, in stream
+    for r in pool.map(fn,jobs,chunksize=1):
+             ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\concurrent\futures\process.py", line 617, in _chain_from_iterable_of_lists
+    for element in iterable:
+                   ^^^^^^^^
+  File "C:\Python313\Lib\concurrent\futures\_base.py", line 619, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Python313\Lib\concurrent\futures\_base.py", line 317, in _result_or_cancel
+    return fut.result(timeout)
+           ~~~~~~~~~~^^^^^^^^^
+  File "C:\Python313\Lib\concurrent\futures\_base.py", line 456, in result
+    return self.__get_result()
+           ~~~~~~~~~~~~~~~~~^^
+  File "C:\Python313\Lib\concurrent\futures\_base.py", line 401, in __get_result
+    raise self._exception
+concurrent.futures.process.BrokenProcessPool: A process in the process pool was terminated abruptly while the future was running or pending.

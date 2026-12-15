@@ -1,0 +1,7 @@
+{
+  "parent": "a9c29a3bdb3400cc32ac7267cbd421f6cb83b9dcf58ad8265f20d28a8f6053ca",
+  "hypothesis": "The early parent policy is sensitive to orientation conventions in its learned and fixed components. Evaluate the same public snapshot and last actual move under all eight rotations/reflections, map outputs back, and learn a threshold on true terminal finishes. Current/previous ranges and remaining resources are identical for all eight views.",
+  "fit": "The fixed candidate grid has thirteen entries including baseline. On standard fit80 keep up to three non-baseline candidates at least baseline minus one; select by wins, breaking ties by original index. On standard pick100 keep one candidate at least baseline; rank by pick, fit, lower index.",
+  "confirmation": "Compare on large[10800:10900] and large[11800:11900]. The first range was moved from 10500 to 10800 before any orientation finalist was selected or tested, because 10500 was already used by the landmark experiment. Require at least four additional physical finishes across them and no losing block, then independently confirm with a freshly generated development suite.",
+  "interface_check": "Verify every transformed public Observation and action mapping against the ordinary simulator physically executing an identical rotated or reflected trajectory on training maps, including gauge values, resource spending, last move, memory and movement validity. Then verify the identity policy reproduces wave9 through the normal scoring interface."
+}

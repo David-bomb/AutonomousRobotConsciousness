@@ -1,0 +1,45 @@
+{
+  "geometries": [
+    1371,
+    229
+  ],
+  "method": "The actual train-only layout is removed before all logits, ratio clipping, normalization and physical action votes. Its mask is used only to score the resulting estimates.",
+  "metrics": {
+    "shape": {
+      "better": 1,
+      "brier": 0.09140538553184169,
+      "changed": 4,
+      "changed_action_vs_uniform": 0,
+      "changed_top_vs_uniform": 2,
+      "legal": 1027,
+      "sse": 93.87333094120142,
+      "states": 402,
+      "worse": 2
+    },
+    "shape_dfs": {
+      "better": 1,
+      "brier": 0.09016020534223768,
+      "changed": 8,
+      "changed_action_vs_uniform": 4,
+      "changed_top_vs_uniform": 1,
+      "legal": 1027,
+      "sse": 92.5945308864781,
+      "states": 402,
+      "worse": 4
+    },
+    "uniform": {
+      "better": 1,
+      "brier": 0.10348681096505462,
+      "changed": 4,
+      "changed_action_vs_uniform": 0,
+      "changed_top_vs_uniform": 0,
+      "legal": 1027,
+      "sse": 106.2809548611111,
+      "states": 402,
+      "worse": 2
+    }
+  },
+  "prior": "867330548ce3e206865aabdbecd076205a742c67b8b672b668eeb085108f2940",
+  "shared_implementation": "6edd6c44a67723acab5cd05b13944355b5c7dafefa224fabed322f109f209afe",
+  "weights": "fe81883dfe0d6d35339420cfbc390b20d1bf7c38296d8005e4a5f8632bbd7d7d"
+}

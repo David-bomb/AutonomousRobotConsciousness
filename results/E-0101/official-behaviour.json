@@ -1,0 +1,339 @@
+{
+  "sarsa": {
+    "n": 100,
+    "finishes": 7,
+    "failed": 93,
+    "last_moves": {
+      "stationary_8": 52,
+      "no_short_cycle_confirmed": 23,
+      "position_action_period_4": 2,
+      "position_action_period_3": 7,
+      "position_action_period_5": 4,
+      "position_action_period_2": 3,
+      "position_action_period_8": 1,
+      "position_action_period_6": 1
+    },
+    "depleted": {
+      "EMPTY": 58,
+      "BROKEN": 35
+    },
+    "services_on_failure": {
+      "F": 14,
+      "none": 50,
+      "R": 16,
+      "FR": 9,
+      "RF": 4
+    },
+    "collision_fraction": 0.5619206525769374,
+    "by_family": {
+      "terraces": [
+        1,
+        10
+      ],
+      "caverns": [
+        1,
+        10
+      ],
+      "trees": [
+        0,
+        10
+      ],
+      "hubs": [
+        0,
+        10
+      ],
+      "baffles": [
+        1,
+        10
+      ],
+      "chambers": [
+        1,
+        10
+      ],
+      "mazes": [
+        0,
+        10
+      ],
+      "rings": [
+        0,
+        10
+      ],
+      "estuaries": [
+        2,
+        10
+      ],
+      "islands": [
+        1,
+        10
+      ]
+    }
+  },
+  "ppo": {
+    "n": 100,
+    "finishes": 6,
+    "failed": 94,
+    "last_moves": {
+      "no_short_cycle_confirmed": 24,
+      "position_action_period_2": 13,
+      "stationary_8": 48,
+      "position_action_period_3": 6,
+      "position_action_period_4": 2,
+      "position_action_period_6": 1
+    },
+    "depleted": {
+      "EMPTY": 52,
+      "BROKEN": 42
+    },
+    "services_on_failure": {
+      "none": 57,
+      "R": 12,
+      "F": 16,
+      "FR": 4,
+      "RF": 5
+    },
+    "collision_fraction": 0.4858186506231199,
+    "by_family": {
+      "terraces": [
+        0,
+        10
+      ],
+      "caverns": [
+        1,
+        10
+      ],
+      "trees": [
+        0,
+        10
+      ],
+      "hubs": [
+        1,
+        10
+      ],
+      "baffles": [
+        0,
+        10
+      ],
+      "chambers": [
+        2,
+        10
+      ],
+      "mazes": [
+        0,
+        10
+      ],
+      "rings": [
+        1,
+        10
+      ],
+      "estuaries": [
+        1,
+        10
+      ],
+      "islands": [
+        0,
+        10
+      ]
+    }
+  },
+  "grpo": {
+    "n": 100,
+    "finishes": 16,
+    "failed": 84,
+    "last_moves": {
+      "position_action_period_4": 4,
+      "position_action_period_3": 10,
+      "no_short_cycle_confirmed": 28,
+      "stationary_8": 37,
+      "position_action_period_2": 4,
+      "position_action_period_7": 1
+    },
+    "depleted": {
+      "EMPTY": 45,
+      "BROKEN": 39
+    },
+    "services_on_failure": {
+      "FR": 5,
+      "none": 43,
+      "F": 18,
+      "R": 13,
+      "RF": 5
+    },
+    "collision_fraction": 0.3051272166538165,
+    "by_family": {
+      "terraces": [
+        1,
+        10
+      ],
+      "caverns": [
+        1,
+        10
+      ],
+      "trees": [
+        0,
+        10
+      ],
+      "hubs": [
+        1,
+        10
+      ],
+      "baffles": [
+        1,
+        10
+      ],
+      "chambers": [
+        2,
+        10
+      ],
+      "mazes": [
+        0,
+        10
+      ],
+      "rings": [
+        3,
+        10
+      ],
+      "estuaries": [
+        4,
+        10
+      ],
+      "islands": [
+        3,
+        10
+      ]
+    }
+  },
+  "reinforce": {
+    "n": 100,
+    "finishes": 0,
+    "failed": 100,
+    "last_moves": {
+      "no_short_cycle_confirmed": 7,
+      "stationary_8": 90,
+      "position_action_period_4": 2,
+      "position_action_period_7": 1
+    },
+    "depleted": {
+      "EMPTY": 58,
+      "BROKEN": 42
+    },
+    "services_on_failure": {
+      "none": 85,
+      "R": 6,
+      "F": 5,
+      "FR": 3,
+      "RF": 1
+    },
+    "collision_fraction": 0.859514687100894,
+    "by_family": {
+      "terraces": [
+        0,
+        10
+      ],
+      "caverns": [
+        0,
+        10
+      ],
+      "trees": [
+        0,
+        10
+      ],
+      "hubs": [
+        0,
+        10
+      ],
+      "baffles": [
+        0,
+        10
+      ],
+      "chambers": [
+        0,
+        10
+      ],
+      "mazes": [
+        0,
+        10
+      ],
+      "rings": [
+        0,
+        10
+      ],
+      "estuaries": [
+        0,
+        10
+      ],
+      "islands": [
+        0,
+        10
+      ]
+    }
+  },
+  "q": {
+    "n": 100,
+    "finishes": 2,
+    "failed": 98,
+    "last_moves": {
+      "no_short_cycle_confirmed": 21,
+      "stationary_8": 42,
+      "position_action_period_4": 12,
+      "position_action_period_2": 6,
+      "position_action_period_3": 11,
+      "position_action_period_7": 2,
+      "position_action_period_5": 2,
+      "position_action_period_6": 2
+    },
+    "depleted": {
+      "EMPTY": 58,
+      "BROKEN": 40
+    },
+    "services_on_failure": {
+      "none": 63,
+      "RF": 3,
+      "R": 13,
+      "F": 15,
+      "FR": 4
+    },
+    "collision_fraction": 0.497180239115723,
+    "by_family": {
+      "terraces": [
+        0,
+        10
+      ],
+      "caverns": [
+        0,
+        10
+      ],
+      "trees": [
+        0,
+        10
+      ],
+      "hubs": [
+        0,
+        10
+      ],
+      "baffles": [
+        0,
+        10
+      ],
+      "chambers": [
+        0,
+        10
+      ],
+      "mazes": [
+        0,
+        10
+      ],
+      "rings": [
+        0,
+        10
+      ],
+      "estuaries": [
+        0,
+        10
+      ],
+      "islands": [
+        2,
+        10
+      ]
+    }
+  }
+}

@@ -1,0 +1,23 @@
+Traceback (most recent call last):
+  File "C:\Users\David\University\Diplom\results\E-0095\series.py", line 320, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\David\University\Diplom\results\E-0095\series.py", line 290, in main
+    res=run_config(cfg)
+  File "C:\Users\David\University\Diplom\results\E-0095\series.py", line 256, in run_config
+    folder,rid=train_block(learner,current,prior,stage,tier,out,cfg["id"])
+               ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\David\University\Diplom\results\E-0095\series.py", line 217, in train_block
+    save(folder/"progress.json",dict(commands=local,all_commands=learner.commands,
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+         updates=learner.updates,covered=len(mandatory&covered),required=len(current),
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+         wave=summarize(records),last_loss=learner.last_loss,pid=os.getpid(),unix=time.time()))
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\David\University\Diplom\results\E-0095\common.py", line 31, in save
+    tmp.replace(path)
+    ~~~~~~~~~~~^^^^^^
+  File "C:\Python313\Lib\pathlib\_local.py", line 780, in replace
+    os.replace(self, target)
+    ~~~~~~~~~~^^^^^^^^^^^^^^
+PermissionError: [WinError 5] Отказано в доступе: 'C:\\Users\\David\\University\\Diplom\\results\\E-0095\\runs\\C95-020\\s0-n110\\progress.json.tmp' -> 'C:\\Users\\David\\University\\Diplom\\results\\E-0095\\runs\\C95-020\\s0-n110\\progress.json'

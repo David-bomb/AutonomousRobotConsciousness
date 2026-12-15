@@ -1,0 +1,9 @@
+{
+  "reference": "Frozen wave4 with fuelreturn/weights.json and health_period 2",
+  "branch_training": "E-0016/data/train.jsonl selection-fit 200 and E-0016/sequence/spatial/large.jsonl first 8000",
+  "selection": "Existing selection-pick 100 geometries from E-0016/data/train.jsonl",
+  "first_fresh_validation": "E-0016/sequence/train.jsonl rows 400:600. The first evaluated candidate is pathrank-r.json with incumbent advantage 0.75. The candidate was fixed on selection-pick prior to these runs.",
+  "second_fresh_validation": "E-0016/sequence/train.jsonl rows 1000:1100, reserved before the first fresh validation finished. Evaluate the final selected policy together with wave4 from the normal start.",
+  "final_dev": "E-0016/data/dev.jsonl 100, only after the code and single primary weight have been sealed.",
+  "outcome": "Primary paired terminal SUCCESS. Record gained and lost maps, exact first and second physical service steps, direct finishes and interventions before first service."
+}

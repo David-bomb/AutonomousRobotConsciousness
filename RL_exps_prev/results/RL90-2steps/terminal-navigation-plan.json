@@ -1,0 +1,7 @@
+{
+  "families": ["group","navigator"],
+  "group_origin": "The 13 previously defined frozen options from the group-relative terminal training experiment have already completed the 80-map fit. Both half and final policies reached 70/80 at their best coefficients against 68/80 for wave4. Pick and independent physical measurements are still unknown at registration.",
+  "navigator_origin": "Reconstruct an archive navigator's possible mode from the current ordinary memory and two previous range readings, bracketing both clock parities. Recreate the navigator every time. Its recommendation is one input to the learned wave4 scores. No persistent mode or reconstructed history passes to the next action.",
+  "selection": "Evaluate 13 navigator options on 32 stratified train starts. Continue to 80 of the same train if at least one nonzero option matches or beats wave4. For each family with a complete 80-fit, use at most three nonzero options (fit >= wave4-1), ranking by fit then smaller id. Score these and wave4 on the ordinary next 100 pick maps. Retain up to one per family if pick >= wave4, ranking by pick then fit then smaller id.",
+  "confirmation": "Freeze candidate parameters on fit/pick before running on large[10100:10200] and large[11200:11300]. Require both differences nonnegative and a net increase of at least four over wave4 to qualify for a subsequent independent development check."
+}

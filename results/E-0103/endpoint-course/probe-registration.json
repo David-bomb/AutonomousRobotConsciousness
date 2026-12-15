@@ -1,0 +1,14 @@
+{
+  "train": "1ec81675f57ceeafb8c672c827c5359f90032c5960912dfa81965bd1d160cc95",
+  "tasks": "8a4bb3fd4cc057e8899c7602336853376d2556fb8e372fff98c19d3087c5678e",
+  "weights": "0b9bf7b682e3156fea037cc3c31e3bb078f44a4769bd1315373a3a82d7ad3d12",
+  "gate": "In each direction >=80% success at d2; rate at d2 minus native rate >=0.35. Otherwise review bank before training.",
+  "training_gate": "if probe passes, paired GRPO G4. 60% matched short tasks, 20% full native, 10% historical skills, 10% failed retry (native fallback). Same predetermined distance order and source families in both arms.",
+  "budgets": [
+    65536,
+    131072,
+    262144
+  ],
+  "extra": "If prefix score >24 and above paired suffix at same budget, extend both to 524288 and run second seed up to best such budget.",
+  "script": "545665de8fcdf57e436e815fef55882ac51537160d8afc8a73d5b04d43f4cbea"
+}

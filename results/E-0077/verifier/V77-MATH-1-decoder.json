@@ -1,0 +1,300 @@
+{
+  "all_pass": true,
+  "networks": [
+    {
+      "label": "ring",
+      "flat": false,
+      "independent_joint": [
+        [
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            3
+          ]
+        ]
+      ],
+      "cost": 80,
+      "landmark": 31
+    },
+    {
+      "label": "ring",
+      "flat": true,
+      "independent_joint": [
+        [
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            3
+          ]
+        ]
+      ],
+      "cost": 80,
+      "landmark": 31
+    },
+    {
+      "label": "top_cut",
+      "flat": false,
+      "independent_joint": [
+        [
+          [
+            1,
+            3
+          ]
+        ],
+        [
+          [
+            1,
+            3
+          ]
+        ]
+      ],
+      "cost": 90,
+      "landmark": 8
+    },
+    {
+      "label": "top_cut",
+      "flat": true,
+      "independent_joint": [
+        [
+          [
+            1,
+            3
+          ]
+        ],
+        [
+          [
+            1,
+            3
+          ]
+        ]
+      ],
+      "cost": 90,
+      "landmark": 8
+    },
+    {
+      "label": "bottom_cut",
+      "flat": false,
+      "independent_joint": [
+        [
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ]
+        ]
+      ],
+      "cost": 60,
+      "landmark": 8
+    },
+    {
+      "label": "bottom_cut",
+      "flat": true,
+      "independent_joint": [
+        [
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ]
+        ]
+      ],
+      "cost": 60,
+      "landmark": 8
+    },
+    {
+      "label": "branch",
+      "flat": false,
+      "independent_joint": [
+        [
+          [
+            4,
+            3
+          ]
+        ],
+        [
+          [
+            4,
+            3
+          ]
+        ]
+      ],
+      "cost": 40,
+      "landmark": 10
+    },
+    {
+      "label": "branch",
+      "flat": true,
+      "independent_joint": [
+        [
+          [
+            4,
+            3
+          ]
+        ],
+        [
+          [
+            4,
+            3
+          ]
+        ]
+      ],
+      "cost": 40,
+      "landmark": 10
+    }
+  ],
+  "public": [
+    {
+      "mode": "U",
+      "target": 22,
+      "extra": null,
+      "cost": null,
+      "geometry": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "allowed": [
+        true,
+        false,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "command": "SOUTH"
+    },
+    {
+      "mode": "I",
+      "target": 22,
+      "extra": 8,
+      "cost": 20,
+      "geometry": [
+        false,
+        false,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "allowed": [
+        true,
+        false,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "command": "SOUTH"
+    },
+    {
+      "mode": "S",
+      "target": 22,
+      "extra": 8,
+      "cost": 20,
+      "geometry": [
+        false,
+        false,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "allowed": [
+        true,
+        false,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "command": "SOUTH"
+    }
+  ],
+  "costs_priorities": [
+    {
+      "board": [
+        ".?",
+        "?B"
+      ],
+      "extra": null,
+      "diagonal": 3,
+      "price": 14
+    },
+    {
+      "board": [
+        ".#",
+        "?B"
+      ],
+      "extra": null,
+      "diagonal": -1,
+      "price": 0
+    },
+    {
+      "board": [
+        "F.R.B",
+        ".FR.."
+      ],
+      "extra": 2,
+      "diagonal": 6,
+      "price": 10
+    },
+    {
+      "board": [
+        "F...B",
+        ".FR.."
+      ],
+      "extra": 7,
+      "diagonal": 6,
+      "price": 10
+    },
+    {
+      "board": [
+        "F...B",
+        ".F.F."
+      ],
+      "extra": 6,
+      "diagonal": 6,
+      "price": 10
+    }
+  ],
+  "hashes": {
+    "v_decoder.py": "f292c203b25f0ba6a93a551fbc0a85b48bca4d56c5cb5ebd773343bc7f11b063",
+    "policy_impl.py": "cecab303e6c2c88870dcc89c95ebaa2256fad237856a3f45440ebe53c403dcce",
+    "steiner.py": "9aaa8d8c29de9fc715c656c385c1b5f62efa06d0469157b81fcc36e3112e5575"
+  }
+}

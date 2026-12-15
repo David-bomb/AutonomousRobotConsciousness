@@ -1,0 +1,917 @@
+{
+  "code": "3d3b73d6c2e8fccfcad820d163f0534888d90e4f2bf01e5d41dde1446554abc2",
+  "checks": "24f020a4d88817e349c0805a8b2adf9ead67290022ff5500cf22a8819e412744",
+  "phase": 204,
+  "start": "2026-12-14T19:21:31.396318+00:00",
+  "end": "2026-12-14T19:50:55.761128+00:00",
+  "admission": "d3a1165683ca2024ba68d8d939e927b80a6d014cf8c1327f57e6d35f3e457e4d",
+  "marker": "840bed913e9a2e76da53242677d58aab201bc712a605f0e42d2114b931f60f34",
+  "best_online_dev": 49,
+  "points": {
+    "runs/grpo-g4-cycletemp49-new-t100-a25-s95002-cycletemp49/7406": {
+      "weights": "48f66c628d946e2be3dc0a1f94aa86687181887d3817b1c9cc9bf72bccc0a58d",
+      "dev": 49,
+      "stage": 52,
+      "online": true,
+      "tapes": {
+        "dev": "4af57728470bc82566115d86340925c14d315ccefda382045d6f373f6212e101",
+        "stage": "b144b07497fc6a1ec1f5118c16028b41ba77cf3d4a59b86c6216fb322199c2a7"
+      },
+      "mean_return": 0.6842082837043129,
+      "commands_verified": 5313
+    },
+    "runs/grpo-g4-cycletemp49-new-t100-a100-s95002-cycletemp49/7176": {
+      "weights": "45ced41eb9a35a9762ded189c2d249a4140ad9d73518a19aa7b747b7b7dcf935",
+      "dev": 49,
+      "stage": 52,
+      "online": true,
+      "tapes": {
+        "dev": "a4ee3664e8b9584b3b6f87baac8fe1f57f25542f050e0f265c12e89d11aef6a5",
+        "stage": "c5fca513bcbbe7702f216be5b5fad05f49b36a999e3e008c6679b08761820807"
+      },
+      "mean_return": 0.6405775596784901,
+      "commands_verified": 5313
+    },
+    "runs/grpo-g4-cycletemp49-new-t50-a25-s95002-cycletemp49/8734": {
+      "weights": "a75d3d69a0993c733fa3fcaf678181ac30ac3dc3166c47a97ce9416c85cac683",
+      "dev": 49,
+      "stage": 53,
+      "online": true,
+      "tapes": {
+        "dev": "c9fafe9f731db9df618b81f33555959a4a4c011f1886c84febd71db23999f351",
+        "stage": "48da468e4905f3f96aa48ebd42b974a0eebe3a1d71ae571babc8513f5a6baa1d"
+      },
+      "mean_return": 0.7066530729802208,
+      "commands_verified": 5312
+    },
+    "runs/grpo-g4-cycletemp49-new-t50-a100-s95002-cycletemp49/11771": {
+      "weights": "299bd76cc324c5cd507fc63dfc4df7566431d63472ccee2d8cd829ce4ca110ae",
+      "dev": 46,
+      "stage": 51,
+      "online": true,
+      "tapes": {
+        "dev": "43f874bd610caa23274175c0c5eb255fc4a032ddbe1512005e9ee0b5c549d981",
+        "stage": "e503121edd47ddd0aed47815a6213eb71d7a9434ced87e0167753e66b000234d"
+      },
+      "mean_return": 0.6511514091603547
+    },
+    "runs/grpo-g4-cycletemp49-ref-t100-a100-s95002-cycletemp49/13546": {
+      "weights": "8fc4a24657a8b1dd70c0d27e74b3f8cf2145cc72b85fa87b829d779af1b6310a",
+      "dev": 48,
+      "stage": 52,
+      "online": true,
+      "tapes": {
+        "dev": "72ab742cd472b11214d860471ebabbf580a3da09c7ca11f593cc573d62dec518",
+        "stage": "4d3f3a4a52d03e9ef1c50c80b7a810176cffa7e51ec433cb3bd0c28db17b5c91"
+      },
+      "mean_return": 0.6655297994806407
+    },
+    "runs/grpo-g4-cycletemp49-ref-t50-a25-s95002-cycletemp49/7469": {
+      "weights": "007abd4b218a068133271e175d06b2290164ae110bef08169e9e02ba2b014f9b",
+      "dev": 48,
+      "stage": 53,
+      "online": true,
+      "tapes": {
+        "dev": "7dd61fb96e6dc5f7000dc6bab859e78f1b7f4adacfb52dfd1389e427fe887f41",
+        "stage": "45b569fed25f1752762d13918b6b1c20f381411aea551e10aef216b14cad2c2f"
+      },
+      "mean_return": 0.7089118619863626
+    },
+    "runs/grpo-g4-cycletemp49-ref-t50-a100-s95002-cycletemp49/7172": {
+      "weights": "190b8928184000acabbde8ecb00a2c74ac442a3ac0b429af6534890a7d083d4b",
+      "dev": 47,
+      "stage": 53,
+      "online": true,
+      "tapes": {
+        "dev": "6c3376d87654e871fbbb88fec8ca4e361d281d671483aeb9269fcd6feccbfc63",
+        "stage": "3601a03a81e2bf20c9a0758efe6463b1d4a7f445fe1f04969fb9ac5250df199f"
+      },
+      "mean_return": 0.7185998182289439
+    },
+    "runs/gspo-g4-cycletemp49-new-t100-a25-s95002-cycletemp49/7406": {
+      "weights": "f3aebfb84c1d714da498f2902127fdc1a431fe6043d63dd6d4977ebfc4af6693",
+      "dev": 49,
+      "stage": 52,
+      "online": true,
+      "tapes": {
+        "dev": "5cfd8ba12428019181437c346763c50e5ee0d2e785fd3785c62a69cefc08b7fa",
+        "stage": "b144b07497fc6a1ec1f5118c16028b41ba77cf3d4a59b86c6216fb322199c2a7"
+      },
+      "mean_return": 0.6842082837043129,
+      "commands_verified": 5312
+    },
+    "runs/gspo-g4-cycletemp49-new-t100-a100-s95002-cycletemp49/7576": {
+      "weights": "e295ad3582be8b18fd0d49677aad3569ec260d3f8fca257e8fb07797877a9b39",
+      "dev": 49,
+      "stage": 52,
+      "online": true,
+      "tapes": {
+        "dev": "c9fafe9f731db9df618b81f33555959a4a4c011f1886c84febd71db23999f351",
+        "stage": "b144b07497fc6a1ec1f5118c16028b41ba77cf3d4a59b86c6216fb322199c2a7"
+      },
+      "mean_return": 0.6848380018680081,
+      "commands_verified": 5312
+    },
+    "runs/gspo-g4-cycletemp49-new-t50-a25-s95002-cycletemp49/8735": {
+      "weights": "c30b3ffb44609e44589c5123c688416de625d006ee9abc81f728279e212a0b43",
+      "dev": 49,
+      "stage": 52,
+      "online": true,
+      "tapes": {
+        "dev": "5cfd8ba12428019181437c346763c50e5ee0d2e785fd3785c62a69cefc08b7fa",
+        "stage": "b144b07497fc6a1ec1f5118c16028b41ba77cf3d4a59b86c6216fb322199c2a7"
+      },
+      "mean_return": 0.7066495853535742,
+      "commands_verified": 5312
+    },
+    "runs/gspo-g4-cycletemp49-new-t50-a100-s95002-cycletemp49/8734": {
+      "weights": "548fff53a58d89338efc3514618c55b6e42287a1b3c76a0a6deb78eb86dd8081",
+      "dev": 49,
+      "stage": 52,
+      "online": true,
+      "tapes": {
+        "dev": "f03a96aed5d85ffb03b2f7a91fb92db902002161d80bab8b6923f0cfd2a2d4b6",
+        "stage": "b144b07497fc6a1ec1f5118c16028b41ba77cf3d4a59b86c6216fb322199c2a7"
+      },
+      "mean_return": 0.7066530729802208,
+      "commands_verified": 5312
+    },
+    "runs/gspo-g4-cycletemp49-ref-t100-a100-s95002-cycletemp49/6885": {
+      "weights": "cd1b587a3578805eaa420c3b0ebd77f46eb99a54d9bd482fbc61a8b763de0509",
+      "dev": 48,
+      "stage": 52,
+      "online": true,
+      "tapes": {
+        "dev": "632f32a9b796c89e257c54b116aa081b3366c758a2839a15bd0e912e148f1746",
+        "stage": "d16a2a3847888c628306eb20fcb6417621d70b06ebe1ceb49f95b48a3395ff39"
+      },
+      "mean_return": 0.6422738660009987
+    },
+    "runs/gspo-g4-cycletemp49-ref-t50-a25-s95002-cycletemp49/7468": {
+      "weights": "b5e5eceea10df35f4e02a662ef97d3f9d135bae4b3fa54db30d51694a53bd09c",
+      "dev": 48,
+      "stage": 53,
+      "online": true,
+      "tapes": {
+        "dev": "be591698364607bd8e0d752caca00c3928ec24b3739b77299a37d524482f1bb9",
+        "stage": "3601a03a81e2bf20c9a0758efe6463b1d4a7f445fe1f04969fb9ac5250df199f"
+      },
+      "mean_return": 0.7089143088424531
+    },
+    "runs/gspo-g4-cycletemp49-ref-t50-a100-s95002-cycletemp49/7476": {
+      "weights": "ba727130643b91f95a5868d944014d8563951d26cbb21d0fd339907cadf45adf",
+      "dev": 48,
+      "stage": 53,
+      "online": true,
+      "tapes": {
+        "dev": "be591698364607bd8e0d752caca00c3928ec24b3739b77299a37d524482f1bb9",
+        "stage": "3601a03a81e2bf20c9a0758efe6463b1d4a7f445fe1f04969fb9ac5250df199f"
+      },
+      "mean_return": 0.7088804568326822
+    },
+    "runs/grpo-g4-cycletemp49-new-t100-a25-s95002-cycletemp49/20692": {
+      "weights": "d2bd7518c7256437aac975f094c6ed851f0cd8317a87f2b22b87f81f04cfcec3",
+      "dev": 49,
+      "stage": 52,
+      "online": true,
+      "tapes": {
+        "dev": "2bab7b006cfe86f4329722211bed30935a032109418ea887d46cd5de84cf7985",
+        "stage": "b144b07497fc6a1ec1f5118c16028b41ba77cf3d4a59b86c6216fb322199c2a7"
+      },
+      "mean_return": 0.671501595716286,
+      "commands_verified": 5313
+    },
+    "runs/grpo-g4-cycletemp49-new-t100-a100-s95002-cycletemp49/19991": {
+      "weights": "8547c3db6876af9866b31ab185c2af8ee11f0db8270226d7e4f972d767fc9570",
+      "dev": 46,
+      "stage": 53,
+      "online": true,
+      "tapes": {
+        "dev": "debde8339036b283005a198e44f09b445cc03d34eae4ee8445d07b3ce55dc9bf",
+        "stage": "73e69ce9c3a814a18afa69ad1c24ac0a9e4ba5cc8e86c3031ba6b3dcf6eaafe7"
+      },
+      "mean_return": 0.6512210195972434
+    },
+    "runs/grpo-g4-cycletemp49-new-t50-a25-s95002-cycletemp49/27492": {
+      "weights": "695b72cae6cc6d5796be5149495583edeac9b44c7a83ae750156e661df31bea2",
+      "dev": 49,
+      "stage": 53,
+      "online": true,
+      "tapes": {
+        "dev": "b7a413af8af6e2802b8dfc060619faf6d3a964b0a9efba42f0499a632bfccb7b",
+        "stage": "3ec4f447fd0d7602f8630dcdedd92a46df75ebc83a44b2807be1ca9bb7ae3342"
+      },
+      "mean_return": 0.7064372686721718,
+      "commands_verified": 5309
+    },
+    "runs/grpo-g4-cycletemp49-new-t50-a100-s95002-cycletemp49/32136": {
+      "weights": "8d63667e93d4ab7772379376c35b9d7a14c28b4cff1520b1445d144808d43c9f",
+      "dev": 45,
+      "stage": 51,
+      "online": true,
+      "tapes": {
+        "dev": "a88812acfd03eb308661c3190316deb5a216c57b709f0b9b7188fa2a8a68fdd3",
+        "stage": "4e4b93002f22d0ebcbfe170b1a3270f7a715a8b49fba7700ff74cc3a836cb114"
+      },
+      "mean_return": 0.6815170372166346
+    },
+    "runs/grpo-g4-cycletemp49-ref-t100-a100-s95002-cycletemp49/26246": {
+      "weights": "1f628e7010963cb2e10cba3a38b315a8519ad65021014094c8d7766629fb1f94",
+      "dev": 44,
+      "stage": 53,
+      "online": true,
+      "tapes": {
+        "dev": "d166bb307066fc08128e309e8a1e05f5c95df9b25d104dc95a2a3c48207e5619",
+        "stage": "3116956f43c8810895ed4602105184b6efc08bf6db2dd840e61e577a757b92cd"
+      },
+      "mean_return": 0.6596265941217438
+    },
+    "runs/grpo-g4-cycletemp49-ref-t50-a25-s95002-cycletemp49/19138": {
+      "weights": "db9cc5b8ceed44af5c85ead94fcccfef45d5c9ef0bcadc49b2e44bef0df3a718",
+      "dev": 45,
+      "stage": 53,
+      "online": true,
+      "tapes": {
+        "dev": "6e17863760004e6afa45dfe246f9f46b6ddeec043bbda882fbafc254927b4b30",
+        "stage": "45b569fed25f1752762d13918b6b1c20f381411aea551e10aef216b14cad2c2f"
+      },
+      "mean_return": 0.7089874235844802
+    },
+    "runs/grpo-g4-cycletemp49-ref-t50-a100-s95002-cycletemp49/18968": {
+      "weights": "b5f06aed8576e271ba89195799e9c73331d9ffef3147937efa5bccce64a44992",
+      "dev": 44,
+      "stage": 53,
+      "online": true,
+      "tapes": {
+        "dev": "6f714aa39ca56158d53305b68fdd2f68082d157888d48102c9d2cd5eef913f38",
+        "stage": "b6e67009c75243c13ccd09f4c9c8da6d1ef314a888221b0a9f5d922b7c822e09"
+      },
+      "mean_return": 0.7230713623127759
+    },
+    "runs/gspo-g4-cycletemp49-new-t100-a25-s95002-cycletemp49/19518": {
+      "weights": "8ca57258ee6d65375822af82825c3c0215b444aac014493bbd9a8d8283ab5a8c",
+      "dev": 49,
+      "stage": 52,
+      "online": true,
+      "tapes": {
+        "dev": "5cfd8ba12428019181437c346763c50e5ee0d2e785fd3785c62a69cefc08b7fa",
+        "stage": "b144b07497fc6a1ec1f5118c16028b41ba77cf3d4a59b86c6216fb322199c2a7"
+      },
+      "mean_return": 0.667515807719966,
+      "commands_verified": 5312
+    },
+    "runs/gspo-g4-cycletemp49-new-t100-a100-s95002-cycletemp49/19499": {
+      "weights": "00f7a1f31005d5961c30b72269e0bbafcc7db5400623c3ab8ac5a9faeaa135f4",
+      "dev": 48,
+      "stage": 52,
+      "online": true,
+      "tapes": {
+        "dev": "7bd33201dbee28155363ec7a8ded0e6b562636d81e516c8607262fab840463f6",
+        "stage": "bf2597af2848912a56ccf561bc4f455c3e9ab075e39955d92476c99f65e174bd"
+      },
+      "mean_return": 0.6665490701541373
+    },
+    "runs/gspo-g4-cycletemp49-new-t50-a25-s95002-cycletemp49/21823": {
+      "weights": "c51e014cf3e86357101258687404190694e0979a7410e968433d0bffcfd31094",
+      "dev": 49,
+      "stage": 52,
+      "online": true,
+      "tapes": {
+        "dev": "5cfd8ba12428019181437c346763c50e5ee0d2e785fd3785c62a69cefc08b7fa",
+        "stage": "b144b07497fc6a1ec1f5118c16028b41ba77cf3d4a59b86c6216fb322199c2a7"
+      },
+      "mean_return": 0.7146885525067985,
+      "commands_verified": 5312
+    },
+    "runs/gspo-g4-cycletemp49-new-t50-a100-s95002-cycletemp49/24413": {
+      "weights": "26f4e62ac3f150c1e1fb89090a91bb8b84aa86f07664d914d4bedfab51a0479d",
+      "dev": 49,
+      "stage": 52,
+      "online": true,
+      "tapes": {
+        "dev": "af96c8c102fc8f867cf7f326332181aaf1e7862c319d8c6b1c268ae7c8d399a8",
+        "stage": "c94de100b243f4332f05204146f5ad274c5bb78fd74cea0681f4c7750e4e8fe0"
+      },
+      "mean_return": 0.7105286210217122,
+      "commands_verified": 5313
+    },
+    "runs/gspo-g4-cycletemp49-ref-t100-a100-s95002-cycletemp49/18922": {
+      "weights": "c8580528f15a0d6207431579cba0e5f7a58813d88f8a076544cd499c376acb25",
+      "dev": 48,
+      "stage": 52,
+      "online": true,
+      "tapes": {
+        "dev": "5705e9db05886e79a874eb95d0b2a3eb663d000232566a4d0363905dc856ed8f",
+        "stage": "d16a2a3847888c628306eb20fcb6417621d70b06ebe1ceb49f95b48a3395ff39"
+      },
+      "mean_return": 0.6274734873539047
+    },
+    "runs/gspo-g4-cycletemp49-ref-t50-a25-s95002-cycletemp49/19287": {
+      "weights": "67d240bfd8ba48b57410ea26907733993137884a6752a825de55b1372e734110",
+      "dev": 47,
+      "stage": 53,
+      "online": true,
+      "tapes": {
+        "dev": "be2a384b2e606c2ee62017dad86a0e17cda55b72541f52166d1b3c945b2c900f",
+        "stage": "3601a03a81e2bf20c9a0758efe6463b1d4a7f445fe1f04969fb9ac5250df199f"
+      },
+      "mean_return": 0.7232696331317187
+    },
+    "runs/gspo-g4-cycletemp49-ref-t50-a100-s95002-cycletemp49/19086": {
+      "weights": "9626c531563384848f07ed6c9b348f6b89cf7643e7f44afbc95fcd0176d71bbd",
+      "dev": 47,
+      "stage": 53,
+      "online": true,
+      "tapes": {
+        "dev": "72b1646056336fe3fe6df2725b19511da545c2a9e318448a6efb3c2dba934063",
+        "stage": "3601a03a81e2bf20c9a0758efe6463b1d4a7f445fe1f04969fb9ac5250df199f"
+      },
+      "mean_return": 0.7091958838773852
+    },
+    "runs/grpo-g4-cycletemp49-new-t100-a25-s95003-cycletemp49/5896": {
+      "weights": "22f023eedd9214ec76f96c089cc3fe82ff87a3c52ea602b1e3c0ae7458d677de",
+      "dev": 49,
+      "stage": 52,
+      "online": true,
+      "tapes": {
+        "dev": "5cfd8ba12428019181437c346763c50e5ee0d2e785fd3785c62a69cefc08b7fa",
+        "stage": "b144b07497fc6a1ec1f5118c16028b41ba77cf3d4a59b86c6216fb322199c2a7"
+      },
+      "mean_return": 0.6064525767491961,
+      "commands_verified": 5312
+    },
+    "runs/grpo-g4-cycletemp49-new-t100-a100-s95003-cycletemp49/6078": {
+      "weights": "7f91e7074264508a17785e2db6c67e03a5f88abab26f8576873965669a447453",
+      "dev": 46,
+      "stage": 52,
+      "online": true,
+      "tapes": {
+        "dev": "361012caa11b0648931ab5e445c56c6ea8688d6f39619892c81f3f1c3b4ecdfa",
+        "stage": "0faf18fdb5eb24dc2d82cd51911b7db260ac32fa5f2e36b90dc21d625850a2a4"
+      },
+      "mean_return": 0.6174923236019594
+    },
+    "runs/grpo-g4-cycletemp49-new-t50-a25-s95003-cycletemp49/8225": {
+      "weights": "7b4eb52556152b7df3f03ce2fdbf2394a88fccc83b039801e1d2d84b0a9a5434",
+      "dev": 49,
+      "stage": 53,
+      "online": true,
+      "tapes": {
+        "dev": "c9fafe9f731db9df618b81f33555959a4a4c011f1886c84febd71db23999f351",
+        "stage": "4646bb9ad979180556d131fffd62e7289e7ec6bf846abd6c800e1709ce49a10a"
+      },
+      "mean_return": 0.6597354486742697,
+      "commands_verified": 5312
+    },
+    "runs/grpo-g4-cycletemp49-new-t50-a100-s95003-cycletemp49/10042": {
+      "weights": "bc7b7b45af405f910ab2c90146872ee99181f4d8a9e5e0b9b8ec8f7decb50c37",
+      "dev": 49,
+      "stage": 53,
+      "online": true,
+      "tapes": {
+        "dev": "1f63834f1196e217a76bdfb31ae6294bd49504dc16ea69dbdcc0efa794de68ca",
+        "stage": "af97a5623f9bc37f1dce624d97ee84dff9f128a31e1f0e7ba6a9d479a64515a6"
+      },
+      "mean_return": 0.6705342638406026,
+      "commands_verified": 5352
+    },
+    "runs/grpo-g4-cycletemp49-ref-t100-a100-s95003-cycletemp49/5344": {
+      "weights": "49ae5a81224d66536b603cff8da6cd8baa18d80b99d3d22d9e358dddb2005454",
+      "dev": 46,
+      "stage": 52,
+      "online": true,
+      "tapes": {
+        "dev": "7af1f93ed581f9cc55643c285ed2e78029c60851c14cea5a3e1f94feb6e20eb3",
+        "stage": "d16a2a3847888c628306eb20fcb6417621d70b06ebe1ceb49f95b48a3395ff39"
+      },
+      "mean_return": 0.6093693407545574
+    },
+    "runs/grpo-g4-cycletemp49-ref-t50-a25-s95003-cycletemp49/7311": {
+      "weights": "5914bdff64a134176bc60a5bc28545b52b043414b592e45735c37fb6ca43cd76",
+      "dev": 46,
+      "stage": 52,
+      "online": true,
+      "tapes": {
+        "dev": "57b661d4bf384b93954ebf19321310e5b9dc89dc76686d2792b32b115af73d53",
+        "stage": "d16a2a3847888c628306eb20fcb6417621d70b06ebe1ceb49f95b48a3395ff39"
+      },
+      "mean_return": 0.6502207982616387
+    },
+    "runs/grpo-g4-cycletemp49-ref-t50-a100-s95003-cycletemp49/5636": {
+      "weights": "9cdcb7fda960262736ebe479d0d50cc8bbe46778bd4ade2d1d01fe9e57a39b18",
+      "dev": 45,
+      "stage": 53,
+      "online": true,
+      "tapes": {
+        "dev": "6163f4439944e366293bf4bc3bd99f44052d423ea1a9da42a453dd637096d232",
+        "stage": "e8b6e4b0ac8581ea068cb9462054657afcadf27242bad2be8ed282e6233dfe10"
+      },
+      "mean_return": 0.6726463153823189
+    },
+    "runs/gspo-g4-cycletemp49-new-t100-a25-s95003-cycletemp49/5896": {
+      "weights": "8b4964056d95d1c42eb63a4e7aa2a2b551365482071b24f6150bdcbc308479ce",
+      "dev": 49,
+      "stage": 52,
+      "online": true,
+      "tapes": {
+        "dev": "5cfd8ba12428019181437c346763c50e5ee0d2e785fd3785c62a69cefc08b7fa",
+        "stage": "b144b07497fc6a1ec1f5118c16028b41ba77cf3d4a59b86c6216fb322199c2a7"
+      },
+      "mean_return": 0.6064525767491961,
+      "commands_verified": 5312
+    },
+    "runs/gspo-g4-cycletemp49-new-t100-a100-s95003-cycletemp49/5896": {
+      "weights": "9a45f4d550f4f461b7ea0143c7f01828deec0a5ef990d84d2e9fcfeee447fa4e",
+      "dev": 48,
+      "stage": 52,
+      "online": true,
+      "tapes": {
+        "dev": "e5d473338e08ce1b3aedd9357681ee7f14e2062e7fd5373324d5d05082315f51",
+        "stage": "b144b07497fc6a1ec1f5118c16028b41ba77cf3d4a59b86c6216fb322199c2a7"
+      },
+      "mean_return": 0.6064525767491961
+    },
+    "runs/gspo-g4-cycletemp49-new-t50-a25-s95003-cycletemp49/8223": {
+      "weights": "9f251a757d47714bd2e624054faa0769dd6f5e08bbd610d4cc598d264bdc2e12",
+      "dev": 49,
+      "stage": 52,
+      "online": true,
+      "tapes": {
+        "dev": "5cfd8ba12428019181437c346763c50e5ee0d2e785fd3785c62a69cefc08b7fa",
+        "stage": "b144b07497fc6a1ec1f5118c16028b41ba77cf3d4a59b86c6216fb322199c2a7"
+      },
+      "mean_return": 0.6483886858042403,
+      "commands_verified": 5312
+    },
+    "runs/gspo-g4-cycletemp49-new-t50-a100-s95003-cycletemp49/8211": {
+      "weights": "621c80551f0aaf975f70eb0bbf197359496a31cfab3ab3d1c762fd872b2affc9",
+      "dev": 49,
+      "stage": 52,
+      "online": true,
+      "tapes": {
+        "dev": "8a2bcb9d3962395658d5a924d37add4546c6bcf872472dc9e94d458d872f4eb0",
+        "stage": "c94de100b243f4332f05204146f5ad274c5bb78fd74cea0681f4c7750e4e8fe0"
+      },
+      "mean_return": 0.6484879543083193,
+      "commands_verified": 5309
+    },
+    "runs/gspo-g4-cycletemp49-ref-t100-a100-s95003-cycletemp49/6457": {
+      "weights": "5d311df8e3c11382a11af2d91e48e90eb342a0f36f01ce90facba14021d9cf2f",
+      "dev": 46,
+      "stage": 53,
+      "online": true,
+      "tapes": {
+        "dev": "72c40596797e621f4909a731f56fcdd65d7ae49e7d81d63bb4e71ea5c2d058a1",
+        "stage": "3601a03a81e2bf20c9a0758efe6463b1d4a7f445fe1f04969fb9ac5250df199f"
+      },
+      "mean_return": 0.6759585210791309
+    },
+    "runs/gspo-g4-cycletemp49-ref-t50-a25-s95003-cycletemp49/5008": {
+      "weights": "8c81d48b8a8f1343435d2d4c3fc65f54e2dd8406b659363cc5e86bfefb28f7b6",
+      "dev": 47,
+      "stage": 53,
+      "online": true,
+      "tapes": {
+        "dev": "1e10b6b5b0e8174c49c43b1f8e36e54fc399720b1a1eada90e85211fe013cb40",
+        "stage": "3601a03a81e2bf20c9a0758efe6463b1d4a7f445fe1f04969fb9ac5250df199f"
+      },
+      "mean_return": 0.6637656539048237
+    },
+    "runs/gspo-g4-cycletemp49-ref-t50-a100-s95003-cycletemp49/5025": {
+      "weights": "a5c7ebed72fdbec24823d962ac387c683391b09567d0b72b144d28076022384e",
+      "dev": 47,
+      "stage": 53,
+      "online": true,
+      "tapes": {
+        "dev": "0f790773d1dbd55da5ab2569aba99593a246b7bd9ef1be79e6b727c240bda96e",
+        "stage": "3601a03a81e2bf20c9a0758efe6463b1d4a7f445fe1f04969fb9ac5250df199f"
+      },
+      "mean_return": 0.6637656539048237
+    },
+    "runs/grpo-g4-cycletemp49-new-t100-a25-s95003-cycletemp49/18554": {
+      "weights": "d568753e8a9776b93e519d1dec5988375e13bcc847146f6825e7e54cb0eb62ef",
+      "dev": 48,
+      "stage": 52,
+      "online": true,
+      "tapes": {
+        "dev": "a53b3905816f177e29566328397198e71708c3babf8257ef7a7205c68248775c",
+        "stage": "b144b07497fc6a1ec1f5118c16028b41ba77cf3d4a59b86c6216fb322199c2a7"
+      },
+      "mean_return": 0.6549032892432517
+    },
+    "runs/grpo-g4-cycletemp49-new-t100-a100-s95003-cycletemp49/22275": {
+      "weights": "3ab14c4be6b080ebc01416ccee541e1a704663d1177994cc43602f5f3ba4ab1e",
+      "dev": 46,
+      "stage": 52,
+      "online": true,
+      "tapes": {
+        "dev": "39a1f2a4a22abb265649575b25838cf6823af32bffe90effc4e6fa29c7a5da42",
+        "stage": "0faf18fdb5eb24dc2d82cd51911b7db260ac32fa5f2e36b90dc21d625850a2a4"
+      },
+      "mean_return": 0.6358542654256384
+    },
+    "runs/grpo-g4-cycletemp49-new-t50-a25-s95003-cycletemp49/24378": {
+      "weights": "e1fd608a136dffd19e40302869b215446a8d080d3285e4c08ed5cbc2702ee775",
+      "dev": 49,
+      "stage": 53,
+      "online": true,
+      "tapes": {
+        "dev": "0060d5621c5401d5aec1f48ee7a09b4f3f214b50292aceb2a6b18a582c3fb9d5",
+        "stage": "3ec4f447fd0d7602f8630dcdedd92a46df75ebc83a44b2807be1ca9bb7ae3342"
+      },
+      "mean_return": 0.683482993250772,
+      "commands_verified": 5313
+    },
+    "runs/grpo-g4-cycletemp49-new-t50-a100-s95003-cycletemp49/28571": {
+      "weights": "5beea08cb6a7233db84b6ad8a116866405e4558f095349302ee7e722b5ffaf13",
+      "dev": 48,
+      "stage": 53,
+      "online": true,
+      "tapes": {
+        "dev": "7d6792b26277257a7a1bed8775c0f973f2b7bd4eff09e583e50a4662d4fd712c",
+        "stage": "01b5346154cb0eaf6b491ae391cd3d5e0e0c05134190fd0b39055614e6dad693"
+      },
+      "mean_return": 0.6728450640125777
+    },
+    "runs/grpo-g4-cycletemp49-ref-t100-a100-s95003-cycletemp49/23339": {
+      "weights": "ad9fbadea87b83af2cc40dad0af64a88c34e591f4533001aafabf85e51db54bd",
+      "dev": 44,
+      "stage": 53,
+      "online": true,
+      "tapes": {
+        "dev": "f8643e22af2e53fa2ceba6444bcedc2182decece5143e61c1f3f04ac45e2c384",
+        "stage": "bf35829897586266d6368291d9c48d27a619c52cd015b9374cc9aacb289e25f4"
+      },
+      "mean_return": 0.627261833597227
+    },
+    "runs/grpo-g4-cycletemp49-ref-t50-a25-s95003-cycletemp49/28614": {
+      "weights": "c11fbe185781f6d0cb1013eac3c4cc3ddedfc0a26474ca2fce56cf5292fe442e",
+      "dev": 45,
+      "stage": 53,
+      "online": true,
+      "tapes": {
+        "dev": "a3a28d2bd8277bd6330f69c3c64663bceeec988693221d326303c8e912e2bab2",
+        "stage": "3601a03a81e2bf20c9a0758efe6463b1d4a7f445fe1f04969fb9ac5250df199f"
+      },
+      "mean_return": 0.6353909555501345
+    },
+    "runs/grpo-g4-cycletemp49-ref-t50-a100-s95003-cycletemp49/18606": {
+      "weights": "c9905e0fad9eee7a3bc556417e23398846f0e50e15687dc0b48683fc50f5bd6b",
+      "dev": 44,
+      "stage": 53,
+      "online": true,
+      "tapes": {
+        "dev": "82ff5cd1d1357777cce884e65c8f495a47eea3bca0776257fda8ce9da098fe66",
+        "stage": "1b192d9b286fdc84405eaccbfd8e33482648f94be182e33458161396338e76fe"
+      },
+      "mean_return": 0.717346521388607
+    },
+    "runs/gspo-g4-cycletemp49-new-t100-a25-s95003-cycletemp49/21779": {
+      "weights": "fb7019c368a478b4740304fbb8824ea4be12509e02aab89c7c57eff3cdac7f4e",
+      "dev": 49,
+      "stage": 52,
+      "online": true,
+      "tapes": {
+        "dev": "5cfd8ba12428019181437c346763c50e5ee0d2e785fd3785c62a69cefc08b7fa",
+        "stage": "b144b07497fc6a1ec1f5118c16028b41ba77cf3d4a59b86c6216fb322199c2a7"
+      },
+      "mean_return": 0.660877864274177,
+      "commands_verified": 5312
+    },
+    "runs/gspo-g4-cycletemp49-new-t100-a100-s95003-cycletemp49/17536": {
+      "weights": "e77067360556b6aabc72fdc352505b6493f9f574e0ecdc56b630d58a7e76ce82",
+      "dev": 48,
+      "stage": 51,
+      "online": true,
+      "tapes": {
+        "dev": "205c9a6b8a8c5367ac0c389b47a48a26b9f3abe17ebcaad20ca2c509bd046501",
+        "stage": "6866bb36f9c7494b85db0f1b956b653576e607146d0a6178c42d0f31f4ec65c0"
+      },
+      "mean_return": 0.6250411420682653
+    },
+    "runs/gspo-g4-cycletemp49-new-t50-a25-s95003-cycletemp49/25136": {
+      "weights": "25568339550f35406e4424ee858109d71ed914c1756399f7ea48394ec0cfdf05",
+      "dev": 49,
+      "stage": 52,
+      "online": true,
+      "tapes": {
+        "dev": "5cfd8ba12428019181437c346763c50e5ee0d2e785fd3785c62a69cefc08b7fa",
+        "stage": "b144b07497fc6a1ec1f5118c16028b41ba77cf3d4a59b86c6216fb322199c2a7"
+      },
+      "mean_return": 0.6795706575539544,
+      "commands_verified": 5312
+    },
+    "runs/gspo-g4-cycletemp49-new-t50-a100-s95003-cycletemp49/22712": {
+      "weights": "60202360b69423ad9953b76d17c001e164465942566865b45057d626172beb8c",
+      "dev": 49,
+      "stage": 52,
+      "online": true,
+      "tapes": {
+        "dev": "a01d8693f40500317cd0649e2ea47859b63492181921b02d74412ece6d6f479a",
+        "stage": "c94de100b243f4332f05204146f5ad274c5bb78fd74cea0681f4c7750e4e8fe0"
+      },
+      "mean_return": 0.650914276079321,
+      "commands_verified": 5308
+    },
+    "runs/gspo-g4-cycletemp49-ref-t100-a100-s95003-cycletemp49/28204": {
+      "weights": "b0b855a2e31f34262a8a87361f7a57edb0aec6f4e7728492eb6ce6a8f40eb185",
+      "dev": 45,
+      "stage": 53,
+      "online": true,
+      "tapes": {
+        "dev": "447f633c293acabf3fe5a63633b1bda9ee2027419f1f25e96c027a32e978ea94",
+        "stage": "3601a03a81e2bf20c9a0758efe6463b1d4a7f445fe1f04969fb9ac5250df199f"
+      },
+      "mean_return": 0.6472885358954374
+    },
+    "runs/gspo-g4-cycletemp49-ref-t50-a25-s95003-cycletemp49/26631": {
+      "weights": "fc39bff77f028851af0ea3ab6e174c9afdb3d65ff79272d9ab3261734d3154a4",
+      "dev": 47,
+      "stage": 53,
+      "online": true,
+      "tapes": {
+        "dev": "d3ee60ec67a624b537c2023883f358660e056296a017a4bccc7a8757fd38f19f",
+        "stage": "3601a03a81e2bf20c9a0758efe6463b1d4a7f445fe1f04969fb9ac5250df199f"
+      },
+      "mean_return": 0.7004568991506115
+    },
+    "runs/gspo-g4-cycletemp49-ref-t50-a100-s95003-cycletemp49/29195": {
+      "weights": "6e3220c2c351cf2a1d30e65b49f5d3b26e3fc94fa31018f76c9341cf8c7cb219",
+      "dev": 45,
+      "stage": 53,
+      "online": true,
+      "tapes": {
+        "dev": "098f975a8bcc6f08276c8b32245a16fd1bffdabd3a2ad9590c3a0e1e7de876e9",
+        "stage": "3601a03a81e2bf20c9a0758efe6463b1d4a7f445fe1f04969fb9ac5250df199f"
+      },
+      "mean_return": 0.6959525191195336
+    }
+  },
+  "counts": {
+    "online": 56,
+    "prep_updates": 0,
+    "prep_runs": 0,
+    "branches": 28,
+    "groups": 1848,
+    "rides": 7392,
+    "commands": 642741,
+    "no_success": 230,
+    "wins": 5051,
+    "varied": 1313,
+    "updates": 16392
+  },
+  "expenses": {
+    "runs/grpo-g4-cycletemp49-new-t100-a25-s95002-cycletemp49": {
+      "groups": 66,
+      "rides": 264,
+      "commands": 20692,
+      "no_success": 8,
+      "wins": 179,
+      "varied": 47,
+      "updates": 930
+    },
+    "runs/grpo-g4-cycletemp49-new-t100-a100-s95002-cycletemp49": {
+      "groups": 66,
+      "rides": 264,
+      "commands": 19991,
+      "no_success": 6,
+      "wins": 174,
+      "varied": 49,
+      "updates": 892
+    },
+    "runs/grpo-g4-cycletemp49-new-t50-a25-s95002-cycletemp49": {
+      "groups": 66,
+      "rides": 264,
+      "commands": 27492,
+      "no_success": 8,
+      "wins": 189,
+      "varied": 41,
+      "updates": 1206
+    },
+    "runs/grpo-g4-cycletemp49-new-t50-a100-s95002-cycletemp49": {
+      "groups": 66,
+      "rides": 264,
+      "commands": 32136,
+      "no_success": 12,
+      "wins": 182,
+      "varied": 38,
+      "updates": 1402
+    },
+    "runs/grpo-g4-cycletemp49-ref-t100-a100-s95002-cycletemp49": {
+      "groups": 66,
+      "rides": 264,
+      "commands": 26246,
+      "no_success": 9,
+      "wins": 176,
+      "varied": 45,
+      "updates": 1160
+    },
+    "runs/grpo-g4-cycletemp49-ref-t50-a25-s95002-cycletemp49": {
+      "groups": 66,
+      "rides": 264,
+      "commands": 19138,
+      "no_success": 6,
+      "wins": 189,
+      "varied": 42,
+      "updates": 860
+    },
+    "runs/grpo-g4-cycletemp49-ref-t50-a100-s95002-cycletemp49": {
+      "groups": 66,
+      "rides": 264,
+      "commands": 18968,
+      "no_success": 5,
+      "wins": 193,
+      "varied": 44,
+      "updates": 858
+    },
+    "runs/gspo-g4-cycletemp49-new-t100-a25-s95002-cycletemp49": {
+      "groups": 66,
+      "rides": 264,
+      "commands": 19518,
+      "no_success": 9,
+      "wins": 178,
+      "varied": 46,
+      "updates": 132
+    },
+    "runs/gspo-g4-cycletemp49-new-t100-a100-s95002-cycletemp49": {
+      "groups": 66,
+      "rides": 264,
+      "commands": 19499,
+      "no_success": 8,
+      "wins": 178,
+      "varied": 49,
+      "updates": 132
+    },
+    "runs/gspo-g4-cycletemp49-new-t50-a25-s95002-cycletemp49": {
+      "groups": 66,
+      "rides": 264,
+      "commands": 21823,
+      "no_success": 9,
+      "wins": 191,
+      "varied": 37,
+      "updates": 132
+    },
+    "runs/gspo-g4-cycletemp49-new-t50-a100-s95002-cycletemp49": {
+      "groups": 66,
+      "rides": 264,
+      "commands": 24413,
+      "no_success": 10,
+      "wins": 190,
+      "varied": 37,
+      "updates": 132
+    },
+    "runs/gspo-g4-cycletemp49-ref-t100-a100-s95002-cycletemp49": {
+      "groups": 66,
+      "rides": 264,
+      "commands": 18922,
+      "no_success": 10,
+      "wins": 167,
+      "varied": 44,
+      "updates": 132
+    },
+    "runs/gspo-g4-cycletemp49-ref-t50-a25-s95002-cycletemp49": {
+      "groups": 66,
+      "rides": 264,
+      "commands": 19287,
+      "no_success": 4,
+      "wins": 193,
+      "varied": 47,
+      "updates": 132
+    },
+    "runs/gspo-g4-cycletemp49-ref-t50-a100-s95002-cycletemp49": {
+      "groups": 66,
+      "rides": 264,
+      "commands": 19086,
+      "no_success": 5,
+      "wins": 189,
+      "varied": 46,
+      "updates": 132
+    },
+    "runs/grpo-g4-cycletemp49-new-t100-a25-s95003-cycletemp49": {
+      "groups": 66,
+      "rides": 264,
+      "commands": 18554,
+      "no_success": 8,
+      "wins": 175,
+      "varied": 55,
+      "updates": 832
+    },
+    "runs/grpo-g4-cycletemp49-new-t100-a100-s95003-cycletemp49": {
+      "groups": 66,
+      "rides": 264,
+      "commands": 22275,
+      "no_success": 7,
+      "wins": 170,
+      "varied": 57,
+      "updates": 982
+    },
+    "runs/grpo-g4-cycletemp49-new-t50-a25-s95003-cycletemp49": {
+      "groups": 66,
+      "rides": 264,
+      "commands": 24378,
+      "no_success": 9,
+      "wins": 183,
+      "varied": 46,
+      "updates": 1070
+    },
+    "runs/grpo-g4-cycletemp49-new-t50-a100-s95003-cycletemp49": {
+      "groups": 66,
+      "rides": 264,
+      "commands": 28571,
+      "no_success": 8,
+      "wins": 180,
+      "varied": 48,
+      "updates": 1242
+    },
+    "runs/grpo-g4-cycletemp49-ref-t100-a100-s95003-cycletemp49": {
+      "groups": 66,
+      "rides": 264,
+      "commands": 23339,
+      "no_success": 9,
+      "wins": 167,
+      "varied": 51,
+      "updates": 1032
+    },
+    "runs/grpo-g4-cycletemp49-ref-t50-a25-s95003-cycletemp49": {
+      "groups": 66,
+      "rides": 264,
+      "commands": 28614,
+      "no_success": 10,
+      "wins": 170,
+      "varied": 49,
+      "updates": 1244
+    },
+    "runs/grpo-g4-cycletemp49-ref-t50-a100-s95003-cycletemp49": {
+      "groups": 66,
+      "rides": 264,
+      "commands": 18606,
+      "no_success": 6,
+      "wins": 192,
+      "varied": 51,
+      "updates": 834
+    },
+    "runs/gspo-g4-cycletemp49-new-t100-a25-s95003-cycletemp49": {
+      "groups": 66,
+      "rides": 264,
+      "commands": 21779,
+      "no_success": 8,
+      "wins": 177,
+      "varied": 55,
+      "updates": 132
+    },
+    "runs/gspo-g4-cycletemp49-new-t100-a100-s95003-cycletemp49": {
+      "groups": 66,
+      "rides": 264,
+      "commands": 17536,
+      "no_success": 10,
+      "wins": 167,
+      "varied": 52,
+      "updates": 132
+    },
+    "runs/gspo-g4-cycletemp49-new-t50-a25-s95003-cycletemp49": {
+      "groups": 66,
+      "rides": 264,
+      "commands": 25136,
+      "no_success": 8,
+      "wins": 182,
+      "varied": 48,
+      "updates": 132
+    },
+    "runs/gspo-g4-cycletemp49-new-t50-a100-s95003-cycletemp49": {
+      "groups": 66,
+      "rides": 264,
+      "commands": 22712,
+      "no_success": 11,
+      "wins": 174,
+      "varied": 46,
+      "updates": 132
+    },
+    "runs/gspo-g4-cycletemp49-ref-t100-a100-s95003-cycletemp49": {
+      "groups": 66,
+      "rides": 264,
+      "commands": 28204,
+      "no_success": 10,
+      "wins": 173,
+      "varied": 49,
+      "updates": 132
+    },
+    "runs/gspo-g4-cycletemp49-ref-t50-a25-s95003-cycletemp49": {
+      "groups": 66,
+      "rides": 264,
+      "commands": 26631,
+      "no_success": 8,
+      "wins": 187,
+      "varied": 46,
+      "updates": 132
+    },
+    "runs/gspo-g4-cycletemp49-ref-t50-a100-s95003-cycletemp49": {
+      "groups": 66,
+      "rides": 264,
+      "commands": 29195,
+      "no_success": 9,
+      "wins": 186,
+      "varied": 48,
+      "updates": 132
+    }
+  }
+}

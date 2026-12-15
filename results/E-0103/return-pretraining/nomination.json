@@ -1,0 +1,69 @@
+{
+  "origin": "return-mc",
+  "weights": "6f0e7ec3b6495e8e8b9a7f7cdddfd05398704b4a66d9d088059ec5f3caaac47b",
+  "parent": "return-pretraining/models/achieved/512",
+  "variants": [
+    "grpo",
+    "llds"
+  ],
+  "group": 32,
+  "device": "cuda",
+  "seed": 95002,
+  "dev": 14,
+  "stage": 45,
+  "first": 65536,
+  "extra": "Use pre-registered leader-transfer extension when at least one short reaches 24.",
+  "data": "51b023a646e17852f5597eebb80119a8b773df860ababbee58844baba840aac8",
+  "donor_registration": "ff63c4e8c5f6fc4f975bd10062a8919cc21d0478183b03b8fc29c7580f350ddf",
+  "candidates": [
+    {
+      "arm": "original",
+      "updates": 512,
+      "dev": 6,
+      "stage": 42,
+      "native40": 3,
+      "weights": "9b91911d66faf19f6b69c2a1553927fce95dd3facc315b621bf9e1e5442b7068"
+    },
+    {
+      "arm": "achieved",
+      "updates": 512,
+      "dev": 14,
+      "stage": 45,
+      "native40": 4,
+      "weights": "6f0e7ec3b6495e8e8b9a7f7cdddfd05398704b4a66d9d088059ec5f3caaac47b"
+    },
+    {
+      "arm": "original",
+      "updates": 2048,
+      "dev": 6,
+      "stage": 43,
+      "native40": 3,
+      "weights": "b561fa78241f5af63f586b72a58a8515907b472f9e4ade43dae51e850f2eee8e"
+    },
+    {
+      "arm": "achieved",
+      "updates": 2048,
+      "dev": 2,
+      "stage": 32,
+      "native40": 3,
+      "weights": "d7dcfdd539c7a9ad78744f6fc983338a81d68b4aff96ed04922ff677c0b34067"
+    },
+    {
+      "arm": "original",
+      "updates": 8192,
+      "dev": 3,
+      "stage": 31,
+      "native40": 2,
+      "weights": "1b53a0994d9ca100463b5b35fc7904ac01ed59f54fd7ec014e57da30aece881e"
+    },
+    {
+      "arm": "achieved",
+      "updates": 8192,
+      "dev": 2,
+      "stage": 35,
+      "native40": 2,
+      "weights": "82f5ebb61c8be8818096ffbdff690a6885d8e58eb0baf5b0b032a82de86de246"
+    }
+  ],
+  "online_driver": "b84989bdaf17789003693e50ea4ac93d6803f8cea7f7f5399ea07aa19ea0a76a"
+}

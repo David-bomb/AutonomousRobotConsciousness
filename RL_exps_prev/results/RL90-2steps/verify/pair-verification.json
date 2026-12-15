@@ -1,0 +1,131 @@
+{
+  "source": "train-9160100-H4-09",
+  "same_full_observation": true,
+  "position": [
+    4,
+    33
+  ],
+  "window": [
+    "###",
+    "...",
+    "###"
+  ],
+  "dx": 14,
+  "dy": -32,
+  "dF": 26,
+  "dR": 25,
+  "fuel": 26,
+  "health": 51,
+  "previous": [
+    null,
+    null
+  ],
+  "episodes": [
+    {
+      "map": "original",
+      "steps": 68,
+      "first": "WEST",
+      "fuel_health": [
+        58,
+        17
+      ],
+      "outcome": "SUCCESS",
+      "resource_bound": [
+        {
+          "move": "NORTH",
+          "fuel": 25,
+          "shortest_to_F_or_B": 26
+        },
+        {
+          "move": "EAST",
+          "fuel": 25,
+          "shortest_to_F_or_B": 26
+        },
+        {
+          "move": "SOUTH",
+          "fuel": 25,
+          "shortest_to_F_or_B": 26
+        },
+        {
+          "move": "WEST",
+          "fuel": 25,
+          "shortest_to_F_or_B": 25
+        },
+        {
+          "move": "NE",
+          "fuel": 25,
+          "shortest_to_F_or_B": 26
+        },
+        {
+          "move": "SE",
+          "fuel": 25,
+          "shortest_to_F_or_B": 26
+        },
+        {
+          "move": "SW",
+          "fuel": 25,
+          "shortest_to_F_or_B": 26
+        },
+        {
+          "move": "NW",
+          "fuel": 25,
+          "shortest_to_F_or_B": 26
+        }
+      ]
+    },
+    {
+      "map": "counterfactual",
+      "steps": 68,
+      "first": "EAST",
+      "fuel_health": [
+        58,
+        17
+      ],
+      "outcome": "SUCCESS",
+      "resource_bound": [
+        {
+          "move": "NORTH",
+          "fuel": 25,
+          "shortest_to_F_or_B": 26
+        },
+        {
+          "move": "EAST",
+          "fuel": 25,
+          "shortest_to_F_or_B": 25
+        },
+        {
+          "move": "SOUTH",
+          "fuel": 25,
+          "shortest_to_F_or_B": 26
+        },
+        {
+          "move": "WEST",
+          "fuel": 25,
+          "shortest_to_F_or_B": 27
+        },
+        {
+          "move": "NE",
+          "fuel": 25,
+          "shortest_to_F_or_B": 26
+        },
+        {
+          "move": "SE",
+          "fuel": 25,
+          "shortest_to_F_or_B": 26
+        },
+        {
+          "move": "SW",
+          "fuel": 25,
+          "shortest_to_F_or_B": 26
+        },
+        {
+          "move": "NW",
+          "fuel": 25,
+          "shortest_to_F_or_B": 26
+        }
+      ]
+    }
+  ],
+  "upper_bound_each_map_equiprobable": "1/2",
+  "scope": "Равновероятная пара исходной учебной карты и скрытой модификации."
+}

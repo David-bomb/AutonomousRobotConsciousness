@@ -1,0 +1,249 @@
+{
+  "trees": [
+    {
+      "vertices": 4,
+      "start_states": 6
+    },
+    {
+      "vertices": 5,
+      "start_states": 8
+    },
+    {
+      "vertices": 7,
+      "start_states": 12
+    },
+    {
+      "vertices": 3,
+      "start_states": 4
+    },
+    {
+      "vertices": 11,
+      "start_states": 20
+    },
+    {
+      "vertices": 7,
+      "start_states": 12
+    },
+    {
+      "vertices": 14,
+      "start_states": 26
+    },
+    {
+      "vertices": 10,
+      "start_states": 18
+    },
+    {
+      "vertices": 11,
+      "start_states": 20
+    },
+    {
+      "vertices": 5,
+      "start_states": 8
+    },
+    {
+      "vertices": 4,
+      "start_states": 6
+    },
+    {
+      "vertices": 11,
+      "start_states": 20
+    },
+    {
+      "vertices": 9,
+      "start_states": 16
+    },
+    {
+      "vertices": 2,
+      "start_states": 2
+    },
+    {
+      "vertices": 5,
+      "start_states": 8
+    },
+    {
+      "vertices": 5,
+      "start_states": 8
+    },
+    {
+      "vertices": 11,
+      "start_states": 20
+    },
+    {
+      "vertices": 12,
+      "start_states": 22
+    },
+    {
+      "vertices": 8,
+      "start_states": 14
+    },
+    {
+      "vertices": 2,
+      "start_states": 2
+    },
+    {
+      "vertices": 4,
+      "start_states": 6
+    },
+    {
+      "vertices": 4,
+      "start_states": 6
+    },
+    {
+      "vertices": 9,
+      "start_states": 16
+    },
+    {
+      "vertices": 3,
+      "start_states": 4
+    },
+    {
+      "vertices": 6,
+      "start_states": 10
+    },
+    {
+      "vertices": 12,
+      "start_states": 22
+    },
+    {
+      "vertices": 2,
+      "start_states": 2
+    },
+    {
+      "vertices": 3,
+      "start_states": 4
+    },
+    {
+      "vertices": 12,
+      "start_states": 22
+    },
+    {
+      "vertices": 3,
+      "start_states": 4
+    },
+    {
+      "vertices": 5,
+      "start_states": 8
+    },
+    {
+      "vertices": 12,
+      "start_states": 22
+    },
+    {
+      "vertices": 14,
+      "start_states": 26
+    },
+    {
+      "vertices": 5,
+      "start_states": 8
+    }
+  ],
+  "starts": 412,
+  "ring_orbit": [
+    [
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    [
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    [
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        2
+      ]
+    ],
+    [
+      [
+        2,
+        2
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    [
+      [
+        2,
+        3
+      ],
+      [
+        1,
+        3
+      ]
+    ],
+    [
+      [
+        1,
+        3
+      ],
+      [
+        0,
+        3
+      ]
+    ],
+    [
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        2
+      ]
+    ]
+  ],
+  "ring_other_length": 10,
+  "star_independent": [
+    0,
+    1,
+    0
+  ],
+  "star_cycle": [
+    0,
+    1,
+    2,
+    0
+  ],
+  "finite_fuel": {
+    "method": "manual",
+    "initial": 1,
+    "goal_distance": 2,
+    "service": false,
+    "after_first_step": "EMPTY"
+  },
+  "invariant_transition": {
+    "0": 3,
+    "1": 0,
+    "2": 1,
+    "3": 2
+  },
+  "diagnostics": "passed"
+}

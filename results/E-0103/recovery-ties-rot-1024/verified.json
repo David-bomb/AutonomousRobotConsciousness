@@ -1,0 +1,92 @@
+{
+  "before": "dac3b3519043eeb241106c007f17abe17385bfdd8bdf77ffe2b42943c2290799",
+  "summary": "62fea870b9dce077df092f0afd7f1662d2c0443ae6a8aff174a312b67570e83b",
+  "stage": "cce240435b0f4bd0d2235bc473aff5efbb9a6ec33dedf09388c25c707dc157e6",
+  "start": "da7247f2c1110b42072839276d8cf20fb2a62ef8ededf22451af07644503421e",
+  "audit": "47b15ecbf6e8f91473fb904a54ebad5a059a6870d1a7e8f916e12e5bff48aa3f",
+  "replay": {
+    "branch": "grpo-g4-ties-rot-24576-s95002-elite-transfer",
+    "budget": 1024,
+    "weights": "629032a527a1840841df0992b8a28168720612d08b531815ba41b09d32e65ce7",
+    "bank": "c4dc05ceba00c75b70904efadc36bfd6a0fbb7fc3574ae751117041fe33c3537",
+    "tape": "1eb75689982620f7e3b769c70b81e49eedd8e9f2cb35cf8405b0cd07448e6150",
+    "n": 100,
+    "dev": 34,
+    "commands": 5311,
+    "device": "CPU, independent greedy native termination",
+    "all_records_equal": true,
+    "verifier": "2a5aebe05c042f35ee3ce3e3fc3994123149550dd370eaef2c7ca46dbb7d9964"
+  },
+  "adam_steps": [
+    30
+  ],
+  "commands": 1276,
+  "groups": 15,
+  "updates": 30,
+  "retained_events": 11111,
+  "new_events": [
+    {
+      "time": "2026-12-12T10:30:10.086461+00:00",
+      "folder": "runs/grpo-g4-ties-rot-24576-s95002-elite-transfer",
+      "event": "train-start",
+      "method": "grpo",
+      "origin": "ties-rot-24576",
+      "commands": 1276,
+      "budget": 1024
+    },
+    {
+      "time": "2026-12-12T10:30:10.107249+00:00",
+      "folder": "runs/grpo-g4-ties-rot-24576-s95002-elite-transfer/1024/stage",
+      "event": "evaluation-start",
+      "count": 100
+    },
+    {
+      "time": "2026-12-12T10:30:12.353564+00:00",
+      "folder": "runs/grpo-g4-ties-rot-24576-s95002-elite-transfer/1024/stage",
+      "event": "evaluation-end",
+      "episodes": 100
+    },
+    {
+      "time": "2026-12-12T10:30:12.369497+00:00",
+      "folder": "runs/grpo-g4-ties-rot-24576-s95002-elite-transfer/1024",
+      "event": "measured",
+      "dev": 34,
+      "stage": 49,
+      "skills": [
+        9,
+        16,
+        12,
+        10,
+        0,
+        2
+      ],
+      "bumps": 0.21370739973639616,
+      "dev_status": {
+        "EMPTY": 37,
+        "BROKEN": 29,
+        "SUCCESS": 34
+      },
+      "weights": "629032a527a1840841df0992b8a28168720612d08b531815ba41b09d32e65ce7",
+      "config": {
+        "method": "grpo",
+        "group": 4,
+        "origin": "ties-rot-24576",
+        "course": "elite-transfer",
+        "seed": 95002,
+        "budget": 1024,
+        "starts_per_batch": 16,
+        "learning_rate": 2.5e-05,
+        "family_bank": "de3662ad388af196c493e6ebf2e8d51c5e0527d5ee32081e6e5ae178ef6b73e5",
+        "selection_file": "uniform-diagnostic.json",
+        "selection_sha": "65f433708c17829de012ba6969bd81d618cd9ef1c4ccf897de3bd43c9347d9c4",
+        "source_weights": "acb07734dda1a181007047421f0acb85d7ec32ebd0787347c1910295eadd3094"
+      },
+      "commands": 1276,
+      "updates": 30,
+      "groups": 15,
+      "elapsed": 5.49,
+      "initial_dev": 33
+    }
+  ],
+  "extra_updates": 0
+}

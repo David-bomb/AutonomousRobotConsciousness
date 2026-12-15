@@ -1,8 +1,10 @@
 """Какой второй запас нужен после заезда, чтобы доехать до возобновляемой пары."""
 from functools import lru_cache
+from math import inf
 
 from .excursion_automaton import shelters
 from .frontier_automaton import _paths
+from .planning_resources import service_requirements
 from .street_trunk import StreetTrunk
 
 
@@ -32,6 +34,16 @@ def renewable_routes(memory, stops):
                     changed = True
         if not changed:
             return known
+
+
+@lru_cache(maxsize=128)
+def two_step_routes(memory, stops):
+    pairs = shelters(memory, stops)
+    legs = [[_paths(memory, p).get(q, (inf,))[0] for q, _ in stops] for p, _ in stops]
+    needs = [[pairs[p][1] if p in pairs else inf] * 2 for p, _ in stops]
+    kinds = [kind for _, kind in stops]
+    required = service_requirements(kinds, legs, needs)
+    return {p: (kind, thresholds) for (p, kind), thresholds in zip(stops, required)}
 
 
 class RenewableRoutes(StreetTrunk):

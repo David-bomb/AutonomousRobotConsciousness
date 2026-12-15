@@ -1,0 +1,239 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:lang="ru" role="img" aria-labelledby="ttl details" width="1240" height="801" viewBox="0 0 1240 801">
+<title id="ttl">Как W4 и W9 выбирают один ход</title>
+<desc id="details">Наблюдение робота и две ветви принятия решения. W4 всегда даёт базовые оценки. FirstHead может изменить их до раскрытия станции, только при двух условиях.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 8" markerWidth="8" markerHeight="6.4" refX="8.8" refY="4" orient="auto"><path d="M0 0 L10 4 L0 8 Z" fill="#202a35"/></marker></defs>
+<rect width="1240" height="801" fill="white"/>
+<text x="52" y="57" text-anchor="start" font-size="21" fill="#275369" font-weight="400" font-family="Georgia, Times New Roman, serif" font-style="italic">Рис. 1</text>
+<path d="M128 27 L128 62" fill="none" stroke="#b8c3cb" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="150" y="59" text-anchor="start" font-size="36" fill="#202a35" font-weight="700" font-family="Georgia, Times New Roman, serif">Как W4 и W9 выбирают один ход</text>
+<path d="M52 127 L1188 127" fill="none" stroke="#b8c3cb" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="52" y="111" text-anchor="start" font-size="20" fill="#275369" font-weight="700" font-family="Georgia, Times New Roman, serif" font-style="italic">a</text>
+<text x="90" y="111" text-anchor="start" font-size="20" fill="#202a35" font-weight="600" font-family="Arial, Helvetica, sans-serif">Что доступно роботу на шаге t</text>
+<rect x="73" y="163" width="21" height="21" rx="0" fill="#667884" stroke="#8b9aa3" stroke-width="0.8"/>
+<rect x="94" y="163" width="21" height="21" rx="0" fill="#fff" stroke="#8b9aa3" stroke-width="0.8"/>
+<rect x="115" y="163" width="21" height="21" rx="0" fill="#fff" stroke="#8b9aa3" stroke-width="0.8"/>
+<rect x="73" y="184" width="21" height="21" rx="0" fill="#fff" stroke="#8b9aa3" stroke-width="0.8"/>
+<rect x="94" y="184" width="21" height="21" rx="0" fill="#fff" stroke="#8b9aa3" stroke-width="0.8"/>
+<circle cx="104.5" cy="194.5" r="5.67" fill="#278579" stroke="#202a35" stroke-width="1.3"/>
+<rect x="115" y="184" width="21" height="21" rx="0" fill="#fff" stroke="#8b9aa3" stroke-width="0.8"/>
+<rect x="73" y="205" width="21" height="21" rx="0" fill="#fff" stroke="#8b9aa3" stroke-width="0.8"/>
+<rect x="94" y="205" width="21" height="21" rx="0" fill="#fff" stroke="#8b9aa3" stroke-width="0.8"/>
+<rect x="115" y="205" width="21" height="21" rx="0" fill="#667884" stroke="#8b9aa3" stroke-width="0.8"/>
+<text x="105" y="261" text-anchor="middle" font-size="18" fill="#202a35" font-weight="600" font-family="Arial, Helvetica, sans-serif">Окно 3 × 3</text>
+<path d="M150 195 L206 195" fill="none" stroke="#202a35" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<rect x="225" y="149" width="17" height="17" rx="0" fill="#edf0f1" stroke="#8b9aa3" stroke-width="0.8"/>
+<text x="233.5" y="162.09" text-anchor="middle" font-size="12.24" fill="#778691" font-weight="600" font-family="Arial, Helvetica, sans-serif">?</text>
+<rect x="242" y="149" width="17" height="17" rx="0" fill="#edf0f1" stroke="#8b9aa3" stroke-width="0.8"/>
+<text x="250.5" y="162.09" text-anchor="middle" font-size="12.24" fill="#778691" font-weight="600" font-family="Arial, Helvetica, sans-serif">?</text>
+<rect x="259" y="149" width="17" height="17" rx="0" fill="#e3ede5" stroke="#8b9aa3" stroke-width="0.8"/>
+<text x="267.5" y="162.09" text-anchor="middle" font-size="12.24" fill="#202a35" font-weight="600" font-family="Arial, Helvetica, sans-serif">F</text>
+<rect x="276" y="149" width="17" height="17" rx="0" fill="#edf0f1" stroke="#8b9aa3" stroke-width="0.8"/>
+<text x="284.5" y="162.09" text-anchor="middle" font-size="12.24" fill="#778691" font-weight="600" font-family="Arial, Helvetica, sans-serif">?</text>
+<rect x="293" y="149" width="17" height="17" rx="0" fill="#edf0f1" stroke="#8b9aa3" stroke-width="0.8"/>
+<text x="301.5" y="162.09" text-anchor="middle" font-size="12.24" fill="#778691" font-weight="600" font-family="Arial, Helvetica, sans-serif">?</text>
+<rect x="310" y="149" width="17" height="17" rx="0" fill="#edf0f1" stroke="#8b9aa3" stroke-width="0.8"/>
+<text x="318.5" y="162.09" text-anchor="middle" font-size="12.24" fill="#778691" font-weight="600" font-family="Arial, Helvetica, sans-serif">?</text>
+<rect x="327" y="149" width="17" height="17" rx="0" fill="#edf0f1" stroke="#8b9aa3" stroke-width="0.8"/>
+<text x="335.5" y="162.09" text-anchor="middle" font-size="12.24" fill="#778691" font-weight="600" font-family="Arial, Helvetica, sans-serif">?</text>
+<rect x="225" y="166" width="17" height="17" rx="0" fill="#edf0f1" stroke="#8b9aa3" stroke-width="0.8"/>
+<text x="233.5" y="179.09" text-anchor="middle" font-size="12.24" fill="#778691" font-weight="600" font-family="Arial, Helvetica, sans-serif">?</text>
+<rect x="242" y="166" width="17" height="17" rx="0" fill="#667884" stroke="#8b9aa3" stroke-width="0.8"/>
+<rect x="259" y="166" width="17" height="17" rx="0" fill="#667884" stroke="#8b9aa3" stroke-width="0.8"/>
+<rect x="276" y="166" width="17" height="17" rx="0" fill="#fff" stroke="#8b9aa3" stroke-width="0.8"/>
+<rect x="293" y="166" width="17" height="17" rx="0" fill="#edf0f1" stroke="#8b9aa3" stroke-width="0.8"/>
+<text x="301.5" y="179.09" text-anchor="middle" font-size="12.24" fill="#778691" font-weight="600" font-family="Arial, Helvetica, sans-serif">?</text>
+<rect x="310" y="166" width="17" height="17" rx="0" fill="#edf0f1" stroke="#8b9aa3" stroke-width="0.8"/>
+<text x="318.5" y="179.09" text-anchor="middle" font-size="12.24" fill="#778691" font-weight="600" font-family="Arial, Helvetica, sans-serif">?</text>
+<rect x="327" y="166" width="17" height="17" rx="0" fill="#edf0f1" stroke="#8b9aa3" stroke-width="0.8"/>
+<text x="335.5" y="179.09" text-anchor="middle" font-size="12.24" fill="#778691" font-weight="600" font-family="Arial, Helvetica, sans-serif">?</text>
+<rect x="225" y="183" width="17" height="17" rx="0" fill="#edf0f1" stroke="#8b9aa3" stroke-width="0.8"/>
+<text x="233.5" y="196.09" text-anchor="middle" font-size="12.24" fill="#778691" font-weight="600" font-family="Arial, Helvetica, sans-serif">?</text>
+<rect x="242" y="183" width="17" height="17" rx="0" fill="#fff" stroke="#8b9aa3" stroke-width="0.8"/>
+<rect x="259" y="183" width="17" height="17" rx="0" fill="#667884" stroke="#8b9aa3" stroke-width="0.8"/>
+<rect x="276" y="183" width="17" height="17" rx="0" fill="#fff" stroke="#8b9aa3" stroke-width="0.8"/>
+<rect x="293" y="183" width="17" height="17" rx="0" fill="#fff" stroke="#8b9aa3" stroke-width="0.8"/>
+<rect x="310" y="183" width="17" height="17" rx="0" fill="#edf0f1" stroke="#8b9aa3" stroke-width="0.8"/>
+<text x="318.5" y="196.09" text-anchor="middle" font-size="12.24" fill="#778691" font-weight="600" font-family="Arial, Helvetica, sans-serif">?</text>
+<rect x="327" y="183" width="17" height="17" rx="0" fill="#edf0f1" stroke="#8b9aa3" stroke-width="0.8"/>
+<text x="335.5" y="196.09" text-anchor="middle" font-size="12.24" fill="#778691" font-weight="600" font-family="Arial, Helvetica, sans-serif">?</text>
+<rect x="225" y="200" width="17" height="17" rx="0" fill="#edf0f1" stroke="#8b9aa3" stroke-width="0.8"/>
+<text x="233.5" y="213.09" text-anchor="middle" font-size="12.24" fill="#778691" font-weight="600" font-family="Arial, Helvetica, sans-serif">?</text>
+<rect x="242" y="200" width="17" height="17" rx="0" fill="#fff" stroke="#8b9aa3" stroke-width="0.8"/>
+<rect x="259" y="200" width="17" height="17" rx="0" fill="#fff" stroke="#8b9aa3" stroke-width="0.8"/>
+<rect x="276" y="200" width="17" height="17" rx="0" fill="#fff" stroke="#8b9aa3" stroke-width="0.8"/>
+<circle cx="284.5" cy="208.5" r="4.59" fill="#278579" stroke="#202a35" stroke-width="1.3"/>
+<rect x="293" y="200" width="17" height="17" rx="0" fill="#fff" stroke="#8b9aa3" stroke-width="0.8"/>
+<rect x="310" y="200" width="17" height="17" rx="0" fill="#edf0f1" stroke="#8b9aa3" stroke-width="0.8"/>
+<text x="318.5" y="213.09" text-anchor="middle" font-size="12.24" fill="#778691" font-weight="600" font-family="Arial, Helvetica, sans-serif">?</text>
+<rect x="327" y="200" width="17" height="17" rx="0" fill="#edf0f1" stroke="#8b9aa3" stroke-width="0.8"/>
+<text x="335.5" y="213.09" text-anchor="middle" font-size="12.24" fill="#778691" font-weight="600" font-family="Arial, Helvetica, sans-serif">?</text>
+<rect x="225" y="217" width="17" height="17" rx="0" fill="#edf0f1" stroke="#8b9aa3" stroke-width="0.8"/>
+<text x="233.5" y="230.09" text-anchor="middle" font-size="12.24" fill="#778691" font-weight="600" font-family="Arial, Helvetica, sans-serif">?</text>
+<rect x="242" y="217" width="17" height="17" rx="0" fill="#edf0f1" stroke="#8b9aa3" stroke-width="0.8"/>
+<text x="250.5" y="230.09" text-anchor="middle" font-size="12.24" fill="#778691" font-weight="600" font-family="Arial, Helvetica, sans-serif">?</text>
+<rect x="259" y="217" width="17" height="17" rx="0" fill="#fff" stroke="#8b9aa3" stroke-width="0.8"/>
+<rect x="276" y="217" width="17" height="17" rx="0" fill="#fff" stroke="#8b9aa3" stroke-width="0.8"/>
+<rect x="293" y="217" width="17" height="17" rx="0" fill="#667884" stroke="#8b9aa3" stroke-width="0.8"/>
+<rect x="310" y="217" width="17" height="17" rx="0" fill="#edf0f1" stroke="#8b9aa3" stroke-width="0.8"/>
+<text x="318.5" y="230.09" text-anchor="middle" font-size="12.24" fill="#778691" font-weight="600" font-family="Arial, Helvetica, sans-serif">?</text>
+<rect x="327" y="217" width="17" height="17" rx="0" fill="#e3ede5" stroke="#8b9aa3" stroke-width="0.8"/>
+<text x="335.5" y="230.09" text-anchor="middle" font-size="12.24" fill="#202a35" font-weight="600" font-family="Arial, Helvetica, sans-serif">R</text>
+<text x="286" y="261" text-anchor="middle" font-size="18" fill="#202a35" font-weight="600" font-family="Arial, Helvetica, sans-serif">Память клеток</text>
+<text x="435" y="202" text-anchor="middle" font-size="28" fill="#202a35" font-weight="400" font-family="Georgia, Times New Roman, serif">+</text>
+<rect x="505" y="185" width="16" height="16" rx="0" fill="#addacb" stroke="#202a35" stroke-width="1"/>
+<rect x="521" y="185" width="16" height="16" rx="0" fill="#addacb" stroke="#202a35" stroke-width="1"/>
+<rect x="537" y="185" width="16" height="16" rx="0" fill="#addacb" stroke="#202a35" stroke-width="1"/>
+<rect x="553" y="185" width="16" height="16" rx="0" fill="#addacb" stroke="#202a35" stroke-width="1"/>
+<rect x="569" y="185" width="16" height="16" rx="0" fill="#addacb" stroke="#202a35" stroke-width="1"/>
+<text x="545" y="261" text-anchor="middle" font-size="18" fill="#202a35" font-weight="600" font-family="Arial, Helvetica, sans-serif">Положение и цель</text>
+<text x="545" y="284" text-anchor="middle" font-size="15.5" fill="#495767" font-weight="400" font-family="Arial, Helvetica, sans-serif">координаты, смещение к B</text>
+<text x="675" y="202" text-anchor="middle" font-size="28" fill="#202a35" font-weight="400" font-family="Georgia, Times New Roman, serif">+</text>
+<rect x="728" y="185" width="17" height="16" rx="0" fill="#addacb" stroke="#202a35" stroke-width="1"/>
+<rect x="745" y="185" width="17" height="16" rx="0" fill="#addacb" stroke="#202a35" stroke-width="1"/>
+<rect x="762" y="185" width="17" height="16" rx="0" fill="#addacb" stroke="#202a35" stroke-width="1"/>
+<rect x="779" y="185" width="17" height="16" rx="0" fill="#addacb" stroke="#202a35" stroke-width="1"/>
+<text x="762" y="261" text-anchor="middle" font-size="18" fill="#202a35" font-weight="600" font-family="Arial, Helvetica, sans-serif">Датчики</text>
+<text x="762" y="284" text-anchor="middle" font-size="15.5" fill="#495767" font-weight="400" font-family="Arial, Helvetica, sans-serif">топливо, исправность, dF, dR</text>
+<text x="888" y="202" text-anchor="middle" font-size="28" fill="#202a35" font-weight="400" font-family="Georgia, Times New Roman, serif">+</text>
+<rect x="975" y="185" width="27" height="16" rx="0" fill="#addacb" stroke="#202a35" stroke-width="1"/>
+<rect x="1002" y="185" width="27" height="16" rx="0" fill="#addacb" stroke="#202a35" stroke-width="1"/>
+<text x="1000" y="261" text-anchor="middle" font-size="18" fill="#202a35" font-weight="600" font-family="Arial, Helvetica, sans-serif">Предыдущий шаг</text>
+<text x="1000" y="284" text-anchor="middle" font-size="15.5" fill="#495767" font-weight="400" font-family="Arial, Helvetica, sans-serif">ход, результат, прежние dF и dR</text>
+<path d="M64 302 q0 8 10 8 H603 q10 0 12 8 q2 -8 12 -8 H1156 q10 0 10 -8" fill="none" stroke="#495767" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="615" y="339" text-anchor="middle" font-size="15" fill="#495767" font-weight="400" font-family="Arial, Helvetica, sans-serif">Совместный вход xₜ. В памяти «?» обозначает ещё не увиденную клетку.</text>
+<path d="M52 418 L1188 418" fill="none" stroke="#b8c3cb" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="52" y="402" text-anchor="start" font-size="20" fill="#275369" font-weight="700" font-family="Georgia, Times New Roman, serif" font-style="italic">b</text>
+<text x="90" y="402" text-anchor="start" font-size="20" fill="#202a35" font-weight="600" font-family="Arial, Helvetica, sans-serif">Поток оценок на текущем шаге</text>
+<circle cx="82" cy="473" r="21" fill="#addacb" stroke="#202a35" stroke-width="1.6"/>
+<text x="82" y="479" text-anchor="middle" font-size="20" fill="#202a35" font-weight="600" font-family="Georgia, Times New Roman, serif">xₜ</text>
+<path d="M105 473 L163 473" fill="none" stroke="#202a35" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<path d="M177 456 L208 456" fill="none" stroke="#8a99a4" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M177 456 L208 466" fill="none" stroke="#8a99a4" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M177 456 L208 476" fill="none" stroke="#8a99a4" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M177 466 L208 456" fill="none" stroke="#8a99a4" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M177 466 L208 466" fill="none" stroke="#8a99a4" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M177 466 L208 476" fill="none" stroke="#8a99a4" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M177 476 L208 456" fill="none" stroke="#8a99a4" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M177 476 L208 466" fill="none" stroke="#8a99a4" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M177 476 L208 476" fill="none" stroke="#8a99a4" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M208 456 L239 456" fill="none" stroke="#8a99a4" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M208 456 L239 466" fill="none" stroke="#8a99a4" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M208 456 L239 476" fill="none" stroke="#8a99a4" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M208 466 L239 456" fill="none" stroke="#8a99a4" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M208 466 L239 466" fill="none" stroke="#8a99a4" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M208 466 L239 476" fill="none" stroke="#8a99a4" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M208 476 L239 456" fill="none" stroke="#8a99a4" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M208 476 L239 466" fill="none" stroke="#8a99a4" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M208 476 L239 476" fill="none" stroke="#8a99a4" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="177" cy="456" r="5" fill="#b4d5ec" stroke="#202a35" stroke-width="1.3"/>
+<circle cx="177" cy="466" r="5" fill="#b4d5ec" stroke="#202a35" stroke-width="1.3"/>
+<circle cx="177" cy="476" r="5" fill="#b4d5ec" stroke="#202a35" stroke-width="1.3"/>
+<circle cx="208" cy="456" r="5" fill="#b4d5ec" stroke="#202a35" stroke-width="1.3"/>
+<circle cx="208" cy="466" r="5" fill="#b4d5ec" stroke="#202a35" stroke-width="1.3"/>
+<circle cx="208" cy="476" r="5" fill="#b4d5ec" stroke="#202a35" stroke-width="1.3"/>
+<circle cx="239" cy="456" r="5" fill="#b4d5ec" stroke="#202a35" stroke-width="1.3"/>
+<circle cx="239" cy="466" r="5" fill="#b4d5ec" stroke="#202a35" stroke-width="1.3"/>
+<circle cx="239" cy="476" r="5" fill="#b4d5ec" stroke="#202a35" stroke-width="1.3"/>
+<path d="M182 518 L206 496" fill="none" stroke="#202a35" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M206 496 L229 488" fill="none" stroke="#202a35" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M206 496 L228 517" fill="none" stroke="#202a35" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="182" cy="518" r="4" fill="#addacb" stroke="#202a35" stroke-width="1.3"/>
+<circle cx="206" cy="496" r="4" fill="#addacb" stroke="#202a35" stroke-width="1.3"/>
+<circle cx="229" cy="488" r="4" fill="#addacb" stroke="#202a35" stroke-width="1.3"/>
+<circle cx="228" cy="517" r="4" fill="#addacb" stroke="#202a35" stroke-width="1.3"/>
+<text x="206" y="436" text-anchor="middle" font-size="19" fill="#202a35" font-weight="700" font-family="Arial, Helvetica, sans-serif">W4</text>
+<path d="M247 473 L958 473" fill="none" stroke="#202a35" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<circle cx="323" cy="473" r="3.8" fill="#202a35" stroke="#202a35" stroke-width="1.3"/>
+<text x="620" y="459" text-anchor="middle" font-size="17" fill="#202a35" font-weight="400" font-family="Arial, Helvetica, sans-serif">Базовые оценки q⁴ для восьми ходов</text>
+<path d="M323 479 L323 555 L354 555" fill="none" stroke="#202a35" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<path d="M82 495 L82 555 L316 555" fill="none" stroke="#202a35" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)" stroke-dasharray="5 5"/>
+<text x="206" y="547" text-anchor="middle" font-size="15" fill="#495767" font-weight="400" font-family="Arial, Helvetica, sans-serif">Наблюдение xₜ</text>
+<path d="M360 555 L425 518 L490 555 L425 592 Z" fill="#fbf1dc" stroke="#202a35" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="425" y="551" text-anchor="middle" font-size="15" fill="#202a35" font-weight="600" font-family="Arial, Helvetica, sans-serif">Ранняя</text>
+<text x="425" y="569" text-anchor="middle" font-size="15" fill="#202a35" font-weight="600" font-family="Arial, Helvetica, sans-serif">фаза? ¹</text>
+<path d="M425 516 L425 479" fill="none" stroke="#202a35" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)" stroke-dasharray="5 5"/>
+<text x="449" y="507" text-anchor="middle" font-size="15" fill="#495767" font-weight="400" font-family="Arial, Helvetica, sans-serif">нет</text>
+<path d="M748 516 L748 479" fill="none" stroke="#202a35" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)" stroke-dasharray="5 5"/>
+<text x="773" y="507" text-anchor="middle" font-size="15" fill="#495767" font-weight="400" font-family="Arial, Helvetica, sans-serif">нет</text>
+<path d="M492 555 L552 555" fill="none" stroke="#202a35" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<text x="516" y="539" text-anchor="middle" font-size="15" fill="#495767" font-weight="400" font-family="Arial, Helvetica, sans-serif">да</text>
+<path d="M565 541 L589 541" fill="none" stroke="#8a99a4" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M565 541 L589 555" fill="none" stroke="#8a99a4" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M565 541 L589 569" fill="none" stroke="#8a99a4" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M565 555 L589 541" fill="none" stroke="#8a99a4" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M565 555 L589 555" fill="none" stroke="#8a99a4" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M565 555 L589 569" fill="none" stroke="#8a99a4" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M565 569 L589 541" fill="none" stroke="#8a99a4" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M565 569 L589 555" fill="none" stroke="#8a99a4" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M565 569 L589 569" fill="none" stroke="#8a99a4" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M589 541 L613 541" fill="none" stroke="#8a99a4" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M589 541 L613 555" fill="none" stroke="#8a99a4" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M589 541 L613 569" fill="none" stroke="#8a99a4" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M589 555 L613 541" fill="none" stroke="#8a99a4" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M589 555 L613 555" fill="none" stroke="#8a99a4" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M589 555 L613 569" fill="none" stroke="#8a99a4" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M589 569 L613 541" fill="none" stroke="#8a99a4" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M589 569 L613 555" fill="none" stroke="#8a99a4" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M589 569 L613 569" fill="none" stroke="#8a99a4" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="565" cy="541" r="5" fill="#d2bdee" stroke="#202a35" stroke-width="1.3"/>
+<circle cx="565" cy="555" r="5" fill="#d2bdee" stroke="#202a35" stroke-width="1.3"/>
+<circle cx="565" cy="569" r="5" fill="#d2bdee" stroke="#202a35" stroke-width="1.3"/>
+<circle cx="589" cy="541" r="5" fill="#d2bdee" stroke="#202a35" stroke-width="1.3"/>
+<circle cx="589" cy="555" r="5" fill="#d2bdee" stroke="#202a35" stroke-width="1.3"/>
+<circle cx="589" cy="569" r="5" fill="#d2bdee" stroke="#202a35" stroke-width="1.3"/>
+<circle cx="613" cy="541" r="5" fill="#d2bdee" stroke="#202a35" stroke-width="1.3"/>
+<circle cx="613" cy="555" r="5" fill="#d2bdee" stroke="#202a35" stroke-width="1.3"/>
+<circle cx="613" cy="569" r="5" fill="#d2bdee" stroke="#202a35" stroke-width="1.3"/>
+<text x="590" y="608" text-anchor="middle" font-size="17" fill="#202a35" font-weight="600" font-family="Arial, Helvetica, sans-serif">FirstHead</text>
+<path d="M625 555 L680 555" fill="none" stroke="#202a35" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<path d="M683 555 L748 518 L813 555 L748 592 Z" fill="#fbf1dc" stroke="#202a35" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="748" y="551" text-anchor="middle" font-size="15" fill="#202a35" font-weight="600" font-family="Arial, Helvetica, sans-serif">Допуск</text>
+<text x="748" y="569" text-anchor="middle" font-size="15" fill="#202a35" font-weight="600" font-family="Arial, Helvetica, sans-serif">W9? ²</text>
+<path d="M816 555 L876 555" fill="none" stroke="#202a35" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<text x="842" y="539" text-anchor="middle" font-size="15" fill="#495767" font-weight="400" font-family="Arial, Helvetica, sans-serif">да</text>
+<circle cx="904" cy="555" r="21" fill="#d2bdee" stroke="#202a35" stroke-width="1.6"/>
+<text x="904" y="561" text-anchor="middle" font-size="20" fill="#202a35" font-weight="600" font-family="Georgia, Times New Roman, serif">Δ</text>
+<path d="M927 555 L979 555 L979 497" fill="none" stroke="#202a35" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<circle cx="980" cy="473" r="20" fill="#e5ebed" stroke="#202a35" stroke-width="1.6"/>
+<text x="980" y="479" text-anchor="middle" font-size="20" fill="#202a35" font-weight="600" font-family="Georgia, Times New Roman, serif">S</text>
+<path d="M1003 473 L1097 473" fill="none" stroke="#202a35" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<path d="M1149 473 L1166 473" fill="none" stroke="#97a6ad" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1146.9497474683058 477.9497474683058 L1158.970562748477 489.97056274847716" fill="none" stroke="#97a6ad" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1142 480 L1142 497" fill="none" stroke="#97a6ad" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1137.0502525316942 477.9497474683058 L1125.029437251523 489.97056274847716" fill="none" stroke="#97a6ad" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1135 473 L1118 473" fill="none" stroke="#97a6ad" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1137.0502525316942 468.0502525316942 L1125.029437251523 456.02943725152284" fill="none" stroke="#97a6ad" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1142 466 L1142 449" fill="none" stroke="#97a6ad" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1146.9497474683058 468.0502525316942 L1158.970562748477 456.02943725152284" fill="none" stroke="#202a35" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1158.970562748477" cy="456.02943725152284" r="4" fill="#addacb" stroke="#202a35" stroke-width="1.3"/>
+<circle cx="1142" cy="473" r="6" fill="#addacb" stroke="#202a35" stroke-width="1.3"/>
+<text x="1140" y="523" text-anchor="middle" font-size="18" fill="#202a35" font-weight="600" font-family="Arial, Helvetica, sans-serif">Один ход</text>
+<text x="1046" y="459" text-anchor="middle" font-size="15" fill="#495767" font-weight="400" font-family="Arial, Helvetica, sans-serif">argmax</text>
+<text x="906" y="608" text-anchor="middle" font-size="15" fill="#495767" font-weight="400" font-family="Arial, Helvetica, sans-serif">Поправка к q⁴</text>
+<path d="M52 655 L1188 655" fill="none" stroke="#202a35" stroke-width="1.25" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="53" y="683" text-anchor="start" font-size="15" fill="#275369" font-weight="700" font-family="Arial, Helvetica, sans-serif">1</text>
+<text x="79" y="683" text-anchor="start" font-size="16.5" fill="#202a35" font-weight="400" font-family="Arial, Helvetica, sans-serif">Ранняя фаза открыта, пока ни у одной станции не раскрыто окно 3 × 3 и планировщик W4 ещё не предложил ход.</text>
+<text x="53" y="708" text-anchor="start" font-size="15" fill="#275369" font-weight="700" font-family="Arial, Helvetica, sans-serif">2</text>
+<text x="79" y="708" text-anchor="start" font-size="16.5" fill="#202a35" font-weight="400" font-family="Arial, Helvetica, sans-serif">Для fuel-wide нужны pF ≥ 0,52 и pF − pR ≥ −0,08. F — заправка, R — мастерская. Формула пересчёта дана на рис. 6.</text>
+<text x="53" y="733" text-anchor="start" font-size="15" fill="#275369" font-weight="700" font-family="Arial, Helvetica, sans-serif">3</text>
+<text x="79" y="733" text-anchor="start" font-size="16.5" fill="#202a35" font-weight="400" font-family="Arial, Helvetica, sans-serif">При любом ответе «нет» S пропускает q⁴. Из разрешённых ходов робот выполняет ход с максимальной итоговой оценкой.</text>
+<text x="52" y="765" text-anchor="start" font-size="14" fill="#495767" font-weight="700" font-family="Arial, Helvetica, sans-serif">Код и данные</text>
+<a href="../../RL90-2steps/fuelreturn/fuel_policy.py" xlink:href="../../RL90-2steps/fuelreturn/fuel_policy.py"><text x="175" y="765" text-anchor="start" font-size="15" fill="#275369" font-weight="400" font-family="Arial, Helvetica, sans-serif">Контроллер W4</text>
+</a>
+<a href="../../RL90-2steps/transfer/first-choice/first_policy.py" xlink:href="../../RL90-2steps/transfer/first-choice/first_policy.py"><text x="335" y="765" text-anchor="start" font-size="15" fill="#275369" font-weight="400" font-family="Arial, Helvetica, sans-serif">FirstHead и переключатель</text>
+</a>
+<a href="../../RL90-2steps/reproduction-review/w9/retrained-parent/report.md" xlink:href="../../RL90-2steps/reproduction-review/w9/retrained-parent/report.md"><text x="585" y="765" text-anchor="start" font-size="15" fill="#275369" font-weight="400" font-family="Arial, Helvetica, sans-serif">Конфигурация fuel-wide</text>
+</a>
+<text x="965" y="765" text-anchor="start" font-size="14" fill="#495767" font-weight="400" font-family="Arial, Helvetica, sans-serif">Рисунки</text>
+<text x="1040" y="765" text-anchor="middle" font-size="15" fill="#202a35" font-weight="700" font-family="Arial, Helvetica, sans-serif">1</text>
+<a href="02-training.svg" xlink:href="02-training.svg"><text x="1067" y="765" text-anchor="middle" font-size="15" fill="#275369" font-weight="400" font-family="Arial, Helvetica, sans-serif">2</text>
+</a>
+<a href="03-old-adviser.svg" xlink:href="03-old-adviser.svg"><text x="1094" y="765" text-anchor="middle" font-size="15" fill="#275369" font-weight="400" font-family="Arial, Helvetica, sans-serif">3</text>
+</a>
+<a href="04-w4.svg" xlink:href="04-w4.svg"><text x="1121" y="765" text-anchor="middle" font-size="15" fill="#275369" font-weight="400" font-family="Arial, Helvetica, sans-serif">4</text>
+</a>
+<a href="05-w4-networks.svg" xlink:href="05-w4-networks.svg"><text x="1148" y="765" text-anchor="middle" font-size="15" fill="#275369" font-weight="400" font-family="Arial, Helvetica, sans-serif">5</text>
+</a>
+<a href="06-w9-network.svg" xlink:href="06-w9-network.svg"><text x="1175" y="765" text-anchor="middle" font-size="15" fill="#275369" font-weight="400" font-family="Arial, Helvetica, sans-serif">6</text>
+</a>
+</svg>

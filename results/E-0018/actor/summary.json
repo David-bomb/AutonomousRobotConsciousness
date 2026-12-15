@@ -1,0 +1,74 @@
+{
+  "seed": 180742,
+  "torch": "2.8.0+cu129",
+  "python": "3.13.2 (tags/v3.13.2:4f8bb39, Feb  4 2025, 15:23:48) [MSC v.1942 64 bit (AMD64)]",
+  "train_sha256": "e219d33909baff8134ad24dd7023ff5c9e851e8911ed26eef3fed9782b05ee65",
+  "dev_sha256": "c4dc05ceba00c75b70904efadc36bfd6a0fbb7fc3574ae751117041fe33c3537",
+  "rounds": 6,
+  "dev_rounds": [
+    2,
+    4,
+    6
+  ],
+  "train_per_family": 5,
+  "warmup_per_family": 5,
+  "dev": {
+    "initial": {
+      "success": 63,
+      "n": 100,
+      "successful_steps": 4081,
+      "outcomes": {
+        "SUCCESS": 63,
+        "EMPTY": 24,
+        "BROKEN": 13
+      }
+    },
+    "pre_rl": {
+      "success": 56,
+      "n": 100,
+      "successful_steps": 3775,
+      "outcomes": {
+        "SUCCESS": 56,
+        "BROKEN": 15,
+        "EMPTY": 29
+      }
+    },
+    "rl2": {
+      "success": 51,
+      "n": 100,
+      "successful_steps": 3278,
+      "outcomes": {
+        "SUCCESS": 51,
+        "BROKEN": 15,
+        "EMPTY": 29,
+        "LIMIT": 5
+      }
+    },
+    "rl4": {
+      "success": 55,
+      "n": 100,
+      "successful_steps": 3721,
+      "outcomes": {
+        "SUCCESS": 55,
+        "BROKEN": 15,
+        "EMPTY": 29,
+        "LIMIT": 1
+      }
+    },
+    "rl6": {
+      "success": 55,
+      "n": 100,
+      "successful_steps": 3701,
+      "outcomes": {
+        "SUCCESS": 55,
+        "BROKEN": 15,
+        "EMPTY": 29,
+        "LIMIT": 1
+      }
+    }
+  },
+  "frozen_round": 6,
+  "elapsed_s": 139.69978840000113,
+  "teacher_rows": 7200,
+  "frozen_sha256": "3790b39d66d250b02ad5a8772a15a0e6e032ee9894a58e78ec7d3ae3f8b184e7"
+}

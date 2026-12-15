@@ -1,0 +1,29 @@
+{
+  "driver": "31c396e9d3c08fc981cff098972fd3d682ff390d7ed6d71742614b98bf604bd2",
+  "measurements": "873be977d1ee07c7e49e530d8b7d84485c5a0f155131c43e44a5de624795cec8",
+  "train": "de3662ad388af196c493e6ebf2e8d51c5e0527d5ee32081e6e5ae178ef6b73e5",
+  "source": "462eeceab9f60dbbdfc703e9108a7c7e55f676aef6730bcd3d0fbf375963bf05",
+  "anchors": "2290fe85c9740fc3f82b3bfc7ef974f88c084fd9770cd6764b5731002ed8a9a8",
+  "trainer": "f9bd2560abcf63d17d6a8c453646dd66320e504d40595857fe4f7bf03e97d04d",
+  "old_sampler": "3530ae6faf33769eb754c83bfdfc9a9c78e3c8406352221633125ad675e75f94",
+  "augmentation": "bf13601971169d0f5aed6d4ca906c0afd79afd2a20fb7e845c248e47201f4ebc",
+  "seed": 95002,
+  "device": "cuda",
+  "prep": [
+    16,
+    64,
+    128,
+    512,
+    2048
+  ],
+  "online": [
+    4096,
+    16384,
+    65536,
+    131072
+  ],
+  "batch": 96,
+  "temperature": 0.25,
+  "learning_rate": 0.0001,
+  "design": "Same frozen 37 start, fresh Adam, 48 real winning native moves and 24 original public occupancy anchors kept identical to the existing second-generation student. Final 24 samples use 16 helpful and eight protective original-map decisions; sample family first, then parent, then a physically verified orientation. No narrow or hybrid observations enter training. All three arms get the SAME native inputs, actual successful return weights, draws and one cross-entropy objective. Prior retains the frozen native action distribution. Pair moves just enough mass from the losing action to the winner for at least 75% of their joint mass while leaving the other six probabilities exactly intact. Hard uses the observed winning action only. Both winner and loser were physically observed on the native map with identical prefix; their sole changed command was followed by the same frozen greedy actor. At exact budgets 16/64/128/512/2048, profile native40, d32, d16, stage100 and dev100. Nominate each arm by held40/d32/d16/earliest and separately the strongest preparation by allowed dev/stage/earliest. Continue all distinct nominees in regular native online G4 x16 GRPO. Repeat a new online peak above 37 on seed+1. Single unmodified blind Navigator on all ordinary evaluations."
+}

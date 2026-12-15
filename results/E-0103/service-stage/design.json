@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-12",
+  "after": "service_positive_preparation.py",
+  "decision_inputs": ["E-0095", "E-0018", "training only"],
+  "baseline": "ordinary",
+  "variants": ["staged", "rehearsal", "shuffled", "required", "expand"],
+  "donors": {
+    "side39": "runs/grpo-g4-side-choice-prior-2048-s95002-elite-transfer/4096",
+    "recovery39": "runs/gspo-g32-recovery39-old-s95002-leader-native-frontier/1024",
+    "long39": "runs/gspo-g32-recovery39-old-s95002-leader-native-frontier/16384",
+    "route39": "runs/grpo-g4-route39-gap-close-128-s95002-elite-transfer/1024",
+    "two39": "runs/grpo-g4-two39-both-16-s95002-elite-transfer/1024",
+    "achieved34": "runs/grpo-g4-own-achieved-more-s95002-achieved-elite-transfer/65536"
+  },
+  "screen": ["side39", "grpo", 4, 95002],
+  "pairs": [["side39","grpo",4,95003], ["side39","grpo",32,95002], ["side39","gspo",32,95002], ["side39","sapo",32,95002], ["side39","llds",32,95002], ["recovery39","gspo",32,95002], ["long39","gspo",32,95002], ["route39","grpo",4,95002], ["two39","grpo",4,95002], ["achieved34","grpo",4,95002], ["scratch","grpo",4,95002], ["safe","grpo",4,95002], ["hard","grpo",4,95002]],
+  "budgets": [4096, 16384],
+  "lr": 0.000025,
+  "goal": 50
+}

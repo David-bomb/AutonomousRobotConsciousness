@@ -1,0 +1,31 @@
+{
+  "parent": "0b9bf7b682e3156fea037cc3c31e3bb078f44a4769bd1315373a3a82d7ad3d12",
+  "data": "51b023a646e17852f5597eebb80119a8b773df860ababbee58844baba840aac8",
+  "control_registration": "ff63c4e8c5f6fc4f975bd10062a8919cc21d0478183b03b8fc29c7580f350ddf",
+  "device": "cuda",
+  "seed": 95002,
+  "control": [
+    "8a8baa2eaaeb871162edbb591b386327e5d94b9afe4cc17b2e6ae8bb4778fa1a",
+    "276c2ba73a4cd6a34a471ce5711d2734a437e926ff4942327bd55ebcf1339e20",
+    "480a9e9ae90075c7aa322b30a0eae4265db57c2fe681762aa2564333f1db411b"
+  ],
+  "arms": {
+    "beta020": 0.2,
+    "beta100": 1.0
+  },
+  "steps": [
+    512,
+    2048,
+    8192
+  ],
+  "batch": 96,
+  "lr": 0.0001,
+  "gamma": 0.99,
+  "objective": "Huber regression to actual terminal returns plus beta * mean(logsumexp over all raw Q values minus Q of the recorded action).",
+  "source": "Kumar et al., CQL(H), discrete regularizer in Eq. 4, https://arxiv.org/html/2006.04779v3 . The Bellman target is deliberately replaced with the existing full realized MC target.",
+  "matching": "48 native and 48 achieved examples. The two NumPy draws match the unregularized achieved-goal branch at every step. Separate fresh Adam per arm.",
+  "selection": "Eligible if native training holdout wins strictly higher than beta=0 at the same budget and dev exceeds the best unregularized achieved-goal donor (14). Rank by native40, d32, d16, lower budget, lower beta. Give one nominee online GRPO and LLDS G32. Stop immediately for a replay-confirmed native dev>=50.",
+  "numeric_check": "Zero-beta Huber, logsumexp equivalence to cross-entropy, each of eight gradient entries vs explicit softmax minus one-hot.",
+  "drift_sample": "bed8e3c2cb995a8634cf8c4f08646a2c9e0af27380a2cbc136a9d8b4a0658f9c",
+  "script": "a4995ff8ae71a724d5f93de73a258313bf6e23517976c3e22007a6acd4fda12e"
+}

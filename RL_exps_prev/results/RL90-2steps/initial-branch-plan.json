@@ -1,0 +1,6 @@
+{
+ "question":"How many training failures can be rescued by changing exactly the opening action of wave9, then allowing it to drive normally? Which public hypotheses about the generator's first pair can predict successful first actions?",
+ "scope":"The first 600 geometries in the spatial large training bank; all legal first movements. Measure a complete native terminal for each action, holding all later decision code fixed. Reuse the existing trajectory only for its actually chosen first action.",
+ "verification":"A separate implementation replays all commands and checks inventory, tile movement, time and terminal. Compare the action oracle ceiling with the number of original successes that could be lost. A maximum across actions is a training diagnostic.",
+ "learning":"For initial observations, propose whole connected layouts from publicly consistent paths; estimate exact gauge and generator placement agreement of each, including tier margins, individual station order and direct A-B constraint. Evaluate action ranking both with and without the placement evidence before any unseen final. Positive label quality alone is insufficient."
+}

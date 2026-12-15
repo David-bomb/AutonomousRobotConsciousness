@@ -1,0 +1,74 @@
+{
+  "registration": "4420d99ab4bee41d218a77a9c8d44302ff5f2d88cb71951642ff5d9e4a128ddb",
+  "brute_force_states": 960,
+  "scores": {
+    "probe-hard": {
+      "counts": {
+        "maps": 17,
+        "success": 2,
+        "failures": 15,
+        "irreversible_first": 0,
+        "irreversible_first_four": 1,
+        "loss_before_first_service": 8,
+        "bump": 4,
+        "viable_only_away": 0,
+        "greedy_closer": 3,
+        "one_action_rescue": 2,
+        "counterfactual_rides": 120
+      },
+      "median_irreversible_step": 10,
+      "median_best_viable_rank": 2
+    },
+    "probe-safe": {
+      "counts": {
+        "maps": 17,
+        "success": 5,
+        "failures": 12,
+        "irreversible_first": 0,
+        "irreversible_first_four": 1,
+        "loss_before_first_service": 5,
+        "bump": 3,
+        "viable_only_away": 0,
+        "greedy_closer": 2,
+        "one_action_rescue": 1,
+        "counterfactual_rides": 96
+      },
+      "median_irreversible_step": 9.5,
+      "median_best_viable_rank": 3.0
+    },
+    "train-hard": {
+      "counts": {
+        "maps": 140,
+        "success": 55,
+        "failures": 85,
+        "irreversible_first": 6,
+        "irreversible_first_four": 20,
+        "loss_before_first_service": 48,
+        "bump": 11,
+        "viable_only_away": 21,
+        "greedy_closer": 36,
+        "one_action_rescue": 26,
+        "counterfactual_rides": 680
+      },
+      "median_irreversible_step": 14,
+      "median_best_viable_rank": 2
+    },
+    "train-safe": {
+      "counts": {
+        "maps": 140,
+        "success": 77,
+        "failures": 63,
+        "irreversible_first": 2,
+        "irreversible_first_four": 10,
+        "loss_before_first_service": 32,
+        "bump": 11,
+        "viable_only_away": 7,
+        "greedy_closer": 15,
+        "one_action_rescue": 21,
+        "counterfactual_rides": 504
+      },
+      "median_irreversible_step": 16,
+      "median_best_viable_rank": 2
+    }
+  }
+}

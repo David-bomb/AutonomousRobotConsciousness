@@ -1,0 +1,32 @@
+{
+  "driver": "87fb63ab41287c45ccfd9301b3bb6cba015d4af87a546bb07104ff264665999b",
+  "preparer": "47a2d3b4a6172477455e34d98e7739097703c7242b47e9d7ea38e657cf00de75",
+  "device": "cuda",
+  "start_weights": "27a20a50ce133c152ec90d9425a4408e74c4fda3a6f4e737eb97dd6f80066b9a",
+  "start_state": "bda88775f2403e26663165c9227cd37bfd829e7762418049c2d7f3b0ed0ae4d1",
+  "baseline_registration": "c8812756cd3f8a76bd4ed1c7183ac07349ff0e52801f228d7ca72247b806948d",
+  "data_registration": "3122ddff4fac3dc719a210a5999f38a596ddba913e7bf00b965e5b64f357f194",
+  "source_positive_tasks": 1865,
+  "original_geometries": 428,
+  "combined_geometries": 912,
+  "seed": 95002,
+  "arms": [
+    "native-more",
+    "achieved-more"
+  ],
+  "start_updates": 8192,
+  "first_cumulative_updates": [
+    12288,
+    16384
+  ],
+  "extra_cumulative_updates": [
+    24576,
+    32768
+  ],
+  "lr": 0.0001,
+  "T": 0.25,
+  "match": "Exact copy of the warm 8192-step model, Adam moments, original sample RNG, cumulative loss. Control continues the same full 96 sample stream. Mixed branch keeps first 48, replaces last 48 by reached-goal positive actions. Auxiliary generator seeded by hash of the current original batch for exact resume. Family, native parent, attained goal, orientation and time are sampled uniformly in this order.",
+  "extension": "If either arm improves native40 above 13 or dev above 28 by 16384 cumulative updates, run both to 24576 and 32768.",
+  "selection": "Per arm rank by held-native40, d32, d16, lower budget. Transfer both nominated weights with fresh Adam to G4 GRPO, 16 starts, lr=.000025, 4096/16384/65536/131072 physical commands. Target is verified after online training.",
+  "reward": "Identical observed terminal reward on each own successfully completed physical journey; original and varied goals kept separate in accounting."
+}

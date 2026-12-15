@@ -1,0 +1,1379 @@
+{
+  "summary": {
+    "initial": {
+      "dev": {
+        "n": 100,
+        "finishes": 56,
+        "terminals": {
+          "SUCCESS": 56,
+          "BROKEN": 20,
+          "EMPTY": 23,
+          "LIMIT": 1
+        },
+        "families": {
+          "baffles": 5,
+          "caverns": 6,
+          "chambers": 5,
+          "estuaries": 7,
+          "hubs": 8,
+          "islands": 5,
+          "mazes": 2,
+          "rings": 7,
+          "terraces": 6,
+          "trees": 5
+        }
+      },
+      "audit": {
+        "n": 40,
+        "finishes": 25,
+        "terminals": {
+          "SUCCESS": 25,
+          "EMPTY": 11,
+          "BROKEN": 3,
+          "LIMIT": 1
+        },
+        "families": {
+          "baffles": 3,
+          "caverns": 1,
+          "chambers": 3,
+          "estuaries": 4,
+          "hubs": 2,
+          "islands": 2,
+          "mazes": 2,
+          "rings": 3,
+          "terraces": 3,
+          "trees": 2
+        },
+        "fatal_cases": 15,
+        "early20": 10,
+        "only_hits": 0,
+        "before_n": 551,
+        "before_correct": 524,
+        "after_n": 10164,
+        "after_correct": 4435,
+        "median_tick": 18.0,
+        "median_remaining": 35.0,
+        "after_first_distinct": 14
+      }
+    },
+    "dagger": {
+      "dev": {
+        "n": 100,
+        "finishes": 36,
+        "terminals": {
+          "EMPTY": 45,
+          "BROKEN": 19,
+          "SUCCESS": 36
+        },
+        "families": {
+          "baffles": 1,
+          "caverns": 4,
+          "chambers": 5,
+          "estuaries": 7,
+          "hubs": 6,
+          "islands": 5,
+          "mazes": 0,
+          "rings": 6,
+          "terraces": 2,
+          "trees": 0
+        }
+      },
+      "audit": {
+        "n": 40,
+        "finishes": 11,
+        "terminals": {
+          "SUCCESS": 11,
+          "BROKEN": 11,
+          "EMPTY": 18
+        },
+        "families": {
+          "baffles": 2,
+          "caverns": 2,
+          "chambers": 1,
+          "estuaries": 2,
+          "hubs": 2,
+          "islands": 1,
+          "mazes": 0,
+          "rings": 1,
+          "terraces": 0,
+          "trees": 0
+        },
+        "fatal_cases": 29,
+        "early20": 9,
+        "only_hits": 0,
+        "before_n": 311,
+        "before_correct": 285,
+        "after_n": 1882,
+        "after_correct": 1074,
+        "median_tick": 43.0,
+        "median_remaining": 15.0,
+        "after_first_distinct": 29
+      }
+    },
+    "witness": {
+      "dev": {
+        "n": 100,
+        "finishes": 32,
+        "terminals": {
+          "SUCCESS": 32,
+          "BROKEN": 29,
+          "EMPTY": 39
+        },
+        "families": {
+          "baffles": 0,
+          "caverns": 4,
+          "chambers": 3,
+          "estuaries": 5,
+          "hubs": 4,
+          "islands": 4,
+          "mazes": 1,
+          "rings": 4,
+          "terraces": 6,
+          "trees": 1
+        }
+      },
+      "audit": {
+        "n": 40,
+        "finishes": 19,
+        "terminals": {
+          "BROKEN": 10,
+          "EMPTY": 11,
+          "SUCCESS": 19
+        },
+        "families": {
+          "baffles": 1,
+          "caverns": 0,
+          "chambers": 3,
+          "estuaries": 3,
+          "hubs": 3,
+          "islands": 2,
+          "mazes": 1,
+          "rings": 2,
+          "terraces": 3,
+          "trees": 1
+        },
+        "fatal_cases": 21,
+        "early20": 15,
+        "only_hits": 0,
+        "before_n": 488,
+        "before_correct": 467,
+        "after_n": 1410,
+        "after_correct": 994,
+        "median_tick": 15.0,
+        "median_remaining": 14.0,
+        "after_first_distinct": 21
+      }
+    },
+    "ppo": {
+      "dev": {
+        "n": 100,
+        "finishes": 44,
+        "terminals": {
+          "SUCCESS": 44,
+          "BROKEN": 17,
+          "EMPTY": 38,
+          "LIMIT": 1
+        },
+        "families": {
+          "baffles": 3,
+          "caverns": 6,
+          "chambers": 5,
+          "estuaries": 7,
+          "hubs": 6,
+          "islands": 5,
+          "mazes": 1,
+          "rings": 7,
+          "terraces": 3,
+          "trees": 1
+        }
+      },
+      "audit": {
+        "n": 40,
+        "finishes": 15,
+        "terminals": {
+          "SUCCESS": 15,
+          "EMPTY": 17,
+          "BROKEN": 7,
+          "LIMIT": 1
+        },
+        "families": {
+          "baffles": 3,
+          "caverns": 2,
+          "chambers": 1,
+          "estuaries": 2,
+          "hubs": 2,
+          "islands": 1,
+          "mazes": 0,
+          "rings": 3,
+          "terraces": 1,
+          "trees": 0
+        },
+        "fatal_cases": 25,
+        "early20": 8,
+        "only_hits": 0,
+        "before_n": 419,
+        "before_correct": 395,
+        "after_n": 13030,
+        "after_correct": 6662,
+        "median_tick": 47.0,
+        "median_remaining": 21.0,
+        "after_first_distinct": 25
+      }
+    },
+    "long_dagger": {
+      "dev": {
+        "n": 100,
+        "finishes": 25,
+        "terminals": {
+          "BROKEN": 35,
+          "LIMIT": 2,
+          "SUCCESS": 25,
+          "EMPTY": 38
+        },
+        "families": {
+          "baffles": 1,
+          "caverns": 6,
+          "chambers": 3,
+          "estuaries": 4,
+          "hubs": 3,
+          "islands": 3,
+          "mazes": 0,
+          "rings": 4,
+          "terraces": 1,
+          "trees": 0
+        }
+      },
+      "audit": {
+        "n": 40,
+        "finishes": 9,
+        "terminals": {
+          "EMPTY": 20,
+          "SUCCESS": 9,
+          "BROKEN": 11
+        },
+        "families": {
+          "baffles": 2,
+          "caverns": 2,
+          "chambers": 2,
+          "estuaries": 2,
+          "hubs": 0,
+          "islands": 1,
+          "mazes": 0,
+          "rings": 0,
+          "terraces": 0,
+          "trees": 0
+        },
+        "fatal_cases": 31,
+        "early20": 11,
+        "only_hits": 0,
+        "before_n": 247,
+        "before_correct": 223,
+        "after_n": 1925,
+        "after_correct": 1088,
+        "median_tick": 38.0,
+        "median_remaining": 10.0,
+        "after_first_distinct": 30
+      }
+    },
+    "long_witness": {
+      "dev": {
+        "n": 100,
+        "finishes": 41,
+        "terminals": {
+          "SUCCESS": 41,
+          "BROKEN": 27,
+          "EMPTY": 32
+        },
+        "families": {
+          "baffles": 0,
+          "caverns": 5,
+          "chambers": 3,
+          "estuaries": 5,
+          "hubs": 5,
+          "islands": 4,
+          "mazes": 2,
+          "rings": 5,
+          "terraces": 8,
+          "trees": 4
+        }
+      },
+      "audit": {
+        "n": 40,
+        "finishes": 25,
+        "terminals": {
+          "BROKEN": 6,
+          "EMPTY": 9,
+          "SUCCESS": 25
+        },
+        "families": {
+          "baffles": 1,
+          "caverns": 2,
+          "chambers": 3,
+          "estuaries": 3,
+          "hubs": 3,
+          "islands": 2,
+          "mazes": 2,
+          "rings": 3,
+          "terraces": 4,
+          "trees": 2
+        },
+        "fatal_cases": 15,
+        "early20": 10,
+        "only_hits": 0,
+        "before_n": 674,
+        "before_correct": 651,
+        "after_n": 1397,
+        "after_correct": 1073,
+        "median_tick": 16.0,
+        "median_remaining": 14.0,
+        "after_first_distinct": 15
+      }
+    },
+    "more_small": {
+      "dev": {
+        "n": 100,
+        "finishes": 20,
+        "terminals": {
+          "BROKEN": 28,
+          "EMPTY": 52,
+          "SUCCESS": 20
+        },
+        "families": {
+          "baffles": 1,
+          "caverns": 4,
+          "chambers": 4,
+          "estuaries": 2,
+          "hubs": 4,
+          "islands": 2,
+          "mazes": 0,
+          "rings": 3,
+          "terraces": 0,
+          "trees": 0
+        }
+      },
+      "audit": {
+        "n": 40,
+        "finishes": 11,
+        "terminals": {
+          "EMPTY": 21,
+          "SUCCESS": 11,
+          "BROKEN": 8
+        },
+        "families": {
+          "baffles": 2,
+          "caverns": 3,
+          "chambers": 2,
+          "estuaries": 2,
+          "hubs": 0,
+          "islands": 1,
+          "mazes": 0,
+          "rings": 1,
+          "terraces": 0,
+          "trees": 0
+        },
+        "fatal_cases": 29,
+        "early20": 11,
+        "only_hits": 0,
+        "before_n": 209,
+        "before_correct": 184,
+        "after_n": 1834,
+        "after_correct": 1068,
+        "median_tick": 35.0,
+        "median_remaining": 13.0,
+        "after_first_distinct": 29
+      }
+    }
+  },
+  "paired": {
+    "initial-witness": {
+      "dev": {
+        "n": 100,
+        "before": 56,
+        "after": 32,
+        "gained": [
+          "e18-dev-chambers-003",
+          "e18-dev-caverns-010",
+          "e18-dev-terraces-009",
+          "e18-dev-mazes-002"
+        ],
+        "lost": [
+          "e18-dev-caverns-006",
+          "e18-dev-trees-006",
+          "e18-dev-caverns-009",
+          "e18-dev-baffles-003",
+          "e18-dev-chambers-008",
+          "e18-dev-trees-007",
+          "e18-dev-islands-005",
+          "e18-dev-baffles-007",
+          "e18-dev-rings-006",
+          "e18-dev-estuaries-002",
+          "e18-dev-caverns-007",
+          "e18-dev-hubs-007",
+          "e18-dev-trees-009",
+          "e18-dev-chambers-009",
+          "e18-dev-hubs-003",
+          "e18-dev-chambers-004",
+          "e18-dev-baffles-008",
+          "e18-dev-rings-001",
+          "e18-dev-estuaries-009",
+          "e18-dev-rings-004",
+          "e18-dev-mazes-001",
+          "e18-dev-hubs-006",
+          "e18-dev-hubs-004",
+          "e18-dev-terraces-002",
+          "e18-dev-trees-005",
+          "e18-dev-baffles-006",
+          "e18-dev-baffles-009",
+          "e18-dev-mazes-008"
+        ]
+      },
+      "audit": {
+        "n": 40,
+        "before": 25,
+        "after": 19,
+        "gained": [
+          "e20-t01-train-hubs-795",
+          "e20-t01-train-rings-294"
+        ],
+        "lost": [
+          "e20-t01-train-baffles-330",
+          "e20-t01-train-baffles-301",
+          "e20-t01-train-caverns-434",
+          "e20-t01-train-estuaries-761",
+          "e20-t01-train-mazes-022",
+          "e20-t01-train-rings-392",
+          "e20-t01-train-rings-674",
+          "e20-t01-train-trees-779"
+        ]
+      },
+      "fatal20": {
+        "n": 40,
+        "before": 10,
+        "after": 15,
+        "gained": [
+          "e20-t01-train-baffles-330",
+          "e20-t01-train-baffles-301",
+          "e20-t01-train-caverns-786",
+          "e20-t01-train-caverns-434",
+          "e20-t01-train-estuaries-761",
+          "e20-t01-train-islands-164",
+          "e20-t01-train-mazes-106",
+          "e20-t01-train-rings-674"
+        ],
+        "lost": [
+          "e20-t01-train-baffles-022",
+          "e20-t01-train-hubs-795",
+          "e20-t01-train-rings-294"
+        ]
+      }
+    },
+    "initial-dagger": {
+      "dev": {
+        "n": 100,
+        "before": 56,
+        "after": 36,
+        "gained": [
+          "e18-dev-chambers-003",
+          "e18-dev-islands-006",
+          "e18-dev-chambers-007",
+          "e18-dev-chambers-002",
+          "e18-dev-caverns-003",
+          "e18-dev-islands-009",
+          "e18-dev-estuaries-001"
+        ],
+        "lost": [
+          "e18-dev-terraces-006",
+          "e18-dev-terraces-008",
+          "e18-dev-caverns-006",
+          "e18-dev-trees-006",
+          "e18-dev-baffles-003",
+          "e18-dev-caverns-002",
+          "e18-dev-islands-007",
+          "e18-dev-chambers-008",
+          "e18-dev-chambers-001",
+          "e18-dev-trees-007",
+          "e18-dev-islands-005",
+          "e18-dev-trees-001",
+          "e18-dev-baffles-007",
+          "e18-dev-estuaries-002",
+          "e18-dev-caverns-007",
+          "e18-dev-trees-009",
+          "e18-dev-chambers-009",
+          "e18-dev-hubs-003",
+          "e18-dev-rings-009",
+          "e18-dev-baffles-008",
+          "e18-dev-mazes-001",
+          "e18-dev-hubs-006",
+          "e18-dev-terraces-010",
+          "e18-dev-terraces-002",
+          "e18-dev-trees-005",
+          "e18-dev-baffles-009",
+          "e18-dev-mazes-008"
+        ]
+      },
+      "audit": {
+        "n": 40,
+        "before": 25,
+        "after": 11,
+        "gained": [
+          "e20-t01-train-caverns-369"
+        ],
+        "lost": [
+          "e20-t01-train-baffles-301",
+          "e20-t01-train-chambers-766",
+          "e20-t01-train-chambers-642",
+          "e20-t01-train-estuaries-539",
+          "e20-t01-train-estuaries-761",
+          "e20-t01-train-islands-073",
+          "e20-t01-train-mazes-022",
+          "e20-t01-train-mazes-098",
+          "e20-t01-train-rings-392",
+          "e20-t01-train-rings-734",
+          "e20-t01-train-terraces-004",
+          "e20-t01-train-terraces-446",
+          "e20-t01-train-terraces-337",
+          "e20-t01-train-trees-779",
+          "e20-t01-train-trees-228"
+        ]
+      },
+      "fatal20": {
+        "n": 40,
+        "before": 10,
+        "after": 9,
+        "gained": [
+          "e20-t01-train-chambers-766",
+          "e20-t01-train-estuaries-761",
+          "e20-t01-train-trees-178",
+          "e20-t01-train-trees-228"
+        ],
+        "lost": [
+          "e20-t01-train-baffles-022",
+          "e20-t01-train-caverns-369",
+          "e20-t01-train-caverns-272",
+          "e20-t01-train-hubs-795",
+          "e20-t01-train-rings-294"
+        ]
+      }
+    },
+    "witness-dagger": {
+      "dev": {
+        "n": 100,
+        "before": 32,
+        "after": 36,
+        "gained": [
+          "e18-dev-caverns-009",
+          "e18-dev-islands-006",
+          "e18-dev-rings-006",
+          "e18-dev-hubs-007",
+          "e18-dev-chambers-007",
+          "e18-dev-chambers-004",
+          "e18-dev-chambers-002",
+          "e18-dev-rings-001",
+          "e18-dev-estuaries-009",
+          "e18-dev-caverns-003",
+          "e18-dev-rings-004",
+          "e18-dev-islands-009",
+          "e18-dev-estuaries-001",
+          "e18-dev-hubs-004",
+          "e18-dev-baffles-006"
+        ],
+        "lost": [
+          "e18-dev-terraces-006",
+          "e18-dev-terraces-008",
+          "e18-dev-caverns-002",
+          "e18-dev-islands-007",
+          "e18-dev-chambers-001",
+          "e18-dev-trees-001",
+          "e18-dev-rings-009",
+          "e18-dev-caverns-010",
+          "e18-dev-terraces-010",
+          "e18-dev-terraces-009",
+          "e18-dev-mazes-002"
+        ]
+      },
+      "audit": {
+        "n": 40,
+        "before": 19,
+        "after": 11,
+        "gained": [
+          "e20-t01-train-baffles-330",
+          "e20-t01-train-caverns-369",
+          "e20-t01-train-caverns-434",
+          "e20-t01-train-rings-674"
+        ],
+        "lost": [
+          "e20-t01-train-chambers-766",
+          "e20-t01-train-chambers-642",
+          "e20-t01-train-estuaries-539",
+          "e20-t01-train-hubs-795",
+          "e20-t01-train-islands-073",
+          "e20-t01-train-mazes-098",
+          "e20-t01-train-rings-734",
+          "e20-t01-train-rings-294",
+          "e20-t01-train-terraces-004",
+          "e20-t01-train-terraces-446",
+          "e20-t01-train-terraces-337",
+          "e20-t01-train-trees-228"
+        ]
+      },
+      "fatal20": {
+        "n": 40,
+        "before": 15,
+        "after": 9,
+        "gained": [
+          "e20-t01-train-chambers-766",
+          "e20-t01-train-trees-178",
+          "e20-t01-train-trees-228"
+        ],
+        "lost": [
+          "e20-t01-train-baffles-330",
+          "e20-t01-train-baffles-301",
+          "e20-t01-train-caverns-369",
+          "e20-t01-train-caverns-272",
+          "e20-t01-train-caverns-786",
+          "e20-t01-train-caverns-434",
+          "e20-t01-train-islands-164",
+          "e20-t01-train-mazes-106",
+          "e20-t01-train-rings-674"
+        ]
+      }
+    },
+    "dagger-ppo": {
+      "dev": {
+        "n": 100,
+        "before": 36,
+        "after": 44,
+        "gained": [
+          "e18-dev-terraces-006",
+          "e18-dev-baffles-003",
+          "e18-dev-caverns-002",
+          "e18-dev-chambers-001",
+          "e18-dev-islands-005",
+          "e18-dev-hubs-003",
+          "e18-dev-rings-009",
+          "e18-dev-caverns-010",
+          "e18-dev-baffles-010",
+          "e18-dev-mazes-001",
+          "e18-dev-trees-005"
+        ],
+        "lost": [
+          "e18-dev-islands-006",
+          "e18-dev-chambers-007",
+          "e18-dev-hubs-004"
+        ]
+      },
+      "audit": {
+        "n": 40,
+        "before": 11,
+        "after": 15,
+        "gained": [
+          "e20-t01-train-baffles-301",
+          "e20-t01-train-hubs-795",
+          "e20-t01-train-rings-392",
+          "e20-t01-train-rings-734",
+          "e20-t01-train-terraces-004"
+        ],
+        "lost": [
+          "e20-t01-train-hubs-573"
+        ]
+      },
+      "fatal20": {
+        "n": 40,
+        "before": 9,
+        "after": 8,
+        "gained": [],
+        "lost": [
+          "e20-t01-train-chambers-406"
+        ]
+      }
+    },
+    "initial-ppo": {
+      "dev": {
+        "n": 100,
+        "before": 56,
+        "after": 44,
+        "gained": [
+          "e18-dev-chambers-003",
+          "e18-dev-caverns-010",
+          "e18-dev-baffles-010",
+          "e18-dev-chambers-002",
+          "e18-dev-caverns-003",
+          "e18-dev-islands-009",
+          "e18-dev-estuaries-001"
+        ],
+        "lost": [
+          "e18-dev-terraces-008",
+          "e18-dev-caverns-006",
+          "e18-dev-trees-006",
+          "e18-dev-islands-007",
+          "e18-dev-chambers-008",
+          "e18-dev-trees-007",
+          "e18-dev-trees-001",
+          "e18-dev-baffles-007",
+          "e18-dev-estuaries-002",
+          "e18-dev-caverns-007",
+          "e18-dev-trees-009",
+          "e18-dev-chambers-009",
+          "e18-dev-baffles-008",
+          "e18-dev-hubs-006",
+          "e18-dev-hubs-004",
+          "e18-dev-terraces-010",
+          "e18-dev-terraces-002",
+          "e18-dev-baffles-009",
+          "e18-dev-mazes-008"
+        ]
+      },
+      "audit": {
+        "n": 40,
+        "before": 25,
+        "after": 15,
+        "gained": [
+          "e20-t01-train-caverns-369",
+          "e20-t01-train-hubs-795"
+        ],
+        "lost": [
+          "e20-t01-train-chambers-766",
+          "e20-t01-train-chambers-642",
+          "e20-t01-train-estuaries-539",
+          "e20-t01-train-estuaries-761",
+          "e20-t01-train-hubs-573",
+          "e20-t01-train-islands-073",
+          "e20-t01-train-mazes-022",
+          "e20-t01-train-mazes-098",
+          "e20-t01-train-terraces-446",
+          "e20-t01-train-terraces-337",
+          "e20-t01-train-trees-779",
+          "e20-t01-train-trees-228"
+        ]
+      },
+      "fatal20": {
+        "n": 40,
+        "before": 10,
+        "after": 8,
+        "gained": [
+          "e20-t01-train-chambers-766",
+          "e20-t01-train-estuaries-761",
+          "e20-t01-train-trees-178",
+          "e20-t01-train-trees-228"
+        ],
+        "lost": [
+          "e20-t01-train-baffles-022",
+          "e20-t01-train-caverns-369",
+          "e20-t01-train-caverns-272",
+          "e20-t01-train-chambers-406",
+          "e20-t01-train-hubs-795",
+          "e20-t01-train-rings-294"
+        ]
+      }
+    },
+    "dagger-long_dagger": {
+      "dev": {
+        "n": 100,
+        "before": 36,
+        "after": 25,
+        "gained": [
+          "e18-dev-caverns-006",
+          "e18-dev-terraces-004",
+          "e18-dev-baffles-003",
+          "e18-dev-caverns-002",
+          "e18-dev-chambers-001",
+          "e18-dev-islands-005",
+          "e18-dev-rings-009"
+        ],
+        "lost": [
+          "e18-dev-islands-001",
+          "e18-dev-terraces-005",
+          "e18-dev-islands-006",
+          "e18-dev-rings-006",
+          "e18-dev-chambers-007",
+          "e18-dev-estuaries-006",
+          "e18-dev-chambers-004",
+          "e18-dev-chambers-002",
+          "e18-dev-hubs-005",
+          "e18-dev-islands-002",
+          "e18-dev-hubs-010",
+          "e18-dev-terraces-003",
+          "e18-dev-rings-004",
+          "e18-dev-estuaries-010",
+          "e18-dev-estuaries-001",
+          "e18-dev-hubs-004",
+          "e18-dev-rings-003",
+          "e18-dev-baffles-006"
+        ]
+      },
+      "audit": {
+        "n": 40,
+        "before": 11,
+        "after": 9,
+        "gained": [
+          "e20-t01-train-baffles-301",
+          "e20-t01-train-baffles-022",
+          "e20-t01-train-caverns-272",
+          "e20-t01-train-chambers-766"
+        ],
+        "lost": [
+          "e20-t01-train-baffles-330",
+          "e20-t01-train-baffles-529",
+          "e20-t01-train-caverns-369",
+          "e20-t01-train-hubs-573",
+          "e20-t01-train-hubs-383",
+          "e20-t01-train-rings-674"
+        ]
+      },
+      "fatal20": {
+        "n": 40,
+        "before": 9,
+        "after": 11,
+        "gained": [
+          "e20-t01-train-caverns-369",
+          "e20-t01-train-caverns-786",
+          "e20-t01-train-hubs-383",
+          "e20-t01-train-mazes-106",
+          "e20-t01-train-rings-294"
+        ],
+        "lost": [
+          "e20-t01-train-chambers-406",
+          "e20-t01-train-chambers-766",
+          "e20-t01-train-trees-178"
+        ]
+      }
+    },
+    "long_witness-long_dagger": {
+      "dev": {
+        "n": 100,
+        "before": 41,
+        "after": 25,
+        "gained": [
+          "e18-dev-caverns-006",
+          "e18-dev-hubs-009",
+          "e18-dev-terraces-004",
+          "e18-dev-baffles-003",
+          "e18-dev-chambers-003",
+          "e18-dev-islands-005",
+          "e18-dev-islands-010",
+          "e18-dev-hubs-007",
+          "e18-dev-caverns-003",
+          "e18-dev-islands-009"
+        ],
+        "lost": [
+          "e18-dev-terraces-006",
+          "e18-dev-islands-001",
+          "e18-dev-islands-007",
+          "e18-dev-terraces-005",
+          "e18-dev-islands-008",
+          "e18-dev-trees-001",
+          "e18-dev-trees-009",
+          "e18-dev-chambers-009",
+          "e18-dev-estuaries-006",
+          "e18-dev-hubs-003",
+          "e18-dev-caverns-010",
+          "e18-dev-hubs-005",
+          "e18-dev-islands-002",
+          "e18-dev-terraces-007",
+          "e18-dev-hubs-010",
+          "e18-dev-terraces-003",
+          "e18-dev-mazes-001",
+          "e18-dev-hubs-006",
+          "e18-dev-terraces-010",
+          "e18-dev-terraces-001",
+          "e18-dev-terraces-009",
+          "e18-dev-rings-003",
+          "e18-dev-terraces-002",
+          "e18-dev-trees-010",
+          "e18-dev-mazes-002",
+          "e18-dev-trees-005"
+        ]
+      },
+      "audit": {
+        "n": 40,
+        "before": 25,
+        "after": 9,
+        "gained": [
+          "e20-t01-train-baffles-301",
+          "e20-t01-train-baffles-022"
+        ],
+        "lost": [
+          "e20-t01-train-baffles-529",
+          "e20-t01-train-chambers-642",
+          "e20-t01-train-estuaries-539",
+          "e20-t01-train-hubs-795",
+          "e20-t01-train-hubs-573",
+          "e20-t01-train-hubs-383",
+          "e20-t01-train-islands-073",
+          "e20-t01-train-mazes-022",
+          "e20-t01-train-mazes-098",
+          "e20-t01-train-rings-392",
+          "e20-t01-train-rings-734",
+          "e20-t01-train-rings-294",
+          "e20-t01-train-terraces-004",
+          "e20-t01-train-terraces-446",
+          "e20-t01-train-terraces-337",
+          "e20-t01-train-terraces-328",
+          "e20-t01-train-trees-178",
+          "e20-t01-train-trees-228"
+        ]
+      },
+      "fatal20": {
+        "n": 40,
+        "before": 10,
+        "after": 11,
+        "gained": [
+          "e20-t01-train-hubs-383",
+          "e20-t01-train-mazes-106",
+          "e20-t01-train-rings-294",
+          "e20-t01-train-terraces-328",
+          "e20-t01-train-trees-228"
+        ],
+        "lost": [
+          "e20-t01-train-baffles-330",
+          "e20-t01-train-baffles-301",
+          "e20-t01-train-chambers-406",
+          "e20-t01-train-islands-164"
+        ]
+      }
+    },
+    "more_small-long_dagger": {
+      "dev": {
+        "n": 100,
+        "before": 20,
+        "after": 25,
+        "gained": [
+          "e18-dev-hubs-009",
+          "e18-dev-estuaries-005",
+          "e18-dev-caverns-009",
+          "e18-dev-terraces-004",
+          "e18-dev-baffles-003",
+          "e18-dev-caverns-002",
+          "e18-dev-chambers-001",
+          "e18-dev-islands-005",
+          "e18-dev-rings-005",
+          "e18-dev-islands-010",
+          "e18-dev-rings-009",
+          "e18-dev-estuaries-009",
+          "e18-dev-estuaries-003",
+          "e18-dev-estuaries-007",
+          "e18-dev-rings-002"
+        ],
+        "lost": [
+          "e18-dev-rings-008",
+          "e18-dev-islands-001",
+          "e18-dev-hubs-001",
+          "e18-dev-rings-006",
+          "e18-dev-estuaries-006",
+          "e18-dev-chambers-004",
+          "e18-dev-chambers-002",
+          "e18-dev-hubs-005",
+          "e18-dev-estuaries-001",
+          "e18-dev-baffles-009"
+        ]
+      },
+      "audit": {
+        "n": 40,
+        "before": 11,
+        "after": 9,
+        "gained": [
+          "e20-t01-train-baffles-022"
+        ],
+        "lost": [
+          "e20-t01-train-baffles-529",
+          "e20-t01-train-caverns-369",
+          "e20-t01-train-rings-392"
+        ]
+      },
+      "fatal20": {
+        "n": 40,
+        "before": 11,
+        "after": 11,
+        "gained": [
+          "e20-t01-train-caverns-369",
+          "e20-t01-train-caverns-786",
+          "e20-t01-train-hubs-383"
+        ],
+        "lost": [
+          "e20-t01-train-chambers-406",
+          "e20-t01-train-hubs-573",
+          "e20-t01-train-trees-178"
+        ]
+      }
+    },
+    "ppo-long_dagger": {
+      "dev": {
+        "n": 100,
+        "before": 44,
+        "after": 25,
+        "gained": [
+          "e18-dev-caverns-006",
+          "e18-dev-terraces-004"
+        ],
+        "lost": [
+          "e18-dev-terraces-006",
+          "e18-dev-islands-001",
+          "e18-dev-terraces-005",
+          "e18-dev-rings-006",
+          "e18-dev-estuaries-006",
+          "e18-dev-hubs-003",
+          "e18-dev-caverns-010",
+          "e18-dev-baffles-010",
+          "e18-dev-chambers-004",
+          "e18-dev-chambers-002",
+          "e18-dev-hubs-005",
+          "e18-dev-islands-002",
+          "e18-dev-hubs-010",
+          "e18-dev-terraces-003",
+          "e18-dev-rings-004",
+          "e18-dev-estuaries-010",
+          "e18-dev-mazes-001",
+          "e18-dev-estuaries-001",
+          "e18-dev-rings-003",
+          "e18-dev-trees-005",
+          "e18-dev-baffles-006"
+        ]
+      },
+      "audit": {
+        "n": 40,
+        "before": 15,
+        "after": 9,
+        "gained": [
+          "e20-t01-train-baffles-022",
+          "e20-t01-train-caverns-272",
+          "e20-t01-train-chambers-766"
+        ],
+        "lost": [
+          "e20-t01-train-baffles-330",
+          "e20-t01-train-baffles-529",
+          "e20-t01-train-caverns-369",
+          "e20-t01-train-hubs-795",
+          "e20-t01-train-hubs-383",
+          "e20-t01-train-rings-392",
+          "e20-t01-train-rings-674",
+          "e20-t01-train-rings-734",
+          "e20-t01-train-terraces-004"
+        ]
+      },
+      "fatal20": {
+        "n": 40,
+        "before": 8,
+        "after": 11,
+        "gained": [
+          "e20-t01-train-caverns-369",
+          "e20-t01-train-caverns-786",
+          "e20-t01-train-hubs-383",
+          "e20-t01-train-mazes-106",
+          "e20-t01-train-rings-294"
+        ],
+        "lost": [
+          "e20-t01-train-chambers-766",
+          "e20-t01-train-trees-178"
+        ]
+      }
+    }
+  },
+  "supervision": {
+    "D01A": {
+      "n": 120,
+      "score": 66,
+      "by_family": {
+        "baffles": 6,
+        "caverns": 9,
+        "chambers": 5,
+        "estuaries": 8,
+        "hubs": 10,
+        "islands": 6,
+        "mazes": 5,
+        "rings": 7,
+        "terraces": 8,
+        "trees": 2
+      },
+      "statuses": {
+        "BROKEN": 25,
+        "EMPTY": 29,
+        "SUCCESS": 66
+      },
+      "expected": 120,
+      "full": true,
+      "labels_per_arm": 1685
+    },
+    "D02A": {
+      "n": 120,
+      "score": 18,
+      "by_family": {
+        "baffles": 0,
+        "caverns": 1,
+        "chambers": 2,
+        "estuaries": 2,
+        "hubs": 6,
+        "islands": 3,
+        "mazes": 0,
+        "rings": 2,
+        "terraces": 1,
+        "trees": 1
+      },
+      "statuses": {
+        "BROKEN": 30,
+        "EMPTY": 72,
+        "SUCCESS": 18
+      },
+      "expected": 120,
+      "full": true,
+      "labels_per_arm": 1647
+    },
+    "DXL-P": {
+      "n": 100,
+      "score": 38,
+      "by_family": {
+        "baffles": 5,
+        "caverns": 5,
+        "chambers": 4,
+        "estuaries": 5,
+        "hubs": 9,
+        "islands": 5,
+        "mazes": 0,
+        "rings": 4,
+        "terraces": 1,
+        "trees": 0
+      },
+      "statuses": {
+        "BROKEN": 16,
+        "EMPTY": 46,
+        "SUCCESS": 38
+      },
+      "expected": 100,
+      "full": true,
+      "labels_per_arm": 1401
+    },
+    "DXL-A": {
+      "n": 900,
+      "score": 324,
+      "by_family": {
+        "baffles": 18,
+        "caverns": 48,
+        "chambers": 34,
+        "estuaries": 37,
+        "hubs": 70,
+        "islands": 53,
+        "mazes": 10,
+        "rings": 18,
+        "terraces": 24,
+        "trees": 12
+      },
+      "statuses": {
+        "BROKEN": 179,
+        "EMPTY": 389,
+        "LIMIT": 8,
+        "SUCCESS": 324
+      },
+      "expected": 900,
+      "full": true,
+      "labels_per_arm": 12614
+    }
+  },
+  "paired_sampling": {
+    "D01P": true,
+    "D01T": true,
+    "D02T": true,
+    "DXL-T": true
+  },
+  "labels_small": {
+    "student": {
+      "n": 3332,
+      "distinct": 2534,
+      "conflicts": 36,
+      "pairwise_disjoint_groups": 36,
+      "unavoidable_sample_errors": 67,
+      "examples": [
+        {
+          "sha": "af814953c8c0f838e0489df95cc7d49657987db76afa055b5414f3fa8bc71c28",
+          "masks": [
+            36,
+            128,
+            136
+          ]
+        },
+        {
+          "sha": "10ed690efe35f2e6390b36f5cd3161f81392f02c34e3fe51dbe6ba470995a855",
+          "masks": [
+            34,
+            72
+          ]
+        },
+        {
+          "sha": "480f6a272e3e2c61365f736230c84c842f58cfb9496d9dbd2b6e5a0689feec55",
+          "masks": [
+            32,
+            145
+          ]
+        },
+        {
+          "sha": "c9db29f84bda983a102c4fc2ceb717b71de604c7a2c0cd8807e43cc282738f95",
+          "masks": [
+            1,
+            8
+          ]
+        },
+        {
+          "sha": "1e99687b8e46a4d508b0af0764d0b5a6b41f40b72d608705ef57d60fbfb4414b",
+          "masks": [
+            50,
+            64
+          ]
+        },
+        {
+          "sha": "249432b7b2c4883354840eb4bd5ec2bd385a6b09345fef4f7fd83872a924d134",
+          "masks": [
+            34,
+            64
+          ]
+        },
+        {
+          "sha": "fbd509aff8b169991aa4128a98c9f3c300dfaf564838cc794c508cd3f5629b3c",
+          "masks": [
+            18,
+            136
+          ]
+        },
+        {
+          "sha": "c5df20e3914e3af57135da630b0c1430e261a41974d2d0270a840b0b3ac86179",
+          "masks": [
+            36,
+            129
+          ]
+        },
+        {
+          "sha": "e5ff131cf03a003fa4c5d6237ef4a34637ed6d2158d713b68c838efa067a50fb",
+          "masks": [
+            36,
+            128
+          ]
+        },
+        {
+          "sha": "4157d53637027eae99071b7733e3a680c0f6f0c3aa6e313b4a8f80b25a7dbd8f",
+          "masks": [
+            16,
+            100
+          ]
+        }
+      ]
+    },
+    "witness": {
+      "n": 3332,
+      "distinct": 3332,
+      "conflicts": 0,
+      "pairwise_disjoint_groups": 0,
+      "unavoidable_sample_errors": 0,
+      "examples": []
+    }
+  },
+  "labels_all": {
+    "student": {
+      "n": 17347,
+      "distinct": 13472,
+      "conflicts": 216,
+      "pairwise_disjoint_groups": 216,
+      "unavoidable_sample_errors": 342,
+      "examples": [
+        {
+          "sha": "af814953c8c0f838e0489df95cc7d49657987db76afa055b5414f3fa8bc71c28",
+          "masks": [
+            36,
+            128,
+            136
+          ]
+        },
+        {
+          "sha": "10ed690efe35f2e6390b36f5cd3161f81392f02c34e3fe51dbe6ba470995a855",
+          "masks": [
+            34,
+            72
+          ]
+        },
+        {
+          "sha": "480f6a272e3e2c61365f736230c84c842f58cfb9496d9dbd2b6e5a0689feec55",
+          "masks": [
+            32,
+            145
+          ]
+        },
+        {
+          "sha": "c9db29f84bda983a102c4fc2ceb717b71de604c7a2c0cd8807e43cc282738f95",
+          "masks": [
+            1,
+            8
+          ]
+        },
+        {
+          "sha": "1e99687b8e46a4d508b0af0764d0b5a6b41f40b72d608705ef57d60fbfb4414b",
+          "masks": [
+            50,
+            64
+          ]
+        },
+        {
+          "sha": "249432b7b2c4883354840eb4bd5ec2bd385a6b09345fef4f7fd83872a924d134",
+          "masks": [
+            34,
+            64
+          ]
+        },
+        {
+          "sha": "fbd509aff8b169991aa4128a98c9f3c300dfaf564838cc794c508cd3f5629b3c",
+          "masks": [
+            18,
+            136
+          ]
+        },
+        {
+          "sha": "c5df20e3914e3af57135da630b0c1430e261a41974d2d0270a840b0b3ac86179",
+          "masks": [
+            36,
+            129
+          ]
+        },
+        {
+          "sha": "e5ff131cf03a003fa4c5d6237ef4a34637ed6d2158d713b68c838efa067a50fb",
+          "masks": [
+            36,
+            128
+          ]
+        },
+        {
+          "sha": "4157d53637027eae99071b7733e3a680c0f6f0c3aa6e313b4a8f80b25a7dbd8f",
+          "masks": [
+            16,
+            100
+          ]
+        }
+      ]
+    },
+    "witness": {
+      "n": 17347,
+      "distinct": 17347,
+      "conflicts": 0,
+      "pairwise_disjoint_groups": 0,
+      "unavoidable_sample_errors": 0,
+      "examples": []
+    }
+  },
+  "stochastic_rl": {
+    "n": 150,
+    "finishes": 60,
+    "terminals": {
+      "EMPTY": 53,
+      "SUCCESS": 60,
+      "BROKEN": 36,
+      "LIMIT": 1
+    },
+    "families": {
+      "baffles": 4,
+      "caverns": 8,
+      "chambers": 5,
+      "estuaries": 7,
+      "hubs": 11,
+      "islands": 10,
+      "mazes": 1,
+      "rings": 6,
+      "terraces": 6,
+      "trees": 2
+    }
+  },
+  "rl_steps": 16702
+}

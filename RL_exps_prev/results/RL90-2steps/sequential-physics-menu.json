@@ -1,0 +1,6 @@
+{
+  "seeds":[291141601,291141602],
+  "downstream":"Four training-only folds by geometry index modulo four. For each held-out training fold use the one-deviation heads fitted on the other three folds at cutoff .50. Follow that policy at every future observed fork in the measured training tree and use the final B reward to label the current action pair. Train the resulting stationary public head on those out-of-fold targets. No model selection uses the validation trees.",
+  "menu":"Compare baseline W9 with heads trained on (1) both actions followed exclusively by W9, (2) the best recorded leaf in each subtree, (3) cross-fitted downstream policy return, and (4) agreement of the first and third heads. Each has frozen acceptance cutoffs .50, .65 and .80. Use geometry-equal mass across all proposals before selecting informative action pairs. Fewer than ten wins or ten losses in a training fit gives an always-abstaining head. Same frozen public input and eight-way action interface as the original proposal generator.",
+  "selection":"Measure each model on the held original trees as an offline diagnostic. Rank the models using the existing full-episode fit80/pick100 rule, then freeze one selection and require four extra finishes with no losing balanced hundred. Independent transfer, if eligible, uses seeds 291141611 through 291141614."
+}

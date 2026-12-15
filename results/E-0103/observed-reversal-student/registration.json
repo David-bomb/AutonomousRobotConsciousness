@@ -1,0 +1,23 @@
+{
+  "driver": "5fa19856938ea4e4c00c574396dff4aa4001e8703cef5b0f72f1513b8a9fcba8",
+  "actual_forks": "42a3d5c84aeb1340fb972e37004fbfe0d6e9fa81340e162aeb72a245e2a4a8a1",
+  "calculation": "e47dc50bbe81aca75d33e3231e32c68d7fe8486f5e4b93344ba4e5cff4533fae",
+  "donor": "ef553989adad6bc49eab7bdd51a97afaa8a98441559c5373a734d5df33ffac3a",
+  "optimizer": "47a2d3b4a6172477455e34d98e7739097703c7242b47e9d7ea38e657cf00de75",
+  "paired_loss": "9bbe1281935f2b853bfcfebd56fdda96506bf70f1c3c697357dcdfc4b680d286",
+  "sampler": "f1c8d9833b0d56932f00359c2f49d9a3c41a4a0cfd255b52fb6a6d54170f0f25",
+  "seed": 95002,
+  "device": "cuda",
+  "prep": [
+    128,
+    512,
+    2048
+  ],
+  "online": [
+    4096,
+    16384,
+    65536,
+    131072
+  ],
+  "design": "All observed non-ties from 5529 native pairs with a repeated direction after a successful move. Neither stock, solver nor hindsight critical time selects cases. In each family and winning-action class hold out approximately one fifth of the original parents for preference diagnostics. Keep their fork labels out of the training draws; native replay anchors are the preexisting archives, so this is not globally unseen geometry. Each 96-example batch consists of 48 original native positives, 24 ordinary donor occupancy anchors and 12+12 decisions where physical reversal or straight continuation won. Same parent/family draws and Adam in all treatments. Retain uses donor-relative binary target .5; relative uses (1+native return gap)/2, absolute uses the same target without subtracting the donor logit gap. One standard Navigator, no action masking, extra inputs or change to the reward. Measure pair order and actual eight-way greedy agreement on the held preference parents for each winner class. Nominate each student by held native40, d32, d16, lower preparation budget. All three nominees get ordinary pooled G4 GRPO with sixteen starts and a fresh Adam on the original course; only independently replayed full greedy dev results count."
+}
