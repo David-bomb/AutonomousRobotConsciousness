@@ -31,9 +31,12 @@ def register_matrix():
     if target.exists():
         registered=read(target)
         if values!=registered:
-            # Only the audited driver revision is compatible with the old
-            # matrix. All training and bank fingerprints must still match.
             revision=read(HERE/"qualification-revision.json")
+            recovery=read(HERE/"decision-recheck.json")
+            if (recovery["previous"]!=digest(HERE/"qualification-revision.json")
+                    or recovery["before"]!=revision["series.py"]["after"]):
+                raise ValueError("Wrong predecessor of the decision recheck")
+            revision["series.py"]["after"]=recovery["after"]
             for name, hashes in revision.items():
                 key=str((HERE/name).relative_to(ROOT))
                 if (registered["code"].get(key),values["code"].get(key))==(hashes["before"],hashes["after"]):
@@ -143,14 +146,16 @@ def official_decision(folder,rid,weights,names):
     records=lines(stream)
     if (len(names)!=100 or len(records)!=100 or stats["episodes"]!=100
             or {r["name"] for r in records}!=set(names) or len(set(names))!=100
-            or any(r["success"]!=int(r["status"]=="SUCCESS") for r in records)
+            or any(r["status"] not in {"SUCCESS","EMPTY","BROKEN","LIMIT"}
+                   or r["success"]!=int(r["status"]=="SUCCESS") for r in records)
             or stats["successes"]!=sum(r["success"] for r in records)):
         raise ValueError("Official summary and registered rides differ")
     reached=stats["successes"]>=50
     decision=dict(threshold_reached=reached,total=len(names),weights=weight_hash)
     public=folder/"decision.json"
     if public.exists():
-        if read(public)!=decision:
+        stored=read(public)
+        if stored!=decision or type(stored["threshold_reached"]) is not bool:
             raise ValueError("Saved threshold decision differs from the verified result")
     else:
         save(public,decision)
@@ -309,9 +314,13 @@ def run_config(cfg):
 
 def main():
     import msvcrt
-    lock=(HERE/"series.lock").open("a+b")
-    lock.seek(0)
-    msvcrt.locking(lock.fileno(),msvcrt.LK_NBLCK,1)
+    with (HERE/"series.lock").open("a+b") as lock:
+        lock.seek(0)
+        msvcrt.locking(lock.fileno(),msvcrt.LK_NBLCK,1)
+        run_series()
+
+
+def run_series():
     register_matrix()
     matrix=read(HERE/"matrix.json")["configs"]
     results=[]
@@ -327,25 +336,29 @@ def main():
         if eligible:
             chosen=min(eligible,key=lambda a:(-a["score"],a["collisions"],a["id"]))
             f=HERE/chosen["weights"]
-            assert digest(f)==chosen["sha256"]
+            if digest(f)!=chosen["sha256"]:
+                raise ValueError("Candidate weights changed")
             dest=HERE/"official"/chosen["sha256"]
             # Registration of the frozen candidate precedes opening the final validation.
+            nomination=dict(candidate=chosen,block=block,eligible=eligible,
+                            inference=digest(LEGACY/"policy_impl.py"),validation=VALID_HASH,matrix=digest(HERE/"matrix.json"))
             if not (dest/"nomination.json").exists():
-                save(dest/"nomination.json",dict(candidate=chosen,block=block,eligible=eligible,
-                     inference=digest(LEGACY/"policy_impl.py"),validation=VALID_HASH,matrix=digest(HERE/"matrix.json")))
+                if any((dest/name).exists() for name in ("registered.json","rides.jsonl","result.json","decision.json")):
+                    raise ValueError("Missing original nomination")
+                save(dest/"nomination.json",nomination)
                 event(chosen["id"]+"-N","Кандидат зафиксирован",f"Выбран по dev в блоке {block}.",dest/"nomination.json")
-            if (dest/"result.json").exists() and not (dest/"decision.json").exists():
+            elif read(dest/"nomination.json")!=nomination:
+                raise ValueError("Official nomination mismatch")
+            if (dest/"result.json").exists():
                 registration=read(dest/"registered.json")
-                nomination=read(dest/"nomination.json")
-                if (nomination["candidate"]!=chosen or nomination["validation"]!=VALID_HASH
-                        or nomination["matrix"]!=digest(HERE/"matrix.json")):
-                    raise ValueError("Official nomination mismatch")
-                official_decision(dest,chosen["id"]+"-V100",f,registration["maps"])
-            elif not (dest/"decision.json").exists():
+                decision=official_decision(dest,chosen["id"]+"-V100",f,registration["maps"])
+            elif (dest/"decision.json").exists():
+                raise ValueError("Threshold decision without the original result")
+            else:
                 net=Learner(group[0]).net
                 net.load_state_dict(torch.load(f,map_location="cuda",weights_only=True)["state"])
-                evaluate(net,assess_rows("official"),dest,chosen["id"]+"-V100",f,"Зачёт E-0020")
-            if read(dest/"decision.json")["threshold_reached"]:
+                decision=evaluate(net,assess_rows("official"),dest,chosen["id"]+"-V100",f,"Зачёт E-0020")
+            if decision["threshold_reached"]:
                 save(HERE/"terminal.json",dict(reason="threshold",candidate=chosen,official=dest.relative_to(HERE).as_posix()))
                 return
     assert len(results)==80

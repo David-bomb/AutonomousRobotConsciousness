@@ -1,5 +1,6 @@
 """Обучение E-0103 по очереди, восстановление из последней завершённой группы."""
 import argparse
+from collections import Counter
 import json
 import msvcrt
 import time
@@ -9,6 +10,9 @@ from measure import baseline, event, initialize, measure
 from objectives import accepted, advantages, fit
 from reserve_objectives import METHODS as RESERVE_METHODS, adapted_advantages
 from runtime import encode, tensors
+from resume_guard import resume_state
+import verify_series
+import family_report
 import torch
 
 
@@ -46,7 +50,7 @@ def save_state(path, learner, scheduler, history, group_count, tape, elapsed):
     torch.save(dict(net=learner.net.state_dict(), adam=learner.optim.state_dict(), commands=learner.commands,
                     updates=learner.updates, rng=learner.rng.getstate(), cpu=torch.get_rng_state(),
                     cuda=torch.cuda.get_rng_state(), schedule=scheduler, history=history, groups=group_count,
-                    tape=tape.stat().st_size, elapsed=elapsed), temporary)
+                    tape=tape.stat().st_size, elapsed=elapsed, branch=path.parent.name), temporary)
     temporary.replace(path)
 
 
@@ -92,7 +96,7 @@ def check_config(parent, cfg):
         if not path.parent.name.isdecimal():
             continue
         prior = read(path)["config"]
-        if path.parent.name == str(cfg["budget"]):
+        if path.parent.name == str(cfg.get("budget")):
             equal = prior == expected
         else:
             stable = ("method", "origin", "group", "seed", "course", "temperature",
@@ -103,6 +107,76 @@ def check_config(parent, cfg):
     return expected
 
 
+def checked_score(folder, summary):
+    """Recount every selection key from both public cohorts before reuse."""
+    stage = {row["name"]:row for row in course.bank("stage")}
+    ids = {"dev":{row["name"] for row in course.assess_rows("dev")}, "stage":set(stage)}
+    if not ids["dev"].isdisjoint(ids["stage"]):
+        raise ValueError("Overlapping dev and stage banks")
+    verify_series.evaluate(folder, summary, ids, stage)
+    rides = read(folder/"dev/rides.json")
+    steps = sum(r["steps"] for r in rides)
+    if (not steps or any(r["status"] not in {"SUCCESS", "EMPTY", "BROKEN", "LIMIT"}
+                         or not 0 <= r["bumps"] <= r["steps"] for r in rides)
+            or Counter(r["status"] for r in rides) != summary["dev_status"]
+            or sum(r["bumps"] for r in rides) / steps != summary["bumps"]):
+        raise ValueError(f"Wrong dev status or collision rate in {folder}")
+    return summary
+
+
+def checked_snapshot(folder, summary, expected):
+    if (summary.get("config") != expected or read(folder/"config.json")["config"] != expected
+            or folder.name != str(expected["budget"]) or summary["commands"] < expected["budget"]):
+        raise ValueError(f"Configuration conflict with {folder/'summary.json'}. Use a separate branch identifier.")
+    return checked_score(folder, summary)
+
+
+def initial_score(origin, seed):
+    folder = HERE/"baselines"/f"{origin}-{seed}"
+    if (folder/"summary.json").exists():
+        return checked_score(folder, read(folder/"summary.json"))
+    return baseline(origin, seed)
+
+
+def group_block(parent, cfg, plan, code):
+    """Group budgets are indexed on disk by their actual command count."""
+    plan_config = check_config(parent, cfg)
+    cap = cfg["planned_groups"]
+    for child in parent.glob("*/summary.json"):
+        if not child.parent.name.isdecimal():
+            continue
+        summary = read(child)
+        if summary["groups"] == cap or summary["config"].get("planned_groups") == cap:
+            expected = check_config(parent, dict(cfg, budget=summary["commands"]))
+            if (summary["groups"] != cap or read(plan)["config"] != plan_config
+                    or read(child.parent/"config.json")["schedule"] != digest(plan)):
+                raise ValueError(f"Group budget conflict with {child}")
+            return checked_snapshot(child.parent, summary, expected), None
+    state = resume_state(parent, cfg)
+    course.register(plan, dict(config=cfg, budget_unit="completed_groups", code=code))
+    return None, state
+
+
+def restore_training(learner, data, tape, schedule_type, pools, seed):
+    if data is None:
+        return schedule_type(pools, seed), {}, 0, 0.
+    learner.net.load_state_dict(data["net"])
+    learner.optim.load_state_dict(data["adam"])
+    learner.commands, learner.updates = data["commands"], data["updates"]
+    learner.rng.setstate(data["rng"])
+    torch.set_rng_state(data["cpu"])
+    torch.cuda.set_rng_state(data["cuda"])
+    saved = tuple(data[k] for k in ("schedule", "history", "groups", "elapsed"))
+    course.restore_tape(tape, data["tape"])
+    return saved
+
+
+def finish_block(target, outcome):
+    checked_score(target, outcome)
+    family_report.check_block(target, outcome)
+    save(target/"summary.json", outcome)
+
+
 def run_locked(cfg, pools, rows, schedule_type):
     name = key(cfg)
     parent = HERE / "runs" / name
@@ -110,40 +184,20 @@ def run_locked(cfg, pools, rows, schedule_type):
     expected = check_config(parent, cfg)
     result = target / "summary.json"
     if result.exists():
-        summary = read(result)
-        if summary.get("config") != expected:
-            raise ValueError(f"Configuration conflict with {result}. Use a separate branch identifier.")
-        return summary
+        return checked_snapshot(target, read(result), expected)
     if (HERE/"verified-target.json").exists():
         raise RuntimeError("The dev target has already been verified")
-    target.mkdir(parents=True, exist_ok=True)
+    data = resume_state(parent, cfg)
     seed, origin, method = cfg["seed"], cfg["origin"], cfg["method"]
-    start = HERE / "baselines" / f"{origin}-{seed}" / "summary.json"
-    initial = read(start) if start.exists() else baseline(origin, seed)
+    initial = initial_score(origin, seed)
     manifest = dict(config=cfg, initial=initial["weights"], registration=digest(HERE/"registration.json"),
                     torch=torch.__version__, gpu=torch.cuda.get_device_name(), cuda=torch.version.cuda,
                     method_implementation=digest(HERE/"objectives.py"), inputs=digest(HERE/"train-pools.json"))
     course.register(target / "config.json", manifest)
     learner = initialize(origin, seed)
-    history, groups, elapsed = {}, 0, 0.
-    scheduler = schedule_type(pools, seed)
     checkpoint = parent / "state.pt"
     tape = parent / "groups.jsonl"
-    if checkpoint.exists():
-        data = torch.load(checkpoint, weights_only=False, map_location="cpu")
-        if data["commands"] >= cfg["budget"] and (parent/"progress.json").exists():
-            if read(parent/"progress.json")["budget"] > cfg["budget"]:
-                raise ValueError("Earlier budget has no frozen receipt; this checkpoint is already beyond it")
-        learner.net.load_state_dict(data["net"])
-        learner.optim.load_state_dict(data["adam"])
-        learner.commands, learner.updates = data["commands"], data["updates"]
-        learner.rng.setstate(data["rng"])
-        torch.set_rng_state(data["cpu"])
-        torch.cuda.set_rng_state(data["cuda"])
-        scheduler, history, groups, elapsed = (data[k] for k in ("schedule","history","groups","elapsed"))
-        course.restore_tape(tape, data["tape"])
-    elif tape.exists():
-        course.restore_tape(tape, 0)
+    scheduler, history, groups, elapsed = restore_training(learner, data, tape, schedule_type, pools, seed)
     if hasattr(scheduler, "begin_block"):
         scheduler.begin_block(cfg)
     if "temperature_after_bump" in cfg:
@@ -209,7 +263,7 @@ def run_locked(cfg, pools, rows, schedule_type):
     outcome = measure(learner.net, weights, target)
     outcome.update(config=cfg, commands=learner.commands, updates=learner.updates, groups=groups,
                    elapsed=round(elapsed+time.monotonic()-tic, 2), initial_dev=initial["dev"])
-    save(result, outcome)
+    finish_block(target, outcome)
     event(target, "measured", outcome)
     return outcome
 

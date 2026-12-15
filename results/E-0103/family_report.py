@@ -46,8 +46,9 @@ def side_passage_tasks(expected):
     return {"side-"+band:rows for band,rows in read(source).items()}
 
 
-def audit(folder):
-    summary = read(folder/"summary.json")
+def audit(folder, summary=None):
+    if summary is None:
+        summary = read(folder/"summary.json")
     config = summary["config"]
     counts = Counter()
     types = {}
@@ -85,6 +86,11 @@ def audit(folder):
         data.update(observed_ladder_tasks(config["observed_ladder_bank"]))
     if "side_passage_bank" in config:
         data.update(side_passage_tasks(config["side_passage_bank"]))
+    if "supplements" in config and "pair-short" not in data:
+        from service_short_reference import BASE, SHORT, decks, pack
+        if config["supplements"] != {"short":sha(SHORT/"train.json"), "long":sha(BASE/"train.json")}:
+            raise ValueError("Changed supplementary training maps")
+        data.update({"pair-"+mode:pack(rows) for mode, rows in decks("train").items()})
     grids = {r["task_id"]:r["grid"] for pool in data.values() for r in pool}
     with (folder.parent/"groups.jsonl").open(encoding="utf-8") as stream:
         for i, line in enumerate(stream,1):
@@ -144,7 +150,16 @@ def audit(folder):
     return report
 
 
+def check_block(folder, summary):
+    """Check the new tape before releasing its summary to the selection queue."""
+    audit(folder, summary)
+    reward_profile(folder, summary, folder/"reward-profile.json")
+
+
 def publish():
+    # Under the dispatcher the parent publishes after receiving the phase receipt.
+    if os.environ.get("E0103_PHASE_REPORT") == "defer":
+        return
     folders = sorted((HERE/"runs").glob("*/*/summary.json"), key=lambda p:p.stat().st_mtime)
     header = ["# E-0103. Результаты замороженных снимков", "",
               "Dev — число финишей на 100 картах E-0018. Ступени — зачёт на 16/16/18/20/20/10 картах E-0095. Приобретённые и потерянные финиши считаются относительно начальных весов этой же ветви.", "",
@@ -202,15 +217,11 @@ def reward_profile(folder,s,path):
 
 if __name__=="__main__":
     if sys.argv[1:] == ["--follow"]:
-        previous = None
         while True:
-            paths = tuple(sorted((HERE/"runs").glob("*/*/summary.json")))
-            if paths != previous:
-                publish()
-                previous = paths
             heartbeat = max([p.stat().st_mtime for p in (HERE/"runs").glob("*/progress.json")] +
                             [(HERE/"events.jsonl").stat().st_mtime])
-            if (HERE/"primary-complete.json").exists() or time.time()-heartbeat > 900:
+            if ((HERE/"primary-complete.json").exists() or (HERE/"verified-target.json").exists()
+                    or time.time()-heartbeat > 900):
                 publish()
                 break
             time.sleep(20)

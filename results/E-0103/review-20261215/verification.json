@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-15",
+  "mode": "saved public train, stage and dev records, synthetic checks. No new evaluations.",
+  "events": {
+    "starts": 4837,
+    "measured": 4833,
+    "starts_after_measurement": 2555,
+    "decreasing_commands": 0,
+    "branches": 2281,
+    "sha256": "238a408c8fd717378d64b622020e0c6a45ab59cdb9a89ac1c980e5ef6c320781"
+  },
+  "dev_selection_sha256": "37850df97e0ffd6d272aa9ac9f2211761589ff96f4a9742b93f685ea5c9b6b4e",
+  "snapshots": [
+    {
+      "id": "M1",
+      "dev": 50,
+      "stage": 52,
+      "dev_commands": 9975,
+      "summary_sha256": "ee850e59380c0178aaa6edb698dbd8099711bf9cfaa310dc7149d85bf79069e0",
+      "weights": "f1c97fbc299a2cb9c4553d0198368715c24dc5893050fb12cd06dce41fa630e5",
+      "dev_sha256": "5465fb6667795402c36aad30c6e235783926e69d27d3c73f07670723e57741e6",
+      "stage_sha256": "2ddf7a5b3f4c4ed90ba94c290e61302ccd6457adb8f707939d5b4dffdb5bbe15"
+    },
+    {
+      "id": "M2",
+      "dev": 49,
+      "stage": 51,
+      "dev_commands": 5276,
+      "summary_sha256": "c3db27301357f5a4c5ad7b6a73aabfd6bb268394ef2da7011fa8b46d507d6d38",
+      "weights": "14568d43f54dcad6a0310c14db7a855b550520c597dc7eb9bdd18e9a7f2330f6",
+      "dev_sha256": "bcdc15fe3fcce75143f6cd1e18efcaba6c6aabd017bc8fd4d893cdc66b2fb069",
+      "stage_sha256": "681ee424614c0f72e2971bcee3de8bbbbf4a8e790d1360e0781aa5bb0441be7c"
+    },
+    {
+      "id": "M3",
+      "dev": 49,
+      "stage": 51,
+      "dev_commands": 5303,
+      "summary_sha256": "3542b58648954133f856cc0cff4f6fba40ecfecb92fca43d6bf92ba76a5cfe5e",
+      "weights": "ab75c86dd75fe2c8efadffac7d142640da853b21b433de9653279811c3110306",
+      "dev_sha256": "e5e9631c2241525179c76fcc5ef969374abc56112c69867f8bff5b617c0a71fa",
+      "stage_sha256": "9c1538243437a05853896212ce1ba76540df6a5a83a8a36a2388c3fac4b9532c"
+    },
+    {
+      "id": "M4",
+      "dev": 49,
+      "stage": 51,
+      "dev_commands": 13963,
+      "summary_sha256": "709a223fe5a70f0187e282b24fe6fb8610e573d031a1a2af7a51280928696266",
+      "weights": "e1fa2e3d250ed19754c31274deee2f19870657199cd0bfe1df9a458f8513fb35",
+      "dev_sha256": "09141acfa7b0f2fd3b92e9451c6da5c7fef4a13e80fa571eb1f88bf6ac9d0d51",
+      "stage_sha256": "f3fc34c913f8d4d3d873a9769685013e1f3ee411f4f2dfa1eeeb9b23b06eafd1"
+    },
+    {
+      "id": "M5",
+      "dev": 49,
+      "stage": 51,
+      "dev_commands": 5304,
+      "summary_sha256": "4692878c436fbbd45a1b7e4d8af92ef50fe209bdcd0878ad0e52ad3ec71f7024",
+      "weights": "ca35109affe4c58a458c8c6c515bd5aa23f4a54eed19e8564b2fea7c8b0fb7f4",
+      "dev_sha256": "6eaf6973b46b88fd68d4a2da99fe2ee12ad93b0f3e2725cacca79b06e3055beb",
+      "stage_sha256": "681ee424614c0f72e2971bcee3de8bbbbf4a8e790d1360e0781aa5bb0441be7c"
+    }
+  ],
+  "leader_state": {
+    "groups": 18,
+    "commands": 1149,
+    "updates": 36,
+    "tape": 39212
+  },
+  "objective": {
+    "4": {
+      "max_error": 6.938893903907228e-18,
+      "tokens": 67,
+      "seed": 95002,
+      "steps": 6
+    },
+    "16": {
+      "max_error": 1.734723475976807e-18,
+      "tokens": 288,
+      "seed": 95002,
+      "steps": 6
+    },
+    "32": {
+      "max_error": 1.734723475976807e-18,
+      "tokens": 578,
+      "seed": 95002,
+      "steps": 6
+    }
+  },
+  "phase_code_revision": "d12a78c08afc7c37563e7055d7b03f5852af743d4b336acb4787c6ca6efb879c",
+  "tests": {
+    "synthetic_resume": "953f61cfc394e000befc181da5afce6b3331fa9769e41933dc3f5d63b79bacf6",
+    "training_navigation": "1be654c87c5a93018fcff822fade2c1c615c339fd113497266ae186e3e8b4e8d",
+    "seed_registration": "14325d10eb18e378b08e05af344e56bb521940401ea5436561eb373d6a0b7299"
+  }
+}

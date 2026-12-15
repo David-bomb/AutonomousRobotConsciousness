@@ -1,0 +1,63 @@
+{
+  "driver": "879441f788df8ff7cd50be3b69eb2293b7385f9f47ce4acfa23a013590f4bc4c",
+  "device": "cuda",
+  "seed": 95002,
+  "weights": "e989c51fc0f882194044571cfb27309333ddb3e066353511c5c1cbdbd6421f42",
+  "code": {
+    "service_start49_training.py": "beba1b6c6b7bd93769c0cd3a9eaa7e82935ea3c6b4a84d1879a5871dad7a12b9",
+    "service_start49.py": "a4708a4466d3526e6ead4ad97660121bf84dafca97ef8324c0e3f66909497979",
+    "service_context71_v2.py": "054f74b2f7887b2c43610248f15b8e1f513da43176cb875766aa8a7bc9e22c42",
+    "service_postcredit48_v2.py": "bcd74f5dc89bf2d724b1f972d1a29e35504badb968fbb10c84e31782af4f8bce",
+    "service_firstgreedy48.py": "fe0a624a3ffbb734a4228e37611637800c4da87fc7f3d0d68a32991861ab9616",
+    "service_head_training.py": "8e41bdcf3bd81f793c45553c565777ce0546ee7b6804263271e2f4852126e251",
+    "service_skills46_training.py": "fcc244e58b10076aceeae4490949a5deaa9c83a796918e009f18b778a8ec8c43",
+    "service_skillshift48.py": "314604f6368146d23e88ca0b21b03bfb31dd15902fd713fae10397c883bc9889",
+    "service_window_training.py": "213a6b6dc12a8838e2271f9205268c00d401ad29e51b31898aeea8fd88d6f158",
+    "service_radial47.py": "eaf6d8e8a0249c59f35f3348d321179b01ba5b5cf5ef6e2951c30d7dfbd6c096",
+    "own_grpo_transfer.py": "e73c433f1ae68e3efc3c243cbf8b4912abd7857fe59b39acd59a14b183b0e886",
+    "pooled_groups.py": "3eb07197acec3259c8544132efd714e4779f1973cef73076aa10eb41c20a3392",
+    "objectives.py": "9f301d3b0bbbab39e4590b72fcba98e2ff9deb32de40895f1b067372716513a0",
+    "night.py": "4a15394282be89c56ca8a370cc0111c06005c101b61770f97458e03fdc39b42d"
+  },
+  "initial": "b85ed47f0288cbcadaab310a8be44fb767a21f0fbc2a27f7d668a178b5605780",
+  "probe": "33bf28503ec73dc32685da78fcafd39ed840286378be13df71c79951953d4a0c",
+  "train": "de3662ad388af196c493e6ebf2e8d51c5e0527d5ee32081e6e5ae178ef6b73e5",
+  "held": "033e92c2cefa4f36802817ad3cfc635c9e06013792171f91ca8f035761077f4b",
+  "skills_val": "a5148826121d52dc5c3235a878016dbfaac1b2de87ef7ae33b29ce15a6e087eb",
+  "cells": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    6,
+    7,
+    8
+  ],
+  "limits": [
+    0,
+    1,
+    2,
+    4,
+    8,
+    12,
+    16,
+    24,
+    3072
+  ],
+  "unit": 71,
+  "scale": 1.0,
+  "columns": [
+    623
+  ],
+  "T": 0.25,
+  "G": 4,
+  "starts": 16,
+  "online": [
+    1024,
+    4096
+  ],
+  "online_lr": 2.5e-05,
+  "epochs": 2,
+  "design": "Phase 170 minus100, no compression. Fit the magnitude of the +1 response of unit 71 to one visible neighbor at a time. Enumerate 0 or 1 for each observed symbol on the training parents. Only first-layer weights; 623 gets +1 and unselected symbols get -1. After any attempt the correction is never positive. Confirm no later logit change on 41981 independent training views; no general claim about unseen states. Optimize summed first-decision return on native or all four rotations of 768 parents. Break ties by more wins, fewer losses, fewer changed actions, then fewer selected symbols. Take best per cell for four rotations, and best across cells for each loss limit in native and four. Include unconditional shift and original actor. Continue all distinct proposals with GRPO on column 623 only. Second seed when above 48. Stop only at verified 50."
+}

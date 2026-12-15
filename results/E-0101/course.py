@@ -27,8 +27,38 @@ BUDGET = 8192
 BASE_SEED = 101001
 
 
+def phase_sources(file, amendment=None):
+    """Apply exact source substitutions in memory. The admitted file remains immutable."""
+    root = file.parent.parent
+    if amendment is None:
+        amendment = read(root/"phase-code-revision.json")
+    pins = {**amendment["parents"], **amendment["registrations"]}
+    if digest(file) != pins.get(file.parent.name):
+        raise ValueError(f"Changed original phase registration: {file}")
+    spec = read(file)
+    for name, change in amendment["code"].items():
+        if Path(name).name != name or digest(root/name) != change["after"]:
+            raise ValueError(f"Unregistered code revision: {name}")
+        if spec["driver"] == change["before"]:
+            spec["driver"] = change["after"]
+        if name in spec["code"]:
+            if spec["code"][name] != change["before"]:
+                raise ValueError(f"Unexpected predecessor: {name}")
+            spec["code"][name] = change["after"]
+    return spec
+
+
 def register(file, data):
-    previous.checked_save(file,json.loads(json.dumps(data)))
+    value = json.loads(json.dumps(data))
+    if file.name == "registration.json" and file.exists():
+        revision = file.parent.parent/"phase-code-revision.json"
+        if revision.is_file():
+            amendment = read(revision)
+            if file.parent.name in amendment["registrations"]:
+                if value != phase_sources(file, amendment):
+                    raise ValueError(f"Phase settings differ from the registered revision: {file}")
+                return
+    previous.checked_save(file, value)
 
 
 def note(folder, label, info):
@@ -48,9 +78,26 @@ def enriched(row):
     return dict(row,shortest=length)
 
 
+def short_parent(name):
+    parent, sep, radius = name.rpartition("-short")
+    return parent if sep and radius.isdecimal() else None
+
+
+def navigation_task(row):
+    """Drop parent skill labels on moved starts, including frozen E-0102 rows."""
+    parent = row.get("parent")
+    if not parent or parent != short_parent(row["name"]):
+        return row
+    task = dict(row, exercise="short_navigation")
+    for key in ("stage", "group", "required", "junction", "arm_delta", "tier",
+                "near", "form", "bypass_direction", "generator_services", "geometry"):
+        task.pop(key, None)
+    return task
+
+
 class CourseRide(Ride):
     def __init__(self,row,reward=None):
-        super().__init__(row)
+        super().__init__(navigation_task(row))
         self.shortest = shortest_finish(self.env.level, self.env.limit, self.env.health_period)
 
     def step(self,action):
@@ -65,7 +112,10 @@ class CourseRide(Ride):
     def record(self):
         r=super().record()
         r.update(shortest=self.shortest,reward=previous.NAME)
-        if self.row.get("tier")==1:
+        if self.row.get("exercise")=="short_navigation":
+            r["exercise"]="short_navigation"
+            r["qualified"]=bool(r["success"])
+        elif self.row.get("tier")==1:
             r["qualified"]=bool(r["success"] and r["steps"]==1)
         return r
 
@@ -90,7 +140,21 @@ def short_map(row, seed, radius, *, feasible=True):
                 shortest=length,parent=row["name"])
     if feasible:
         result.update(fuel=max(row["fuel"],length+1),health=max(row["health"],(length+2)//2))
-    return result
+    return navigation_task(result)
+
+
+def training_summary(records):
+    # A resumed legacy tape can still contain the old labels in its credited prefix.
+    short = [r for r in records if short_parent(r["name"])]
+    stats = summarize(records)
+    if short:
+        wins = sum(r["success"] for r in short)
+        others = stats["qualified"] - sum(r["qualified"] for r in short)
+        stats["qualified"] = others + wins
+        stats["short_navigation"] = dict(episodes=len(short), finishes=wins,
+            shortest_finishes=sum(r["success"] and r["steps"] == r["shortest"] for r in short))
+        stats["other_tasks"] = dict(episodes=len(records)-len(short), qualified=others)
+    return stats
 
 
 def difficulty(records):
@@ -219,7 +283,7 @@ def train(learner, current, prior, variants, weak, folder, seed, method):
             trainer.snapshot(folder/"state.pt.gz",learner,deck,seen,used,track.stat().st_size)
     trainer.freeze(learner.net,folder/"weights.pt")
     data=lines(track)
-    stats=summarize(data)
+    stats=training_summary(data)
     assert stats["commands"]==used and ids<=seen
     stats.update(updates=learner.updates-plan["initial_updates"],sha256=digest(folder/"weights.pt"),
                  retry=len(deck.retries),unique_seen=sorted(seen),patterns=difficulty(data),

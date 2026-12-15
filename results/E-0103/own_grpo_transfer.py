@@ -38,6 +38,7 @@ def transfer(origin,parent,budgets,seed=SEED):
         assert read(HERE/"baselines"/f"{origin}-{seed}"/"dev/rides.json")==read(parent/"dev/rides.json")
         outcomes.append(dict(budget=b,dev=r["dev"],stage=r["stage"],commands=r["commands"],updates=r["updates"],weights=r["weights"]))
         if r["dev"]>=50: night.verify_candidate(cfg,r)
-        publish()
         if (HERE/"verified-target.json").exists(): break
+    if outcomes:
+        publish()
     return outcomes

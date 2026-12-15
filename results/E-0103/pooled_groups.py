@@ -31,9 +31,15 @@ def partition(paths,rng,groups):
 
 
 def fit_pooled(learner,paths,adv,method):
-    groups,remainder=divmod(len(paths),4)
+    return fit_equal_groups(learner, paths, adv, method, 4, update, logps)
+
+
+def fit_equal_groups(learner, paths, adv, method, width, update_fn, logps_fn):
+    if width not in (4,16,32):
+        raise ValueError("Expected 4, 16 or 32 rides per start")
+    groups,remainder=divmod(len(paths),width)
     if method!="grpo" or not 1<=groups<=WIDTH or remainder or len(adv)!=len(paths) or not all(paths):
-        raise ValueError("Expected complete four-ride GRPO groups under one frozen collector")
+        raise ValueError("Expected complete equal-width GRPO groups under one frozen collector")
     stats=[]
     for _ in range(2):
         for indices in partition(paths,learner.rng,groups):
@@ -46,14 +52,14 @@ def fit_pooled(learner,paths,adv,method):
                     param.grad=torch.zeros_like(param)
             for start in range(0,len(usable),learner.cfg["batch"]):
                 group=usable[start:start+learner.cfg["batch"]]
-                cur,old=logps(learner,[paths[i][t] for i,t in group])
+                cur,old=logps_fn(learner,[paths[i][t] for i,t in group])
                 a=cur.new_tensor([adv[i] for i,t in group])
                 w=cur.new_tensor([groups*len(group)/(len(paths)*len(paths[i])) for i,t in group])
                 loss,clipped=token_loss("grpo",cur,old,a,w,1.)
                 loss.backward()
                 losses+=float(loss.detach())
                 clips+=float(clipped)*len(group)
-            stats.append((losses,clips/max(1,len(usable)),update(learner)))
+            stats.append((losses,clips/max(1,len(usable)),update_fn(learner)))
     return stats
 
 

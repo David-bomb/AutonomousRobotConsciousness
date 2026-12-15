@@ -117,7 +117,20 @@ def evaluate(learner, rows, reward_name, folder, label):
     return stats
 
 
-def train(learner, current, prior, tier, tier_index, folder, reward_name, label):
+def deck_seed_for(tier, tier_index):
+    return SEED + 2 + 10*tier + tier_index
+
+
+def train(learner, current, prior, tier, tier_index, folder, reward_name, label, *,
+          model_seed=SEED, deck_seed=None):
+    if deck_seed is None:
+        deck_seed = deck_seed_for(tier, tier_index)
+    info = folder/"registered.json"
+    if info.exists():
+        saved = read(info)
+        if ("model_seed" in saved or "deck_seed" in saved) and (
+                saved.get("model_seed") != model_seed or saved.get("deck_seed") != deck_seed):
+            raise ValueError(f"Model or deck seed differs from {info}")
     checkpoint = folder/"state.pt.gz"
     track = folder/"train.jsonl"
     target = folder/"train-result.json"
@@ -126,12 +139,12 @@ def train(learner, current, prior, tier, tier_index, folder, reward_name, label)
         return
     ids = {r["name"] for r in current}
     assert all(r["name"].startswith("c96-train-") for r in current + prior)
-    info = folder/"registered.json"
     if not info.exists():
         save(info, dict(current=sorted(ids), review=[r["name"] for r in prior], budget=BUDGET,
-                        reward=reward_name, start_updates=learner.updates, seed=SEED))
+                        reward=reward_name, start_updates=learner.updates,
+                        model_seed=model_seed, deck_seed=deck_seed))
     event(label, "Зарегистрировано обучение SARSA на CUDA.", info)
-    deck = Deck(current, prior, SEED+2+10*tier+tier_index, False)
+    deck = Deck(current, prior, deck_seed, False)
     covered, used, offset = set(), 0, 0
     if checkpoint.exists():
         state = restore(checkpoint, learner)

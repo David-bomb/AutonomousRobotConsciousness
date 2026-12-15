@@ -68,4 +68,8 @@ def expected_registration(*, before_sarsa_repair=False):
         if digest(revision)!=repair["previous"]:
             raise ValueError("Previous E-0102 amendment changed")
         registered["sources"].update(repair["sources"])
+        metrics=read(HERE/"source-revision-v3.json")
+        if digest(HERE/"source-revision-v2.json")!=metrics["previous"]:
+            raise ValueError("E-0102 source revision v2 changed")
+        registered["sources"].update(metrics["sources"])
     return registered

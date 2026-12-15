@@ -113,6 +113,8 @@ class ReviewTests(unittest.TestCase):
         self.assertEqual([x.args[0] for x in env.step.call_args_list], [2,1])
 
     def test_budget_then_nominee_with_original_hash_check(self):
+        root = self.enterContext(tempfile.TemporaryDirectory())
+        self.enterContext(patch.object(shared, "HERE", Path(root)))
         point = read(LEADER/"summary.json")
         nominees = {"A": point, "B": point}
         def run(origin, path, budgets):
@@ -128,6 +130,13 @@ class ReviewTests(unittest.TestCase):
         with patch.object(shared,"transfer",return_value=[dict(dev=50)]) as transfer:
             self.assertIsNone(shared.transfer_nominees(nominees,(4096,16384),lambda p:LEADER))
             transfer.assert_called_once()
+
+    def test_completed_target_blocks_even_first_nominee(self):
+        with tempfile.TemporaryDirectory() as td, patch.object(shared,"HERE",Path(td)), \
+                patch.object(shared,"transfer") as transfer:
+            (Path(td)/"verified-target.json").touch()
+            self.assertIsNone(shared.transfer_nominees({"A":{}},(4096,),self.fail))
+            transfer.assert_not_called()
 
     def test_replay_isolation_and_source_pins(self):
         import runtime

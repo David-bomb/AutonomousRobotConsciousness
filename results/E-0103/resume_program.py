@@ -4,6 +4,7 @@ from datetime import datetime, timezone
 from hashlib import sha256
 import json
 import msvcrt
+import os
 from pathlib import Path
 import subprocess
 import sys
@@ -67,6 +68,7 @@ def run_registered_phases():
 
 
 def _run_registered_phases():
+    from family_report import publish
     log=ROOT/"queue-upgrade"/"transitions.jsonl"
     log.parent.mkdir(exist_ok=True)
     while not (ROOT/"verified-target.json").exists():
@@ -81,10 +83,12 @@ def _run_registered_phases():
         with log.open("a",encoding="utf-8") as file:
             file.write(json.dumps(dict(state,event="begin"),ensure_ascii=False)+"\n")
         print("Возобновляется",title,flush=True)
-        subprocess.run([sys.executable,"-B","-u",str(ROOT/script)],check=True)
+        subprocess.run([sys.executable,"-B","-u",str(ROOT/script)],check=True,
+                       env=dict(os.environ, E0103_PHASE_REPORT="defer"))
         target=ROOT/"verified-target.json"
         receipt=target if target.exists() else ROOT/marker
         read(receipt)
+        publish()
         with log.open("a",encoding="utf-8") as file:
             file.write(json.dumps(dict(state,event="end",time=datetime.now(timezone.utc).isoformat(),
                                        receipt=sha256(receipt.read_bytes()).hexdigest()),ensure_ascii=False)+"\n")

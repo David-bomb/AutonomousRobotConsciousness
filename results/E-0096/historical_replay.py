@@ -12,14 +12,22 @@ def digest(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
+def seed_revision():
+    fix = json.loads((BASE/"seed-revision.json").read_bytes())
+    if digest(BASE/"replay-revision.json") != fix["previous"] or digest(Path(__file__)) != fix["loader"]:
+        raise ValueError("Seed revision does not match the SARSA replay loader")
+    return fix
+
+
 def reference(folder):
+    fix = seed_revision()
     revision = json.loads((BASE/"replay-revision.json").read_bytes())
     path = folder/"registration.json"
-    if digest(path) != revision["registrations"][folder.name] or digest(Path(__file__)) != revision["loader"]:
-        raise ValueError("Historical replay registration or loader changed")
+    if digest(path) != revision["registrations"][folder.name]:
+        raise ValueError("Historical replay registration changed")
     registered = json.loads(path.read_bytes())
     if folder == BASE:
-        registered["sources"]["compare.py"] = revision["drivers"]["compare.py"]
+        registered["sources"]["compare.py"] = fix["compare"]
     else:
         registered["source"] = revision["drivers"]["log_sarsa.py"]
     return registered

@@ -10,7 +10,7 @@ RESULTS = HERE.parent
 E96 = RESULTS/"E-0096"
 E97 = RESULTS/"E-0097"
 sys.path.insert(0,str(E96))
-from historical_replay import activate, reference
+from historical_replay import activate, reference, seed_revision
 
 # E-0100+ import the reward through run -> probe -> study. They use modern E-0095.
 entry = Path(getattr(sys.modules["__main__"], "__file__", "")).resolve()
@@ -76,6 +76,9 @@ def make_fields():
 
 
 def replay_plan(folder):
+    fix=seed_revision()
+    if digest(folder/"replay-revision.json")!=fix["revisions"][folder.name]:
+        raise ValueError("Unregistered predecessor of the seed correction")
     revision=read(folder/"replay-revision.json")
     original=folder/"registration.json"
     if digest(original)!=revision["registration"] or digest(E96/"replay-revision.json")!=revision["upstream"]:
@@ -87,11 +90,11 @@ def replay_plan(folder):
                      (RESULTS/"E-0095/data/stage.jsonl","transfer_bank")):
         if digest(path)!=ref[key]:
             raise ValueError(f"Unregistered map bank: {path}")
-    if digest(Path(__file__))!=revision["study"]:
+    if digest(Path(__file__))!=fix["study"]:
         raise ValueError("Unregistered E-0098 driver")
     expected=read(original)
     if folder==HERE:
-        expected["code"]=revision["study"]
+        expected["code"]=fix["study"]
     else:
         if digest(HERE/"replay-revision.json")!=revision["parent"]:
             raise ValueError("E-0098 replay revision changed")
@@ -140,7 +143,8 @@ def run_arm(name,seed):
             i=(16,32,80).index(n)
             label=f"C98-{name}-{seed}-P{tier}-N{n}"
             block=root/f"p{tier}-n{n}"
-            trainer.train(learner,selected,first if tier==2 else [],tier,i,block,name,label)
+            trainer.train(learner,selected,first if tier==2 else [],tier,i,block,name,label,
+                          model_seed=seed,deck_seed=trainer.deck_seed_for(tier,i))
             v=trainer.evaluate(learner,[r for r in stage if r["tier"]==tier],name,block/"stage",label)
             stats.append(dict(tier=tier,n=n,finishes=v["successes"],qualified=v["qualified"]))
         result=dict(seed=seed,reward=name,initial=digest(initial),stages=stats,
