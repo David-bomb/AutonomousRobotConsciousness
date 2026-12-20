@@ -3,7 +3,7 @@ import random
 import sys
 from collections import Counter
 from pathlib import Path
-from course import (HERE,ROOT,CourseDeck,assess_rows,bank,digest,enriched,evaluate,learner_for,
+from course import (transfer_parent, HERE,ROOT,CourseDeck,assess_rows,bank,digest,enriched,evaluate,learner_for,
                     lines,locate,read,register,save,short_map,train,trainer,wave)
 
 
@@ -54,8 +54,7 @@ def main(method,corrected=False):
     root=HERE/(f"{method}-families"+suffix)
     if (root/"result.json").exists():
         return
-    choices=[read(HERE/(f"{method}-mixed-{rate}"+suffix)/"result.json") for rate in ("normal","low")]
-    parent=min(choices,key=lambda r:(-r["score"],r["collisions"]))
+    parent=transfer_parent(method,suffix)
     source=HERE/parent["weights"]
     feasible = method != "sarsa" or corrected
     register(root/"config.json",dict(parent=parent["weights"],hash=digest(source),
@@ -65,7 +64,7 @@ def main(method,corrected=False):
         short_start_resources="raise-to-distance" if feasible else "inherit",
         source_bank=digest(ROOT/"results/E-0093/data/train.jsonl")))
     learner=learner_for(method,.0001)
-    trainer.restore(source.parent/"state.pt.gz",learner)
+    trainer.restore(source.parent/"state.pt.gz",learner,expected_weights=parent["sha256"])
     for g in learner.optim.param_groups:
         g["lr"]=.0001
     all_maps=collect_bank()

@@ -131,7 +131,7 @@ def main():
     check=read(OUT/"check.json")
     assert read(OUT/"admission.json")["check"]==digest(OUT/"check.json") and check["registration"]==digest(OUT/"registration.json")
     with patch.object(head,"OUT",OUT),patch.object(head,"LR",LR),patch.object(head,"LEADER",SOURCE),patch.object(head,"ARMS",{k:(0,False) for k in ARMS}),patch.object(head,"draw",sample),patch.object(head,"fresh",fresh):
-        if not (OUT/"nominations.json").exists():nominate()
+        nominate()
         nominees=read(OUT/"nominations.json")["nominees"]
         results=[]
         repeat=[]

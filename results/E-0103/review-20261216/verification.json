@@ -1,0 +1,463 @@
+{
+  "branch": "RL-2steps",
+  "base": "8a450554cb19d3b609df1866f20f886316157260",
+  "scope": "Сохранённые train, dev E-0018, ступени и отдельные учебные проверки. Регрессии на синтетике. Без продолжения обучения, новых заездов и закрытых данных.",
+  "independent_review": {
+    "thread": "01a25dec-fa67-7cd0-95c3-dfaa2f62f8f9",
+    "initial_observations": 8,
+    "passes": [
+      {
+        "turn": "01a27b83-7f40-79f1-aec7-1a95e1538b54",
+        "critical": 0,
+        "high": 4,
+        "medium": 8
+      },
+      {
+        "turn": "01a27b9e-a045-7c10-b6c7-a9667b920590",
+        "critical": 0,
+        "high": 2,
+        "medium": 6
+      },
+      {
+        "turn": "01a27bb8-05b5-72a1-80f7-eaeceb86da4d",
+        "critical": 0,
+        "high": 3,
+        "medium": 9
+      },
+      {
+        "turn": "01a27bd7-fd20-76f3-92b9-6e2de1f48869",
+        "critical": 0,
+        "high": 1,
+        "medium": 5
+      },
+      {
+        "turn": "01a27bf4-b22c-7a81-971d-6f6e3da7ed97",
+        "critical": 0,
+        "high": 0,
+        "medium": 2
+      },
+      {
+        "turn": "01a27c0a-5037-73a1-8f1f-a98805f87921",
+        "critical": 0,
+        "high": 0,
+        "medium": 1
+      },
+      {
+        "turn": "01a27c19-1e82-76a2-9c9f-4d2f0f658819",
+        "critical": 0,
+        "high": 0,
+        "medium": 1
+      },
+      {
+        "turn": "01a27c21-1e08-7110-aeb0-cc24b5b793a5",
+        "critical": 0,
+        "high": 0,
+        "medium": 1
+      },
+      {
+        "turn": "01a27c29-4284-7dd3-b51b-344de0d75b4e",
+        "critical": 0,
+        "high": 0,
+        "medium": 1
+      },
+      {
+        "turn": "01a27c33-d3ba-7b32-a204-dd4cbdcbebe5",
+        "critical": 0,
+        "high": 1,
+        "medium": 1
+      },
+      {
+        "turn": "01a27c3f-2d22-7d71-b6da-67950b84ed6b",
+        "critical": 0,
+        "high": 0,
+        "medium": 1
+      },
+      {
+        "turn": "01a27c45-d338-72f1-a27b-66e83c3637b8",
+        "critical": 0,
+        "high": 0,
+        "medium": 0
+      }
+    ]
+  },
+  "checks": {
+    "passed_by_suite": {
+      "main": 66,
+      "E-0018": 6,
+      "E-0039": 6,
+      "E-0094": 3,
+      "E-0095": 14,
+      "E-0098": 3,
+      "E-0100": 2,
+      "E-0101": 18,
+      "E-0102": 14,
+      "E-0103": 51
+    },
+    "passed": 183,
+    "excluded": [
+      "test_e94_exposes_only_fixed_threshold",
+      "test_e94_suppresses_evaluator_output_before_driver_reads_decision"
+    ],
+    "excluded_reason": "Импорт оценщика E-0020 исключён"
+  },
+  "controls": {
+    "legacy_checkpoint_bindings": 541,
+    "validated_donor_blocks_E0096_to_E0102": 261,
+    "E0018": {
+      "linear": 65,
+      "neural": 55,
+      "neural_tape": "terminal outcomes only"
+    },
+    "E0039": {
+      "updates": 768,
+      "episodes": 24576,
+      "commands": 2497204,
+      "successes": 14792,
+      "selection_source": "dev logs + training metadata",
+      "selected": "P04b",
+      "common": 51,
+      "steps": [
+        3019,
+        2972,
+        3053
+      ]
+    },
+    "E0094": {
+      "completed": 22,
+      "dev_checks": 66
+    },
+    "E0095": {
+      "matrix_configs": 80,
+      "report_paths_checked": 2,
+      "altered_candidates_rejected": 10,
+      "dev_rides": 4000,
+      "dev_commands": 186888,
+      "selected_on_dev": [
+        "C95-046",
+        "C95-068",
+        "C95-070",
+        "C95-074",
+        "C95-078"
+      ],
+      "journal_events": 1407,
+      "last_independent_check": {
+        "altered_data_rejected": 56,
+        "unregistered_changes_rejected": 44
+      },
+      "synthetic_legacy_marker": {
+        "original": 3,
+        "wrong_best": 33,
+        "wrong_best_and_nominee": 43,
+        "corruptions_rejected": 10
+      },
+      "blocks": 280,
+      "train_commands": 18760522,
+      "coverage_audit_equal": true,
+      "stage": 280,
+      "dev": 40,
+      "diagnostic": 40
+    },
+    "E0096_to_E0099": {
+      "blocks": 32,
+      "altered_plans_rejected": 192
+    },
+    "E0100": {
+      "blocks": 6,
+      "commands": 49902
+    },
+    "E0101": {
+      "blocks": 199,
+      "matrix_receipts": 20,
+      "checked_candidates": 35,
+      "eligible": 24,
+      "transfer_decisions": 11,
+      "transfer_paths": 5,
+      "independent_alterations_rejected": 154,
+      "train": {
+        "retries": 51362,
+        "short_draws": 28265,
+        "commands": 8713578
+      },
+      "evaluations": 317,
+      "rides": 14856,
+      "commands": 524394
+    },
+    "E0102": {
+      "blocks": 24,
+      "short_draws": 4938,
+      "train": {
+        "scratch": {
+          "episodes": 49952,
+          "commands": 2616596,
+          "successes": 11359,
+          "updates": 110192,
+          "groups": 12488,
+          "informative": 2989,
+          "retry": 3737
+        },
+        "sarsa": {
+          "episodes": 49952,
+          "commands": 1576371,
+          "successes": 21358,
+          "updates": 66566,
+          "groups": 12488,
+          "informative": 4513,
+          "retry": 3727
+        }
+      },
+      "evaluations": 28,
+      "dev": {
+        "scratch": 23,
+        "sarsa": 15
+      },
+      "nominees": [
+        "scratch/b12",
+        "sarsa/b12"
+      ]
+    }
+  },
+  "E0103": {
+    "adam": {
+      "final_states": 2280,
+      "counters": 6877,
+      "with_partial_per_parameter_steps": 27,
+      "branch_updates": 1558032,
+      "damaged_branch_updates_from_tape": 19204,
+      "inherited_steps": [
+        892,
+        892,
+        2764,
+        2764
+      ]
+    },
+    "scopes_overlap": true,
+    "models": [
+      {
+        "id": "M1",
+        "phase": 221,
+        "point": "runs/grpo-g4-axisstart49-east128-0-s95002-elite-transfer/1024",
+        "weights": "f1c97fbc299a2cb9c4553d0198368715c24dc5893050fb12cd06dce41fa630e5",
+        "dev_sha256": "5465fb6667795402c36aad30c6e235783926e69d27d3c73f07670723e57741e6",
+        "dev": 50,
+        "by_service": {
+          "optional": 7,
+          "on_path": 41,
+          "detour": 2
+        },
+        "stage_finished": 57,
+        "stage_qualified": 52,
+        "commands": 11840
+      },
+      {
+        "id": "M2",
+        "phase": 201,
+        "point": "runs/grpo-g32-grouprecall49-eachbothfull-s95002-recall176/83872",
+        "weights": "14568d43f54dcad6a0310c14db7a855b550520c597dc7eb9bdd18e9a7f2330f6",
+        "dev_sha256": "bcdc15fe3fcce75143f6cd1e18efcaba6c6aabd017bc8fd4d893cdc66b2fb069",
+        "dev": 49,
+        "by_service": {
+          "optional": 7,
+          "on_path": 40,
+          "detour": 2
+        },
+        "stage_finished": 56,
+        "stage_qualified": 51,
+        "commands": 7302
+      },
+      {
+        "id": "M3",
+        "phase": 194,
+        "point": "runs/grpo-g4-requiredlesson49-minus100-one-s95003-requiredlesson49/7620",
+        "weights": "ab75c86dd75fe2c8efadffac7d142640da853b21b433de9653279811c3110306",
+        "dev_sha256": "e5e9631c2241525179c76fcc5ef969374abc56112c69867f8bff5b617c0a71fa",
+        "dev": 49,
+        "by_service": {
+          "optional": 7,
+          "on_path": 40,
+          "detour": 2
+        },
+        "stage_finished": 56,
+        "stage_qualified": 51,
+        "commands": 7330
+      },
+      {
+        "id": "M4",
+        "phase": 194,
+        "point": "runs/grpo-g4-requiredlesson49-minus100-ordinary-s95003-requiredlesson49/10578",
+        "weights": "e1fa2e3d250ed19754c31274deee2f19870657199cd0bfe1df9a458f8513fb35",
+        "dev_sha256": "09141acfa7b0f2fd3b92e9451c6da5c7fef4a13e80fa571eb1f88bf6ac9d0d51",
+        "dev": 49,
+        "by_service": {
+          "optional": 7,
+          "on_path": 40,
+          "detour": 2
+        },
+        "stage_finished": 56,
+        "stage_qualified": 51,
+        "commands": 15982
+      },
+      {
+        "id": "M5",
+        "phase": 194,
+        "point": "runs/grpo-g4-requiredlesson49-minus50-one-s95003-requiredlesson49/7382",
+        "weights": "ca35109affe4c58a458c8c6c515bd5aa23f4a54eed19e8564b2fea7c8b0fb7f4",
+        "dev_sha256": "6eaf6973b46b88fd68d4a2da99fe2ee12ad93b0f3e2725cacca79b06e3055beb",
+        "dev": 49,
+        "by_service": {
+          "optional": 7,
+          "on_path": 40,
+          "detour": 2
+        },
+        "stage_finished": 56,
+        "stage_qualified": 51,
+        "commands": 7330
+      }
+    ],
+    "dev_maps_by_service": {
+      "on_path": 77,
+      "optional": 15,
+      "detour": 8
+    },
+    "train": {
+      "branches": 2281,
+      "snapshots": 4833,
+      "groups": 304493,
+      "rides": 1613384,
+      "commands": 64448880,
+      "updates": 1577236
+    },
+    "assessments": {
+      "dev": 483300,
+      "stage": 483300,
+      "commands": 50656165,
+      "measured": 4833
+    },
+    "preparations": {
+      "return-donor-measured": 6,
+      "conservative-donor-measured": 6,
+      "elite-donor-measured": 1753,
+      "rollout-donor-measured": 8,
+      "weight-merge-measured": 55,
+      "weight-turn-measured": 7,
+      "weight-head-measured": 676
+    },
+    "stored_native_replay": {
+      "receipts": 3056,
+      "commands": 24872568
+    },
+    "service_assessment": {
+      "receipts": 791,
+      "rides": 158200,
+      "commands": 4617323
+    },
+    "supplemental_service": {
+      "panels": 8,
+      "rides": 2400,
+      "commands": 102926
+    },
+    "queue": {
+      "paired": 182,
+      "legacy": 39,
+      "superseded_begins": 9,
+      "admitted_pending": 18
+    },
+    "last_phase": 221,
+    "registered": 239,
+    "pending": 18,
+    "inventory_receipts": 28,
+    "report_receipts": 5,
+    "phase_revision_files": 133
+  },
+  "sha256": {
+    "results/E-0039/source-revision.json": "b6a8d006d5c4ddd3a0eb421d812ebd033efcb54a40b14c5a743730ab4099b1d4",
+    "results/E-0094/binding-revision.json": "49c4fb3387728f9cef3e31365c3a97b7f48690488fbb247450dbfde227982ccf",
+    "results/E-0103/review-20261216/queue-bindings.json": "d301e7224609cbab961804df6d25220e9fd9fcf08bf7e0e037927b6ab9816580",
+    "results/E-0018/seal-revision.json": "8984708490fb7c4e44e863c9bc1e3d99a0b912b1114d87fa93eec5812b4aa3ec",
+    "results/E-0039/selection.json": "214811142fa419cdbe274f19ddb6873430d708118419f58e24f3565ee667c747",
+    "results/E-0094/checkpoint-bindings.json": "16e633f6fcb069747e2e5bc922f58289a16ca436469325beb61ee6a7b85c5fed",
+    "results/E-0095/matrix.json": "b13ef68f78c14cdbb09b58bb44b7e41ac3a3d072a647c8309337bbcb128e4f03",
+    "results/E-0095/qualification-revision.json": "2058000a525e978a431463a14c1991868b3974ec085d8f432acdc9efa2cbc583",
+    "results/E-0095/decision-recheck.json": "4b404583642df251dfa6bc89a2628d60a5786a81f81b6c62261c6bb09476573f",
+    "results/E-0095/legacy-checkpoints.json": "7bc4309d19ee3b9543d35c614cc8b22c01e7b82c191870333a71dc362f0a171b",
+    "results/E-0095/cohort-recheck.json": "22d776cb77479593bb936277e928259e3ad3b193b5f5564cb2fb401d78b79140",
+    "results/E-0096/block-revision.json": "10ba07f83e0f8e905f935b7d5260d97981d6ce34de3330df95c66b02e39f9509",
+    "results/E-0100/resume-revision.json": "77aec8d313cf78f4f572a0d17c7c707027dc2a11e40043912d1a7f99505fc3b6",
+    "results/E-0102/source-revision-v4.json": "404d18522cc085dbf8ed77edcd50a8465ba6b8da374ac9c5b960a7be0088e3a8",
+    "results/E-0103/phase-code-revision.json": "13c6507115619c5f471e2ca7cda4d8587e2dc79701fdc7207f5ac2969fea6706",
+    "results/E-0103/achieved-continuation/parent-registration.json": "c8680af60e6e6f917ad7eeef6ee7fea061966a65e5ef59f4c88e3a2056e013a8",
+    "results/E-0103/distance-after-gate/check.json": "59e6244e0f95ecf76c36926af9ddc6b3c9d63e3408aa86a1cb32a66a9780aa92",
+    "results/E-0103/recovery-distance-20261211/replica-registration.json": "fc9f464642475a457bbe936685bb7f42e0cd5673fb5129103a2688b74d47caa8",
+    "results/E-0103/verified-target.json": "c5d7bd062ed8d523ebc08512f0ae2e02a27cfac71c7e12cfa4f25b4e8585b3dd",
+    "results/E-0103/phase-roster.json": "aafba849276c76ea50081756a0fdc5c663b7419c3ff2df1d5199fa5b7f943e18",
+    "results/E-0103/events.jsonl": "238a408c8fd717378d64b622020e0c6a45ab59cdb9a89ac1c980e5ef6c320781",
+    "results/E-0103/queue-upgrade/transitions.jsonl": "f9f73a1b55c9407ba49d5bc47fa1f1bb3f2f6a6b99b6a17f763c7580b6554318",
+    "results/E-0103/dev-top5-20261215/selection.json": "37850df97e0ffd6d272aa9ac9f2211761589ff96f4a9742b93f685ea5c9b6b4e",
+    "results/E-0103/session-20261213/through-79.json": "6c6376903eaadb5aff8baa0b7e76c77ac81b95b623c95eebd972c8039d0f4f23",
+    "results/E-0103/service-followup/audit/through-221.json": "9d1a65483bd3d9c7d8855aa9ad1258e0ecb668fbf2e1eeb5a75ec32f394586e9",
+    "results/E-0103/service-analysis-20261213/definitions.json": "f156bc9d4647cc87907d1415953ad84f5caa6f5b810d6ea210544f9184e2e123",
+    "results/E-0103/service-followup/goal221/online.json": "b838a639afdf64ac109a5f46126d79a07a1437177a5f6b36d9d883b33f69d5cc",
+    "results/E-0103/return-pretraining/check.json": "0d0bf084e456805b8087da5875ec84128701f8916cd992ec556db228dd65168c",
+    "results/E-0103/return-pretraining/registration.json": "ff63c4e8c5f6fc4f975bd10062a8919cc21d0478183b03b8fc29c7580f350ddf",
+    "results/E-0103/rollout-values/training-registration.json": "941f5b8b5700caee4dbc42b973f21a1c5510e945c61a5d7012c10991432ac3ce",
+    "results/E-0103/leader-transfer/registration.json": "0da30b239aadcf2a07ddbd2ec6689ec8331194b27adac4a20ee091832205d8ca",
+    "results/E-0103/conservative-returns/registration.json": "e2e3990ad6f33f28a08c6234d1aab900713f8a6839e57dd30318ae9fb697d9a3",
+    "results/E-0103/short-reference-v1/registration.json": "065fc824cd14f7da7feb9f52522d8eb464b7a17a643340ffd54e68f81dbc39d2",
+    "results/E-0103/short-choices-v1/long/registration.json": "1f6d6577b6ee3b6dded78cf712bb16ca0525b6ab4efede01cd13067f87c5ce78",
+    "results/E-0103/short-choices-v1/short/registration.json": "9475b5071ca4c87e79cca5c631d64e275eebe49d5bee3a258fd4e76cef017594",
+    "results/E-0103/short-returns-v1/long/registration.json": "277f6600f8002d0732ff134ff0a190a87685c6999b59f638de525a97b2b28559",
+    "results/E-0103/short-returns-v1/short/registration.json": "1d955a02b7cda0fad4ddc3278e76dd9e9c056820ae36ee13ac1402317cc55646",
+    "results/E-0103/review-20261216/resume-bf34e494ac11cc26.json": "66b2e69011953bdca70fecad2c430d9609f386b733f05e87b56f4e7f8ee5f9f7",
+    "docs/experiments/E-0103-blocks.md": "ba2f738c2b91d92050333f5e59db655b13d410091dfecaa7aa572d68b7d10bc2"
+  },
+  "other_sources": {
+    "results/E-0018/release.py": "4a0235543e09d6141d06f6d2d9322642b6997f765b5fc3601af404925441e377",
+    "results/E-0018/test_policy.py": "f8b9fa270a8128255612f343eb014df3f75c18da7e4bb06472a914a9593e927a",
+    "results/E-0018/test_release.py": "2d5e40f6c33743dae09d4593f2052e592f75dea1c02a730dd204c6c2337ac211",
+    "results/E-0039/analyze.py": "5d202550604549eb2a6431428de538e14c3fc9b35e424cab1418ddd510f2f43f",
+    "results/E-0039/choose_snapshot.py": "9b7273371244346402aff39445e369cfe16a3938b71875d484859b5523c747f8",
+    "results/E-0039/devrun.py": "091144881db5a4d8872ab7b43b0980d58512f0679205197cbd5df105174435e2",
+    "results/E-0039/package.py": "00344120a80fcaa6138d18e6c96dc6b8c355224feeb823cb281faadbc1a62ab2",
+    "results/E-0039/replay_dev.py": "92eb62246f50c5f41398b9fc209f702fed289cb0d32eee7398e2833c665ff0df",
+    "results/E-0039/test_selection.py": "b1ab852fe268647e01d39dfb7e84cd6a2cd9c2e293afa4a3a2dc1e384f8a8d28",
+    "results/E-0039/train.py": "a68582ee8992cb1e1dceeaf6443a445159e0bd800717a463feb4c569b3b7ce29",
+    "results/E-0094/series.py": "5212b3aebd829dec992e3fb42fd09df146f0a7168150d847492b831676c58e6f",
+    "results/E-0094/test_bound_result.py": "9e388d6718921511682b49035cb5a32e6d25febf76dd669c7d4151ae792d4457",
+    "results/E-0094/train.py": "a41e56a0cf0dc994fb2f7f483e1925aa2fb97be8d4190aaa2b74b24d90a39908",
+    "results/E-0095/block_restore.py": "c253c903ac2cd4ab099dfe632fca10cf7ec6ec1f719063a345028cedbfd87369",
+    "results/E-0095/close_report.py": "b4d139cc67861cd6968ed46feae8390d1859f84ae2cdf793f6ae0f5552c2c63c",
+    "results/E-0095/common.py": "21e9b0f7210d2b253f5cfd1d124a43937b43ec3486950bdd67f9d7713b721762",
+    "results/E-0095/series.py": "b832c2c8804eb7bf27c7818f824d1c76eb9d076146f351fcd3cc10c0d4e732a2",
+    "results/E-0095/test_jsonl_resume.py": "b3c52afca36dbffacc473f5034b37666f6e18cea44ba0075c537818e44a32fa7",
+    "results/E-0095/test_matrix_review.py": "63391014fbd0f68e78a01f459b12c7aaf7a1bf160f7c246c6568e2324ebc3e72",
+    "results/E-0095/test_report_review.py": "ee044c9e152ebec07703b2f858a640d810d959534712bada3a3f6b50c5dca211",
+    "results/E-0095/wait_report.py": "540a356dbe1062cc2eddc83336cb76fbce0590fa810043a6421d30d09ee2ffa7",
+    "results/E-0096/compare.py": "7ee13c7fc1d1886c629ca37f3a9968e7864e21d120b3facf691b7fb1331c0613",
+    "results/E-0096/historical_replay.py": "69357870b3da77a5181536a438d519ce1bf07eb40ad5e61a57f9436d98333f57",
+    "results/E-0098/test_seed_registration.py": "197ed20dba068d1e57fe07caae51426cfa2f08c18ae25f08be101e16b76b89bf",
+    "results/E-0100/open_stage.py": "77fac44e049871e76f94cc2c8e93f4e484a686b4314784f0146dae1252aa5a79",
+    "results/E-0100/test_verified_resume.py": "478d4ba951ef1435f6642605c708a77426f0a00073a11dc1653210b4c75154a5",
+    "results/E-0101/course.py": "c9beb8eee2d75e82877eebcf29a8296cafb7089efa5a5f22a0091e8b8acf3d4d",
+    "results/E-0101/families.py": "38b8ad2ec76f6d6262d70696c8493e78425a2fa34ad7df68ffd61454a98448ce",
+    "results/E-0101/group_curriculum.py": "420a1710291fb12eae64c5ee4ed633d6a23e778389877846abede27426c5c213",
+    "results/E-0101/hindsight.py": "5278048206822f917cd1762f98d5d693e0af2cb0d53b4ee1559eea2f29f1fe65",
+    "results/E-0101/matrix.py": "8b7c5d96fd14dea335f4c9b1e907f5306c289c2d32bac910bb9b2712033970c7",
+    "results/E-0101/q_service.py": "90f29b53c1d7c0b997935ce4a074ae15a1da960b10aaf3a8d86895f8fe6bc3e9",
+    "results/E-0101/qualify.py": "f975bf1b504e46a9e048c6c148bb0e7c9cd866a94e112a6416d4f2cf97395402",
+    "results/E-0101/series_driver.py": "784304396827f90aedb8ece42912bcd9a8ef1fd6bd9723c50826c40c1d1a280f",
+    "results/E-0101/service_course.py": "84c0e798c2522b74b00830131fd48fac606d4a9c5f9cf623b8b9df9833021f0a",
+    "results/E-0101/test_review_e101_december16.py": "be1c5e88aacf0cddf5183aeb9adea898f8735f479a2bdb120d8edb952f1013b2",
+    "results/E-0101/test_review_fixes.py": "d40532a74f8286f06df3a65be5b9ec80ad324ffa68c06f575147493cd7424555",
+    "results/E-0102/paired_curriculum.py": "93b6352d07aa8cca5f1d75708328e205d482250de0ce0691f6009e2b9b93b1c6",
+    "results/E-0102/test_review.py": "8deb49f94bc86c3145206260a885c9d86ce3cb75940448df4dba3c6477cc03b9",
+    "results/E-0102/test_review_december15.py": "86076cf2eaa54637f077952820da5dbb467a3cbabade8bf4faf167650a5d24e3",
+    "results/E-0102/test_review_e102_december16.py": "90fc7ba76b4f4133208e0d9b6ab22b7aeeaacc8ce29d718f9dec79207ba35179",
+    "results/E-0102/verify.py": "42a7e7b3d5ce069d6c481c37db298f6883978184cdc866041c070bb2f64497ff",
+    "results/E-0103/review_audit.py": "152aee158f7e69dbde553dadc2917118d58dfae28050c64995dbb3ec8f00bafc",
+    "results/E-0103/service_by_groups_check.py": "ed71972adda26ae92de3bcab56f4ee45347ad7b4c73852fba762098ad9809d4e",
+    "results/E-0103/service_docs_audit.py": "53cd743a2741dedad539eabdb6622c90b007124d412cde071022d334d3867f5f",
+    "results/E-0103/service_replay_pending.py": "a35950caa61c58bbb665d5fad694fbbf6cbc68b639e5e626cd33340a3b6765ca",
+    "results/E-0103/test_review_december15.py": "7347137018cffd47c8d194d59bd2dabc5f27fc60442554d1c20748a9d87d43ca",
+    "results/E-0103/test_review_e103_december16.py": "1518c4f0233fb1f601fe720e6c357b7f03b1fdcdb9aee6ce19ca5f242c4ceafc",
+    "results/E-0103/test_review_repairs.py": "51b2f6a4cc5ffe8ae6862ad98f74cf147888332b0e65c1774d56741c809fff65"
+  }
+}

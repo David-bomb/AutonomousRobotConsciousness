@@ -2,6 +2,7 @@
 import argparse
 from collections import Counter
 import json
+import journal_io
 import msvcrt
 import time
 
@@ -50,8 +51,23 @@ def save_state(path, learner, scheduler, history, group_count, tape, elapsed):
     torch.save(dict(net=learner.net.state_dict(), adam=learner.optim.state_dict(), commands=learner.commands,
                     updates=learner.updates, rng=learner.rng.getstate(), cpu=torch.get_rng_state(),
                     cuda=torch.cuda.get_rng_state(), schedule=scheduler, history=history, groups=group_count,
-                    tape=tape.stat().st_size, elapsed=elapsed, branch=path.parent.name), temporary)
+                    tape=tape.stat().st_size, elapsed=elapsed, branch=path.parent.name,
+                    peak_bytes=torch.cuda.max_memory_allocated()), temporary)
     temporary.replace(path)
+
+
+def save_progress(parent,learner,groups,seconds,cfg,*,saved=None):
+    path=parent/"progress.json"
+    peak=torch.cuda.max_memory_allocated()
+    if saved is not None:
+        previous=read(path) if path.exists() else {}
+        peak=max(peak,previous.get("peak_bytes",0),saved.get("peak_bytes",0))
+    info=dict(commands=learner.commands,updates=learner.updates,groups=groups,
+              device=str(next(learner.net.parameters()).device),peak_bytes=peak,seconds=round(seconds,2),
+              budget=cfg.get("budget",learner.commands))
+    if "planned_groups" in cfg:
+        info["planned_groups"]=cfg["planned_groups"]
+    save(path,info)
 
 
 def key(cfg):
@@ -124,11 +140,19 @@ def checked_score(folder, summary):
     return summary
 
 
+def recover_measurement(folder,summary):
+    """Under the branch lock, repair the gap between saving a summary and logging it."""
+    journal_io.record(HERE,folder,"measured",summary,recover=True)
+
+
 def checked_snapshot(folder, summary, expected):
     if (summary.get("config") != expected or read(folder/"config.json")["config"] != expected
             or folder.name != str(expected["budget"]) or summary["commands"] < expected["budget"]):
         raise ValueError(f"Configuration conflict with {folder/'summary.json'}. Use a separate branch identifier.")
-    return checked_score(folder, summary)
+    checked_score(folder, summary)
+    family_report.audit(folder,summary)
+    recover_measurement(folder,summary)
+    return summary
 
 
 def initial_score(origin, seed):
@@ -138,17 +162,22 @@ def initial_score(origin, seed):
     return baseline(origin, seed)
 
 
-def group_block(parent, cfg, plan, code):
+def group_block(parent, cfg, plan, driver):
     """Group budgets are indexed on disk by their actual command count."""
     plan_config = check_config(parent, cfg)
     cap = cfg["planned_groups"]
+    code = digest(driver)
     for child in parent.glob("*/summary.json"):
         if not child.parent.name.isdecimal():
             continue
         summary = read(child)
         if summary["groups"] == cap or summary["config"].get("planned_groups") == cap:
             expected = check_config(parent, dict(cfg, budget=summary["commands"]))
-            if (summary["groups"] != cap or read(plan)["config"] != plan_config
+            from review_revision import original_digest
+            registration=read(plan)
+            if (summary["groups"] != cap or registration["config"] != plan_config
+                    or registration.get("budget_unit")!="completed_groups"
+                    or registration.get("code") not in (code,original_digest(driver))
                     or read(child.parent/"config.json")["schedule"] != digest(plan)):
                 raise ValueError(f"Group budget conflict with {child}")
             return checked_snapshot(child.parent, summary, expected), None
@@ -198,6 +227,8 @@ def run_locked(cfg, pools, rows, schedule_type):
     checkpoint = parent / "state.pt"
     tape = parent / "groups.jsonl"
     scheduler, history, groups, elapsed = restore_training(learner, data, tape, schedule_type, pools, seed)
+    if data is not None and learner.commands>=cfg["budget"]:
+        save_progress(parent,learner,groups,elapsed,cfg,saved=data)
     if hasattr(scheduler, "begin_block"):
         scheduler.begin_block(cfg)
     if "temperature_after_bump" in cfg:
@@ -247,9 +278,7 @@ def run_locked(cfg, pools, rows, schedule_type):
             if checkpoint_due and not pending_paths:
                 stream.flush()
                 save_state(checkpoint, learner, scheduler, history, groups, tape, elapsed+time.monotonic()-tic)
-                save(parent/"progress.json", dict(commands=learner.commands, updates=learner.updates, groups=groups,
-                     device=str(next(learner.net.parameters()).device), peak_bytes=torch.cuda.max_memory_allocated(),
-                     seconds=round(elapsed+time.monotonic()-tic, 2), budget=cfg["budget"]))
+                save_progress(parent,learner,groups,elapsed+time.monotonic()-tic,cfg)
                 last = learner.commands
     if calibration:
         calibration.remove()

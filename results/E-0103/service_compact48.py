@@ -219,8 +219,9 @@ def fit(arm,folder,params,loss,lr,step):
 def point(z,arm,n,first):
     folder=OUT/arm/str(n)
     cfg=dict(arm=arm,budget=n,registration=digest(OUT/"registration.json"))
+    if (folder/"summary.json").exists():
+        return head.cached(folder,cfg)
     course.register(folder/"config.json",cfg)
-    if (folder/"summary.json").exists():return read(folder/"summary.json")
     x=z["x"]
     moving=x[:,623]==0
     net=policy(SOURCE/"weights.pt","cuda").requires_grad_(False)
@@ -282,7 +283,7 @@ def main():
     check=read(OUT/"check.json")
     assert read(OUT/"admission.json")["check"]==digest(OUT/"check.json") and check["registration"]==digest(OUT/"registration.json")
     with patch.object(window,"COLUMNS",ONLINE_COLS),patch.object(head,"OUT",OUT),patch.object(head,"limited",window.limit),patch.object(head,"diff",window.diff):
-        if not (OUT/"nominations.json").exists():nominate()
+        nominate()
         nominees=read(OUT/"nominations.json")["nominees"]
         results=[]
         repeat=[]

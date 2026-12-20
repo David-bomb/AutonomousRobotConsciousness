@@ -1,6 +1,7 @@
 """Пересчёт лент и компактное представление результатов семейства GRPO в E-0103."""
 import hashlib
 import json
+import journal_io
 import os
 import statistics
 import sys
@@ -46,6 +47,42 @@ def side_passage_tasks(expected):
     return {"side-"+band:rows for band,rows in read(source).items()}
 
 
+def training_rows(config, cache=None):
+    """Use the same registered train banks for one block and the full series."""
+    if cache is None:
+        cache={}
+    rows={}
+    def include(key, load):
+        if key not in cache:
+            cache[key]={r["task_id"]:r for pool in load().values() for r in pool}
+        rows.update(cache[key])
+
+    include("base",lambda:read(HERE/"train-pools.json"))
+    course=config.get("course")
+    if course in ("service-bridge","obstacle-bridge"):
+        include(course,lambda:read(HERE/course/"train.json"))
+    for key,folder in (("family_bank","family-frontier"),("rotation_bank","direction-course"),
+                       ("endpoint_bank","endpoint-course"),("achieved_bank","achieved-goals"),
+                       ("long_achieved_bank","long-achieved")):
+        if key in config:
+            def load(path=HERE/folder/"train.json", expected=config[key]):
+                if sha(path)!=expected:
+                    raise ValueError(f"Changed training bank: {path}")
+                return read(path)
+            include((key,config[key]),load)
+    for key,loader in (("detour_bank",detour_tasks),("service_goal_bank",service_goal_tasks),
+                       ("observed_ladder_bank",observed_ladder_tasks),("side_passage_bank",side_passage_tasks)):
+        if key in config:
+            include((key,config[key]),lambda:loader(config[key]))
+    if "supplements" in config:
+        from service_short_reference import BASE, SHORT, decks, pack
+        if config["supplements"] != {"short":sha(SHORT/"train.json"), "long":sha(BASE/"train.json")}:
+            raise ValueError("Changed supplementary training maps")
+        include(("supplements",*sorted(config["supplements"].items())),
+                lambda:{mode:pack(bank) for mode,bank in decks("train").items()})
+    return rows
+
+
 def audit(folder, summary=None):
     if summary is None:
         summary = read(folder/"summary.json")
@@ -55,51 +92,19 @@ def audit(folder, summary=None):
     tasks = set()
     geometry = set()
     positive = []
-    data = read(HERE/"train-pools.json")
-    if config.get("course") in ("service-bridge","obstacle-bridge"):
-        data.update(read(HERE/config["course"]/"train.json"))
-    if "family_bank" in config:
-        family_bank=HERE/"family-frontier/train.json"
-        assert sha(family_bank)==config["family_bank"]
-        data.update(read(family_bank))
-    if "rotation_bank" in config:
-        rotation_bank=HERE/"direction-course/train.json"
-        assert sha(rotation_bank)==config["rotation_bank"]
-        data.update(read(rotation_bank))
-    if "endpoint_bank" in config:
-        endpoint_bank=HERE/"endpoint-course/train.json"
-        assert sha(endpoint_bank)==config["endpoint_bank"]
-        data.update(read(endpoint_bank))
-    if "achieved_bank" in config:
-        achieved=HERE/"achieved-goals/train.json"
-        assert sha(achieved)==config["achieved_bank"]
-        data.update({"achieved-"+k:v for k,v in read(achieved).items()})
-    if "long_achieved_bank" in config:
-        longer=HERE/"long-achieved/train.json"
-        assert sha(longer)==config["long_achieved_bank"]
-        data.update({"reached-"+k:v for k,v in read(longer).items()})
-    if "detour_bank" in config:
-        data.update(detour_tasks(config["detour_bank"]))
-    if "service_goal_bank" in config:
-        data.update(service_goal_tasks(config["service_goal_bank"]))
-    if "observed_ladder_bank" in config:
-        data.update(observed_ladder_tasks(config["observed_ladder_bank"]))
-    if "side_passage_bank" in config:
-        data.update(side_passage_tasks(config["side_passage_bank"]))
-    if "supplements" in config and "pair-short" not in data:
-        from service_short_reference import BASE, SHORT, decks, pack
-        if config["supplements"] != {"short":sha(SHORT/"train.json"), "long":sha(BASE/"train.json")}:
-            raise ValueError("Changed supplementary training maps")
-        data.update({"pair-"+mode:pack(rows) for mode, rows in decks("train").items()})
-    grids = {r["task_id"]:r["grid"] for pool in data.values() for r in pool}
+    from tape_checks import check_group
+    rows = training_rows(config)
+    updates = 0
     with (folder.parent/"groups.jsonl").open(encoding="utf-8") as stream:
         for i, line in enumerate(stream,1):
             g = json.loads(line)
             rides = g["rides"]
-            assert len(rides)==config["group"] and i==g["group"]
+            row = rows[g["task"]]
+            check_group(g,row,config,i,updates)
+            updates = g["updates"]
             if g["task"] not in tasks:
                 tasks.add(g["task"])
-                geometry.add(shape(grids[g["task"]]))
+                geometry.add(shape(row["grid"]))
             counts["groups"] += 1
             counts["accepted"] += g["accepted"]
             counts["varied"] += g["varying"]
@@ -110,39 +115,35 @@ def audit(folder, summary=None):
             c["wins"] += g["wins"]
             c["rides"] += len(rides)
             for r in rides:
-                assert r["success"] == (r["status"]=="SUCCESS") and r["steps"] == len(r["commands"])
-                assert bool(r["actual_return"]) == bool(r["success"])
                 if r["success"]:
-                    assert .85-1e-8 <= r["actual_return"] <= 1 and r["steps"] >= r["shortest"]
                     positive.append(r["actual_return"])
                 if not g["accepted"]:
                     counts["rejected_commands"] += r["steps"]
                 counts["commands"] += r["steps"]
                 counts["rides"] += 1
                 counts["wins"] += r["success"]
-            assert counts["commands"] == g["commands"]
+            if counts["commands"] != g["commands"]:
+                raise ValueError(f"Wrong command count at group {i}")
             if counts["commands"] >= config["budget"]:
                 break
-    assert counts["commands"] == summary["commands"] and counts["groups"] == summary["groups"]
-    assert g["updates"] == summary["updates"]
-    stage = read(folder/"stage/rides.json")
-    dev = read(folder/"dev/rides.json")
+    if (counts["commands"]<config["budget"] or counts["commands"]!=summary["commands"]
+            or counts["groups"]!=summary["groups"] or updates!=summary["updates"]
+            or config.get("planned_groups",counts["groups"])!=counts["groups"]):
+        raise ValueError(f"Incomplete or inconsistent training tape in {folder}")
     base = HERE/"baselines"/f"{config['origin']}-{config['seed']}"
-    def winners(rows):
-        return {r["name"] for r in rows if r["status"]=="SUCCESS"}
-    old = winners(read(base/"dev/rides.json"))
-    new = winners(dev)
-    assert len(dev)==len(stage)==len({r["name"] for r in dev})==100
-    assert new=={r["name"] for r in dev if r["success"]}
-    assert len(new)==summary["dev"] and sum(r["qualified"] for r in stage)==summary["stage"]
-    assert sha(folder/"weights.pt")==summary["weights"]
+    dev_rows,stage_rows=cohorts()
+    old=dev_outcomes(base,dev_rows,read(base/"summary.json"))
+    new=dev_outcomes(folder,dev_rows,summary)
+    from verify_series import verified_records
+    verified_records(folder,"stage",stage_rows,summary)
     report = dict(train=counts, distinct_tasks=len(tasks), distinct_geometries=len(geometry), by_pool=types,
                   mean_positive_return=statistics.mean(positive) if positive else None,
                   new=sorted(new-old), lost=sorted(old-new), stages=summary["skills"],
-                  dev_failures=Counter(r["status"] for r in dev if not r["success"]))
+                  dev_failures={k:v for k,v in summary["dev_status"].items() if k!="SUCCESS" and v})
     path = folder / "tape-audit.json"
     if path.exists():
-        assert read(path)==report
+        if read(path)!=report:
+            raise ValueError(f"Cached audit differs from the tapes at {folder}")
     else:
         temp=path.with_suffix(f".{os.getpid()}.tmp")
         temp.write_text(json.dumps(report,indent=2),encoding="utf-8")
@@ -156,24 +157,89 @@ def check_block(folder, summary):
     reward_profile(folder, summary, folder/"reward-profile.json")
 
 
+def cohorts():
+    from protocol import course
+    dev={r["name"]:r for r in course.assess_rows("dev")}
+    stage={r["name"]:r for r in course.bank("stage")}
+    if len(dev)!=100 or len(stage)!=100 or not dev.keys().isdisjoint(stage):
+        raise ValueError("Wrong dev or stage cohort")
+    return dev,stage
+
+
+def dev_outcomes(folder,rows,summary):
+    from verify_series import verified_records
+    if sha(folder/"weights.pt")!=summary["weights"]:
+        raise ValueError(f"Wrong weights in {folder}")
+    records=verified_records(folder,"dev",rows,summary)
+    return {r["name"] for r in records if r["status"]=="SUCCESS"}
+
+
+def group_prefixes(branch,limits,size):
+    """Derive the published counters once per branch, even when budgets overlap."""
+    result={}
+    commands=varied=0
+    for n,group in enumerate(journal_io.rows(branch/"groups.jsonl"),1):
+        rides=group["rides"]
+        varying=len({r["actual_return"] for r in rides})>1
+        commands+=sum(len(r["commands"]) for r in rides)
+        if (n!=group["group"] or len(rides)!=size or commands!=group["commands"]
+                or any(r["steps"]!=len(r["commands"]) for r in rides)
+                or varying is not group["varying"]):
+            raise ValueError(f"Invalid training tape for {branch} at group {n}")
+        varied+=int(varying)
+        if n in limits:
+            result[n]=(commands,varied)
+            if len(result)==len(limits):
+                return result
+    raise ValueError(f"Incomplete training tape at {branch}")
+
+
 def publish():
     # Under the dispatcher the parent publishes after receiving the phase receipt.
     if os.environ.get("E0103_PHASE_REPORT") == "defer":
         return
     folders = sorted((HERE/"runs").glob("*/*/summary.json"), key=lambda p:p.stat().st_mtime)
+    events=journal_io.measurements(HERE/"events.jsonl",{"measured"})
+    if {p.parent.relative_to(HERE).as_posix() for p in folders}!=events.keys():
+        raise ValueError("Published snapshots and measurement ledger differ")
     header = ["# E-0103. Результаты замороженных снимков", "",
               "Dev — число финишей на 100 картах E-0018. Ступени — зачёт на 16/16/18/20/20/10 картах E-0095. Приобретённые и потерянные финиши считаются относительно начальных весов этой же ветви.", "",
               "| Метод | G | Старт | Курс | Seed | Команды | Dev | Приобретено / потеряно | Ступени | Группы с разбросом награды | Ленты |",
               "|---|---:|---|---|---:|---:|---:|---|---|---|---|"]
+    from verify_series import verified_records
+    dev_rows,stage_rows=cohorts()
+    baselines={}
+    prefixes={}
+    limits={}
+    for key,summary in events.items():
+        limits.setdefault((HERE/key).parent,set()).add(summary.get("groups"))
     for path in folders:
         s = read(path)
+        key=path.parent.relative_to(HERE).as_posix()
+        if events[key]!=s:
+            raise ValueError(f"Summary differs from the measured event for {key}")
         c = s["config"]
         a = audit(path.parent) if not (path.parent/"tape-audit.json").exists() else read(path.parent/"tape-audit.json")
+        t = a["train"]
+        if (t["commands"]!=s["commands"] or t["groups"]!=s["groups"] or a["stages"]!=s["skills"]
+                or a["dev_failures"]!={k:v for k,v in s["dev_status"].items() if k!="SUCCESS" and v}):
+            raise ValueError(f"Cached audit disagrees with the measurement for {key}")
+        base=HERE/"baselines"/f"{c['origin']}-{c['seed']}"
+        if base not in baselines:
+            baselines[base]=dev_outcomes(base,dev_rows,read(base/"summary.json"))
+        old=baselines[base]
+        new=dev_outcomes(path.parent,dev_rows,s)
+        verified_records(path.parent,"stage",stage_rows,s)
+        branch=path.parent.parent
+        if branch not in prefixes:
+            prefixes[branch]=group_prefixes(branch,limits[branch],c["group"])
+        if (a["new"]!=sorted(new-old) or a["lost"]!=sorted(old-new)
+                or prefixes[branch][s["groups"]]!=(s["commands"],t["varied"])):
+            raise ValueError(f"Published columns differ from the raw tapes for {key}")
         rewards = path.parent/"reward-profile.json"
         if not rewards.exists():
             reward_profile(path.parent,s,rewards)
-        t = a["train"]
-        link = path.parent.relative_to(HERE).as_posix()
+        link = key
         header.append(f"| {c['method'].upper()} | {c['group']} | {c['origin']} | {c.get('course','основной')} | {c['seed']} | {s['commands']} | {s['dev']}/100 | +{len(a['new'])} / −{len(a['lost'])} | {' / '.join(map(str,s['skills']))} | {t['varied']}/{t['groups']} | [Сводка и контроль](../../results/E-0103/{link}/tape-audit.json) · [Заезды](../../results/E-0103/{link}/dev/rides.json) |")
     out = CARD / "E-0103-blocks.md"
     temp = out.with_suffix(f".{os.getpid()}.tmp")

@@ -132,28 +132,30 @@ def check():
         changed=changes,positive=len(opts[0]),rescue=len(opts[1]),gradient=digest(HERE/"window-returns/check.json")))
     print(read(OUT/"check.json"),flush=True)
 
+def cached(folder,cfg):
+    return measure.prepared(folder,cfg,replay,44)
+
+
 def evaluate(net,folder,cfg):
     weights=folder/"weights.pt"
     net.eval()
-    if not weights.exists():course.trainer.freeze(net,weights)
+    if not weights.exists():
+        if (folder/"summary.json").exists():
+            raise ValueError("Prepared model has no original weights")
+        course.trainer.freeze(net,weights)
     assert all(torch.equal(v.cpu(),net.state_dict()[k].cpu()) for k,v in state(folder).items())
     if not (folder/"summary.json").exists():
         with torch.inference_mode():s=measure.measure(net,weights,folder)
         s.update(config=cfg,step=cfg["budget"],probe=probes(folder,weights,read(FOLDER/"probe.json")))
         course.register(folder/"summary.json",s)
-        measure.event(folder,"elite-donor-measured" if cfg["budget"] else "weight-head-measured",
-            dict(dev=s["dev"],stage=s["stage"],held_native=s["probe"]["native"]["wins"],updates=s["step"],weights=s["weights"]))
-    s=read(folder/"summary.json")
-    assert s["weights"]==digest(weights)
-    if s["dev"]>=44:
-        with torch.inference_mode():replay(folder)
-    return s
+    return cached(folder,cfg)
 
 def train(arm,step,z,x,opts,t):
     folder=OUT/arm/str(step)
     cfg=dict(arm=arm,budget=step,registration=digest(OUT/"registration.json"))
+    if (folder/"summary.json").exists():
+        return cached(folder,cfg)
     course.register(folder/"config.json",cfg)
-    if (folder/"summary.json").exists():return read(folder/"summary.json")
     net=fresh(z["head"]).cuda()
     if step:
         adam=torch.optim.Adam(net.parameters(),lr=LR)
@@ -215,7 +217,8 @@ def nominate():
 
 def online(tag,p,b,seed):
     donor=OUT/p["arm"]/str(p["step"])
-    assert digest(donor/"weights.pt")==p["weights"]
+    if digest(donor/"weights.pt")!=p["weights"]:
+        raise ValueError(f"Candidate weights changed: {tag}")
     old=measure.initialize
     def initialize(origin,selected):
         learner=old(origin,selected)
@@ -237,7 +240,7 @@ def main():
     register()
     check=read(OUT/"check.json")
     assert read(OUT/"admission.json")["check"]==digest(OUT/"check.json") and check["registration"]==digest(OUT/"registration.json")
-    if not (OUT/"nominations.json").exists():nominate()
+    nominate()
     nominees=read(OUT/"nominations.json")["nominees"]
     results=[]
     repeat=[]

@@ -1,6 +1,7 @@
 """Проверить публикацию новой разрешённой выборки вне каталога измеренных запусков."""
 from importlib.util import module_from_spec, spec_from_file_location
 import json
+from review_revision import check_report
 from pathlib import Path
 import tempfile
 
@@ -52,12 +53,12 @@ def main():
             invalid["config"]["long_achieved_bank"]="0"*64
             write(folder/"summary.json",invalid)
             try: family_report.audit(folder)
-            except AssertionError: pass
+            except ValueError: pass
             else: raise AssertionError("Wrong bank digest was accepted")
             checks[band]=4
     reference=family_report.audit(PARENT)
     assert reference==read(PARENT/"tape-audit.json")
-    course.register(OUT/"report-check.json",dict(source=digest(Path(__file__)),previous=digest(before),
+    check_report(OUT/"report-check.json",dict(source=digest(Path(__file__)),previous=digest(before),
         reporter=digest(HERE/"family_report.py"),full_audit=digest(HERE/"verify_series.py"),examples=checks,
         unchanged_existing_snapshot=digest(PARENT/"tape-audit.json"),old_missing_task_reproduced=True,wrong_hash_rejected=True))
     print("New bank publication checked",checks,flush=True)

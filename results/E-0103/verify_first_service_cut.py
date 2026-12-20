@@ -1,6 +1,7 @@
 """Воспроизводимая проверка опубликованных online-снимков до первого бюджета сервисных пар."""
 from collections import Counter
 import json
+from review_revision import check_inventory
 from pathlib import Path
 from unittest.mock import patch
 
@@ -27,7 +28,7 @@ def capture():
                 assert e["weights"]==cutoff["weights"]
                 break
         else: raise ValueError("Closing native service snapshot missing")
-    course.register(OUT/"inventory.json",dict(code=digest(Path(__file__)),verifier=digest(HERE/"verify_series.py"),
+    check_inventory(OUT/"inventory.json",dict(code=digest(Path(__file__)),verifier=digest(HERE/"verify_series.py"),
                     cutoff=stop,weights=cutoff["weights"],folders=files))
 
 

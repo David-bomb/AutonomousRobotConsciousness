@@ -188,8 +188,9 @@ def check():
 def point(z,arm,n):
     path=OUT/arm/str(n)
     cfg=dict(arm=arm,budget=n,registration=digest(OUT/"registration.json"))
+    if (path/"summary.json").exists():
+        return head.cached(path,cfg)
     course.register(path/"config.json",cfg)
-    if (path/"summary.json").exists():return read(path/"summary.json")
     net=policy(ACTOR/"weights.pt","cuda").requires_grad_(False)
     if n:
         layer,mode=ARMS[arm]

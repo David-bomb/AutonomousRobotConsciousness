@@ -14,8 +14,15 @@ def digest(path):
 
 def seed_revision():
     fix = json.loads((BASE/"seed-revision.json").read_bytes())
-    if digest(BASE/"replay-revision.json") != fix["previous"] or digest(Path(__file__)) != fix["loader"]:
-        raise ValueError("Seed revision does not match the SARSA replay loader")
+    change = json.loads((BASE/"block-revision.json").read_bytes())
+    if (digest(BASE/"replay-revision.json") != fix["previous"]
+            or digest(BASE/"seed-revision.json") != change["previous"]
+            or digest(BASE/"legacy-blocks.json") != change["legacy"]
+            or digest(BASE/"legacy-evaluations.json") != change["evaluations"]
+            or digest(BASE.parent/"E-0095/block_restore.py") != change["guard"]
+            or digest(Path(__file__)) != change["loader"]):
+        raise ValueError("SARSA block revision does not match the replay loader")
+    fix.update(compare=change["compare"],loader=change["loader"])
     return fix
 
 

@@ -3,15 +3,49 @@ import argparse
 from collections import Counter, defaultdict
 import json
 
-from family_report import detour_tasks, observed_ladder_tasks, service_goal_tasks, side_passage_tasks, sha
+from family_report import (training_rows, detour_tasks, service_goal_tasks, observed_ladder_tasks,
+                           side_passage_tasks, sha)
 from protocol import DEV, HERE, course, digest, read
 from runtime import qualify
+from tape_checks import check_ride, check_group
 
-EXTRA={"service-bridge","obstacle-bridge"}
 
-
-def released(folder):
-    return {row["task_id"]:row for group in read(folder).values() for row in group}
+def verified_records(folder,split,rows,summary,*,replay=False):
+    """Recount both cohorts for reports. Physical replay is performed in evaluate()."""
+    if split not in {"dev","stage"}:
+        raise ValueError(f"Unexpected split: {split}")
+    plan=read(folder/split/"plan.json")
+    records=read(folder/split/"rides.json")
+    if not (plan["greedy"] is True and plan["weights"]==summary["weights"]
+            and set(plan["ids"])==rows.keys() and len(records)==len(rows)==len(plan["ids"])==100
+            and {r["name"] for r in records}==rows.keys()):
+        raise ValueError(f"Invalid evaluation plan or coverage in {folder}/{split}")
+    if any(r["success"]!=(r["status"]=="SUCCESS") or len(r["commands"])!=r["steps"]
+           or not r["commands"] or set(r["commands"])-set("01234567")
+           or r["status"] not in {"SUCCESS","EMPTY","BROKEN","LIMIT"} for r in records):
+        raise ValueError(f"Inconsistent ride in {folder}/{split}")
+    if replay:
+        for record in records:
+            check_ride(record,rows[record["name"]])
+    if split=="stage":
+        skills=[0]*6
+        for ride in records:
+            row=rows[ride["name"]]
+            passed=qualify(ride,row)
+            if ride["stage"]!=row["stage"] or ride["qualified"]!=passed:
+                raise ValueError(f"Invalid stage or qualification for {ride['name']} in {folder}")
+            skills[row["stage"]-1]+=int(passed)
+        if skills!=summary["skills"]:
+            raise ValueError(f"Wrong skill counts in {folder}")
+        score=sum(skills)
+    else:
+        status=Counter(r["status"] for r in records)
+        if status!=summary["dev_status"]:
+            raise ValueError(f"Wrong dev status counts in {folder}")
+        score=status["SUCCESS"]
+    if score!=summary[split]:
+        raise ValueError(f"Wrong {split} score in {folder}")
+    return records
 
 
 def evaluate(folder,summary,ids,stage_rows=None):
@@ -19,30 +53,13 @@ def evaluate(folder,summary,ids,stage_rows=None):
     if weights!=summary["weights"]:
         raise ValueError(f"Wrong weights in {folder}")
     for split,names in ids.items():
-        plan=read(folder/split/"plan.json")
-        records=read(folder/split/"rides.json")
-        if not (plan["greedy"] and plan["weights"]==weights and set(plan["ids"])==names
-                and len(records)==len(names)==len(plan["ids"])==100 and {r["name"] for r in records}==names):
-            raise ValueError(f"Invalid evaluation plan or coverage in {folder}/{split}")
-        if any(r["success"]!=(r["status"]=="SUCCESS") or len(r["commands"])!=r["steps"] for r in records):
-            raise ValueError(f"Inconsistent ride in {folder}/{split}")
-        if split=="stage":
-            if stage_rows is None:
-                stage_rows={r["name"]:r for r in course.bank("stage")}
-            skills=[0]*6
-            for ride in records:
-                row=stage_rows[ride["name"]]
-                passed=qualify(ride,row)
-                if ride["stage"]!=row["stage"] or ride["qualified"]!=passed:
-                    raise ValueError(f"Invalid stage or qualification for {ride['name']} in {folder}")
-                skills[row["stage"]-1]+=int(passed)
-            if skills!=summary["skills"]:
-                raise ValueError(f"Wrong skill counts in {folder}")
-            score=sum(skills)
-        else:
-            score=sum(r["status"]=="SUCCESS" for r in records)
-        if score!=summary[split]:
-            raise ValueError(f"Wrong {split} score in {folder}")
+        if split not in {"dev","stage"}:
+            raise ValueError(f"Unexpected split: {split}")
+        bank=course.assess_rows("dev") if split=="dev" else course.bank("stage")
+        rows={r["name"]:r for r in bank}
+        if len(bank)!=100 or rows.keys()!=names or (split=="stage" and stage_rows is not None and rows!=stage_rows):
+            raise ValueError(f"Wrong evaluation cohort for {split}")
+        verified_records(folder,split,rows,summary,replay=True)
     return weights
 
 
@@ -67,8 +84,20 @@ def interruption_tail():
     return totals
 
 
+def frozen_scope(phase):
+    """Use only the frozen branch/budget keys. All measurements are recomputed."""
+    path=HERE/(phase+"-verification.json")
+    if digest(path)!=read(HERE/"phase-code-revision.json")["cuts"][phase]:
+        raise ValueError(f"Historical {phase} receipt changed")
+    entries=read(path)["results"]
+    keys={f"runs/{item['branch']}/{item['budget']}" for item in entries}
+    if not keys or len(keys)!=len(entries):
+        raise ValueError("Invalid historical checkpoint list")
+    return keys
+
+
 def verify(phase):
-    included=None
+    included=frozen_scope(phase) if phase in ("extension","distance") else None
     if phase in ("through-mean","through-decision","through-expanded","through-leader-family"):
         if phase=="through-leader-family":
             outcome=read(HERE/"leader-family/complete.json")["outcomes"][-1]
@@ -100,17 +129,12 @@ def verify(phase):
     stage_rows={r["name"]:r for r in course.bank("stage")}
     ids={"dev":{r["name"] for r in course.assess_rows("dev")},"stage":set(stage_rows)}
     assert ids["dev"].isdisjoint(ids["stage"]) and digest(DEV)==read(HERE/"data-check.json")["dev"]
-    base=released(HERE/"train-pools.json")
-    supplement={}
+    training_banks={}
     branches=defaultdict(list)
     for file in sorted((HERE/"runs").glob("*/*/summary.json")):
         if included is not None and file.parent.relative_to(HERE).as_posix() not in included:
             continue
         s=read(file)
-        if phase=="extension" and "family_bank" in s["config"]:
-            continue
-        if phase=="distance" and s["config"].get("course") not in ("family-frontier","family-fixed"):
-            continue
         evaluate(file.parent,s,ids,stage_rows)
         branches[file.parent.parent].append(s)
     results=[]
@@ -119,69 +143,18 @@ def verify(phase):
         measurements.sort(key=lambda s:s["config"]["budget"])
         ceiling=measurements[-1]
         c=ceiling["config"]
-        variant=c.get("course")
-        pools=[variant] if variant in EXTRA else []
-        if "family_bank" in c:
-            pools.append("family-frontier")
-        if "rotation_bank" in c:
-            pools.append("direction-course")
-        if "endpoint_bank" in c:
-            assert digest(HERE/"endpoint-course/train.json")==c["endpoint_bank"]
-            pools.append("endpoint-course")
-        if "achieved_bank" in c:
-            assert digest(HERE/"achieved-goals/train.json")==c["achieved_bank"]
-            pools.append("achieved-goals")
-        if "long_achieved_bank" in c:
-            assert digest(HERE/"long-achieved/train.json")==c["long_achieved_bank"]
-            pools.append("long-achieved")
-        allowed=base.copy()
-        if "side_passage_bank" in c:
-            key=("side-passages",c["side_passage_bank"])
-            if key not in supplement:
-                supplement[key]={r["task_id"]:r for group in side_passage_tasks(key[1]).values() for r in group}
-            allowed.update(supplement[key])
-        if "observed_ladder_bank" in c:
-            key=("observed-ladder",c["observed_ladder_bank"])
-            if key not in supplement:
-                supplement[key]={r["task_id"]:r for group in observed_ladder_tasks(c["observed_ladder_bank"]).values() for r in group}
-            allowed.update(supplement[key])
-        if "service_goal_bank" in c:
-            key=("service-goals",c["service_goal_bank"])
-            if key not in supplement:
-                supplement[key]={r["task_id"]:r for group in service_goal_tasks(c["service_goal_bank"]).values() for r in group}
-            allowed.update(supplement[key])
-        if "detour_bank" in c:
-            key=("detour",c["detour_bank"])
-            if key not in supplement:
-                supplement[key]={r["task_id"]:r for group in detour_tasks(c["detour_bank"]).values() for r in group}
-            allowed.update(supplement[key])
-        for extra in pools:
-            if extra not in supplement:
-                supplement[extra]=released(HERE/extra/"train.json")
-            allowed.update(supplement[extra])
+        allowed=training_rows(c,training_banks)
         budget_index=0
         commands=rides=updates=0
         with (parent/"groups.jsonl").open(encoding="utf-8") as stream:
             for number,line in enumerate(stream,1):
                 entry=json.loads(line)
                 data=entry["rides"]
-                assert entry["group"]==number and len(data)==c["group"]
-                assert entry["task"] in allowed and entry["updates"]>=updates
-                row=allowed[entry["task"]]
-                returns=[]
-                for r in data:
-                    assert "train" in r["name"] and r["name"] not in ids["dev"]|ids["stage"]
-                    assert r["shortest"]==row["feasible_length"]
-                    assert r["steps"]==len(r["commands"]) and not set(r["commands"]).difference("01234567")
-                    assert r["success"]==(r["status"]=="SUCCESS") and r["reward"]=="log-linear-exp"
-                    expected=1-course.previous.excess_penalty(r["steps"],r["shortest"]) if r["success"] else 0.
-                    assert abs(expected-r["actual_return"])<1e-8
-                    returns.append(r["actual_return"])
-                    commands+=r["steps"]
-                    rides+=1
-                wins=sum(x>0 for x in returns)
-                assert entry["wins"]==wins and entry["varying"]==(min(returns)!=max(returns))
-                assert entry["accepted"]==(c["method"]!="dapo" or 0<wins<len(data))
+                check_group(entry,allowed[entry["task"]],c,number,updates)
+                if any(r["name"] in ids["dev"] or r["name"] in ids["stage"] for r in data):
+                    raise ValueError("Evaluation map in training")
+                commands+=sum(r["steps"] for r in data)
+                rides+=len(data)
                 assert commands==entry["commands"]
                 updates=entry["updates"]
                 while budget_index<len(measurements) and commands>=measurements[budget_index]["config"]["budget"]:
@@ -199,8 +172,10 @@ def verify(phase):
         peak_snapshots=[r for r in results if r["dev"]==winner],unique_training_cost=costs,
         dev_episodes=100*len(results),stage_episodes=100*len(results),dev_sha=digest(DEV),results=results)
     if included is not None:
-        assert len(results)==len(included)
-        out["last_weights"]=outcome["weights"]
+        if len(results)!=len(included):
+            raise ValueError(f"Missing frozen measurement for {phase}")
+        if phase.startswith("through-"):
+            out["last_weights"]=outcome["weights"]
     if phase in ("through-mean","through-decision","through-expanded","through-leader-family","complete"):
         extra=interruption_tail()
         out["interrupted_after_last_frozen_snapshot"]=extra

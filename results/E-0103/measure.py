@@ -1,17 +1,45 @@
 """Замороженные измерения E-0103 на двух разрешённых банках."""
-from datetime import datetime, timezone
+import journal_io
+import json
 from unittest.mock import patch
 
-from protocol import CFG, DEV, DONORS, HERE, SEED, append, course, digest, read, save
+from protocol import CFG, DEV, DONORS, HERE, SEED, course, digest, read, save
 from alternatives import PolicyLearner
 import torch
 
 
 def event(folder, label, info):
-    row = dict(time=datetime.now(timezone.utc).isoformat(), folder=folder.relative_to(HERE).as_posix(),
-               event=label, **info)
-    append(HERE / "events.jsonl", row)
-    print(row, flush=True)
+    journal_io.record(HERE,folder,label,info)
+
+
+def prepared(folder,cfg,replay,threshold,*,with_weights=True,label=None):
+    """Recheck a prepared model, including an interrupted event or leader replay."""
+    from night import checked_score
+    from frontier import checked_probes
+    summary=read(folder/"summary.json")
+    expected=json.loads(json.dumps(cfg))
+    if label is None:
+        label="elite-donor-measured" if cfg["budget"] else "weight-head-measured"
+    step_field={"elite-donor-measured":"step","weight-head-measured":"step",
+                "return-donor-measured":"adam_updates","conservative-donor-measured":"adam_updates",
+                "rollout-donor-measured":None,"weight-merge-measured":None,"weight-turn-measured":None}[label]
+    if (not (folder/"config.json").is_file() or read(folder/"config.json")!=expected
+            or summary.get("config")!=expected or (step_field and summary.get(step_field)!=cfg["budget"])):
+        raise ValueError(f"Wrong prepared model registration: {folder}")
+    checked_score(folder,summary)
+    scores=checked_probes(folder,folder/"weights.pt")
+    if summary.get("probe")!=scores:
+        raise ValueError(f"Selection scores differ from the probe tapes: {folder}")
+    info=dict(dev=summary["dev"],stage=summary["stage"],held_native=scores["native"]["wins"])
+    if label not in ("weight-merge-measured","weight-turn-measured"):
+        info["updates"]=cfg["budget"]
+    if with_weights:
+        info["weights"]=summary["weights"]
+    journal_io.record(HERE,folder,label,info,recover=True)
+    if threshold is not None and summary["dev"]>=threshold:
+        with torch.inference_mode():
+            replay(folder)
+    return summary
 
 
 def initialize(origin, seed):

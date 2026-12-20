@@ -5,6 +5,7 @@ import time
 import traceback
 from common import BANKS, HERE, ROOT, RUNS, bank, initial, log, read, reference, save, sha, torch
 from rollout import rollout,setup
+from choose_snapshot import scheduled_source,source_locks,verified_selection
 
 STAGES=("P00","P02s","P04a","P04b","P04c","P05")
 
@@ -15,14 +16,8 @@ def frozen_source(phase):
     if phase=="P02s":
         return RUNS/"P01s/u-0008/actor.pt"
     if phase=="P05":
-        selection=read(HERE/"selection.json")
-        path=HERE/selection["weights"]
-        if sha(path)!=selection["sha256"]:
-            raise ValueError("Selected weights differ")
-        return path
-    n=read(HERE/"budget.json")["N"]
-    u={"P04a":n//4,"P04b":n//2,"P04c":n}[phase]
-    return RUNS/"P03"/f"u-{u:04}"/"actor.pt"
+        return HERE/verified_selection()["weights"]
+    return scheduled_source(phase)
 
 
 def main(phase,workers):
@@ -30,8 +25,7 @@ def main(phase,workers):
     out.mkdir(parents=True,exist_ok=False)
     start=time.monotonic()
     try:
-        lock=read(HERE/"actor-lock.json")
-        assert all(sha(ROOT/k)==v for k,v in lock.items())
+        _,lock=source_locks("actor-lock.json")
         path=frozen_source(phase)
         if path is None:
             path=out/"initial.pt"

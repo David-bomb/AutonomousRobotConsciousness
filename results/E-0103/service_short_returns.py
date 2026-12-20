@@ -12,7 +12,8 @@ from service_near48 import collect
 from service_leaf_training import policy
 from protocol import HERE,course,read,digest
 from service_orbit46 import project
-from service_short_reference import ACTOR as SOURCE, OUT as TRIAL, SHORT, BASE, decks, pack
+from review_revision import active_registration
+from service_short_reference import counts, ACTOR as SOURCE, OUT as TRIAL, SHORT, BASE, decks, pack
 
 ROOT=HERE/"short-returns-v1"
 FOLDERS={"short":SHORT,"long":BASE}
@@ -21,9 +22,10 @@ N=500
 
 def source(mode):
     rows=pack(decks("train")[mode])
-    meta=read(TRIAL/"registration.json")
+    meta=active_registration(TRIAL/"registration.json")
     assert meta["actors"]["winner"]==digest(SOURCE/"weights.pt") and meta["checks"]==digest(SHORT/"checks.json")
-    assert meta["driver"]==digest(HERE/"service_short_reference.py")
+    if meta["driver"]!=digest(HERE/"service_short_reference.py"):
+        raise ValueError("Different reference policy evaluator")
     full=read(TRIAL/"result.json")
     assert full["registration"]==digest(TRIAL/"registration.json")
     root=TRIAL/"winner"/"train"/mode
@@ -35,9 +37,14 @@ def source(mode):
     for start in range(0,N,20):
         f=root/f"{start:04d}.json"
         assert record["files"][f.name]==digest(f)
-        tapes.extend(read(f)["rides"])
+        block=read(f)
+        if (block["weights"]!=record["weights"] or block["registration"]!=record["registration"]
+                or len(block["rides"])!=20):
+            raise ValueError(f"Changed reference block: {f}")
+        tapes.extend(block["rides"])
     assert all(t["name"]==m["name"]and "-train-"in m["name"]for t,m in zip(tapes,rows,strict=True))
-    assert sum(t["success"]for t in tapes)==record["counts"]["won"]
+    if counts(rows,tapes)!=record["counts"]:
+        raise ValueError("Wrong service training counts")
     return rows,tapes
 
 
@@ -141,12 +148,15 @@ def verified(mode):
     FOLDER=FOLDERS[mode]
     rows,tapes=source(mode)
     rec=read(OUT/"result.json")
-    reg=read(OUT/"registration.json")
-    assert rec["registration"]==digest(OUT/"registration.json") and reg["code"]==digest(Path(__file__))
-    assert reg["actor"]==digest(SOURCE/"weights.pt") and reg["train"]==digest(FOLDER/"train.json")
-    assert reg["mode"]==mode and reg["baseline"]==digest(TRIAL/"winner"/"train"/mode/"result.json")
-    assert rec["data"]==digest(OUT/"returns.npy")
-    for f,h in rec["files"].items():assert digest(OUT/f)==h
+    reg=active_registration(OUT/"registration.json")
+    if (rec["registration"]!=digest(OUT/"registration.json") or reg["code"]!=digest(Path(__file__))
+            or reg["bank_helper"]!=digest(HERE/"service_short_reference.py")
+            or reg["actor"]!=digest(SOURCE/"weights.pt") or reg["train"]!=digest(FOLDER/"train.json")
+            or reg["mode"]!=mode or reg["baseline"]!=digest(TRIAL/"winner"/"train"/mode/"result.json")
+            or reg["actor_collection"]!=digest(TRIAL/"registration.json")
+            or rec["data"]!=digest(OUT/"returns.npy")
+            or any(digest(OUT/f)!=h for f,h in rec["files"].items())):
+        raise ValueError(f"Changed short return inputs for {mode}")
     data=merged(OUT,rec["files"])
     valid=torch.as_tensor(mask(data))
     z={k:torch.from_numpy(v)for k,v in data.items()}

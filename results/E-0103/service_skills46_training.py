@@ -108,7 +108,17 @@ def service(folder):
         course.register(saved,dict(weights=h,bank=digest(BANK/"validation.json"),rides=results,by=agg,
             total=sum(agg.values()),mandatory=sum(agg.values())-agg["svc1-skip"]))
     rec=read(saved)
-    assert rec["weights"]==h and rec["bank"]==digest(BANK/"validation.json")
+    val=rows("validation")
+    if (rec["weights"]!=h or rec["bank"]!=digest(BANK/"validation.json")
+            or len(val)!=200 or len(rec["rides"])!=len(val)):
+        raise ValueError(f"Invalid service check: {folder}")
+    agg={row["family"]:0 for row in val}
+    for record,row in zip(rec["rides"],val,strict=True):
+        course.check_ride(record,row,training=True)
+        agg[row["family"]]+=record["success"]
+    total=sum(agg.values())
+    if rec["by"]!=agg or rec["total"]!=total or rec["mandatory"]!=total-agg["svc1-skip"]:
+        raise ValueError(f"Service totals differ from stored rides: {folder}")
     return dict(service=rec["total"],mandatory=rec["mandatory"])
 
 def nominate():
@@ -146,7 +156,7 @@ def main():
     check=read(OUT/"check.json")
     assert read(OUT/"admission.json")["check"]==digest(OUT/"check.json") and check["registration"]==digest(OUT/"registration.json")
     with restrict():
-        if not (OUT/"nominations.json").exists():nominate()
+        nominate()
         nominees=read(OUT/"nominations.json")["nominees"]
         results=[]
         repeat=[]

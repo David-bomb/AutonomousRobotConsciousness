@@ -8,6 +8,7 @@ from statistics import median
 from common import BANKS, HERE, LIMIT, ROOT, RUNS, bank, load_net, log, np, read, save, schedule, sha, torch
 from ppo import Critic,update
 from rollout import rollout,setup
+from choose_snapshot import source_locks
 
 
 def memory_info():
@@ -36,9 +37,7 @@ def main(phase,workers):
     out.mkdir(parents=True,exist_ok=False)
     started=time.monotonic()
     try:
-        lock=read(HERE/"training-lock.json")
-        if not all(sha(ROOT/k)==v for k,v in lock.items()):
-            raise ValueError("Training source lock changed")
+        _,lock=source_locks("training-lock.json")
         torch.set_num_threads(1)
         torch.manual_seed(3903)
         torch.cuda.set_per_process_memory_fraction(min(1.,LIMIT/torch.cuda.get_device_properties(0).total_memory))

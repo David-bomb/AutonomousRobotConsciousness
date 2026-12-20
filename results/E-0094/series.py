@@ -63,7 +63,15 @@ def log(run, question, conditions, status, link):
 
 def register(run, question, conditions, **spec):
     path = REG/(run+".json")
-    if not path.exists():
+    if path.exists():
+        saved=read(path)
+        if "method" in spec and "logical_run" not in saved:
+            # The first series pre-dates retry metadata. No other difference is allowed.
+            saved.update(logical_run=run,retry_of=None)
+        saved.pop("date")
+        if saved!=dict(run=run,question=question,conditions=conditions,**spec):
+            raise ValueError(f"Different registered request for {run}")
+    else:
         write(path,dict(run=run,date=now().isoformat(),question=question,conditions=conditions,**spec))
         log(run,question,conditions,"Зарегистрирован",f"../../results/E-0094/registrations/{run}.json")
 
@@ -78,10 +86,82 @@ def command(args, stdout):
         subprocess.run([sys.executable,*args],stdout=file,stderr=subprocess.STDOUT,check=True)
 
 
-def key(run):
-    result = read(RUNS/run/"result.json")
-    score = next(c["dev"] for c in result["checkpoints"] if c["tag"]==result["selected"])
+def registered_sources(run):
+    current={f:sha(HERE/f) for f in ("train.py","episodes.py","policy_impl.py")}
+    revision=read(HERE/"binding-revision.json")
+    archive=HERE/"checkpoint-bindings.json"
+    if sha(archive)!=revision["archive"]:
+        raise ValueError("Changed historical bindings")
+    prior=read(archive).get(run)
+    if prior is not None:
+        registration=REG/(run+".json")
+        if (not registration.is_file() or sha(registration)!=prior["registration"]
+                or current["train.py"]!=revision["after"]):
+            raise ValueError(f"Wrong archived registration or training source for {run}")
+        current["train.py"]=revision["before"]
+    return current
+
+
+def verified_result(run):
+    from episodes import Ride, load_rows, summary, PATHS
+    out=RUNS/run
+    registration=REG/(run+".json")
+    reg=read(registration)
+    cfg=read(out/"config.json")
+    split=RUNS/"C94-BASE/subsets.json"
+    manifest=read(split)
+    if (reg["run"]!=run or cfg["pilot"] is not False or reg["source_sha"]!=registered_sources(run)
+            or any(reg[k]!=cfg[k] for k in ("run","method","size","seed","reward","encoder","budget"))
+            or reg["budget"]!=BUDGET or reg["checkpoints"]!=[0,BUDGET//2,BUDGET]
+            or cfg["code"]!=reg["source_sha"] or cfg["initial_hash"]!=sha(out/"initial.pt")
+            or reg["splits_sha"]!=sha(split) or cfg["subset_manifest"]!=sha(split)
+            or manifest["bank"]!=sha(PATHS["train"]) or cfg["members"]!=manifest["splits"][str(reg["size"])]):
+        raise ValueError(f"Registration and training configuration differ: {run}")
+    result=read(out/"result.json")
+    points=result["checkpoints"]
+    if (points!=read(out/"checkpoints.json") or result["initial_dev"]!=read(out/"initial-dev.json")
+            or result["steps"]!=BUDGET or result["updates"]<=0 or not result["output_bias_change"]>0
+            or [(p["step"],p["tag"]) for p in points]!=[(s,f"step-{s}") for s in reg["checkpoints"][1:]]):
+        raise ValueError(f"Unexpected checkpoint schedule for {run}")
+    tasks={r["name"]:r for r in load_rows("dev")}
+    for tag,stats in [("initial",result["initial_dev"])]+[(p["tag"],p["dev"])for p in points]:
+        rides=[json.loads(line) for line in (out/(tag+"-dev.jsonl")).read_bytes().splitlines()]
+        if len(rides)!=100 or len(tasks)!=100 or {r["name"] for r in rides}!=tasks.keys():
+            raise ValueError(f"Wrong dev cohort at {run}/{tag}")
+        for row in rides:
+            ride=Ride(tasks[row["name"]],cfg["reward"])
+            commands=row["commands"]
+            if not commands or set(commands)-set("01234567"):
+                raise ValueError("Invalid saved commands")
+            for i,c in enumerate(commands,1):
+                if ride.step(int(c))[1]!=(i==len(commands)):
+                    raise ValueError(f"Invalid termination at {run}/{tag}")
+            if ride.record()!=row:
+                raise ValueError(f"Invalid ride at {run}/{tag}")
+        if summary(rides)!=stats:
+            raise ValueError(f"Score differs from dev tape at {run}/{tag}")
+    selected=max(points,key=lambda p:score_key(p["dev"]))["tag"]
+    if result["selected"]!=selected:
+        raise ValueError(f"Wrong selected checkpoint for {run}")
+    pins=read(HERE/"checkpoint-bindings.json").get(run)
+    receipt=dict(registration=sha(registration),config=sha(out/"config.json"),
+                 weights={p["tag"]:sha(out/(p["tag"]+".pt")) for p in points})
+    if pins is None:
+        pins=result.get("binding")
+        if pins is None:
+            raise ValueError(f"Unbound checkpoint for {run}")
+    if receipt!=pins:
+        raise ValueError(f"Wrong checkpoint binding for {run}")
+    return result
+
+
+def score_key(score):
     return score["successes"],score["coverage"],-score["bump_rate"]
+
+
+def key(run):
+    result=verified_result(run)
+    return next(score_key(c["dev"]) for c in result["checkpoints"] if c["tag"]==result["selected"])
 
 
 def publish_threshold(run, registration, reached):
@@ -106,7 +186,7 @@ def train(run,method,size,seed=BASESEED,reward="base",encoder="cnn",parent=None)
         retry+=1
         run=f"{original}-R{retry}"
     out = RUNS/run
-    if not (REG/(run+".json")).exists() and out.exists() and run != "C94-200-Q":
+    if not (REG/(run+".json")).exists() and out.exists():
         raise RuntimeError(f"Existing attempt without registration: {run}")
     question = "Сравнение с исходной сетью и вариантами на тех же картах" if not parent else f"Парное сравнение с {parent}"
     conditions = f"{method}, {size}, seed {seed}, {encoder}/{reward}"
@@ -114,7 +194,7 @@ def train(run,method,size,seed=BASESEED,reward="base",encoder="cnn",parent=None)
              parent=parent,logical_run=original,retry_of=previous if retry else None,
              initialization="Navigator with manual seed",budget=BUDGET,
              checkpoints=[0,BUDGET//2,BUDGET],criteria=["dev finishes","coverage","negative bump rate"],
-             source_sha={f:sha(HERE/f) for f in ("train.py","episodes.py","policy_impl.py")},
+             source_sha=registered_sources(run),
              splits_sha=sha(RUNS/"C94-BASE/subsets.json"))
     if not (out/"result.json").exists():
         if out.exists():
@@ -126,9 +206,8 @@ def train(run,method,size,seed=BASESEED,reward="base",encoder="cnn",parent=None)
         except subprocess.CalledProcessError:
             finish(run,"Техническое прерывание",f"../../results/E-0094/registrations/{run}.log")
             raise
-    r=read(out/"result.json")
-    successes=key(run)[0]
-    assert r["steps"]==BUDGET and r["output_bias_change"]>0
+    r=verified_result(run)
+    successes=next(p["dev"]["successes"] for p in r["checkpoints"] if p["tag"]==r["selected"])
     finish(run,f"dev {r['initial_dev']['successes']} → {successes}/100, {r['updates']} обновлений",
            f"../../results/E-0094/runs/{run}/result.json")
     print(run,successes,"/100 dev",flush=True)
@@ -138,7 +217,7 @@ def train(run,method,size,seed=BASESEED,reward="base",encoder="cnn",parent=None)
 def validate(block, candidate):
     run = "C94-V-"+block.upper()
     cid = ("c94-"+block).lower()
-    result = read(RUNS/candidate/"result.json")
+    result = verified_result(candidate)
     tag = result["selected"]
     source = RUNS/candidate/(tag+".pt")
     reg = EVAL/"frozen"/cid/"registered.json"
@@ -176,6 +255,12 @@ def records(run, tag):
     return {r["name"]:r for r in (json.loads(l) for l in (RUNS/run/(tag+"-dev.jsonl")).read_bytes().splitlines())}
 
 
+def stalled(row):
+    from episodes import penalty
+    scale=row["w"]+row["h"]
+    return not row["success"] and row["stale"]>=scale and penalty(row["steps"],scale,"base")<.15
+
+
 def signals(run):
     result=read(RUNS/run/"result.json")
     before=records(run,"initial")
@@ -190,8 +275,7 @@ def signals(run):
     large=sizes[3*len(sizes)//4]
     lost=[k for k in before if before[k]["success"] and not after[k]["success"] and
           before[k]["w"]+before[k]["h"]>=large and before[k]["length"]>=3]
-    loops=[k for k,r in after.items() if not r["success"] and r["stale"]>=r["w"]+r["h"]
-           and r["penalty"]<.15]
+    loops=any(stalled(r) for r in after.values())
     return {"half": early(after)>early(before) and cov(after)<cov(before) and count(after)<=count(before),
             "late":bool(lost),"curve":bool(loops)}
 
@@ -227,8 +311,7 @@ def decision(old,new,reward):
         if reward=="half":
             return -sum(not r["success"] and r["length"]<=1 for r in rows.values())
         if reward=="curve":
-            return -sum(not r["success"] and r["stale"]>=r["w"]+r["h"] and r["penalty"]<.15
-                        for r in rows.values())
+            return -sum(stalled(r) for r in rows.values())
         return sum(r["success"] for r in rows.values() if r["h"]+r["w"]>=large)
     b,a=indicator(base),indicator(alt)
     return dict(control=old,variant=new,gained=gained,lost=lost,before=b,after=a,

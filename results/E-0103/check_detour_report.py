@@ -1,5 +1,6 @@
 """Проверка сквозного учёта пар с обходом на физических поездках вне каталога runs."""
 import json
+from review_revision import check_report
 from pathlib import Path
 import tempfile
 
@@ -50,7 +51,7 @@ def main():
             assert audit["train"]["wins"]==wins and audit["distinct_tasks"]==audit["distinct_geometries"]==4
             checks[band]=dict(rides=4,commands=commands,wins=wins)
     assert family_report.audit(PARENT)==read(PARENT/"tape-audit.json")
-    course.register(OUT/"report-check.json",dict(driver=digest(Path(__file__)),publication=digest(HERE/"family_report.py"),
+    check_report(OUT/"report-check.json",dict(driver=digest(Path(__file__)),publication=digest(HERE/"family_report.py"),
                     full_audit=digest(HERE/"verify_series.py"),checks=checks,previous=digest(PARENT/"tape-audit.json")))
     print("Both readers reject a wrong digest; physical rows",checks,flush=True)
 

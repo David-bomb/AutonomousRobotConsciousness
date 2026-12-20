@@ -1,0 +1,246 @@
+{
+  "experiment": "E-0105",
+  "cfg": {
+    "method": "grpo",
+    "lr": 0.0001,
+    "batch": 48,
+    "epsilon": [
+      0.15,
+      0.15
+    ]
+  },
+  "seed": 95002,
+  "shuffle": 95003,
+  "initial": "6e97ef57f670e95994c02497720f056b27efaf2df313171672ba349106542fed",
+  "device": {
+    "python": "3.13.2",
+    "numpy": "2.2.6",
+    "torch": "2.8.0+cu129",
+    "cuda": "12.9",
+    "cudnn": 91002,
+    "gpu": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+    "capability": [
+      8,
+      6
+    ],
+    "driver": "617.42",
+    "workspace": ":4096:8",
+    "deterministic": true,
+    "warn_only": false,
+    "cudnn_deterministic": true,
+    "benchmark": false,
+    "tf32_conv": false,
+    "tf32_mm": false,
+    "threads": 1
+  },
+  "group": 4,
+  "temperature": 0.25,
+  "epochs": 2,
+  "clip": [
+    0.8,
+    1.2
+  ],
+  "start": "fresh random weights, empty Adam",
+  "source": "E-0102 scratch",
+  "reward": "log-linear-exp",
+  "reference": "physical shortest feasible finish",
+  "budget": 8192,
+  "stop": "12 blocks, each at least 8192 commands plus current pool coverage",
+  "blocks": [
+    {
+      "phase": "grpo-mixed-low",
+      "seed": 101002,
+      "pool_sizes": [
+        110,
+        0,
+        0
+      ],
+      "signature": "e971bcdf34aa56c5a546b50cbe57c550e6a5ff57f3ba205e87a31301b23e3bab"
+    },
+    {
+      "phase": "grpo-mixed-low",
+      "seed": 101003,
+      "pool_sizes": [
+        230,
+        0,
+        230
+      ],
+      "signature": "b6065cd6ca262c18520186d3fd55f4350e0aec448b62a2aa38ef4ffe79119bec"
+    },
+    {
+      "phase": "grpo-mixed-low",
+      "seed": 101004,
+      "pool_sizes": [
+        484,
+        0,
+        484
+      ],
+      "signature": "e6be5ed583bc7b8e588c829404519389062baeee27b64c0de3262950b3113bb7"
+    },
+    {
+      "phase": "grpo-mixed-low",
+      "seed": 101005,
+      "pool_sizes": [
+        900,
+        0,
+        900
+      ],
+      "signature": "549cc48530bc7ef47bdfb9e24b0db41e0c1ad235b56b0cf3aee0333c607a64dc"
+    },
+    {
+      "phase": "grpo-mixed-low",
+      "seed": 101006,
+      "pool_sizes": [
+        900,
+        0,
+        900
+      ],
+      "signature": "ae89077747bbc8037a7171ae6ab558b84349cb689126520f38ae9f5c899bfeb8"
+    },
+    {
+      "phase": "grpo-adaptive-distance",
+      "seed": 101971,
+      "pool_sizes": [
+        100,
+        100,
+        86
+      ],
+      "signature": "b452e3e2c19b58c016f9086b6a0285560bf51df2c6ee23c48c5171b42d5219c5"
+    },
+    {
+      "phase": "grpo-adaptive-distance",
+      "seed": 101972,
+      "pool_sizes": [
+        200,
+        200,
+        177
+      ],
+      "signature": "abb2a8b892e22a532ab6c3f8493cb0e8c1ddebaa8c5ccf0e6b3eca3fbca05a22"
+    },
+    {
+      "phase": "grpo-adaptive-distance",
+      "seed": 101973,
+      "pool_sizes": [
+        200,
+        200,
+        177
+      ],
+      "signature": "87535c545c55983849cb4951bf40dfcd4450d79126a25b1675032aefe54f4264"
+    },
+    {
+      "phase": "grpo-adaptive-distance",
+      "seed": 101974,
+      "pool_sizes": [
+        200,
+        200,
+        177
+      ],
+      "signature": "dcce876397e091b4da3ca721c93082fb241879a98c8f78fd794ffc4264ccf358"
+    },
+    {
+      "phase": "grpo-adaptive-distance",
+      "seed": 101975,
+      "pool_sizes": [
+        200,
+        200,
+        177
+      ],
+      "signature": "58ed2ee334b02fbea84f61136088a10d1924b5e7e99d147002f506a3c34c32e6"
+    },
+    {
+      "phase": "grpo-adaptive-distance",
+      "seed": 101976,
+      "pool_sizes": [
+        200,
+        200,
+        177
+      ],
+      "signature": "ee8f4a9f73796a47bc1004a88ec943bcd4fd0ce16027509d1bf990a7bb7bfd39"
+    },
+    {
+      "phase": "grpo-adaptive-distance",
+      "seed": 101977,
+      "pool_sizes": [
+        900,
+        0,
+        200
+      ],
+      "signature": "4c0951dac4180e3a93f4f595d09fbc9bfced357bebca23ed615e9b0855258356"
+    }
+  ],
+  "stage": "E-0095: all before and b01-b05, stage 6 only b06-b12",
+  "dev": "E-0018, last frozen network only, 100 greedy rides",
+  "acceptance": "equal waves, training records, weights, Adam, RNG, retries, stage and dev actions",
+  "replication": "separate processes A and B, restart B after first five waves in b01",
+  "sources": {
+    "results/E-0102/compare.py": "144c130e4a1102a0cdb4b6a04d88b435f55818189180943d3adb14e5910813ad",
+    "results/E-0101/alternatives.py": "e71ef02a0acbe4357c7f225c5cf2a9ec3b12472d858aea7d4e6f786610aa2c62",
+    "results/E-0101/course.py": "c9beb8eee2d75e82877eebcf29a8296cafb7089efa5a5f22a0091e8b8acf3d4d",
+    "results/E-0101/route_length.py": "53db49a12b4771f8823fd063b35e92117e65c3c54642f186aed32f8ee3909f39",
+    "results/E-0101/families.py": "38b8ad2ec76f6d6262d70696c8493e78425a2fa34ad7df68ffd61454a98448ce",
+    "results/E-0101/legacy-evaluations.json": "521b9b76723b8a398d8b305fab5407ea81f103eb46663f53f928ea1c51ac363b",
+    "results/E-0102/paired_curriculum.py": "93b6352d07aa8cca5f1d75708328e205d482250de0ce0691f6009e2b9b93b1c6",
+    "results/E-0100/block-006/weights.pt": "7e413046a4a6684c92c5fdf04136e3839536a2bd823e5e23a8aca8ea0561477a",
+    "results/E-0018/data/dev.jsonl": "c4dc05ceba00c75b70904efadc36bfd6a0fbb7fc3574ae751117041fe33c3537",
+    "results/E-0018/policy.py": "7ba3f58990515b438311ffe8f4e29a269bb67523e71633712cd5ffa7adedaa2e",
+    "results/E-0093/data/train.jsonl": "d27c18c72bc38056257a63799e0a6e30cb84efc38620d72a0f2f1f3aca01c6e2",
+    "results/E-0095/data/train.jsonl": "5fbdfc7102dc162f64cb67abfe9699f103f91852c442721baca9560142ddf0eb",
+    "results/E-0095/data/stage.jsonl": "7f791295b76b9d61a25e262aba22afa8e9e89770a96bfcac5cbbc8c34148b953",
+    "results/E-0095/learning.py": "94a4a73da32f222785b7d949c040d8e072e0de2ac617543ebe9ac96f4057e4b3",
+    "results/E-0095/runtime.py": "6ded6f46b8c2d9da23c1869b8dd0050ecfd87b32a12cd754c7f50c2806462b7c",
+    "results/E-0095/series.py": "b832c2c8804eb7bf27c7818f824d1c76eb9d076146f351fcd3cc10c0d4e732a2",
+    "results/E-0095/block_restore.py": "c253c903ac2cd4ab099dfe632fca10cf7ec6ec1f719063a345028cedbfd87369",
+    "results/E-0099/sampling.py": "1a17b6a903517da8051adf642e5d99b32bc3a540b7c2241096fc6a4658370633",
+    "results/E-0094/policy_impl.py": "ebe3cb3cd3cc9a8a57e2178d958bb7c1018555d0fbabd9a455ffe079a5750832",
+    "results/E-0094/episodes.py": "c4aa58514b03ee7e680204fc73426eaf95338160656886f21d5ec7a0eafe8cd7",
+    "results/E-0099/run.py": "beab6aa831a8d241cdbe162a3b8c52ee8b92e838b4a332ffd8c9ca14679a893d",
+    "results/E-0098/study.py": "ac9b30129d3dc359fdcebede944f3df6bfa30b6626a79b1a409703085dbffcc5",
+    "results/E-0096/open_field.py": "87eb8f6897b3005be35a7946aa073cc06f10b3f809d2ce78a7d4cc553f8ecdde",
+    "results/E-0096/compare.py": "7ee13c7fc1d1886c629ca37f3a9968e7864e21d120b3facf691b7fb1331c0613",
+    "results/E-0095/common.py": "21e9b0f7210d2b253f5cfd1d124a43937b43ec3486950bdd67f9d7713b721762",
+    "results/E-0018/audit/audit_splits.py": "9e59d8410b7642ca2f743ad3bd2d83b71529cd1b7984609a49e4ca5504118075",
+    "results/E-0100/open_stage.py": "77fac44e049871e76f94cc2c8e93f4e484a686b4314784f0146dae1252aa5a79",
+    "maze/environment.py": "1c735a6ea91ef7bbcf68f17487974c42a35dc06f2fd53b2a7899bf344712372b",
+    "maze/interface.py": "71009a026fe9825b31c66f416bd0ae7e8fa21f780d08e42ac5b1ab3d7aab662f",
+    "maze/grid.py": "e0e0e0a3bc7912a2d08f68210d980cafe78aa810bd7a68bc9d57461d9661d867",
+    "maze/memory.py": "026f40914da9f29b687b181884c11dcd1ba521a8b8aa06b4292e90f1bdb67b57",
+    "maze/levels.py": "6b100178a475715d90399ca3aa9cf32530981d94af2ceaa0b6467bb6a247a842",
+    "results/E-0105/train.py": "5b8b62127eadad52087033012dfe2eefb71aba8d9a944fdc1c0193b13b9f6073",
+    "results/E-0105/cuda_profile.py": "afc1b8959c8a8593d0d6a59eedc4cbd59eab4c2d7f0a7d04402da59d3aaae4c0",
+    "results/E-0102/registration.json": "91e278fec641dcce91a6a1eb79df608283d66680399cbe424fc08715e4099003",
+    "results/E-0095/data/manifest.json": "33fc7b0de833534a02ee8b2a1994f510727fa568be892957f4f67d46e930ac9e"
+  },
+  "archives": {
+    "grpo-mixed-low/b001-s0-n110-r0/plan.json": "07e595e3fb64e52464211803123602442ad1707f40f8d907671fddd1c6229360",
+    "grpo-mixed-low/b001-s0-n110-r0/short-maps.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "grpo-mixed-low/b002-s0-n230-r0/plan.json": "7087f11dcd25f6837dea8500edc08dafd5e2beb23b22b8d944b51df1238514ff",
+    "grpo-mixed-low/b002-s0-n230-r0/short-maps.json": "bdcc8036a8bffec28f23f4773278289e8de7cca958007face06de50829e20e7d",
+    "grpo-mixed-low/b003-s0-n484-r0/plan.json": "ebe3c2059c731e8f1f7d240da6334ecd039c2ad9243997ba80dfca6b2e1cc888",
+    "grpo-mixed-low/b003-s0-n484-r0/short-maps.json": "d536849226af2f2c4cef7042ee45d67288d93ea87443a3e98afcde6dd77d81b6",
+    "grpo-mixed-low/b004-s0-n900-r0/plan.json": "5d011a49abf50a99d07396b3d4b78d6dc8961d1d1b3cfeffc254274ca6af3252",
+    "grpo-mixed-low/b004-s0-n900-r0/short-maps.json": "cd522c975617df59228b0e2472a46c4f59319c03bd0c66af20c4301a295c453b",
+    "grpo-mixed-low/b005-s0-n900-r1/plan.json": "cacf5d9123640494940c74f1109f9dfe95159092f2a3841616fdad57c127ed1b",
+    "grpo-mixed-low/b005-s0-n900-r1/short-maps.json": "acf4d7cf2fe789a5ff4e6e4cd4e30235320d49cfb45b2b7ddbf1121df5d20760",
+    "grpo-adaptive-distance/b001/plan.json": "a8099c5b86d05a29597f6c443b2e78271b3804953d8df92e3a9f4e6ab7211944",
+    "grpo-adaptive-distance/b001/current-maps.json": "be27e2e3c23d779a9d191f307fdfb1ee033ca68c57060e7769649a6e4005827d",
+    "grpo-adaptive-distance/b001/short-maps.json": "239775f0f8cc39763d8e1847262d41838bdd133b149293c63ce4d4ea943cd518",
+    "grpo-adaptive-distance/b002/plan.json": "b6c8cb26276e72a520faa0f3bc4f0b008229680d65a1200ec425aa5a5d4cb630",
+    "grpo-adaptive-distance/b002/current-maps.json": "ef47f49c8609718ba71cac69549998b468d831a9bfcf9fde59c19213760154de",
+    "grpo-adaptive-distance/b002/short-maps.json": "9e44c0464c2527943e0723ad124fffbbc8f21c949f3435d8edc80439bdda9543",
+    "grpo-adaptive-distance/b003/plan.json": "6f0b4b23a667f5751496e7f182304c4218e4dfa3e8c912e455d005b9623e8796",
+    "grpo-adaptive-distance/b003/current-maps.json": "83dfa59c9c786c3fc3c4f1a6505fc9623240894ac4d9a0938d7070fee5ac9e8e",
+    "grpo-adaptive-distance/b003/short-maps.json": "9e44c0464c2527943e0723ad124fffbbc8f21c949f3435d8edc80439bdda9543",
+    "grpo-adaptive-distance/b004/plan.json": "74085ec0bcbe9f076517c2f3f2a7b5eaca932bd3f158cab28c3a641af72c4934",
+    "grpo-adaptive-distance/b004/current-maps.json": "87f0a1cd83f39cdf08f7da397b69317e29326d0dd175dd9add03bab28957c496",
+    "grpo-adaptive-distance/b004/short-maps.json": "9e44c0464c2527943e0723ad124fffbbc8f21c949f3435d8edc80439bdda9543",
+    "grpo-adaptive-distance/b005/plan.json": "bc91a1e02cd858e6a233a7798833ee90df37a242eeb93ca53ab2263e39e78e9b",
+    "grpo-adaptive-distance/b005/current-maps.json": "1f3adebb47ffddf06d909b3cec2625bb5829b1b22c6c5652075143707fdc8963",
+    "grpo-adaptive-distance/b005/short-maps.json": "9e44c0464c2527943e0723ad124fffbbc8f21c949f3435d8edc80439bdda9543",
+    "grpo-adaptive-distance/b006/plan.json": "8b0faaf2d5098cf94064ad4362509959bf6b84660f0f299bc9229e4d42cfaae2",
+    "grpo-adaptive-distance/b006/current-maps.json": "50d92b5be254c0ae11d430ebd43aaf8adb67acd10ebd820f0625f7848c43df92",
+    "grpo-adaptive-distance/b006/short-maps.json": "9e44c0464c2527943e0723ad124fffbbc8f21c949f3435d8edc80439bdda9543",
+    "grpo-adaptive-distance/b007/plan.json": "5aad05dba51f45ceafbab1b567c0ad235b9d977ffa640d1f7c0c7d2bdd490632",
+    "grpo-adaptive-distance/b007/current-maps.json": "5a8466eb36ce4ec0e05ef633f150868d3de5acd034dc9f1b8ae0779f2a4ed0f8",
+    "grpo-adaptive-distance/b007/short-maps.json": "e4652fac286f8b3ca6984401b8ad7e83965328bfc10cd93c6cc5c653e822d7c0"
+  }
+}

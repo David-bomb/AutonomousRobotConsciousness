@@ -19,8 +19,11 @@ from maze.environment import Environment, Status
 from maze.interface import Move
 from maze.levels import Level
 
-sys.path.insert(0,str(course.HERE.parent/"E-0020/evaluation"))
-import c94_threshold
+def threshold_module():
+    # Keep the two historical, separately authorised evaluator tests isolated.
+    sys.path.insert(0,str(course.HERE.parent/"E-0020/evaluation"))
+    import c94_threshold
+    return c94_threshold
 
 
 def native_minimum(level, limit):
@@ -106,16 +109,18 @@ class ReviewFixes(unittest.TestCase):
             dest=Path(tmp)
             weights=dest/"weights"
             weights.write_bytes(b"frozen")
-            maps=[dict(name=str(i)) for i in range(100)]
+            maps=[dict(name=str(i),grid=["AB"],family="fixture",fuel=1,health=3) for i in range(100)]
             purpose="Зачёт E-0020"
             hash_weights=e95.digest(weights)
-            e95.save(dest/"registered.json",dict(weights=hash_weights,id="V",purpose=purpose,
-                                                maps=[r["name"] for r in maps]))
+            e95.register(dest,"V",purpose,dict(weights=hash_weights,seed=e95.SEED,device="cuda:0",
+                maps=[r["name"] for r in maps],decision="Одна жадная поездка на каждой из 100 карт."))
+            event.reset_mock()
             stream=dest/"rides.jsonl"
             for i,r in enumerate(maps):
-                e95.append(stream,dict(r,success=int(i<50),status="SUCCESS" if i<50 else "EMPTY"))
-            e95.save(dest/"result.json",dict(episodes=100,successes=50,hash_weights=hash_weights,
-                                            hash_rides=e95.digest(stream)))
+                ride=e95.Ride(r)
+                ride.step(1 if i<50 else 0)
+                e95.append(stream,ride.record())
+            e95.save(dest/"result.json",e95.evaluation_stats(e95.lines(stream),maps,purpose,weights,stream))
             for _ in range(2):
                 result=e95.evaluate(None,maps,dest,"V",weights,purpose)
                 self.assertEqual(result,dict(threshold_reached=True,total=100,weights=hash_weights))
@@ -129,6 +134,7 @@ class ReviewFixes(unittest.TestCase):
             self.assertFalse((dest/"decision.json").exists())
 
     def test_e94_exposes_only_fixed_threshold(self):
+        c94_threshold=threshold_module()
         with tempfile.TemporaryDirectory() as tmp, patch.object(c94_threshold.evaluate,"HERE",Path(tmp)):
             root=Path(tmp)
             registered=root/"frozen/c94-probe/registered.json"
@@ -152,6 +158,7 @@ class ReviewFixes(unittest.TestCase):
                 c94_threshold.threshold("c94-probe",binding,validation)
 
     def test_e94_suppresses_evaluator_output_before_driver_reads_decision(self):
+        c94_threshold=threshold_module()
         output=io.StringIO()
         with tempfile.TemporaryDirectory() as tmp, patch.object(c94_threshold.evaluate,"HERE",Path(tmp)), \
                 patch.object(c94_threshold.evaluate,"run",side_effect=lambda *args:print("private summary")), \

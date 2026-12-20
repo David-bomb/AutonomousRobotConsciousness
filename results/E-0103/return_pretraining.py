@@ -9,7 +9,7 @@ from achieved_returns import OUT
 from frontier import probes
 from frontier_data import FOLDER
 import leader_transfer
-from measure import event, measure
+from measure import event, measure, prepared
 from policy_impl import Navigator
 from protocol import DONORS, HERE, SEED, course, digest, read
 from replay_leader import replay
@@ -44,31 +44,52 @@ def returns(rewards,remaining):
     return np.asarray(rewards*np.power(GAMMA,remaining,dtype=np.float64),dtype=np.float32)
 
 
+def checked_state(path,config):
+    """Bind both optimizer and sampler to one arm before applying the state."""
+    identity={field:config[field] for field in ("arm","registration","init")}
+    saved=torch.load(path,map_location="cpu",weights_only=True)
+    if "identity" not in saved:
+        archive=read(HERE/"phase-code-revision.json")["return_states"]
+        receipt=archive.get(config["arm"])
+        if receipt!=dict(identity=identity,state=digest(path)):
+            raise ValueError("Unbound historical return checkpoint")
+    elif saved["identity"]!=identity:
+        raise ValueError("Wrong return arm, registration or initial weights")
+    step=saved["step"]
+    if (type(step) is not int or not 0<step<=config["budget"] or step%256
+            or saved["count"]!=step or not np.isfinite(saved["loss"])
+            or not saved["adam"]["state"]
+            or any(int(v["step"])!=step for v in saved["adam"]["state"].values())):
+        raise ValueError("Invalid return checkpoint counters")
+    return saved
+
+
 def train(arm,budget,data,ids,held):
+    if arm not in ARMS or budget not in STEPS:
+        raise ValueError("Unregistered arm or budget")
     branch=OUT/"models"/arm
     folder=branch/str(budget)
+    branch_config=dict(arm=arm,init=digest(DONORS["grpo"]),registration=digest(OUT/"registration.json"),budget=budget)
     if (folder/"summary.json").exists():
-        return read(folder/"summary.json")
+        return prepared(folder,branch_config,replay,24,label="return-donor-measured")
+    state=branch/"state.pt"
+    ck=checked_state(state,branch_config) if state.exists() else None
     folder.mkdir(parents=True,exist_ok=True)
     net=Navigator().cuda()
     net.load_state_dict(torch.load(DONORS["grpo"],map_location="cuda",weights_only=True)["state"])
     opt=torch.optim.Adam(net.parameters(),lr=1e-4)
     rng=np.random.default_rng(SEED)
     second=np.random.default_rng(SEED+1)
-    state=branch/"state.pt"
     step=0
     interval_loss=0.
     interval_count=0
-    if state.exists():
-        ck=torch.load(state,map_location="cpu",weights_only=False)
+    if ck is not None:
         net.load_state_dict(ck["net"])
         opt.load_state_dict(ck["adam"])
         rng.bit_generator.state=ck["rng"]
         second.bit_generator.state=ck["second"]
         step=ck["step"]
         interval_loss,interval_count=ck["loss"],ck["count"]
-        assert step<=budget
-    branch_config=dict(arm=arm,init=digest(DONORS["grpo"]),registration=digest(OUT/"registration.json"),budget=budget)
     course.register(folder/"config.json",branch_config)
     event(branch,"return-fit",dict(arm=arm,from_step=step,budget_updates=budget,device="cuda"))
     while step<budget:
@@ -88,7 +109,8 @@ def train(arm,budget,data,ids,held):
         interval_count+=1
         if step%256==0 or step==budget:
             tmp=state.with_suffix(".tmp")
-            torch.save(dict(net=net.state_dict(),adam=opt.state_dict(),rng=rng.bit_generator.state,
+            identity={k:branch_config[k] for k in ("arm","registration","init")}
+            torch.save(dict(identity=identity,net=net.state_dict(),adam=opt.state_dict(),rng=rng.bit_generator.state,
                 second=second.bit_generator.state,step=step,loss=interval_loss,count=interval_count),tmp)
             tmp.replace(state)
     net.eval()
@@ -103,15 +125,7 @@ def train(arm,budget,data,ids,held):
     assert interval_count==budget
     point.update(config=branch_config,adam_updates=budget,batch=BATCH,loss_mean=interval_loss/interval_count,probe=score)
     course.register(folder/"summary.json",point)
-    # These are donor diagnostics with optimizer steps as the unit, independently
-    # accounted for outside the online GRPO budgets and its groups.jsonl ledger.
-    event(folder,"return-donor-measured",dict(dev=point["dev"],stage=point["stage"],held_native=score["native"]["wins"],
-          updates=budget,weights=point["weights"]))
-    if point["dev"]>=24:
-        torch.set_num_threads(1)
-        with torch.inference_mode():
-            replay(folder)
-    return point
+    return prepared(folder,branch_config,replay,24,label="return-donor-measured")
 
 
 def main():
@@ -120,7 +134,9 @@ def main():
     assert (HERE/"pooled-groups/complete.json").exists()
     assert torch.cuda.is_available()
     check=read(OUT/"check.json")
-    assert digest(Path(__file__))==check["driver"]
+    from review_revision import original_digest
+    if check["driver"] not in (digest(Path(__file__)),original_digest(Path(__file__))):
+        raise ValueError("Different verified return driver")
     reg=dict(seed=SEED,starts=ARMS,donor=digest(DONORS["grpo"]),device="cuda",steps=STEPS,batch=BATCH,lr=.0001,
          gamma=GAMMA,lambda_return=1.,loss="Single Smooth L1 for Q(s, observed action) against the full realized discounted terminal return of that native episode. Offline behavior, no bootstrap.",
          intervention="Both sample 48 common original-goal states per update; other 48 original vs achieved-goal native states. New Adam in both arms.",

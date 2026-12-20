@@ -136,8 +136,9 @@ def check():
 def point(z,arm,n):
     folder=OUT/arm/str(n)
     cfg=dict(arm=arm,budget=n,registration=digest(OUT/"registration.json"))
+    if (folder/"summary.json").exists():
+        return head.cached(folder,cfg)
     course.register(folder/"config.json",cfg)
-    if (folder/"summary.json").exists():return read(folder/"summary.json")
     d=z["features"].new_zeros((72,8))
     if n:
         with patch.object(compact,"OUT",OUT):

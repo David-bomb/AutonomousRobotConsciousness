@@ -40,18 +40,31 @@ class ReviewTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
             dest = root/"official/grpo"
-            maps = [dict(name=f"validation-{i}") for i in range(100)]
-            weights = root/"weights"
+            maps = [dict(name=f"validation-{i}", grid=["AB"], fuel=1, health=3, family="fixture")
+                    for i in range(100)]
+            names = qualify.candidate_names("grpo")
+            weights = root/names[0]/"weights.pt"
+            weights.parent.mkdir()
             weights.write_bytes(b"frozen")
             sha = qualify.digest(weights)
-            qualify.save(dest/"nomination.json", dict(nominee=dict(weights="weights", sha256=sha),
+            qualify.save(weights.parent/"dev/result.json",dict(episodes=100,successes=42,bump_rate=.03))
+            self.enterContext(patch.object(qualify, "dev_result",lambda p,w:qualify.read(p/"result.json")))
+            for name in names:
+                candidate = dict(eligible=True, weights=weights.relative_to(root).as_posix(),
+                                 sha256=sha, score=42, collisions=.03)
+                qualify.save(root/name/"result.json", candidate if name==names[0] else dict(eligible=False))
+            with patch.object(qualify, "HERE", root):
+                candidates, chosen = qualify.selection("grpo")
+            qualify.save(dest/"nomination.json", dict(candidates=candidates, nominee=chosen,
                                                       validation=qualify.VALID_HASH))
             with patch.object(qualify, "assess_rows", return_value=maps), patch.object(qualify, "HERE", root), \
                     patch("series_driver.HERE", root):
                 for score in (49, 50):
                     for i, row in enumerate(maps):
-                        qualify.save(dest/"rides"/f"{i:03}.json", dict(row, success=int(i < score),
-                                                                     status="SUCCESS" if i < score else "EMPTY"))
+                        ride = qualify.CourseRide(qualify.enriched(row))
+                        ride.step(1 if i < score else 0)
+                        qualify.save(dest/"rides"/f"{i:03}.json", dict(ride.record(),
+                            nomination_sha256=qualify.digest(dest/"nomination.json")))
                     decision = dict(total=100, weights=sha, threshold_reached=score >= 50)
                     qualify.save(dest/"decision.json", decision)
                     self.assertEqual(completed_decision("grpo"), decision)
@@ -59,7 +72,8 @@ class ReviewTests(unittest.TestCase):
                     with self.assertRaises(ValueError):
                         completed_decision("grpo")
                 qualify.save(dest/"decision.json", decision)
-                for bad in (dict(maps[98], success=0, status="EMPTY"), dict(maps[99], success=1, status="EMPTY")):
+                last = qualify.read(dest/"rides/099.json")
+                for bad in (dict(last, name=maps[98]["name"]), dict(last, success=1, status="EMPTY")):
                     qualify.save(dest/"rides/099.json", bad)
                     with self.assertRaises(ValueError):
                         completed_decision("grpo")

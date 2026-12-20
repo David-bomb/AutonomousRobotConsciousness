@@ -193,9 +193,21 @@ def collect(learner, rows, reward, remaining, epsilon):
     return usable,records,partial,used
 
 
+def publish_result(out,result,binding):
+    # A visible final result is also the receipt. No post-exit write by the parent.
+    if binding is not None:
+        tags=[point["tag"] for point in result["checkpoints"]]
+        if set(tags)!=binding["weights"].keys() or len(tags)!=len(binding["weights"]):
+            raise ValueError("Incomplete checkpoint binding")
+        result=dict(result,binding=binding)
+    write_json(out/"result.json",result)
+
+
 def train(args):
     out = HERE/"runs"/args.run
     out.mkdir(parents=True,exist_ok=False)
+    registration=HERE/"registrations"/(args.run+".json")
+    registered=digest(registration) if not args.pilot and registration.exists() else None
     torch.manual_seed(args.seed)
     torch.cuda.manual_seed_all(args.seed)
     torch.set_num_threads(1)
@@ -217,6 +229,7 @@ def train(args):
                   code={p:digest(HERE/p) for p in ("train.py","policy_impl.py","episodes.py")},
                   initial_hash=digest(out/"initial.pt"))
     write_json(out/"config.json",config)
+    binding=dict(registration=registered,config=digest(out/"config.json"),weights={}) if registered else None
     start = time.monotonic()
     initial_score = play_dev(learner.net,dev,out,"initial",args.reward)
     write_json(out/"initial-dev.json",initial_score)
@@ -244,6 +257,8 @@ def train(args):
                            seconds=time.monotonic()-clock,loss=learner.last_loss))
             tag = f"step-{used}"
             freeze(learner.net,out/(tag+".pt"))
+            if binding is not None:
+                binding["weights"][tag]=digest(out/(tag+".pt"))
             score = play_dev(learner.net,dev,out,tag,args.reward)
             checkpoints.append(dict(tag=tag,step=used,dev=score,train=summary(all_records)))
             write_json(out/"checkpoints.json",checkpoints)
@@ -253,7 +268,7 @@ def train(args):
     result = dict(steps=used,updates=learner.updates,initial_dev=initial_score,checkpoints=checkpoints,
                   selected=best["tag"],max_weight_change=max(changes),output_bias_change=changes[-1],
                   seconds=time.monotonic()-start,train=summary(all_records))
-    write_json(out/"result.json",result)
+    publish_result(out,result,binding)
     print(args.run,used,learner.updates,best["dev"]["successes"],"dev /",len(dev),result["seconds"],flush=True)
 
 

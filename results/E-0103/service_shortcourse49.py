@@ -129,19 +129,11 @@ def validate_orders(bank,rows,orders):
                 assert rows[u][key]==rows[v][key]
 
 
-def audit(path,bank):
-    # Extend the lookup for the original tape checker only on this one run.
+def audit(path):
     config=read(path/"summary.json")["config"]
     reg=read(OUT/"registration.json")
     assert config["group_plan"]==digest(OUT/"registration.json") and config["supplements"]==reg["banks"]
-    prior=family_report.read
-    def include_train(file):
-        data=prior(file)
-        if file==HERE/"train-pools.json":
-            return {**data,**{"pair-"+m:bank[m] for m in MODES}}
-        return data
-    with patch.object(family_report,"read",include_train):
-        result=family_report.audit(path)
+    result=family_report.audit(path)
     assert result["distinct_tasks"]==result["distinct_geometries"]==config["planned_groups"]
     return result
 
@@ -201,7 +193,7 @@ def point(key,mode,cap,seed,bank,rows):
         assert all(t["name"]==row["name"] and t["geometry"]==row["geometry"]for t in v["rides"])
     if s["dev"]>=50:
         night.verify_candidate(s["config"],s)
-    audit(path,bank)
+    audit(path)
     family_report.publish()
     if TARGET.exists():return None
     with torch.inference_mode():

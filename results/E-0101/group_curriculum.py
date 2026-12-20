@@ -1,7 +1,7 @@
 """Подбор дистанции каждой учебной карты по ранее полученным возвратам GRPO."""
 from collections import Counter, defaultdict
 from pathlib import Path
-from course import (HERE,CourseDeck,assess_rows,bank,digest,evaluate,learner_for,lines,
+from course import (transfer_parent, HERE,CourseDeck,assess_rows,bank,digest,evaluate,learner_for,lines,
                     read,register,save,short_map,train,trainer)
 from families import collect_bank,service_example
 
@@ -21,15 +21,14 @@ def main():
     root=HERE/"grpo-adaptive-distance"
     if (root/"result.json").exists():
         return
-    options=[read(HERE/f"grpo-mixed-{lr}"/"result.json") for lr in ("normal","low")]
-    parent=min(options,key=lambda r:(-r["score"],r["collisions"]))
+    parent=transfer_parent("grpo")
     source=(HERE/parent["weights"]).parent
     register(root/"config.json",dict(code=digest(Path(__file__)),parent=parent["weights"],weights=parent["sha256"],
         lr=.0001,bands=list(BANDS),initial_band=8,rule="p>=.75 advance, p<=.25 retreat, otherwise repeat",
         **EXPANSION,max_teaching_blocks=6,
         final_original=900,group=4,service_slots="2 of each 10 teaching groups"))
     learner=learner_for("grpo",.0001)
-    trainer.restore(source/"state.pt.gz",learner)
+    trainer.restore(source/"state.pt.gz",learner,expected_weights=parent["sha256"])
     for group in learner.optim.param_groups:
         group["lr"]=.0001
     bank_real=collect_bank()

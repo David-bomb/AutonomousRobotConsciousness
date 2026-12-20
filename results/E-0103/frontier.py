@@ -87,12 +87,38 @@ def decision(scores, previous=None):
     return level,WIDTHS[min(len(WIDTHS)-1,WIDTHS.index(width)+1)]
 
 
+def checked_probes(folder,weights):
+    """Rebuild the rank inputs from each probe tape without running the network."""
+    bank=FOLDER/"probe.json"
+    bank_hash=digest(bank)
+    if bank_hash!=read(FOLDER/"check.json")["probe"]:
+        raise ValueError("Changed frontier probe bank")
+    rows=read(bank)
+    receipt=read(folder/"frontier-probe.json")
+    frozen=digest(weights)
+    scores={}
+    for band in BANDS:
+        dest=folder/"frontier-probe"/band
+        tasks={row["name"]:row for row in rows[band]}
+        records=read(dest/"rides.json")
+        plan=read(dest/"plan.json")
+        if (plan["weights"]!=frozen or plan["greedy"] is not True
+                or len(records)!=len(rows[band]) or len(tasks)!=len(records) or len(plan["ids"])!=len(tasks)
+                or set(plan["ids"])!=tasks.keys() or {r["name"] for r in records}!=tasks.keys()):
+            raise ValueError(f"Invalid probe plan or coverage in {dest}")
+        for ride in records:
+            course.check_ride(ride,tasks[ride["name"]],training=True)
+        wins=sum(r["status"]=="SUCCESS" for r in records)
+        scores[band]=dict(wins=wins,n=len(records),rate=wins/len(records))
+    if receipt!=dict(weights=frozen,probe=bank_hash,scores=scores):
+        raise ValueError(f"Changed probe results in {folder}")
+    return scores
+
+
 def probes(folder,weights,rows):
     receipt=folder/"frontier-probe.json"
     if receipt.exists():
-        record=read(receipt)
-        assert record["weights"]==digest(weights) and record["probe"]==digest(FOLDER/"probe.json")
-        return record["scores"]
+        return checked_probes(folder,weights)
     learner=initialize("grpo",SEED)
     learner.net.load_state_dict(torch.load(weights,weights_only=True,map_location="cuda")["state"])
     scores={}

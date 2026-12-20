@@ -82,7 +82,7 @@ def main():
     check=read(OUT/"check.json")
     assert read(OUT/"admission.json")["check"]==digest(OUT/"check.json") and check["registration"]==digest(OUT/"registration.json")
     with restrict():
-        if not (OUT/"nominations.json").exists():nominate()
+        nominate()
         nominees=read(OUT/"nominations.json")["nominees"]
         results=[]
         repeat=[]

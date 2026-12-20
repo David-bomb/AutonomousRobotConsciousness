@@ -161,9 +161,10 @@ def train(arm,budget,shards,held):
     tag=f"n{size}-g{g}-{mode}"
     branch=OUT/tag
     folder=branch/str(budget)
-    if (folder/"summary.json").exists(): return read(folder/"summary.json")
-    folder.mkdir(parents=True,exist_ok=True)
     cfg=dict(arm=tag,budget=budget,registration=digest(OUT/"registration.json"),data=digest(OUT/"data.json"))
+    if (folder/"summary.json").exists():
+        return measure.prepared(folder,cfg,replay,38,with_weights=False)
+    folder.mkdir(parents=True,exist_ok=True)
     course.register(folder/"config.json",cfg)
     torch.manual_seed(SEED)
     net=Navigator().cuda()

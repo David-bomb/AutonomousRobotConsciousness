@@ -5,6 +5,7 @@ from unittest.mock import patch
 
 from service_skills_maps import OUT,ROOT,TYPES,digest,freeze,identity,read,shape
 import service_skills_course as s
+from review_revision import archived_files
 
 
 def prepare():
@@ -111,15 +112,21 @@ def trial(pool,reg):
 def check():
     if not __debug__: raise RuntimeError("Run without -O")
     pool,val=prepare()
-    reg=configuration()
-    freeze(OUT/"registration.json",reg)
+    reg=archived_files(OUT/"registration.json",configuration())
+    if digest(OUT/"registration.json") != read(OUT/"admission.json")["registration"]:
+        raise ValueError("Service course registration changed")
     keys=set()
     # Dry-run every branch transition. The real trainer and greedy evaluators are never entered.
     def fake(cfg,*unused):
         keys.add(s.night.key(cfg))
         return {"service":{str(i):{k:{"qualified":0} for k in TYPES} for i in range(1,5)}}
-    with s.study_root():
+    with s.study_root(), patch.object(s,"TARGET") as target:
         assert s.night.HERE==s.measure.HERE==s.family_report.HERE==OUT
+        with patch.object(s,"point") as stopped:
+            target.exists.return_value=True
+            assert s.compare(s.PILOT,reg,pool,None,None) is None
+            stopped.assert_not_called()
+        target.exists.return_value=False
         with patch.object(s,"point",fake):
             for spec in (s.PILOT,*s.PAIRS):
                 log=s.compare(spec,reg,pool,None,None)

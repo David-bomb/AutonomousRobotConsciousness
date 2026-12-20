@@ -2,6 +2,7 @@
 import json
 import random
 import sys
+from uuid import uuid4
 from pathlib import Path
 from unittest.mock import patch
 
@@ -13,6 +14,7 @@ from run import RewardRide, digest, learning, lines, read, save, torch, trainer
 from coverage_training import evalsets
 from open_field import create_map
 from sampling import RetryDeck
+import block_restore as checkpoints
 
 BLOCK = 8192
 GAMMA = 0.9
@@ -89,16 +91,25 @@ def assess(learner, sets, dest):
     return previous.evaluate(learner.net, sets, dest)
 
 
-def train_block(learner, pools, sizes, tier, number, weak):
-    folder = HERE / f"block-{number:03}"
+def block_plan(pools, sizes, tier, number, weak, commands, updates):
     current = pools[tier][:sizes[tier]]
     # Equal weight for each older skill, even when their pool sizes differ.
     older = [pools[t][:sizes[t]] for t in range(1, tier)]
     review = [group[i % len(group)] for i in range(max(map(len, older))) for group in older]
     deck = RetryDeck(current, review, 100200+number, False)
     deck.weak.update({name: row for name, row in weak.items() if name in deck.by_name})
-    save(folder/"plan.json", dict(tier=tier, sizes=sizes, seed=100200+number, budget=BLOCK,
-         initial_weak=deck.weak, commands_before=learner.commands, updates_before=learner.updates))
+    return deck,dict(tier=tier,sizes=sizes,seed=100200+number,budget=BLOCK,
+                     initial_weak=dict(deck.weak),commands_before=commands,updates_before=updates)
+
+
+def train_block(learner, pools, sizes, tier, number, weak):
+    folder = HERE / f"block-{number:03}"
+    deck,plan=block_plan(pools,sizes,tier,number,weak,learner.commands,learner.updates)
+    if (folder/"plan.json").exists():
+        checkpoints.checked_summary(folder/"plan.json",plan)
+    else:
+        save(folder/"plan.json",plan)
+    initial=checkpoints.initial_weights(learner.net.state_dict())
     learner.net.train()
     used = 0
     covered = set()
@@ -112,53 +123,115 @@ def train_block(learner, pools, sizes, tier, number, weak):
                 for r in rides:
                     file.write(json.dumps(r,separators=(",",":"))+"\n")
     trainer.freeze(learner.net, folder/"weights.pt")
-    trainer.snapshot(folder/"state.pt.gz",learner,deck,covered,used,(folder/"train.jsonl").stat().st_size)
+    trainer.snapshot(folder/"state.pt.gz",learner,deck,covered,used,(folder/"train.jsonl").stat().st_size,initial=initial)
     save(folder/"retries.json",deck.retries)
     return folder, deck.weak, used
 
 
-def main():
-    assert torch.cuda.is_available()
-    pools, sets = banks()
-    stage_sets = {k: sets[k] for k in ("p1","p2","p3")}
-    cfg = dict(method="sarsa",lr=.0003,batch=48,epsilon=[.15,.15])
-    learner = TraceLearner(cfg)
-    trainer.restore(BASE/"state.pt.gz",learner)
-    assert next(learner.net.parameters()).is_cuda
-    previous.checked_save(HERE/"registration.json",dict(code=digest(Path(__file__)), initial=digest(BASE/"weights.pt"),
-        bank=digest(HERE/"training-bank.json"), stage=digest(previous.E96/"stage.jsonl"), gamma=GAMMA,
-        trace=TRACE, config=cfg, block=BLOCK, gpu=torch.cuda.get_device_name(), torch=torch.__version__,
-        criterion="P1 exact 16; P2 and P3 within L+1 on 16 each; all held by one snapshot",
-        caps={str(t):list(sizes) for t,sizes in SIZES.items()}))
-    if not (HERE/"baseline/summary.json").exists():
-        stats = assess(learner,stage_sets,HERE/"baseline")
-        assert [stats[k]["qualified"] for k in stage_sets] == [11,13,8]
-    sizes = {1:16,2:80,3:16}
-    tier, weak, best, stale = 2, {}, {}, {}
-    number = 0
-    if (HERE/"progress.json").exists():
-        state=read(HERE/"progress.json")
-        number, tier, weak = state["block"], state["next_tier"], state["weak"]
-        sizes,best,stale = [{int(k):v for k,v in state[name].items()} for name in ("sizes","best","stale")]
-        trainer.restore(HERE/f"block-{number:03}"/"state.pt.gz",learner)
-        if state["stop"]:
-            return
-    torch.cuda.reset_peak_memory_stats()
+def archive_interruption(folder):
+    track=folder/"train.jsonl"
+    if track.exists():
+        track.rename(folder/f"interrupted-train-{uuid4().hex}.jsonl")
+
+
+def initial_state():
+    pins=read(previous.E96/"legacy-blocks.json")["blocks"]["E-0099/uniform-80"]
+    if (digest(BASE/"state.pt.gz")!=pins["state"] or digest(BASE/"registered.json")!=pins["registration"]
+            or digest(BASE/"weights.pt")!=read(BASE/"train-result.json")["weights_sha256"]):
+        raise ValueError("E-0100 initial state differs from the registered E-0099 donor")
+    state=checkpoints.load_state(BASE/"state.pt.gz")
+    check_weights(BASE,state)
+    return state
+
+
+def check_weights(folder,state):
+    snapshot=torch.load(folder/"weights.pt",map_location="cpu",weights_only=True)
+    frozen=snapshot["state"]
+    if (snapshot["encoder"]!="cnn" or frozen.keys()!=state["weights"].keys()
+            or any(not torch.equal(v,state["weights"][k]) for k,v in frozen.items())):
+        raise ValueError(f"Saved weights differ from the training state at {folder}")
+
+
+def checked_block(folder,deck,plan,*,initial=None):
+    if not (folder/"plan.json").is_file():
+        raise ValueError(f"Missing block plan at {folder}")
+    checkpoints.checked_summary(folder/"plan.json",plan)
+    track=folder/"train.jsonl"
+    state=checkpoints.load_state(folder/"state.pt.gz")
+    saved=state["deck"]
+    if (not isinstance(saved,RetryDeck) or saved.current!=deck.current or saved.prior!=deck.prior
+            or saved.by_name!=deck.by_name or not saved.weak.keys()<=deck.by_name.keys()
+            or state["commands"]!=plan["commands_before"]+state["local"]
+            or state["local"]<plan["budget"] or state["updates"]<=plan["updates_before"]
+            or not deck.by_name.keys()<=set(state["covered"])):
+        raise ValueError(f"Training state, coverage or budget mismatch at {folder}")
+    episodes,_=checkpoints.check_tape(track,state,{r["name"] for r in deck.current+deck.prior},initial=initial)
+    if episodes!=saved.i or track.stat().st_size!=state["records_size"]:
+        raise ValueError(f"Unexpected training tape at {folder}")
+    if (folder/"retries.json").is_file() or (folder/"result.json").exists():
+        checkpoints.checked_summary(folder/"retries.json",saved.retries)
+    check_weights(folder,state)
+    return state
+
+
+def checked_assessment(path,sets):
+    groups={}
+    for key,rows in sets.items():
+        samples=read(path/f"{key}.json")
+        if len(samples)!=len(rows):
+            raise ValueError(f"Missing assessment rides at {path}")
+        for row,sample in zip(sorted(rows,key=lambda v:v["name"]),samples,strict=True):
+            expected=checkpoints.replay_record(RewardRide(row,previous.NAME),sample["commands"])
+            if sample!=dict(expected,changes=[],location=row.get("location")):
+                raise ValueError(f"Different ride at {path} on {row['name']}")
+        groups[key]=dict(previous.probe.counts(samples),
+                         mean_return=sum(r["actual_return"] for r in samples)/len(samples))
+    return checkpoints.checked_summary(path/"summary.json",groups)
+
+
+def continue_series(learner,pools,stage_sets,initial):
+    pointer=HERE/"progress.json"
+    recorded=read(pointer) if pointer.exists() else None
+    if recorded is not None and (type(recorded["block"]) is not int or recorded["block"]<1):
+        raise ValueError("Not a valid E-0100 progress marker")
+    state=initial
+    sizes={1:16,2:80,3:16}
+    tier,weak,best,stale=2,{}, {}, {}
+    number=0
     while True:
-        number += 1
-        folder = HERE/f"block-{number:03}"
+        number+=1
+        folder=HERE/f"block-{number:03}"
+        report=folder/"result.json"
+        completed=report.is_file()
+        if recorded is not None and number<=recorded["block"] and not completed:
+            raise ValueError(f"Missing completed block at {folder}")
+        deck,plan=block_plan(pools,sizes,tier,number,weak,state["commands"],state["updates"])
+        start=checkpoints.initial_weights(state["weights"])
         if (folder/"state.pt.gz").exists():
-            restored=trainer.restore(folder/"state.pt.gz",learner)
-            weak, used=restored["deck"].weak, restored["local"]
+            state=checked_block(folder,deck,plan,initial=start)
+            if not completed:
+                if not (folder/"retries.json").exists():
+                    save(folder/"retries.json",state["deck"].retries)
+                checkpoints.apply_state(learner,state)
         else:
-            if (folder/"train.jsonl").exists():
-                (folder/"train.jsonl").rename(folder/"interrupted-train.jsonl")
-            folder, weak, used = train_block(learner,pools,sizes,tier,number,weak)
-        stats = assess(learner, stage_sets, folder/"stage")
-        scores = {t:stats[f"p{t}"]["qualified"] for t in (1,2,3)}
-        # A fixed, balanced prefix of known training maps diagnoses acquisition vs transfer.
-        train_stats = assess(learner,{f"p{t}":pools[t][:min(32,sizes[t])] for t in range(1,tier+1)},folder/"train-check")
-        train_q = {t:train_stats[f"p{t}"]["qualified"] for t in range(1,tier+1)}
+            if completed or any((folder/n).exists() for n in ("retries.json","stage","train-check")):
+                raise ValueError(f"Missing state at {folder}")
+            if (folder/"plan.json").exists():
+                checkpoints.checked_summary(folder/"plan.json",plan)
+            archive_interruption(folder)
+            checkpoints.apply_state(learner,state)
+            train_block(learner,pools,sizes,tier,number,weak)
+            state=checked_block(folder,deck,plan,initial=start)
+        weak,used=state["deck"].weak,state["local"]
+        def scores_for(name,sets):
+            path=folder/name
+            if completed or (path/"summary.json").exists():
+                return checked_assessment(path,sets)
+            return assess(learner,sets,path)
+        stats=scores_for("stage",stage_sets)
+        scores={t:stats[f"p{t}"]["qualified"] for t in (1,2,3)}
+        train_stats=scores_for("train-check",{f"p{t}":pools[t][:min(32,sizes[t])] for t in range(1,tier+1)})
+        train_q={t:train_stats[f"p{t}"]["qualified"] for t in range(1,tier+1)}
         before = dict(sizes)
         stop, next_tier = "", tier
         if all(scores[t]==16 for t in range(1,tier+1)):
@@ -178,15 +251,56 @@ def main():
                         stale[t]=0
                     elif stale[t]>=3:
                         stop="diagnose"
+        peak=read(report)["peak_bytes"] if completed else torch.cuda.max_memory_allocated()
         result=dict(block=number,tier=tier,trained_sizes=before,stage=scores,train_check=train_q,
-                    commands=used,updates=learner.updates,loss=learner.last_loss,peak_bytes=torch.cuda.max_memory_allocated(),
+                    commands=used,updates=state["updates"],loss=state["loss"],peak_bytes=peak,
                     weights=digest(folder/"weights.pt"),stop=stop)
-        save(folder/"result.json",result)
-        print(json.dumps(result),flush=True)
-        save(HERE/"progress.json",dict(block=number,next_tier=next_tier,sizes=sizes,best=best,stale=stale,weak=weak,stop=stop))
+        progress=dict(block=number,next_tier=next_tier,sizes=sizes,best=best,stale=stale,weak=weak,stop=stop)
+        if completed:
+            checkpoints.checked_summary(report,result)
+        else:
+            save(report,result)
+            print(json.dumps(result),flush=True)
+        if recorded is None or number>recorded["block"]:
+            save(pointer,progress)
+        elif number==recorded["block"]:
+            checkpoints.checked_summary(pointer,progress)
         if stop:
-            break
-        tier = next_tier
+            if recorded and recorded["block"]>number:
+                raise ValueError("E-0100 progress exceeds the stopping block")
+            return progress
+        tier=next_tier
+
+
+def main():
+    assert torch.cuda.is_available()
+    pools, sets = banks()
+    stage_sets = {k: sets[k] for k in ("p1","p2","p3")}
+    cfg = dict(method="sarsa",lr=.0003,batch=48,epsilon=[.15,.15])
+    learner = TraceLearner(cfg)
+    initial=initial_state()
+    assert next(learner.net.parameters()).is_cuda
+    registration=HERE/"registration.json"
+    source=digest(Path(__file__))
+    if registration.exists():
+        revision=read(HERE/"resume-revision.json")
+        if digest(registration)!=revision["registration"] or source!=revision["after"]:
+            raise ValueError("Unknown E-0100 registration or code revision")
+        source=revision["before"]
+    previous.checked_save(registration,dict(code=source, initial=digest(BASE/"weights.pt"),
+        bank=digest(HERE/"training-bank.json"), stage=digest(previous.E96/"stage.jsonl"), gamma=GAMMA,
+        trace=TRACE, config=cfg, block=BLOCK, gpu=torch.cuda.get_device_name(), torch=torch.__version__,
+        criterion="P1 exact 16; P2 and P3 within L+1 on 16 each; all held by one snapshot",
+        caps={str(t):list(sizes) for t,sizes in SIZES.items()}))
+    if (HERE/"baseline/summary.json").exists():
+        stats=checked_assessment(HERE/"baseline",stage_sets)
+    else:
+        checkpoints.apply_state(learner,initial)
+        stats=assess(learner,stage_sets,HERE/"baseline")
+    if [stats[k]["qualified"] for k in stage_sets] != [11,13,8]:
+        raise ValueError("Wrong initial stage performance")
+    torch.cuda.reset_peak_memory_stats()
+    continue_series(learner,pools,stage_sets,initial)
 
 
 if __name__ == "__main__":

@@ -3,24 +3,41 @@ import json
 from pathlib import Path
 import shutil
 import zipfile
-from common import HERE, RUNS, lines, read, save, sha
+import csv
+from analyze import checked_updates,dev_report,training_report
+from common import HERE, RUNS, read, save, sha
+
+
+def checked_manifest(r):
+    if {k:v for k,v in r.items() if k!="train"}!=dev_report():
+        raise ValueError("Report differs from the verified dev results")
+    phases=checked_updates()
+    training,curves=training_report(phases)
+    if r["train"]!=training:
+        raise ValueError("Training report differs from the recorded episodes")
+    with (HERE/"train-curve.csv").open(encoding="utf-8-sig",newline="") as file:
+        rows=list(csv.DictReader(file))
+    if rows!=[{k:str(v) for k,v in row.items()} for row in curves]:
+        raise ValueError("Training curve differs from recorded updates")
+    manifest={f"runs/{phase}/u-{m['update']:04}":{k:m[k+"_sha256"] for k in ("episodes","actor","resume")}
+              for phase,updates in phases.items() for m in updates}
+    archive=HERE/"archive-manifest.json"
+    if archive.exists() and read(archive)["updates"]!=manifest:
+        raise ValueError("Archived training artifacts changed")
+    return manifest
 
 
 def main():
     work = Path.cwd()/"projects/blind-navigation-native-rl/work/ppo/attempt-1"
     r = read(HERE/"results.json")
     d, tr, sel = r["dev"], r["train"], r["selection"]
+    manifest=checked_manifest(r)
     pilot = read(RUNS/"P01p/u-0001/metrics.json")
-    manifest = {}
-    for phase in ("P01p","P01s","P03"):
-        for m in lines(RUNS/phase/"updates.jsonl"):
-            directory = f"runs/{phase}/u-{m['update']:04}"
-            manifest[directory] = {k:m[k+"_sha256"] for k in ("episodes","actor","resume")}
-    assert len(manifest)==tr["updates"]
-    save(HERE/"archive-manifest.json",dict(root=str(HERE),updates=manifest))
+    if not (HERE/"archive-manifest.json").exists():
+        save(HERE/"archive-manifest.json",dict(root=str(HERE),updates=manifest))
     for name in ("hypothesis.md","protocol.md","review-response.md","results.json","result.md","archive-manifest.json"):
         shutil.copyfile(HERE/name,work/name)
-    names = list(HERE.glob("*.py"))+[HERE/n for n in ("actor-lock.json","training-lock.json","budget.json","selection.json","learning-curves.png","train-curve.csv")]
+    names = list(HERE.glob("*.py"))+[HERE/n for n in ("actor-lock.json","training-lock.json","source-revision.json","budget.json","selection.json","learning-curves.png","train-curve.csv")]
     names += list((HERE/"evaluation").glob("*.md"))
     for p in ("P00","P02s","P04a","P04b","P04c","P05"):
         names += [RUNS/p/s for s in ("manifest.json","summary.json","episodes.jsonl")]

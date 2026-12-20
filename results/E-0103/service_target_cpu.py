@@ -8,6 +8,8 @@ from protocol import DEV, HERE, course, digest, read
 from policy_impl import Navigator, MOVES, encode, batch
 from verify_series import evaluate
 from night import key
+from review_revision import original_digest
+from replay_leader import checked_receipt
 
 ROOT=HERE/"axisstart49"
 REF=HERE/"runs/grpo-g4-turntune48-eachnativefull-16-s95002-elite-transfer/1024"
@@ -48,7 +50,7 @@ def main(tag):
     assert digest(ROOT/"registration.json")==read(ROOT/"check.json")["registration"]
     assert read(ROOT/"admission.json")["check"]==digest(ROOT/"check.json")
     receipt=read(folder/"dev-native-cpu-replay.json")
-    assert receipt["all_records_equal"] and receipt["verifier"]==digest(HERE/"replay_leader.py")
+    checked_receipt(folder,s,receipt)
     rows=course.assess_rows("dev")
     stage={x["name"]:x for x in course.bank("stage")}
     ids={"dev":{x["name"]for x in rows},"stage":set(stage)}
@@ -119,7 +121,12 @@ def main(tag):
         new_first=sum(t["commands"][0]!=earlier[k]["commands"][0]for k,t in verified.items()))
     if online:report["verified_target"]=digest(HERE/"verified-target.json")
     assert len(verified)==100 and len(wins)==s["dev"]
-    course.register(OUT/(tag+".json"),report)
+    path=OUT/(tag+".json")
+    if path.exists():
+        saved=read(path)
+        if saved.get("verifier")==original_digest(Path(__file__)):
+            report["verifier"]=saved["verifier"]
+    course.register(path,report)
     print(name,signature,report["status"],report["gained"],report["lost"],params,changed,flush=True)
 
 

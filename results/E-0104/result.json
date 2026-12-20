@@ -1,0 +1,504 @@
+{
+  "dev": {
+    "all": {
+      "n": 100,
+      "frozen": 3,
+      "adaptive": 9,
+      "diff": 6,
+      "both": 1,
+      "gained": 8,
+      "lost": 2,
+      "neither": 89
+    },
+    "changes": {
+      "gained": [
+        "e18-dev-caverns-002",
+        "e18-dev-caverns-008",
+        "e18-dev-caverns-010",
+        "e18-dev-estuaries-002",
+        "e18-dev-hubs-001",
+        "e18-dev-rings-002",
+        "e18-dev-rings-005",
+        "e18-dev-rings-009"
+      ],
+      "lost": [
+        "e18-dev-estuaries-007",
+        "e18-dev-hubs-010"
+      ]
+    },
+    "kind": {
+      "detour": {
+        "n": 8,
+        "frozen": 0,
+        "adaptive": 0,
+        "diff": 0,
+        "both": 0,
+        "gained": 0,
+        "lost": 0,
+        "neither": 8
+      },
+      "on_path": {
+        "n": 77,
+        "frozen": 3,
+        "adaptive": 5,
+        "diff": 2,
+        "both": 1,
+        "gained": 4,
+        "lost": 2,
+        "neither": 70
+      },
+      "optional": {
+        "n": 15,
+        "frozen": 0,
+        "adaptive": 4,
+        "diff": 4,
+        "both": 0,
+        "gained": 4,
+        "lost": 0,
+        "neither": 11
+      }
+    },
+    "family": {
+      "baffles": {
+        "n": 10,
+        "frozen": 0,
+        "adaptive": 0,
+        "diff": 0,
+        "both": 0,
+        "gained": 0,
+        "lost": 0,
+        "neither": 10
+      },
+      "caverns": {
+        "n": 10,
+        "frozen": 0,
+        "adaptive": 3,
+        "diff": 3,
+        "both": 0,
+        "gained": 3,
+        "lost": 0,
+        "neither": 7
+      },
+      "chambers": {
+        "n": 10,
+        "frozen": 0,
+        "adaptive": 0,
+        "diff": 0,
+        "both": 0,
+        "gained": 0,
+        "lost": 0,
+        "neither": 10
+      },
+      "estuaries": {
+        "n": 10,
+        "frozen": 1,
+        "adaptive": 1,
+        "diff": 0,
+        "both": 0,
+        "gained": 1,
+        "lost": 1,
+        "neither": 8
+      },
+      "hubs": {
+        "n": 10,
+        "frozen": 1,
+        "adaptive": 1,
+        "diff": 0,
+        "both": 0,
+        "gained": 1,
+        "lost": 1,
+        "neither": 8
+      },
+      "islands": {
+        "n": 10,
+        "frozen": 0,
+        "adaptive": 0,
+        "diff": 0,
+        "both": 0,
+        "gained": 0,
+        "lost": 0,
+        "neither": 10
+      },
+      "mazes": {
+        "n": 10,
+        "frozen": 0,
+        "adaptive": 0,
+        "diff": 0,
+        "both": 0,
+        "gained": 0,
+        "lost": 0,
+        "neither": 10
+      },
+      "rings": {
+        "n": 10,
+        "frozen": 1,
+        "adaptive": 4,
+        "diff": 3,
+        "both": 1,
+        "gained": 3,
+        "lost": 0,
+        "neither": 6
+      },
+      "terraces": {
+        "n": 10,
+        "frozen": 0,
+        "adaptive": 0,
+        "diff": 0,
+        "both": 0,
+        "gained": 0,
+        "lost": 0,
+        "neither": 10
+      },
+      "trees": {
+        "n": 10,
+        "frozen": 0,
+        "adaptive": 0,
+        "diff": 0,
+        "both": 0,
+        "gained": 0,
+        "lost": 0,
+        "neither": 10
+      }
+    },
+    "need": {
+      "": {
+        "n": 15,
+        "frozen": 0,
+        "adaptive": 4,
+        "diff": 4,
+        "both": 0,
+        "gained": 4,
+        "lost": 0,
+        "neither": 11
+      },
+      "F": {
+        "n": 33,
+        "frozen": 2,
+        "adaptive": 3,
+        "diff": 1,
+        "both": 1,
+        "gained": 2,
+        "lost": 1,
+        "neither": 29
+      },
+      "FR": {
+        "n": 32,
+        "frozen": 1,
+        "adaptive": 1,
+        "diff": 0,
+        "both": 0,
+        "gained": 1,
+        "lost": 1,
+        "neither": 30
+      },
+      "R": {
+        "n": 20,
+        "frozen": 0,
+        "adaptive": 1,
+        "diff": 1,
+        "both": 0,
+        "gained": 1,
+        "lost": 0,
+        "neither": 19
+      }
+    },
+    "required": {
+      "n": 85,
+      "frozen": 3,
+      "adaptive": 5,
+      "diff": 2,
+      "both": 1,
+      "gained": 4,
+      "lost": 2,
+      "neither": 78
+    },
+    "frozen": {
+      "mean_return": 0.029979937255515853,
+      "commands": 4288,
+      "collisions": 1849,
+      "status": {
+        "BROKEN": 41,
+        "EMPTY": 56,
+        "SUCCESS": 3
+      },
+      "service": {
+        "outside_window": 64,
+        "served_failed": 13,
+        "in_window_missed": 5,
+        "optional": 15,
+        "finish": 3
+      },
+      "tail": {
+        "stuck": 52,
+        "other": 37,
+        "cycle": 7,
+        "short": 1,
+        "finish": 3
+      }
+    },
+    "adaptive": {
+      "mean_return": 0.08940742419980825,
+      "commands": 13895,
+      "collisions": 2110,
+      "status": {
+        "BROKEN": 42,
+        "EMPTY": 48,
+        "SUCCESS": 9,
+        "LIMIT": 1
+      },
+      "service": {
+        "outside_window": 63,
+        "served_failed": 11,
+        "in_window_missed": 6,
+        "finish": 9,
+        "optional": 11
+      },
+      "tail": {
+        "stuck": 60,
+        "other": 28,
+        "finish": 9,
+        "short": 1,
+        "cycle": 2
+      }
+    },
+    "discordant": 10,
+    "exact_p_two_sided": 0.109375
+  },
+  "before": {
+    "finishes": 2,
+    "qualified": 2,
+    "parts": [
+      [
+        2,
+        2,
+        16
+      ],
+      [
+        0,
+        0,
+        16
+      ],
+      [
+        0,
+        0,
+        18
+      ],
+      [
+        0,
+        0,
+        20
+      ],
+      [
+        0,
+        0,
+        20
+      ],
+      [
+        0,
+        0,
+        10
+      ]
+    ],
+    "tape": "0d9fd252c7683ec33a3ddc7ab7cfe0b3c97e9078e786cc0b61aecf777682a962"
+  },
+  "verification": "a6912b4116732908f8ea8b376cb033366b0dfaa0acc58661ba9c5336d096da6b",
+  "code": "5843cf0d6df3fff4fa6bfcb34dc3fc02758a30af2bc768286bae5a60b6a4a47d",
+  "frozen": {
+    "total": {
+      "episodes": 49952,
+      "commands": 2535005,
+      "updates": 106862,
+      "successes": 5067,
+      "retry": 3737,
+      "collisions": 1473072,
+      "reached_cap": 360,
+      "groups": {
+        "count": 12488,
+        "informative": 856,
+        "all_fail": 10956,
+        "mixed": 491,
+        "different_positive": 365,
+        "equal_positive": 676
+      },
+      "informative_fraction": 0.06854580397181294,
+      "mean_return": 0.09998381785740229,
+      "missing": 0
+    },
+    "separate": {
+      "episodes": 27168,
+      "commands": 1354889,
+      "updates": 57092,
+      "successes": 2472,
+      "retry": 2034,
+      "collisions": 618125,
+      "reached_cap": 142,
+      "groups": {
+        "count": 6792,
+        "informative": 479,
+        "all_fail": 6029,
+        "equal_positive": 284,
+        "mixed": 276,
+        "different_positive": 203
+      },
+      "informative_fraction": 0.07052414605418139,
+      "mean_return": 0.08982298017748046,
+      "missing": 0
+    },
+    "teaching": {
+      "episodes": 19968,
+      "commands": 946500,
+      "updates": 39882,
+      "successes": 1402,
+      "retry": 1497,
+      "collisions": 446826,
+      "reached_cap": 39,
+      "groups": {
+        "count": 4992,
+        "informative": 287,
+        "all_fail": 4532,
+        "equal_positive": 173,
+        "mixed": 200,
+        "different_positive": 87
+      },
+      "informative_fraction": 0.057491987179487176,
+      "mean_return": 0.06969997945287915,
+      "missing": 0
+    },
+    "final_stage": {
+      "finishes": 20,
+      "qualified": 20,
+      "parts": [
+        [
+          3,
+          3,
+          16
+        ],
+        [
+          10,
+          10,
+          16
+        ],
+        [
+          2,
+          2,
+          18
+        ],
+        [
+          5,
+          5,
+          20
+        ],
+        [
+          0,
+          0,
+          20
+        ],
+        [
+          0,
+          0,
+          10
+        ]
+      ],
+      "tape": "c2b5ce3e3f086459d3d8ea0cc859d59c97613e52a46f009758f91e50101a1838"
+    }
+  },
+  "adaptive": {
+    "total": {
+      "episodes": 49952,
+      "commands": 2320803,
+      "updates": 97804,
+      "successes": 12022,
+      "retry": 3736,
+      "collisions": 1226916,
+      "reached_cap": 979,
+      "groups": {
+        "count": 12488,
+        "informative": 2890,
+        "all_fail": 8708,
+        "mixed": 1559,
+        "different_positive": 1331,
+        "equal_positive": 890
+      },
+      "informative_fraction": 0.23142216527866752,
+      "mean_return": 0.2360378506298625,
+      "missing": 1
+    },
+    "separate": {
+      "episodes": 27168,
+      "commands": 1140687,
+      "updates": 48034,
+      "successes": 9427,
+      "retry": 2033,
+      "collisions": 371969,
+      "reached_cap": 761,
+      "groups": {
+        "count": 6792,
+        "informative": 2513,
+        "all_fail": 3781,
+        "equal_positive": 498,
+        "mixed": 1344,
+        "different_positive": 1169
+      },
+      "informative_fraction": 0.36999411071849236,
+      "mean_return": 0.33997650804298146,
+      "missing": 1
+    },
+    "teaching": {
+      "episodes": 19968,
+      "commands": 879376,
+      "updates": 37020,
+      "successes": 6197,
+      "retry": 1496,
+      "collisions": 297485,
+      "reached_cap": 530,
+      "groups": {
+        "count": 4992,
+        "informative": 1839,
+        "all_fail": 2880,
+        "equal_positive": 273,
+        "mixed": 1141,
+        "different_positive": 698
+      },
+      "informative_fraction": 0.3683894230769231,
+      "mean_return": 0.30392768021791594,
+      "missing": 1
+    },
+    "final_stage": {
+      "finishes": 53,
+      "qualified": 47,
+      "parts": [
+        [
+          16,
+          10,
+          16
+        ],
+        [
+          16,
+          16,
+          16
+        ],
+        [
+          11,
+          11,
+          18
+        ],
+        [
+          10,
+          10,
+          20
+        ],
+        [
+          0,
+          0,
+          20
+        ],
+        [
+          0,
+          0,
+          10
+        ]
+      ],
+      "tape": "3569bbf2fa1c1b6e5df009386ae1cb83f628ee68dc8ea2ebe46ebf05b4dd05de"
+    }
+  }
+}

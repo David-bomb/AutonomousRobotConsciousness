@@ -89,10 +89,10 @@ def checks(data):
 def prepare(arm,budget,data,eligible,held):
     branch=OUT/"models"/arm
     folder=branch/str(budget)
-    if (folder/"summary.json").exists():
-        return read(folder/"summary.json")
-    folder.mkdir(parents=True,exist_ok=True)
     cfg=dict(arm=arm,budget=budget,registration=digest(OUT/"training-registration.json"),data=digest(OUT/"data.json"))
+    if (folder/"summary.json").exists():
+        return measure.prepared(folder,cfg,replay,25,label="rollout-donor-measured")
+    folder.mkdir(parents=True,exist_ok=True)
     course.register(folder/"config.json",cfg)
     net=Navigator().cuda()
     net.load_state_dict(torch.load(PARENT/"weights.pt",map_location="cuda",weights_only=True)["state"])
@@ -136,13 +136,7 @@ def prepare(arm,budget,data,eligible,held):
         point=measure.measure(net,weights,folder)
     point.update(config=cfg,mean_loss=sum_loss/step,probe=probes(folder,weights,held))
     course.register(folder/"summary.json",point)
-    measure.event(folder,"rollout-donor-measured",dict(dev=point["dev"],stage=point["stage"],held_native=point["probe"]["native"]["wins"],
-                  updates=step,weights=point["weights"]))
-    if point["dev"]>=25:
-        torch.set_num_threads(1)
-        with torch.inference_mode():
-            replay(folder)
-    return point
+    return measure.prepared(folder,cfg,replay,25,label="rollout-donor-measured")
 
 
 def main():

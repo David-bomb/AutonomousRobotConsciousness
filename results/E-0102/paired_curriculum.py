@@ -39,10 +39,10 @@ def curriculum():
 def source_hashes():
     root = course.ROOT
     files = [HERE/"compare.py", OLD / "alternatives.py", OLD / "course.py", OLD / "route_length.py",
-             OLD / "families.py", HERE/"paired_curriculum.py", course.START / "weights.pt", DEV,
+             OLD / "families.py", OLD/"legacy-evaluations.json", HERE/"paired_curriculum.py", course.START / "weights.pt", DEV,
              Path(sys.modules[BlindView.__module__].__file__)]
     inputs = ("E-0093/data/train.jsonl", "E-0095/data/train.jsonl", "E-0095/data/stage.jsonl",
-              "E-0095/learning.py", "E-0095/runtime.py", "E-0095/series.py", "E-0099/sampling.py",
+              "E-0095/learning.py", "E-0095/runtime.py", "E-0095/series.py", "E-0095/block_restore.py", "E-0099/sampling.py",
               "E-0094/policy_impl.py", "E-0094/episodes.py", "E-0099/run.py", "E-0098/study.py", "E-0096/open_field.py",
               "E-0096/compare.py", "E-0095/common.py", "E-0018/audit/audit_splits.py", "E-0100/open_stage.py")
     files.extend(HERE.parent / p for p in inputs)
@@ -72,4 +72,8 @@ def expected_registration(*, before_sarsa_repair=False):
         if digest(HERE/"source-revision-v2.json")!=metrics["previous"]:
             raise ValueError("E-0102 source revision v2 changed")
         registered["sources"].update(metrics["sources"])
+        review=read(HERE/"source-revision-v4.json")
+        if digest(HERE/"source-revision-v3.json")!=review["previous"]:
+            raise ValueError("E-0102 source revision v3 changed")
+        registered["sources"].update(review["sources"])
     return registered

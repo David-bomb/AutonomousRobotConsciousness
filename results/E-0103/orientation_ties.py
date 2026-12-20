@@ -201,9 +201,7 @@ def train(arm,budget,data,families,bounds,held):
     stamp=digest(OUT/"registration.json")
     config=dict(arm=arm,budget=budget,registration=stamp)
     if (folder/"summary.json").exists():
-        s=read(folder/"summary.json")
-        assert s["config"]==config and s["weights"]==digest(folder/"weights.pt")
-        return s
+        return measure.prepared(folder,config,replay,35)
     course.register(folder/"config.json",config)
     net,shared=create(arm)
     net=net.cuda()

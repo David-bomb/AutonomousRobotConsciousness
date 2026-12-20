@@ -1,0 +1,41 @@
+{
+  "study": "E-0111",
+  "date": "2026-12-17",
+  "before": "e4b5042073377adb809b630876968ebed1ac1d5d38d246cb00c43bb8b2a07358",
+  "aim": "Effect of train-only refitting of T46 silent units, U46 double corrections/protection, E50 compression in transfer from R45 to M1. No branch contest, no closed evaluation.",
+  "arms": {
+    "ref": "archived R45, one chained reference",
+    "oldg": "E-0110 oldg R45",
+    "newg": "E-0110 newg R45"
+  },
+  "control": "E-0110 oldg/newg aligned endpoints. hist only as separate re-anchored record, never as chained R45. Fixed U46 and E50 factorial on each new trunk.",
+  "seed": 95002,
+  "profile": "same strict CUDA as E-0108, deterministic=True, warn_only=False, TF32 off, :4096:8, PyTorch 2.8+cu129. CPU greedy simulation for frozen actor data. Single-thread.",
+  "train": "same 960 train and 1000 additional service train only. Same log-linear-exp terminal feasible-length reward and blind public input. GRPO as E-0110 pooled groups of 4, two updates per full group. No transfer of Adam between stages.",
+  "T46": "Greedy R45 train traces and original 7680 D4 starts plus fixed E-0110 train prefixes A47 S47 W48 U46 E50. Select first min(16, joint minimum count) silent units per actor by index; verify identity of original commands before fit. R46 mask follows chosen set. Reuse 4 rotations phase97 targets. T/R46 identical effective capacity. Check initialization on dev after selection.",
+  "downstream": "Conditional on E-0110 A47/S47 and W48/N49 training panels/returns to isolate T, U and E. Same fit sizes, seven historical W48 roles mapped to current T46 units preserving ordinal where possible and fixed rates. Recompute quantiles; corresponding N49 slots.",
+  "groups": {
+    "R46": 15,
+    "R47": 17,
+    "R48": 17,
+    "RN49": 18,
+    "M1": 18
+  },
+  "steps": {
+    "T46": 512,
+    "A47": 16,
+    "S47": 64,
+    "W48": 0,
+    "N49": 16,
+    "U46": 128,
+    "E50": 0
+  },
+  "U46": "Recollect native R48 wins and own greedy service rides on all 1000; all seven single alternatives up to first repeat. On still unsolved mandatory service parents, first/later/visit/sample pivots, seven second alternatives per subsequent unique observation. Same decision rule and map universe, log data-dependent actual probe counts separately. Resolve exact conflicts before double selection, one highest reward then shortest per parent, deterministic tie by original ordering. Fresh mask and R48 native winners; U46 localreverse first 128 full passes, original 1/10/80. Compare to historical 146 examples and 19039 native steps as diagnostic, no downsampling. Report exposures.",
+  "E50": "Own RN49 960 native train prefixes. Prefer 16 non-T units sorted by activation count descending (>=85%), then ID, greedily accept only with unchanged raw greedy actions on all train states after accounting for cumulative ReLU truncation, verify actual neutral collapse on all train. Fallback use 9..15 if necessary to free >=1 using same linear fold, otherwise direct spare inactive unit. If none, record refusal. Same 768 fit starts, 71 features, east128. Cross fixed/own U46 and fixed/own fold. Fixed controls explicitly diagnostic even if changed. Measure zero-step folds separately.",
+  "end": "Complete 3 starts and all 2x2 endpoints for each, evaluate greedy dev E-0018 100 rides per snapshot, report gained/lost/common, service and budget. Never replace M1. Independent repetitions only for failed verification.",
+  "suffixes": {
+    "f": "fixed U46 or fixed E50",
+    "a": "own U46 or adapted E50",
+    "order": "U then E"
+  }
+}

@@ -3,7 +3,7 @@ import msvcrt
 import time
 import traceback
 from common import HERE, save
-from close_report import finish
+from close_report import finish, verify_completion
 
 def main():
     with (HERE/"report.lock").open("a+b") as lock:
@@ -11,10 +11,11 @@ def main():
         msvcrt.locking(lock.fileno(),msvcrt.LK_NBLCK,1)
         while not (HERE/"terminal.json").is_file():
             time.sleep(45)
-        if (HERE/"completion-audit.json").exists():
-            return
         try:
-            finish()
+            if (HERE/"completion-audit.json").exists():
+                verify_completion()
+            else:
+                finish()
         except Exception:
             save(HERE/"report-error.json",dict(error=traceback.format_exc()))
             raise

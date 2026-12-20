@@ -131,8 +131,9 @@ def check():
 def train(arm,step,inputs):
     folder=OUT/arm/str(step)
     cfg=dict(arm=arm,budget=step,registration=digest(OUT/"registration.json"))
+    if (folder/"summary.json").exists():
+        return head.cached(folder,cfg)
     course.register(folder/"config.json",cfg)
-    if (folder/"summary.json").exists():return read(folder/"summary.json")
     net=window.limit(policy(SOURCE/"weights.pt","cuda"))
     if step:
         adam=torch.optim.Adam(net.parameters(),lr=LR)
@@ -195,7 +196,7 @@ def main():
     check=read(OUT/"check.json")
     assert read(OUT/"admission.json")["check"]==digest(OUT/"check.json") and check["registration"]==digest(OUT/"registration.json")
     with restrict():
-        if not (OUT/"nominations.json").exists():nominate()
+        nominate()
         nominees=read(OUT/"nominations.json")["nominees"]
         results=[]
         repeat=[]

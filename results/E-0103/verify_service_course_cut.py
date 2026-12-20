@@ -1,5 +1,6 @@
 """Сверить награду, физические бюджеты и охват dev к закрытию полного курса сервисных целей."""
 import json
+from review_revision import check_inventory
 from pathlib import Path
 from unittest.mock import patch
 from collections import Counter
@@ -30,7 +31,7 @@ def capture():
                 break
         else:
             raise RuntimeError("Closing service checkpoint missing")
-    course.register(OUT/"inventory.json",dict(code=digest(Path(__file__)),verifier=digest(HERE/"verify_series.py"),
+    check_inventory(OUT/"inventory.json",dict(code=digest(Path(__file__)),verifier=digest(HERE/"verify_series.py"),
                     service_course=digest(HERE/"service-goal-holdout/complete.json"),cutoff=key,weights=stop["weights"],folders=folders))
 
 

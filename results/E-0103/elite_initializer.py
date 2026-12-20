@@ -85,10 +85,10 @@ def objective(q, actions, returns):
 def train(arm,budget,data,families,bounds,held):
     branch=OUT/"models"/arm
     folder=branch/str(budget)
-    if (folder/"summary.json").exists():
-        return read(folder/"summary.json")
-    folder.mkdir(parents=True,exist_ok=True)
     config=dict(arm=arm,budget=budget,registration=digest(OUT/"registration.json"))
+    if (folder/"summary.json").exists():
+        return measure.prepared(folder,config,replay,25)
+    folder.mkdir(parents=True,exist_ok=True)
     course.register(folder/"config.json",config)
     torch.manual_seed(SEED)
     net=Navigator().cuda()

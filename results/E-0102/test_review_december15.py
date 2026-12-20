@@ -24,16 +24,39 @@ class Recheck(unittest.TestCase):
                 series.save(folder/"nomination.json",dict(candidate=result, block="baseline", eligible=[result],
                     inference=series.digest(series.LEGACY/"policy_impl.py"), validation=series.VALID_HASH,
                     matrix=series.digest(matrix)))
-                names = [str(i) for i in range(100)]
-                series.save(folder/"registered.json",dict(id="A-V100",purpose="Зачёт E-0020",maps=names,weights=sha))
+                maps = [dict(name=str(i),grid=["AB"],family="fixture",fuel=1,health=3) for i in range(100)]
+                purpose = "Зачёт E-0020"
+                series.save(root/"data/manifest.json",{})
+                with patch.multiple(series,HERE=root,event=Mock()):
+                    series.register(folder,"A-V100",purpose,dict(weights=sha,seed=series.SEED,device="cuda:0",
+                        maps=[r["name"] for r in maps],decision="Одна жадная поездка на каждой из 100 карт."))
                 stream = folder/"rides.jsonl"
-                for i, key in enumerate(names):
-                    series.append(stream,dict(name=key,success=int(i<score),status="SUCCESS" if i<score else "EMPTY"))
-                series.save(folder/"result.json",dict(episodes=100,successes=score,
-                            hash_rides=series.digest(stream),hash_weights=sha))
+                for i,row in enumerate(maps):
+                    ride = series.Ride(row)
+                    ride.step(1 if i<score else 0)
+                    series.append(stream,ride.record())
+                series.save(folder/"result.json",series.evaluation_stats(series.lines(stream),maps,purpose,weights,stream))
                 series.save(folder/"decision.json",dict(threshold_reached=flag,total=100,weights=sha))
-                with patch.multiple(series, HERE=root, register_matrix=Mock(), run_config=Mock(return_value=result),
-                                    assess_rows=Mock(side_effect=AssertionError),event=Mock(side_effect=AssertionError)):
+                with patch.multiple(series, HERE=root, register_matrix=Mock(return_value=series.read(matrix)),
+                                    run_config=Mock(return_value=result),
+                                    assess_rows=Mock(return_value=maps),
+                                    event=Mock(side_effect=AssertionError)):
+                    with patch.object(series,"assess_rows",return_value=[dict(m,name="foreign-"+m["name"]) for m in maps]):
+                        with self.assertRaisesRegex(ValueError,"Changed registration"):
+                            series.main()
+                        self.assertFalse((root/"terminal.json").exists())
+                    real = stream.read_bytes()
+                    records = series.lines(stream)
+                    records[0]["commands"]=""
+                    stream.write_bytes(b"")
+                    for rec in records:
+                        series.append(stream,rec)
+                    series.save(folder/"result.json",series.evaluation_stats(records,maps,purpose,weights,stream))
+                    with self.assertRaisesRegex(ValueError,"Invalid commands"):
+                        series.main()
+                    self.assertFalse((root/"terminal.json").exists())
+                    stream.write_bytes(real)
+                    series.save(folder/"result.json",series.evaluation_stats(series.lines(stream),maps,purpose,weights,stream))
                     if flag == (score >= 50):
                         series.main()
                         self.assertEqual(series.read(root/"terminal.json")["reason"], "threshold")

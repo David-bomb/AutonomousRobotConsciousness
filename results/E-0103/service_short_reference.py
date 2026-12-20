@@ -58,10 +58,16 @@ def run(net,rows):
 
 
 def counts(rows,tapes):
+    if len(rows) not in (100,500) or len({r["name"] for r in rows})!=len(rows):
+        raise ValueError("Wrong service panel size or repeated task")
     groups=Counter()
     for row,t in zip(rows,tapes,strict=True):
-        assert row["name"]==t["name"] and t["geometry"]==row["geometry"]
-        assert bool(t["success"])==(t["status"]=="SUCCESS") and t["steps"]==len(t["commands"])
+        if (row["name"]!=t["name"] or t["geometry"]!=row["geometry"]
+                or t["shortest"]!=row["feasible_length"]
+                or (t["success"] and (t["steps"]<row["feasible_length"]
+                                      or not set(row["required"])<=set(t["services"])))):
+            raise ValueError(f"Wrong service ride: {row['name']}")
+        course.check_ride(t,row,training=True)
         groups["won"]+=t["success"]
         groups["mandatory"]+=int(bool(row["required"]))*t["success"]
         groups["both"]+=int(len(row["required"])==2)*t["success"]
@@ -73,7 +79,7 @@ def counts(rows,tapes):
 
 def evaluate(weights,root,bank,reg):
     key=digest(weights)
-    net=policy(weights,"cpu")
+    net=None
     scores={}
     for mode in MODES:
         folder=root/mode
@@ -81,13 +87,17 @@ def evaluate(weights,root,bank,reg):
         files={}
         records=[]
         for i in range(0,len(rows),20):
-            if (HERE/"verified-target.json").exists():return None
             f=folder/f"{i:04d}.json"
             if not f.exists():
+                if (HERE/"verified-target.json").exists():return None
+                if net is None:
+                    net=policy(weights,"cpu")
                 result=run(net,rows[i:i+20])
                 course.register(f,dict(registration=reg,weights=key,rides=result))
             block=read(f)
-            assert block["registration"]==reg and block["weights"]==key
+            if (block["registration"]!=reg or block["weights"]!=key
+                    or [r["name"] for r in block["rides"]]!=[r["name"] for r in rows[i:i+20]]):
+                raise ValueError(f"Wrong service evaluation block: {f}")
             files[f.name]=digest(f)
             records+=block["rides"]
         scores[mode]=counts(rows,records)

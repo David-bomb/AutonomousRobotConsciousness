@@ -6,6 +6,7 @@ import random
 import sys
 import time
 from collections import Counter
+from functools import lru_cache
 from pathlib import Path
 from unittest.mock import patch
 
@@ -14,6 +15,9 @@ ROOT = HERE.parents[1]
 E100 = HERE.parent/"E-0100"
 sys.path.insert(0,str(E100))
 from open_stage import TraceLearner, previous, trainer, torch, learning, digest, read, save, lines
+from block_restore import (restore_tape, resume_block, check_records, checked_summary, archive_digest,
+                           initial_weights, donor_state, check_candidate,
+                           require_plan, replay_record)
 from common import SIZES, VALID_HASH, append
 from maze.grid import wave
 from runtime import Ride, bank, passed, assess_rows, summarize
@@ -48,8 +52,33 @@ def phase_sources(file, amendment=None):
     return spec
 
 
+def linked_registration(file, root, receipt):
+    """Only substitute the named source digests for this exact archived request."""
+    if not file.is_file() or digest(file)!=receipt["sha256"]:
+        raise ValueError(f"Archived registration changed: {file}")
+    spec=read(file)
+    for field,source in receipt["fields"].items():
+        name=source["file"]
+        if Path(name).name!=name or digest(root/name)!=source["active"]:
+            raise ValueError(f"Unexpected source revision: {name}")
+        top,sep,key=field.partition(".")
+        if sep:
+            spec[top][key]=source["active"]
+        else:
+            spec[top]=source["active"]
+    return spec
+
+
 def register(file, data):
     value = json.loads(json.dumps(data))
+    root=HERE.parent/"E-0103"
+    if file.name in ("registration.json","check.json","training-registration.json") and file.is_relative_to(root):
+        revision=read(root/"phase-code-revision.json")
+        receipt=revision.get("linked_registrations",{}).get(file.relative_to(root).as_posix())
+        if receipt is not None:
+            if value!=linked_registration(file,root,receipt):
+                raise ValueError(f"Changed registration: {file}")
+            return
     if file.name == "registration.json" and file.exists():
         revision = file.parent.parent/"phase-code-revision.json"
         if revision.is_file():
@@ -58,6 +87,12 @@ def register(file, data):
                 if value != phase_sources(file, amendment):
                     raise ValueError(f"Phase settings differ from the registered revision: {file}")
                 return
+    if file.exists():
+        stored=read(file)
+        if stored!=value or (file.name=="nominations.json"
+                             and list(stored.get("nominees",{}))!=list(value.get("nominees",{}))):
+            raise ValueError(f"Changed registration: {file}")
+        return
     previous.checked_save(file, value)
 
 
@@ -120,6 +155,26 @@ class CourseRide(Ride):
         return r
 
 
+@lru_cache(maxsize=8192)
+def replay(layout, commands):
+    # A cache hit requires the very same map, resources, task labels and commands.
+    row = json.loads(layout)
+    return replay_record(CourseRide(enriched(row)),commands)
+
+
+def check_ride(record, row, *, training=False, legacy_service=False):
+    if training and short_parent(row["name"]) and "exercise" not in record:
+        # Old short exercises were evaluated with the original skill labels.
+        # Dropping the parent pointer preserves them in this replay only.
+        row={k:v for k,v in row.items() if k!="parent"}
+    actual = replay(json.dumps(row,sort_keys=True,separators=(",",":")),record["commands"])
+    if legacy_service and row.get("stage") in (4,5):
+        # E-0102 used an exact service sequence, even on the single-service stages.
+        actual=dict(actual,qualified=bool(actual["success"] and actual["services"]==row["required"]))
+    if actual != record:
+        raise ValueError(f"Saved ride differs from physical replay on {row['name']}")
+
+
 def short_map(row, seed, radius, *, feasible=True):
     """Same start draw in both arms. Only the feasible arm raises starting stocks."""
     rng=random.Random(f"{seed}/{row['name']}/{radius}")
@@ -167,11 +222,50 @@ def difficulty(records):
         by_family=dict(Counter(r["family"] for r in failures)))
 
 
+class OriginalEvaluation(CourseRide):
+    """Only for replay of sealed E-0101 results before the feasible-length repair."""
+    def __init__(self,row):
+        super().__init__(enriched(row))
+        self.shortest=self.row["shortest"]
+
+    def record(self):
+        result=super().record()
+        if self.row.get("stage") in (4,5):
+            result["qualified"]=bool(result["success"] and result["services"]==self.row["required"])
+        return result
+
+
+def evaluation_ride(folder):
+    if not folder.resolve().is_relative_to(HERE):
+        return lambda row: CourseRide(enriched(row))
+    catalog=read(HERE/"legacy-evaluations.json")
+    signature=catalog.get(folder.resolve().relative_to(HERE).as_posix())
+    if signature is None:
+        return lambda row: CourseRide(enriched(row))
+    files=[folder/name for name in ("plan.json","rides.json","result.json")]
+    if not all(f.is_file() for f in files) or archive_digest(*files)!=signature:
+        raise ValueError(f"Changed archived evaluation: {folder}")
+    return OriginalEvaluation
+
+
 @torch.no_grad()
 def evaluate(net,rows,folder,weights):
-    register(folder/"plan.json",dict(weights=digest(weights),ids=[r["name"] for r in rows],greedy=True))
-    if (folder/"result.json").exists():
-        return read(folder/"result.json")
+    plan=folder/"plan.json"
+    tape,result=folder/"rides.json",folder/"result.json"
+    require_plan(plan,tape,result)
+    factory=evaluation_ride(folder)
+    register(plan,dict(weights=digest(weights),ids=[r["name"] for r in rows],greedy=True))
+    if result.exists() and not tape.is_file():
+        raise ValueError("Missing evaluation rides")
+    if tape.exists():
+        records=read(tape)
+        check_records(rows,records,factory)
+        stats=dict(summarize(records),patterns=difficulty(records))
+        if result.exists():
+            return checked_summary(result,stats)
+        save(result,stats)
+        note(folder,"evaluation-end",dict(episodes=len(rows)))
+        return stats
     note(folder,"evaluation-start",dict(count=len(rows)))
     rows=[enriched(r) for r in rows]
     net.eval()
@@ -217,6 +311,26 @@ class CourseDeck(RetryDeck):
         return super().draw(local)
 
 
+def verified_result(name):
+    """Recount a finished candidate on the registered dev maps without running a policy."""
+    if Path(name).name!=name or name in ("",".",".."):
+        raise ValueError("Invalid candidate folder")
+    folder=HERE/name
+    candidate=read(folder/"result.json")
+    check_candidate(HERE,folder,candidate,lambda dest,weights: evaluate(None,assess_rows("dev"),dest,weights))
+    return candidate
+
+
+def transfer_parent(method,suffix=""):
+    if method not in METHODS or suffix not in ("","-feasible"):
+        raise ValueError("Unknown mixed curriculum")
+    choices=[verified_result(f"{method}-mixed-{rate}{suffix}") for rate in ("normal","low")]
+    if not all(r["eligible"] for r in choices):
+        raise ValueError("Mixed curricula must have completed dev measurements")
+    # The original order (normal, low) resolves an exact tie on both metrics.
+    return min(choices,key=lambda r:(-r["score"],r["collisions"]))
+
+
 def learner_for(method,rate):
     cfg=dict(method=method,lr=rate,batch=48,epsilon=[.15,.15])
     if method=="sarsa":
@@ -226,44 +340,38 @@ def learner_for(method,rate):
             g["lr"]=rate
     else:
         from alternatives import make_learner
+        donor_state(START/"state.pt.gz")
         learner=make_learner(cfg,START/"weights.pt")
     assert next(learner.net.parameters()).is_cuda
     return learner
 
 
-def restore_tape(track, offset):
-    size = track.stat().st_size if track.exists() else 0
-    if size < offset:
-        raise ValueError("Training tape is shorter than its checkpoint")
-    if size > offset:
-        with track.open("rb+") as stream:
-            stream.seek(offset)
-            track.with_name(f"uncredited-{time.time_ns()}.jsonl").write_bytes(stream.read())
-            stream.truncate(offset)
-
-
 def train(learner, current, prior, variants, weak, folder, seed, method):
-    if (folder/"train-result.json").exists():
-        state=trainer.restore(folder/"state.pt.gz",learner)
-        return state["deck"].weak
     ids={r["name"] for r in current}
     assert len(ids)==len(current) and all("train" in r["name"] for r in current+prior+variants)
     plan=dict(method=method,lr=learner.optim.param_groups[0]["lr"],budget=BUDGET,seed=seed,
               route_length=digest(HERE/"route_length.py"),
               current=[r["name"] for r in current],review=[r["name"] for r in prior],
               short=[r["name"] for r in variants],initial_weak=weak,initial_updates=learner.updates)
+    done=(folder/"train-result.json").exists()
+    saved=(folder/"state.pt.gz").exists()
+    if (done or saved) and not all((folder/name).is_file() for name in ("plan.json","short-maps.json")):
+        raise ValueError("Missing original course registration")
     register(folder/"plan.json",plan)
     register(folder/"short-maps.json",variants)
+    initial=initial_weights(learner.net.state_dict())
     deck=CourseDeck(current,prior,seed,variants)
     deck.weak.update({k:v for k,v in weak.items() if k in ids})
-    note(folder,"train-start",dict(method=method))
     seen=set()
     used=offset=0
     track=folder/"train.jsonl"
-    if (folder/"state.pt.gz").exists():
-        state=trainer.restore(folder/"state.pt.gz",learner)
+    if saved or done:
+        state=resume_block(folder,learner,current,prior,BUDGET,variants=variants)
         deck,seen,used,offset=(state[k] for k in ("deck","covered","local","records_size"))
+        if done:
+            return deck.weak
     restore_tape(track,offset)
+    note(folder,"train-start",dict(method=method))
     torch.cuda.reset_peak_memory_stats()
     learner.net.train()
     with patch.object(trainer,"OpenRide",CourseRide):
@@ -280,13 +388,14 @@ def train(learner, current, prior, variants, weak, folder, seed, method):
             with track.open("a",encoding="utf-8") as f:
                 for r in rides:
                     f.write(json.dumps(r,separators=(",",":"))+"\n")
-            trainer.snapshot(folder/"state.pt.gz",learner,deck,seen,used,track.stat().st_size)
+            trainer.snapshot(folder/"state.pt.gz",learner,deck,seen,used,track.stat().st_size,initial=initial)
     trainer.freeze(learner.net,folder/"weights.pt")
     data=lines(track)
     stats=training_summary(data)
     assert stats["commands"]==used and ids<=seen
     stats.update(updates=learner.updates-plan["initial_updates"],sha256=digest(folder/"weights.pt"),
                  retry=len(deck.retries),unique_seen=sorted(seen),patterns=difficulty(data),
+                 state_sha256=digest(folder/"state.pt.gz"),tape_sha256=digest(track),
                  short_draws=deck.used_short,peak_bytes=torch.cuda.max_memory_allocated(),loss=learner.last_loss)
     save(folder/"retry.json",deck.retries)
     save(folder/"train-result.json",stats)
@@ -297,7 +406,7 @@ def train(learner, current, prior, variants, weak, folder, seed, method):
 def run(method,schedule,rate_name,variant=""):
     folder=HERE/(f"{method}-{schedule}-{rate_name}"+("-"+variant if variant else ""))
     if (folder/"result.json").exists():
-        return read(folder/"result.json")
+        return verified_result(folder.name)
     rate=RATES[rate_name]
     learner=learner_for(method,rate)
     corpus=bank("train")

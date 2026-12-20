@@ -136,7 +136,7 @@ def main():
     register()
     check=read(OUT/"check.json")
     assert read(OUT/"admission.json")["check"]==digest(OUT/"check.json") and check["registration"]==digest(OUT/"registration.json")
-    if not (OUT/"nominations.json").exists():nominate(check)
+    nominate(check)
     nominees=read(OUT/"nominations.json")["nominees"]
     controls=[x for x in read(base.OUT/"complete.json")["outcomes"] if x["origin"]==base.DIRECT]
     assert [x["budget"] for x in controls]==list(ONLINE)

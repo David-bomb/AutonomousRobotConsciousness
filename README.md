@@ -8,9 +8,11 @@
 
 **E-0103 завершена 15 декабря 2026 года.** Navigator M1 достиг цели [50/100 на dev E-0018](docs/experiments/E-0103-grpo-family.md#итог-фазы-221), включая 2/8 карт с обязательным объездом. Настройка первого хода дала две новые победы при одной потере. Последующий GRPO сохранил все 100 маршрутов.
 
+**[Аудит воспроизводимости E-0112](docs/experiments/E-0112-reproducibility-audit.md).** [Повтор последнего этапа от архивной E50](docs/experiments/E-0110-transfer.md) на строгой CUDA подтвердил 50/100. С нуля этот результат не повторился. После [изменения процедуры](docs/experiments/E-0112-reproducibility-audit.md#какие-условия-пришлось-изменить) обе линии с одинаковым seed дали по **28/100 и 0/8** на том же dev. [Сравнение трёх стартов R45](docs/experiments/E-0111-service-adaptation.md) · [Где приостановили аудит](docs/status.md)
+
 Пятёрку зафиксировали по dev. На [итоговой сотне diverse v2](docs/experiments/E-0103-grpo-family.md#проверка-пяти-моделей-15-декабря) у M1 **29/100**, у M2–M5 по **28/100**. Дальнейший доступ к тесту и его архиву требует нового прямого разрешения. Финальную валидацию E-0020 в этой серии не открывали.
 
-[Итоговые веса](results/E-0103/runs/grpo-g4-axisstart49-east128-0-s95002-elite-transfer/1024/weights.pt) · [Повтор на CPU](docs/experiments/E-0103-grpo-family.md#как-воспроизвести-50-финишей) · [Маршруты](results/E-0103/service-followup/goal221/routes.svg) · [Ошибки обслуживания](results/E-0103/service-diagnosis-dev-20261215/README.md) · [Проверка после ревью](docs/experiments/E-0103-grpo-family.md#проверка-после-ревью-15-декабря) · [Предложения для новых опытов](docs/experiments/E-0103-grpo-family.md#что-предложено-проверить-после-серии)
+[Итоговые веса](results/E-0103/runs/grpo-g4-axisstart49-east128-0-s95002-elite-transfer/1024/weights.pt) · [Повтор на CPU](docs/experiments/E-0103-grpo-family.md#как-воспроизвести-50-финишей) · [Маршруты](results/E-0103/service-followup/goal221/routes.svg) · [Ошибки обслуживания](results/E-0103/service-diagnosis-dev-20261215/README.md) · [Проверка после ревью](docs/experiments/E-0103-grpo-family.md#проверка-после-ревью-16-декабря) · [Предложения для новых опытов](docs/experiments/E-0103-grpo-family.md#что-предложено-проверить-после-серии)
 
 <details>
 <summary>Предыдущие результаты RL и выборки, на которых их получили</summary>

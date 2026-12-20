@@ -1,10 +1,11 @@
 """P06. One independent episode per fixed E-0018 dev map."""
 from common import BANKS, HERE, RUNS, BlindView, MOVES, Status, bank, env_for, lines, log, read, save, sha
 from policy_impl import load_policy
+from choose_snapshot import verified_selection
 
 
 def main():
-    chosen=read(HERE/"selection.json")
+    chosen=verified_selection()
     source=HERE/chosen["weights"]
     origin=RUNS/chosen["phase"]
     ref=origin/"episodes.jsonl"

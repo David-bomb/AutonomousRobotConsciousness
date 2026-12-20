@@ -1,6 +1,6 @@
 """Учебная последовательность от одного въезда на видимую станцию до двух обслуживаний."""
 from pathlib import Path
-from course import (HERE,CourseDeck,CourseRide,assess_rows,bank,digest,evaluate,learner_for,
+from course import (transfer_parent, HERE,CourseDeck,CourseRide,assess_rows,bank,digest,evaluate,learner_for,
                     locate,read,register,save,train,trainer,wave)
 from maze.interface import Move
 
@@ -66,14 +66,13 @@ def main():
     root=HERE/"reinforce-service-course"
     if (root/"result.json").exists():
         return
-    parents=[read(HERE/f"reinforce-mixed-{lr}"/"result.json") for lr in ("normal","low")]
-    chosen=min(parents,key=lambda r:(-r["score"],r["collisions"]))
+    chosen=transfer_parent("reinforce")
     source=(HERE/chosen["weights"]).parent
     register(root/"config.json",dict(code=digest(Path(__file__)),parent=chosen["weights"],hash=chosen["sha256"],
         method="reinforce",lr=.0001,service_depths=[1,2,3],selection="dev after all original 900",
         reason="zero visits on all 30 mandatory held-out service fields of observed GRPO; shorten first/second branch"))
     learner=learner_for("reinforce",.0001)
-    trainer.restore(source/"state.pt.gz",learner)
+    trainer.restore(source/"state.pt.gz",learner,expected_weights=chosen["sha256"])
     for group in learner.optim.param_groups:
         group["lr"]=.0001
     corpus=bank("train")

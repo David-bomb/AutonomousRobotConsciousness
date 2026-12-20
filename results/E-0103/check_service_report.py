@@ -1,5 +1,6 @@
 """Сквозная проверка физики и регистрации новых сервисных задач без изменения каталога runs."""
 import json
+from review_revision import check_report
 from pathlib import Path
 import tempfile
 
@@ -57,7 +58,7 @@ def main():
             checks[band]=dict(physical_replays=len(tapes),physical_commands=sum(r["steps"] for r in tapes),
                               published_commands=count,published_wins=wins)
     assert family_report.audit(PARENT)==read(PARENT/"tape-audit.json")
-    course.register(OUT/"report-check.json",dict(code=digest(Path(__file__)),bank=key,
+    check_report(OUT/"report-check.json",dict(code=digest(Path(__file__)),bank=key,
                     readers={n:digest(HERE/n) for n in ("family_report.py","verify_series.py")},checks=checks))
     print("Physical service tapes",checks,flush=True)
 

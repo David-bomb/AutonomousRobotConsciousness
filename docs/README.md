@@ -4,16 +4,30 @@
 
 ## RL-навигация со скрытыми запасами
 
-**E-0103 завершена.** [50/100 на dev E-0018](experiments/E-0103-grpo-family.md#итог-фазы-221) · [Выводы по темам](experiments/E-0103-grpo-family.md#выводы-по-темам) · [Восемь пунктов ревью 15 декабря](experiments/E-0103-grpo-family.md#проверка-после-ревью-15-декабря) · [Журнал RL](experiments/journal.md#ночная-серия-семейства-grpo-e-0103)
+[Архивная M1](experiments/E-0103-grpo-family.md#итог-фазы-221) и [повтор от E50](experiments/E-0110-transfer.md#что-установлено) дали 50/100 на dev E-0018, включая 2/8 обязательных объездов. В [сквозном аудите](experiments/E-0112-reproducibility-audit.md) две линии с одинаковым seed прошли по 28/100 и 0/8 после изменения процедуры.
+
+| Вопрос об аудите | Где смотреть |
+|---|---|
+| Что воспроизводится в E-0112 | [Сравнение с архивом](experiments/E-0112-reproducibility-audit.md#что-именно-повторяли) · [Первое расхождение](experiments/E-0112-reproducibility-audit.md#где-разошлась-история) · [Обзор 108 пунктов](experiments/E-0112-reproducibility-audit.md#независимая-проверка-аудита) |
+| Чем различались два новых запуска до B12 | [Учителя и расписания](experiments/E-0112-reproducibility-audit.md#как-восстанавливали-два-запуска) · [Итог двух ветвей](tasks/audit_journal.md#b12-resumed) |
+| Какие проверки завершены и что отложено | [Исходные 11 направлений](tasks/Audit%20Problems.md#исходные-11-направлений) · [Открытые вопросы](tasks/Audit%20Problems.md#что-остаётся-открытым) · [Оценки M-04](tasks/Audit%20Problems.md#дополнительная-пара-m-04) |
+| Как проверить результат и продолжить после снятия паузы | [Журнал аудита](tasks/audit_journal.md) · [Исправления M-68 и M-70](tasks/audit_journal.md#checks-m68-m70) · [Передача работы](tasks/Audit%20Problems.md#передача-работы) |
+| Что изменили собственные поездки к сервисам и подбор нейронов | [Сравнение трёх стартов R45](experiments/E-0111-service-adaptation.md) · [Объезды, которые выполнял учитель](experiments/E-0111-service-adaptation.md#объезды-которые-выполнял-учитель) · [Одинаковый бюджет и архив](experiments/E-0111-service-adaptation.md#бюджет-и-архив) |
+| Где изменилось преимущество исправленной S38 и какие карты потеряны | [Результаты 21 перехода](experiments/E-0110-transfer.md#сопоставление-по-этапам) · [Потери при двух бюджетах](experiments/E-0110-transfer.md#где-потеряны-финиши) · [Ограничения T46, U46 и E50](experiments/E-0110-transfer.md#границы-исторического-протокола) |
+| По каким данным готовили S38 | [Сборка банков W28 и A26](experiments/E-0106-family-fixed.md#изменившиеся-входы-w28-и-a26) · [Сравнение банков](experiments/E-0107-w28-a26.md) · [R28 и R34](experiments/E-0108-online-transfer.md) · [16 источников S38](experiments/E-0109-paired-decisions.md) |
+| Почему одного seed недостаточно и что проверять после обрыва | [Сравнение расписаний GRPO](experiments/E-0104-grpo-schedule.md) · [Детерминизм CUDA](experiments/E-0105-cuda-reproducibility.md) · [Происхождение весов и риск восстановления](experiments/E-0105-chain-audit.md) · [Проверка поколения](experiments/E-0106-family-fixed.md#восстановление) |
+
+### Серия E-0103 и предыдущие опыты
+
+[Выводы по темам](experiments/E-0103-grpo-family.md#выводы-по-темам) · [Ревью 16 декабря](experiments/E-0103-grpo-family.md#проверка-после-ревью-16-декабря) · [Журнал RL и аудиты](experiments/journal.md)
 
 | Что нужно найти | Где смотреть |
 |---|---|
-| Как проверить результат из архива и что нужно для продолжения обучения | [Состав файлов](experiments/E-0103-grpo-family.md#что-нужно-для-проверки-и-продолжения) · [Сверка M1–M5](../results/E-0103/review-20261215/verification.json) · [Команды проверок](../results/E-0103/README.md#проверки-без-обучения) · [Ревью 12 декабря](experiments/E-0103-grpo-family.md#проверка-после-ревью-12-декабря) |
+| Как проверить результат из архива и какие файлы нужны для продолжения | [Повтор на CPU](experiments/E-0103-grpo-family.md#как-воспроизвести-50-финишей) · [Состав файлов и ограничения](experiments/E-0103-grpo-family.md#что-нужно-для-проверки-и-продолжения) · [Сверка M1–M5](../results/E-0103/review-20261215/verification.json) · [Команды проверок](../results/E-0103/README.md#проверки-без-обучения) |
 | Как достигнуты 50 финишей | [Разбор](experiments/E-0103-grpo-family.md#как-получены-50-финишей) · [Четыре маршрута на схеме](../results/E-0103/service-followup/goal221/routes.svg) · [Итоговые веса](../results/E-0103/runs/grpo-g4-axisstart49-east128-0-s95002-elite-transfer/1024/weights.pt) · [Проверка всех команд](../results/E-0103/service-followup/goal221/online.json) |
 | Где измерили 50/100, 57 финишей и 52 зачёта, 29/100 | [Назначение выборок](experiments/E-0103-grpo-family.md#итог-фазы-221) · [Шесть навыков](experiments/E-0103-grpo-family.md#финиши-и-зачёты-на-шести-этапах) · [Пять сетей на dev и diverse v2](experiments/E-0103-grpo-family.md#проверка-пяти-моделей-15-декабря) |
 | Где агент теряет финиш при обязательном сервисе | [Разбор A–D на dev](../results/E-0103/service-diagnosis-dev-20261215/README.md) · [425 поездок](../results/E-0103/service-diagnosis-dev-20261215/required-dev.csv) |
 | Какие проверки предложены после серии | [Гипотезы по Kaggle](experiments/E-0103-grpo-family.md#что-предложено-проверить-после-серии) · [План лаборатории](../../../pers_projects/Codex_research_lab/projects/blind-navigation-cnn-rl/night-plan-grpo-family.md#шаг-4-как-отделить-эффект-метода-от-подачи-карт) |
-| Как проверить результат dev | [Команда для CPU](experiments/E-0103-grpo-family.md#как-воспроизвести-50-финишей) · [Завершение серии](experiments/E-0103-grpo-family.md#точка-продолжения) · [Материалы E-0103](../results/E-0103/README.md) |
 | Как сравнивали GRPO, LLDS, SAPO, GSPO, DCPO и DAPO | [Исходные веса и размер группы](experiments/E-0103-grpo-family.md#что-показали-сравнения) · [Удержание 49 финишей](experiments/E-0103-grpo-family.md#как-шесть-методов-удерживают-49-финишей) |
 | Что дала подготовка и сколько финишей добавил RL | [Пары до и после RL на dev](../results/E-0103/service-followup/README.md#что-дало-продолжение-rl) · [Нужен ли поворот до появления сервиса](experiments/E-0103-grpo-family.md#когда-учить-повороту-к-сервису) |
 | Как сравнивали размер группы и число учебных карт | [Шесть методов и охват стартов](experiments/E-0103-grpo-family.md#сколько-карт-видят-разные-методы) · [Что меняет поворот карты](experiments/E-0103-grpo-family.md#как-влияет-поворот-учебной-карты) |

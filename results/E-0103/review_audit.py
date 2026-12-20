@@ -7,6 +7,7 @@ from policy_impl import load_policy, MOVES
 import runtime
 from night import check_config
 from verify_series import evaluate
+from review_revision import original_digest
 
 REVIEW = HERE/"review-20261212"
 PAUSE = HERE/"pause-20261212-1410"
@@ -17,7 +18,7 @@ def verify_scores(banks):
     inventory = read(PAUSE/"inventory.json")
     assert digest(PAUSE/"inventory.json")==audit["inventory"]
     assert audit["stage_rules"]==digest(Path(runtime.__file__))
-    assert audit["verifier"]==digest(HERE/"verify_series.py")
+    assert audit["verifier"]==original_digest(HERE/"verify_series.py")
     assert inventory["folders"].keys()==audit["folders"].keys()
     ids = {split:set(rows) for split,rows in banks.items()}
     for key, sha in inventory["folders"].items():

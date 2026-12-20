@@ -9,6 +9,7 @@ from service_stage_schedule import Lessons
 from service_stage_metrics import branch_report
 from protocol import HERE, course, digest, read
 from retry_course import RetrySchedule
+from review_revision import archived_files
 from runtime import passed
 
 
@@ -34,7 +35,7 @@ def check():
         raise RuntimeError("Run without -O")
     data, held = prepare()
     assert data==read(OUT/"data.json") and held==read(OUT/"probes.json")
-    spec = t.registration()
+    spec = archived_files(t.RELEASE/"registration.json",t.registration())
     pool = bank()
     tasks = {x["task_id"]:x for group in pool.values() for x in group}
     assert not {x["task_id"] for group in held.values() for x in group} & tasks.keys()
@@ -119,12 +120,19 @@ def check():
         grades[10]["qualified"]=True
     def fake(info,arm,b,state,pool,rows):
         return dict(config={"size":state[1],"lesson":state[0]},metrics={"gates":{"4":False,"5":False}})
-    with patch.object(t,"run_point",fake):
+    # Simulate both states of the stop marker without touching the real target.
+    with patch.object(t,"TARGET") as target, patch.object(t,"run_point") as run:
+        target.exists.return_value=True
+        assert t.compare(pilot,arms,None,None) is None
+        run.assert_not_called()
+        target.exists.return_value=False
+        run.side_effect=fake
         result = t.compare(pilot,arms,None,None,extra=True)
         assert [x["config"]["size"] for x in result["expand"]]==[20,40,80,160]
         assert len(result["staged"])==4
-    with patch.object(t,"run_point",return_value=None) as skip:
-        assert t.compare(pilot,arms,None,None) is None and skip.call_count==1
+        run.reset_mock(side_effect=True)
+        run.return_value=None
+        assert t.compare(pilot,arms,None,None) is None and run.call_count==1
     assert t.advance("staged",("4",20),{"4":True,"5":False})==("5",20)
     assert t.advance("expand",("5",180),{"4":True,"5":True})==("mixed",0)
     assert t.advance("expand",("5",40),{"4":False,"5":True})==("4",20)

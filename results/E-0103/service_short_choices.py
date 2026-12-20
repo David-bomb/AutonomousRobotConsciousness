@@ -10,6 +10,7 @@ import torch
 from protocol import HERE,course,read,digest
 from service_short_returns import source,verified as alternatives,SOURCE,ROOT,FOLDERS
 from service_radial47 import policy
+from review_revision import active_registration
 from policy_impl import batch,encode
 
 OUT=HERE/"short-choices-v1"
@@ -103,11 +104,14 @@ def select(mode):
 def checked(mode):
     folder=OUT/mode
     summary=read(folder/"result.json")
-    reg=read(folder/"registration.json")
-    assert summary["registration"]==digest(folder/"registration.json") and reg["driver"]==digest(Path(__file__))
-    assert reg["actor"]==digest(SOURCE/"weights.pt") and reg["train"]==digest(FOLDERS[mode]/"train.json")
-    assert reg["source"]==digest(ROOT/mode/"result.json") and reg["collector"]==digest(HERE/"service_short_returns.py")
-    assert summary["selected"]==digest(folder/"selected.json") and summary["views"]==digest(folder/"views.npz")
+    reg=active_registration(folder/"registration.json")
+    if (summary["registration"]!=digest(folder/"registration.json") or reg["driver"]!=digest(Path(__file__))
+            or reg["actor"]!=digest(SOURCE/"weights.pt") or reg["train"]!=digest(FOLDERS[mode]/"train.json")
+            or reg["mode"]!=mode or reg["source"]!=digest(ROOT/mode/"result.json")
+            or reg["collector"]!=digest(HERE/"service_short_returns.py")
+            or summary["selected"]!=digest(folder/"selected.json")
+            or summary["views"]!=digest(folder/"views.npz")):
+        raise ValueError(f"Changed short choice inputs for {mode}")
     with np.load(folder/"views.npz",allow_pickle=False) as t:
         values={k:torch.from_numpy(t[k])for k in t.files}
     assert torch.equal(values["q"].argmax(1)!=values["action"],values["change"]>0)

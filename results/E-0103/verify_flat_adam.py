@@ -1,6 +1,7 @@
 """Для каждой пары бюджет хранится у родителя, а веса у дочерних ветвей."""
 from pathlib import Path
 import json
+from review_revision import check_inventory
 from unittest.mock import patch
 from protocol import HERE,course,digest,read
 import verify_service_course_cut as coverage
@@ -47,7 +48,7 @@ def main():
         assert set(folders)<=rows.keys()
         prev=read(HERE/"through-midway-training/inventory.json")["folders"]
         assert prev.items()<=rows.items() and set(rows)-set(prev)==set(folders)-set(prev)
-        course.register(out/"inventory.json",dict(code=digest(Path(__file__)),verifier=digest(HERE/"verify_series.py"),
+        check_inventory(out/"inventory.json",dict(code=digest(Path(__file__)),verifier=digest(HERE/"verify_series.py"),
                    study=phase.name,complete=digest(phase/"complete.json"),cutoff=folders[-1],weights=pairs[-1]["skip"]["weights"],folders=rows))
     with patch.object(coverage,"OUT",out),patch.object(coverage,"TAG",out.name+"-frozen"),patch.object(coverage,"capture",capture):
         coverage.main()

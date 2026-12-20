@@ -57,8 +57,10 @@ class ResumeTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError,"Missing state.pt"):
             resume_state(self.parent,cfg)
 
-    def test_tape_progress_weights_and_frozen_budget(self):
-        first = dict(group=1,commands=8,updates=2,rides=[dict(steps=2,commands="11")]*4)
+    @patch("resume_guard.check_group")
+    @patch("resume_guard.training_rows",return_value={"stub":{}})
+    def test_tape_progress_weights_and_frozen_budget(self,rows,check):
+        first = dict(group=1,task="stub",commands=8,updates=2,rides=[dict(steps=2,commands="11")]*4)
         line = json.dumps(first).encode()+b"\n"
         self.tape.write_bytes(line+b"partial")
         net = dict(x=torch.tensor(42.))
@@ -148,17 +150,59 @@ class ReportingTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as name, patch.multiple(report,HERE=Path(name),CARD=Path(name)), \
                 patch.object(report,"read",wraps=report.read) as fetch:
             cfg = dict(method="grpo",group=4,origin="fixture",seed=1)
+            rides=[dict(name=r["name"],status="EMPTY",success=0,steps=1,commands="1")
+                   for r in course.assess_rows("dev")]
+            stages=[dict(name=r["name"],status="EMPTY",success=0,steps=1,commands="1",stage=r["stage"],
+                         qualified=False) for r in course.bank("stage")]
+            base=Path(name)/"baselines/fixture-1"
+            def cohort(folder,split,rows):
+                save(folder/split/"rides.json",rows)
+                (folder/"weights.pt").write_bytes(b"fake")
+                save(folder/split/"plan.json",dict(greedy=True,weights=digest(folder/"weights.pt"),
+                                                    ids=[r["name"] for r in rows]))
+            cohort(base,"dev",rides)
+            score=dict(dev=0,dev_status={"EMPTY":100},stage=0,skills=[0]*6,weights=digest(base/"weights.pt"))
+            save(base/"summary.json",score)
             with patch.dict(os.environ,E0103_PHASE_REPORT="defer"):
-                for i in range(5):
+                for i in range(1,6):
                     folder = Path(name)/"runs/demo"/str(i)
-                    save(folder/"summary.json",dict(config=cfg,commands=i,dev=0,skills=[0]*6))
-                    save(folder/"tape-audit.json",dict(train=dict(varied=0,groups=1),new=[],lost=[]))
+                    summary=dict(config=cfg,commands=4*i,groups=i,**score)
+                    save(folder/"summary.json",summary)
+                    cohort(folder,"dev",rides)
+                    cohort(folder,"stage",stages)
+                    course.append(folder.parent/"groups.jsonl",dict(group=i,varying=False,commands=4*i,
+                                  rides=[dict(actual_return=0,commands="1",steps=1)]*4))
+                    course.append(Path(name)/"events.jsonl",dict(summary,folder=f"runs/demo/{i}",event="measured"))
+                    save(folder/"tape-audit.json",dict(train=dict(commands=4*i,varied=0,groups=i),
+                            stages=summary["skills"],dev_failures=summary["dev_status"],new=[],lost=[]))
                     save(folder/"reward-profile.json",{})
                     report.publish()
                 fetch.assert_not_called()
-            report.publish()
-            self.assertEqual(fetch.call_count,10)
-            self.assertEqual((Path(name)/"E-0103-blocks.md").read_text(encoding="utf-8").count("| GRPO |"),5)
+            with patch.object(report,"group_prefixes",wraps=report.group_prefixes) as recount:
+                report.publish()
+                recount.assert_called_once()
+            self.assertEqual(fetch.call_count,11)  # 5 summaries, 5 audits and one common baseline
+            output=Path(name)/"E-0103-blocks.md"
+            original=output.read_bytes()
+            self.assertEqual(original.decode().count("| GRPO |"),5)
+            cache=folder/"tape-audit.json"
+            saved=read(cache)
+            for edit in (dict(new=["0"]),dict(lost=["1"]),dict(train=dict(saved["train"],varied=1))):
+                save(cache,dict(saved,**edit))
+                with self.assertRaisesRegex(ValueError,"raw tapes"):
+                    report.publish()
+                self.assertEqual(output.read_bytes(),original)
+
+            fake=[1,0,0,0,0,0]
+            save(cache,dict(saved,stages=fake))
+            save(folder/"summary.json",dict(summary,skills=fake,stage=1))
+            ledger=Path(name)/"events.jsonl"
+            entries=course.lines(ledger)
+            entries[-1].update(skills=fake,stage=1)
+            ledger.write_text("".join(json.dumps(r)+"\n" for r in entries),encoding="utf-8")
+            with self.assertRaisesRegex(ValueError,"skill counts"):
+                report.publish()
+            self.assertEqual(output.read_bytes(),original)
 
     def test_bad_tape_blocks_summary(self):
         with tempfile.TemporaryDirectory() as tmp,patch.object(night,"checked_score"), \

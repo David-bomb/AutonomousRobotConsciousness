@@ -5,7 +5,10 @@ from pathlib import Path
 import math
 from protocol import DEV, HERE, course, digest, read
 from verify_series import evaluate
-from service_skills_maps import OUT,freeze
+from service_skills_maps import OUT
+from hashlib import sha256
+from journal_io import rows
+from review_revision import original_digest
 from service_skills_report import measure
 
 START="2026-12-12T22:57:13.274260+00:00"
@@ -13,11 +16,29 @@ REPORT=HERE/"session-20261213"
 
 
 def events(path):
-    for line in path.read_bytes().splitlines():
-        if line.endswith(b"}"):
-            rec=json.loads(line)
-            if rec["time"]>=START:
-                yield rec
+    for rec in rows(path):
+        if rec["time"]>=START:
+            yield rec
+
+
+def session79():
+    """The original roster, its end time and the two immutable reports for that cut."""
+    pins=read(HERE/"phase-code-revision.json")["session_79"]
+    for name in ("through-79.json","inventory.json"):
+        if digest(REPORT/name)!=pins[name]:
+            raise ValueError(f"Changed historical session file: {name}")
+    session=read(REPORT/"through-79.json")
+    inventory=read(REPORT/"inventory.json")
+    roster=read(HERE/"phase-roster.json")[:79]
+    actual=sha256((json.dumps(roster,ensure_ascii=False,indent=2)+"\n").encode()).hexdigest()
+    if len(roster)!=79 or actual!=session["roster"] or actual!=inventory["roster"]:
+        raise ValueError("Initial phase roster differs from the frozen session")
+    return roster,session,inventory
+
+
+def compare(path,saved,current):
+    if json.loads(json.dumps(current))!=saved:
+        raise ValueError(f"Historical session no longer reproduced: {path}")
 
 
 def costs(folder,s,prior):
@@ -61,16 +82,16 @@ def costs(folder,s,prior):
 
 def main():
     assert digest(DEV)==read(HERE/"data-check.json")["dev"]
-    phasefile=HERE/"phase-roster.json"
-    roster=read(phasefile)
-    transitions=list(events(HERE/"queue-upgrade/transitions.jsonl"))
+    roster,saved,_=session79()
+    until=saved["phases"]["79"]["end"]
+    transitions=[v for v in events(HERE/"queue-upgrade/transitions.jsonl") if v["time"]<=until]
     assert transitions[0]["time"]==START
     prior={v["branch"]:v["saved"] for v in read(HERE/"pause-20261212-1410/checkpoints.json").values()}
     stages={x["name"]:x for x in course.bank("stage")}
     ids={"dev":{x["name"] for x in course.assess_rows("dev")},"stage":set(stages)}
     validation={x["name"]:x for values in read(OUT/"validation.json").values() for x in values}
     train={x["task_id"]:k for k,values in read(OUT/"train-pools.json").items() for x in values}
-    log=[(root,v) for root in (HERE,OUT) for v in events(root/"events.jsonl") if v["event"] in ("measured","elite-donor-measured")]
+    log=[(root,v) for root in (HERE,OUT) for v in events(root/"events.jsonl") if v["time"]<=until and v["event"] in ("measured","elite-donor-measured")]
     totals=Counter()
     summary={}
     start={}
@@ -80,7 +101,7 @@ def main():
             start.setdefault(index,ev["time"])
             continue
         assert ev["event"]=="end" and index not in summary
-        assert ev["code"]==digest(HERE/ev["script"]) and ev["receipt"]==digest(HERE/ev["marker"])
+        assert ev["code"]==original_digest(HERE/ev["script"]) and ev["receipt"]==digest(HERE/ev["marker"])
         results={}
         last={}
         group=Counter()
@@ -120,8 +141,7 @@ def main():
         summary[index]=dict(start=start[index],end=ev["time"],code=ev["code"],receipt=ev["receipt"],
                             primary=group,best_dev=best,points=results,expenses=branches)
         print(index,len(results),group["commands"],best,flush=True)
-    file=REPORT/f"through-{max(summary)}.json"
-    freeze(file,dict(code=digest(Path(__file__)),roster=digest(phasefile),counts=totals,phases=summary,
+    compare(REPORT/"through-79.json",saved,dict(code=original_digest(Path(__file__)),roster=saved["roster"],counts=totals,phases=summary,
              note="Physical commands, rides and updates count only online training since resume. Preparatory fits, diagnostics, frozen evaluation and replay examples are separate."))
     print(totals,flush=True)
 

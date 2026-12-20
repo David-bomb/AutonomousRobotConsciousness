@@ -1,7 +1,7 @@
 """Парное Q-learning по собственным лентам: тот же префикс с исходной или достигнутой целью."""
 import random
 from pathlib import Path
-from course import (HERE,CourseDeck,CourseRide,assess_rows,bank,digest,enriched,evaluate,learner_for,
+from course import (transfer_parent, HERE,CourseDeck,CourseRide,assess_rows,bank,digest,enriched,evaluate,learner_for,
                     lines,locate,previous,read,register,save,trainer)
 
 
@@ -42,8 +42,7 @@ def transitions(row,commands):
 
 
 def main():
-    options=[read(HERE/f"q-mixed-{lr}"/"result.json") for lr in ("normal","low")]
-    parent=min(options,key=lambda r:(-r["score"],r["collisions"]))
+    parent=transfer_parent("q")
     source=(HERE/parent["weights"]).parent
     base={r["name"]:r for r in bank("train")}
     tape=[r for r in lines(source/"train.jsonl") if r["name"] in base]
@@ -58,7 +57,7 @@ def main():
              source=parent["weights"],code=digest(Path(__file__)),weights=parent["sha256"],
              tape=digest(source/"train.jsonl"),lr=.00005,batch=48,seed=101990,source_maps=900))
         learner=learner_for("q",.00005)
-        trainer.restore(source/"state.pt.gz",learner)
+        trainer.restore(source/"state.pt.gz",learner,expected_weights=parent["sha256"])
         for g in learner.optim.param_groups:
             g["lr"]=.00005
         before=learner.updates

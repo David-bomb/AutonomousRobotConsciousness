@@ -1,6 +1,7 @@
 """Зафиксировать границу завершённой серии по последнему замороженному онлайн-снимку."""
 import argparse
 import json
+from review_revision import check_inventory
 from pathlib import Path
 from unittest.mock import patch
 from protocol import HERE,course,digest,read
@@ -33,7 +34,7 @@ def verify(study,folder):
                     assert e["weights"]==weights
                     break
             else: raise ValueError("Closing snapshot missing from native measurements")
-        course.register(out/"inventory.json",dict(code=digest(Path(__file__)),verifier=digest(HERE/"verify_series.py"),
+        check_inventory(out/"inventory.json",dict(code=digest(Path(__file__)),verifier=digest(HERE/"verify_series.py"),
                         study=study,complete=digest(complete),cutoff=folder,weights=weights,folders=folders))
     with patch.object(coverage,"OUT",out),patch.object(coverage,"TAG",out.name+"-frozen"),patch.object(coverage,"capture",capture):
         coverage.main()

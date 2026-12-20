@@ -5,7 +5,7 @@ import subprocess
 import sys
 import time
 import traceback
-from matrix import HERE, METHODS, RUNS
+from matrix import HERE, METHODS, candidate_names
 
 
 def save(path,obj):
@@ -46,14 +46,11 @@ def main():
                     save(HERE/"series-result.json",dict(reason="threshold",method=method,decision=previous))
                     return
                 continue
-            names=[f"{method}-{s}-{lr}" for s,lr in RUNS]
             execute("matrix.py",method)
             if method=="sarsa":
                 execute("consolidate.py")
-                names.append("sarsa-retention-low")
             execute("families.py",method)
-            names.append(f"{method}-families")
-            execute("qualify.py",method,*names)
+            execute("qualify.py",method,*candidate_names(method,full=False))
             decision=completed_decision(method)
             print(method,decision,flush=True)
             if decision["threshold_reached"]:

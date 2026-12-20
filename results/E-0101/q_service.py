@@ -4,7 +4,7 @@ from itertools import zip_longest
 from pathlib import Path
 
 # CourseDeck also resolves the sampler class in the original __main__ checkpoints.
-from course import (HERE, CourseDeck, CourseRide, assess_rows, bank, digest, evaluate, learner_for,
+from course import (transfer_parent, HERE, CourseDeck, CourseRide, assess_rows, bank, digest, evaluate, learner_for,
                     locate, read, register, save, train, trainer)
 from maze.interface import Move
 from service_course import task
@@ -44,8 +44,7 @@ def main():
     root=HERE/"q-service-adaptive"
     if (root/"result.json").exists():
         return
-    parents=[read(HERE/f"q-mixed-{lr}"/"result.json") for lr in ("normal","low")]
-    chosen=min(parents,key=lambda r:(-r["score"],r["collisions"]))
+    chosen=transfer_parent("q")
     source=(HERE/chosen["weights"]).parent
     register(root/"config.json",dict(method="q",code=digest(Path(__file__)),parent=chosen["weights"],
         hash=chosen["sha256"],lr=.00006,teaching_epsilon=.35,original_epsilon=.15,
@@ -61,7 +60,7 @@ def main():
         assert len(bank_rows)>=32 and {"F","R"}<={r["required"] for r in bank_rows}
         lessons.append(bank_rows)
     learner=learner_for("q",.00006)
-    trainer.restore(source/"state.pt.gz",learner)
+    trainer.restore(source/"state.pt.gz",learner,expected_weights=chosen["sha256"])
     for group in learner.optim.param_groups:
         group["lr"]=.00006
     learner.cfg["epsilon"]=[.35,.35]

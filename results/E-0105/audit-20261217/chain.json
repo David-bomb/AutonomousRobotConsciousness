@@ -1,0 +1,2007 @@
+{
+  "audit": "e2d778fb4ecb49981b0f8e96387fed6bd48066a010685ee8dc7df426aff79b31",
+  "guard": "5f239c07f19e85cc27760874014d9ba6f3cdd841268d5fc931a9b1154f13248a",
+  "lineage": "76c68bf2cdadc67db98d54d34844e563411219d1e2f5d714205579c9d162e278",
+  "device": {
+    "torch": "2.8.0+cu129",
+    "gpu": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+    "cuda": "12.9"
+  },
+  "historical_determinism_flags": "not logged",
+  "nodes": {
+    "B00": {
+      "path": "results/E-0102/scratch/initial.pt",
+      "weight": "5f6d661d8cb14b63c3495b8a06c85ec2f64f0bef78c313770b827344e40be67f",
+      "parent": null,
+      "conv_digest": "1c945ffa6bc416dc5c5cd48990aa695e548211adbbf8765e4ce909e0adbd8fd5"
+    },
+    "B01": {
+      "path": "results/E-0102/scratch/b01/weights.pt",
+      "weight": "d8418d8b86ae99a18c98f7d76f88e7e32dd40c627a3bfa24988a141779272d1b",
+      "parent": "B00",
+      "conv_digest": "cc712491779b7d3075749be9dfc5d7f7df04bf156eff5306e0c5aa8ccc024bd3",
+      "changes": {
+        "layers.0.weight": 1143,
+        "layers.0.bias": 16,
+        "layers.1.weight": 3451,
+        "layers.1.bias": 24,
+        "layers.2.weight": 6770,
+        "layers.2.bias": 32,
+        "head.0.weight": 74145,
+        "head.0.bias": 127,
+        "head.2.weight": 1016,
+        "head.2.bias": 8
+      },
+      "conv_backward_exposure": true,
+      "updates": 1784,
+      "seed": 101002
+    },
+    "B02": {
+      "path": "results/E-0102/scratch/b02/weights.pt",
+      "weight": "f5cc236613bf50be71cac3dab1fee1ef758511d80729b1fb2e428a638797d5bd",
+      "parent": "B01",
+      "conv_digest": "d6f5c3b3777adec4662d1dd3f8c0367c1bffe801cdcfb0f62543d3328bab4e47",
+      "changes": {
+        "layers.0.weight": 1144,
+        "layers.0.bias": 16,
+        "layers.1.weight": 3448,
+        "layers.1.bias": 24,
+        "layers.2.weight": 6762,
+        "layers.2.bias": 32,
+        "head.0.weight": 63792,
+        "head.0.bias": 121,
+        "head.2.weight": 968,
+        "head.2.bias": 8
+      },
+      "conv_backward_exposure": true,
+      "updates": 4450,
+      "seed": 101003
+    },
+    "B03": {
+      "path": "results/E-0102/scratch/b03/weights.pt",
+      "weight": "45ad55711acfb9f22a56d4fef82852c0886aaba4329ecd7774d4a8eaad88b361",
+      "parent": "B02",
+      "conv_digest": "9a8226342590199b23004f3bcce94b74962134c02a9e88d51fc869e050b2a0a6",
+      "changes": {
+        "layers.0.weight": 1152,
+        "layers.0.bias": 16,
+        "layers.1.weight": 3430,
+        "layers.1.bias": 24,
+        "layers.2.weight": 6688,
+        "layers.2.bias": 32,
+        "head.0.weight": 51333,
+        "head.0.bias": 105,
+        "head.2.weight": 840,
+        "head.2.bias": 8
+      },
+      "conv_backward_exposure": true,
+      "updates": 9014,
+      "seed": 101004
+    },
+    "B04": {
+      "path": "results/E-0102/scratch/b04/weights.pt",
+      "weight": "be8828f288d7e2681d009f163ad44adf4af63709115243e46eb2754f2e0ac805",
+      "parent": "B03",
+      "conv_digest": "8659d9bc95663055f6f4a80ae8af814d8e5db014cf7b141d84d3768e3641d63b",
+      "changes": {
+        "layers.0.weight": 1152,
+        "layers.0.bias": 16,
+        "layers.1.weight": 3367,
+        "layers.1.bias": 24,
+        "layers.2.weight": 6625,
+        "layers.2.bias": 32,
+        "head.0.weight": 52552,
+        "head.0.bias": 94,
+        "head.2.weight": 752,
+        "head.2.bias": 8
+      },
+      "conv_backward_exposure": true,
+      "updates": 15722,
+      "seed": 101005
+    },
+    "B05": {
+      "path": "results/E-0102/scratch/b05/weights.pt",
+      "weight": "437c1f7e75ff3a75aa1d5ef96966b1fe8e36991abbf3f3631aea16f01a5ba01f",
+      "parent": "B04",
+      "conv_digest": "a277a1064645bc17dced50f30758da3d849a6e2814e222efa30f2b7dabb9e054",
+      "changes": {
+        "layers.0.weight": 1151,
+        "layers.0.bias": 16,
+        "layers.1.weight": 3403,
+        "layers.1.bias": 24,
+        "layers.2.weight": 6546,
+        "layers.2.bias": 32,
+        "head.0.weight": 55357,
+        "head.0.bias": 98,
+        "head.2.weight": 784,
+        "head.2.bias": 8
+      },
+      "conv_backward_exposure": true,
+      "updates": 16224,
+      "seed": 101006
+    },
+    "B06": {
+      "path": "results/E-0102/scratch/b06/weights.pt",
+      "weight": "78c9a274d9c951c0958adf1a805359190d2a605877cef1e15de04ed149dbe550",
+      "parent": "B05",
+      "conv_digest": "b59dfb51dec97f84377d5dc5b291679e771b98a980e56fa1d90aa27a10165c84",
+      "changes": {
+        "layers.0.weight": 1151,
+        "layers.0.bias": 16,
+        "layers.1.weight": 3334,
+        "layers.1.bias": 24,
+        "layers.2.weight": 6341,
+        "layers.2.bias": 31,
+        "head.0.weight": 57294,
+        "head.0.bias": 109,
+        "head.2.weight": 872,
+        "head.2.bias": 8
+      },
+      "conv_backward_exposure": true,
+      "updates": 2564,
+      "seed": 101971
+    },
+    "B07": {
+      "path": "results/E-0102/scratch/b07/weights.pt",
+      "weight": "05de8f6fae5957a1e5749fd955f74d0781febb3a2f8be4cfa503c952fc014093",
+      "parent": "B06",
+      "conv_digest": "133c42ed309467bd1916013ee947474e01f0ca407ed78914ebfc28665ec94dec",
+      "changes": {
+        "layers.0.weight": 1152,
+        "layers.0.bias": 16,
+        "layers.1.weight": 3401,
+        "layers.1.bias": 24,
+        "layers.2.weight": 6558,
+        "layers.2.bias": 31,
+        "head.0.weight": 63422,
+        "head.0.bias": 114,
+        "head.2.weight": 912,
+        "head.2.bias": 8
+      },
+      "conv_backward_exposure": true,
+      "updates": 5784,
+      "seed": 101972
+    },
+    "B08": {
+      "path": "results/E-0102/scratch/b08/weights.pt",
+      "weight": "edfbb338b524f25d078b2073d2ce9e5e754b51d9532cbc82b61f02a2bd566262",
+      "parent": "B07",
+      "conv_digest": "94c182c5196619579ab69cd7c3be4d0683760f044bd0b8b387fef3d81178744b",
+      "changes": {
+        "layers.0.weight": 1152,
+        "layers.0.bias": 16,
+        "layers.1.weight": 3414,
+        "layers.1.bias": 24,
+        "layers.2.weight": 6773,
+        "layers.2.bias": 32,
+        "head.0.weight": 65002,
+        "head.0.bias": 111,
+        "head.2.weight": 889,
+        "head.2.bias": 8
+      },
+      "conv_backward_exposure": true,
+      "updates": 9244,
+      "seed": 101973
+    },
+    "B09": {
+      "path": "results/E-0102/scratch/b09/weights.pt",
+      "weight": "091f3f727947e2392d04f9b505e9a2aca619f70fd13c49ba57628b37c1b130ad",
+      "parent": "B08",
+      "conv_digest": "1f70de5ee1784788923119e97edab68bc2c14897eda14b7ac54eb33b3f9d5f37",
+      "changes": {
+        "layers.0.weight": 1152,
+        "layers.0.bias": 16,
+        "layers.1.weight": 3406,
+        "layers.1.bias": 24,
+        "layers.2.weight": 6742,
+        "layers.2.bias": 32,
+        "head.0.weight": 67876,
+        "head.0.bias": 120,
+        "head.2.weight": 960,
+        "head.2.bias": 8
+      },
+      "conv_backward_exposure": true,
+      "updates": 7850,
+      "seed": 101974
+    },
+    "B10": {
+      "path": "results/E-0102/scratch/b10/weights.pt",
+      "weight": "9055b79982f6fcf4f068a4831fbbe8de2e3fe6eadb1396e999e6dde32d1c64e5",
+      "parent": "B09",
+      "conv_digest": "3c078cf99bdd0c0f7dc3981c1eaaa7b56e1553fcf60d4c1bd0403eb4201ec443",
+      "changes": {
+        "layers.0.weight": 1152,
+        "layers.0.bias": 16,
+        "layers.1.weight": 3383,
+        "layers.1.bias": 24,
+        "layers.2.weight": 6733,
+        "layers.2.bias": 32,
+        "head.0.weight": 64838,
+        "head.0.bias": 108,
+        "head.2.weight": 864,
+        "head.2.bias": 8
+      },
+      "conv_backward_exposure": true,
+      "updates": 11198,
+      "seed": 101975
+    },
+    "B11": {
+      "path": "results/E-0102/scratch/b11/weights.pt",
+      "weight": "733027b8c873ad566ae4f3aae7a2e57af2110e2437dd056199d0f48cd841b868",
+      "parent": "B10",
+      "conv_digest": "b1d34ce8cabb795261ba953c947a6b93f6315aada9e83b65203899c2129a8b5e",
+      "changes": {
+        "layers.0.weight": 1152,
+        "layers.0.bias": 16,
+        "layers.1.weight": 3434,
+        "layers.1.bias": 24,
+        "layers.2.weight": 6786,
+        "layers.2.bias": 32,
+        "head.0.weight": 67095,
+        "head.0.bias": 112,
+        "head.2.weight": 896,
+        "head.2.bias": 8
+      },
+      "conv_backward_exposure": true,
+      "updates": 14756,
+      "seed": 101976
+    },
+    "B12": {
+      "path": "results/E-0102/scratch/b12/weights.pt",
+      "weight": "0b9bf7b682e3156fea037cc3c31e3bb078f44a4769bd1315373a3a82d7ad3d12",
+      "parent": "B11",
+      "conv_digest": "aa044a06d8ed5642018de5285a3f519c1ff577a86357758c1ec9795ed879630f",
+      "changes": {
+        "layers.0.weight": 1152,
+        "layers.0.bias": 16,
+        "layers.1.weight": 3312,
+        "layers.1.bias": 23,
+        "layers.2.weight": 6624,
+        "layers.2.bias": 32,
+        "head.0.weight": 67429,
+        "head.0.bias": 112,
+        "head.2.weight": 896,
+        "head.2.bias": 8
+      },
+      "conv_backward_exposure": true,
+      "updates": 11602,
+      "seed": 101977
+    },
+    "D25": {
+      "path": "results/E-0103/runs/grpo-g4-grpo-s95002-retry-16-groups/131072/weights.pt",
+      "weight": "202c22b66375579dbbc29aaafed88c64b43e190bfd65131616d93e227e9105c1",
+      "parent": "B12",
+      "conv_digest": "f655b38142dd37eda619a4c2a4c1a03a3a9bd8c2175f05b6c43f3e1dc86f84e3",
+      "changes": {
+        "layers.0.weight": 1152,
+        "layers.0.bias": 16,
+        "layers.1.weight": 3374,
+        "layers.1.bias": 24,
+        "layers.2.weight": 6734,
+        "layers.2.bias": 32,
+        "head.0.weight": 66965,
+        "head.0.bias": 111,
+        "head.2.weight": 888,
+        "head.2.bias": 8
+      },
+      "conv_backward_exposure": true,
+      "phase": 14,
+      "driver": "pooled_groups.py",
+      "config": "c4d77a4697a6750851fa18fc2b1467150929493bccd44d384d83acdd519badc1",
+      "dev": {
+        "success": 25,
+        "steps": 4518,
+        "tape": "56b7aee894016d3a5f8f8977b9b841803f094d787858bfce9b5efd13dc83e064"
+      },
+      "budgets": [
+        {
+          "budget": 65536,
+          "dev": 16,
+          "weight": "1db10aef2a536a5f7af9b8f6275f6d37f0e2de827a2d315e2b3b7818a3d5702f",
+          "commands": 85847
+        },
+        {
+          "budget": 131072,
+          "dev": 25,
+          "weight": "202c22b66375579dbbc29aaafed88c64b43e190bfd65131616d93e227e9105c1",
+          "commands": 131181
+        }
+      ],
+      "updates": 1592,
+      "commands": 131181,
+      "latest_commands": 524354
+    },
+    "W28": {
+      "path": "results/E-0103/elite-initialization/models/warm/8192/weights.pt",
+      "weight": "27a20a50ce133c152ec90d9425a4408e74c4fda3a6f4e737eb97dd6f80066b9a",
+      "parent": "D25",
+      "conv_digest": "ea0f94751c9fa718d7674ecfeffe6e49b94e5f495ed4c76949fd1526cab02874",
+      "changes": {
+        "layers.0.weight": 1152,
+        "layers.0.bias": 16,
+        "layers.1.weight": 3398,
+        "layers.1.bias": 24,
+        "layers.2.weight": 6781,
+        "layers.2.bias": 32,
+        "head.0.weight": 70057,
+        "head.0.bias": 117,
+        "head.2.weight": 936,
+        "head.2.bias": 8
+      },
+      "conv_backward_exposure": true,
+      "phase": 21,
+      "driver": "elite_initializer.py",
+      "config": "c2d0b8f7b308419400ce2a59aaa1a902287158618a415d8f68bc3136bcdec0ca",
+      "dev": {
+        "success": 28,
+        "steps": 7791,
+        "tape": "cee0c0c8d8643298da0fd97dd90b918737895a219a98556117b3a20a509a422b"
+      },
+      "trainer": "revision/archived_code",
+      "budget": 8192
+    },
+    "R28": {
+      "path": "results/E-0103/runs/grpo-g4-elite-warm-s95002-elite-transfer/65536/weights.pt",
+      "weight": "8cf83f382bd227cb4142423e3f3c76bf3d12b3f7b77b3944fa120e39e365b0a7",
+      "parent": "W28",
+      "conv_digest": "21d5068420378b9e673c233e679119f7005db1b3a3d18ab23064586afb981e0d",
+      "changes": {
+        "layers.0.weight": 1152,
+        "layers.0.bias": 16,
+        "layers.1.weight": 3312,
+        "layers.1.bias": 23,
+        "layers.2.weight": 6624,
+        "layers.2.bias": 32,
+        "head.0.weight": 67322,
+        "head.0.bias": 111,
+        "head.2.weight": 888,
+        "head.2.bias": 8
+      },
+      "conv_backward_exposure": true,
+      "phase": 21,
+      "driver": "elite_initializer.py",
+      "config": "6ce4c785c5b10194c9314b0354f3fa3d2424d9b363b385103fae28c03aa87968",
+      "dev": {
+        "success": 28,
+        "steps": 4600,
+        "tape": "c1a8493615ce6ff350ce4da869f5118c41b59c0048a342eb58228f1f84b9b2cb"
+      },
+      "budgets": [
+        {
+          "budget": 16384,
+          "dev": 24,
+          "weight": "916aa608237cef6ac2c5ab3e2932d76b1c50ae27e3ff4c2e29c523fcf9c127be",
+          "commands": 16513
+        },
+        {
+          "budget": 65536,
+          "dev": 28,
+          "weight": "8cf83f382bd227cb4142423e3f3c76bf3d12b3f7b77b3944fa120e39e365b0a7",
+          "commands": 70735
+        }
+      ],
+      "updates": 826,
+      "commands": 70735,
+      "latest_commands": 131160
+    },
+    "A26": {
+      "path": "results/E-0103/achieved-elite/achieved-more/models/warm/24576/weights.pt",
+      "weight": "0e49344ee580d2fb3bac0e97addcc79e03f4b6dd92eadbd54412700bc5df386b",
+      "parent": "W28",
+      "conv_digest": "4fcc6755340a85f67ca7eb2a0224fb66c368125c83560e75c880a46078db6ebd",
+      "changes": {
+        "layers.0.weight": 1152,
+        "layers.0.bias": 16,
+        "layers.1.weight": 3393,
+        "layers.1.bias": 24,
+        "layers.2.weight": 6797,
+        "layers.2.bias": 32,
+        "head.0.weight": 69388,
+        "head.0.bias": 115,
+        "head.2.weight": 920,
+        "head.2.bias": 8
+      },
+      "conv_backward_exposure": true,
+      "phase": 24,
+      "driver": "achieved_elite.py",
+      "config": "0e81517e4d5aea098472b0e494d54f4c79df0f466fbbb0f4e7e47da03354eae8",
+      "dev": {
+        "success": 26,
+        "steps": 12453,
+        "tape": "c35a4c907829a49b4ef0a8f58e1a711f6f2866dfd543e10e30c4d3fac49a8380"
+      },
+      "trainer": "registered",
+      "budget": 24576
+    },
+    "R34": {
+      "path": "results/E-0103/runs/grpo-g4-own-achieved-more-s95002-achieved-elite-transfer/65536/weights.pt",
+      "weight": "ef553989adad6bc49eab7bdd51a97afaa8a98441559c5373a734d5df33ffac3a",
+      "parent": "A26",
+      "conv_digest": "c0889a09419a7108df72dd59401c18132f2ac1934a367ad1de4f1967e8de283a",
+      "changes": {
+        "layers.0.weight": 1152,
+        "layers.0.bias": 16,
+        "layers.1.weight": 3312,
+        "layers.1.bias": 23,
+        "layers.2.weight": 6624,
+        "layers.2.bias": 32,
+        "head.0.weight": 68442,
+        "head.0.bias": 113,
+        "head.2.weight": 904,
+        "head.2.bias": 8
+      },
+      "conv_backward_exposure": true,
+      "phase": 24,
+      "driver": "achieved_elite.py",
+      "config": "bb0d4a681153d802bb3efbb433f49d97ccee3cd60317b2e2d34eb6d1031cb929",
+      "dev": {
+        "success": 34,
+        "steps": 8082,
+        "tape": "b1d6343f83c810b7ad43af3f7404df576bd468f8d5598a6c897c06994b6234a5"
+      },
+      "budgets": [
+        {
+          "budget": 4096,
+          "dev": 29,
+          "weight": "c379c9428963e8fd9fa4fb0c7a8add57a39b57c1c9afd73365b6361dc948ea3c",
+          "commands": 4290
+        },
+        {
+          "budget": 16384,
+          "dev": 29,
+          "weight": "416939b3d2076c137afab2e32b519b0087cf63efcb1df0d8fd39bfd3886429f6",
+          "commands": 16668
+        },
+        {
+          "budget": 65536,
+          "dev": 34,
+          "weight": "ef553989adad6bc49eab7bdd51a97afaa8a98441559c5373a734d5df33ffac3a",
+          "commands": 65550
+        }
+      ],
+      "updates": 892,
+      "commands": 65550,
+      "latest_commands": 524355
+    },
+    "H29": {
+      "path": "results/E-0103/paired-policy-student/hard/models/warm/2048/weights.pt",
+      "weight": "3ed0063c59429a410acec05eece5d9f24b44e634d614ac8221c6c321162f1691",
+      "parent": "R34",
+      "conv_digest": "6ed7398e3940579233faef27d41711a8a753f737c0e1b0f7348a943997592d3d",
+      "changes": {
+        "layers.0.weight": 1152,
+        "layers.0.bias": 16,
+        "layers.1.weight": 3312,
+        "layers.1.bias": 23,
+        "layers.2.weight": 6624,
+        "layers.2.bias": 32,
+        "head.0.weight": 67373,
+        "head.0.bias": 111,
+        "head.2.weight": 888,
+        "head.2.bias": 8
+      },
+      "conv_backward_exposure": true,
+      "phase": 27,
+      "driver": "paired_policy_student.py",
+      "config": "d8b030118d1b39b53a2b662ecef7b37d5dc49a9c41316e1a3cf2aecfcff936ba",
+      "dev": {
+        "success": 29,
+        "steps": 8072,
+        "tape": "6dcf77ba16f74d2baa785ad3f99e2fe3b068ce9544840e2d82b90083eda09690"
+      },
+      "trainer": "registered",
+      "budget": 2048
+    },
+    "H33": {
+      "path": "results/E-0103/runs/grpo-g4-suffix-policy-hard-s95002-elite-transfer/4096/weights.pt",
+      "weight": "3dbe88f31cc512cb38f5da7ccb2872481c4ebdaf096a02cdbcd94420aa6085e2",
+      "parent": "H29",
+      "conv_digest": "52b274b28e5b7dc019d7660b699fdf95871bfc5a6af9d8ef0c1ef9d0ce5fbb9a",
+      "changes": {
+        "layers.0.weight": 1152,
+        "layers.0.bias": 16,
+        "layers.1.weight": 3312,
+        "layers.1.bias": 23,
+        "layers.2.weight": 6624,
+        "layers.2.bias": 32,
+        "head.0.weight": 66984,
+        "head.0.bias": 111,
+        "head.2.weight": 888,
+        "head.2.bias": 8
+      },
+      "conv_backward_exposure": true,
+      "phase": 27,
+      "driver": "paired_policy_student.py",
+      "config": "ad01c74d4ce7db8563ba18cd8f7879b4784c253159f6e65ccf43f8ef1f26ee76",
+      "dev": {
+        "success": 33,
+        "steps": 4701,
+        "tape": "5fcb107b6db9100507e2fd4b71e28cb121a1659b20cbcbed2c30341fea918646"
+      },
+      "budgets": [
+        {
+          "budget": 4096,
+          "dev": 33,
+          "weight": "3dbe88f31cc512cb38f5da7ccb2872481c4ebdaf096a02cdbcd94420aa6085e2",
+          "commands": 4260
+        }
+      ],
+      "updates": 116,
+      "commands": 4260,
+      "latest_commands": 131198
+    },
+    "X23": {
+      "path": "results/E-0103/achieved-goal-diversity/all-extra/models/warm/16384/weights.pt",
+      "weight": "5d137a6f7af1dab795a98bdd8430ea78d689854021fb7691016da2dca4fd5af2",
+      "parent": "W28",
+      "conv_digest": "db7d7a8027e882b53f61c49de3791bd7309a31f6ae2d58f1403a2a4591c34e7b",
+      "changes": {
+        "layers.0.weight": 1152,
+        "layers.0.bias": 16,
+        "layers.1.weight": 3382,
+        "layers.1.bias": 24,
+        "layers.2.weight": 6779,
+        "layers.2.bias": 32,
+        "head.0.weight": 68957,
+        "head.0.bias": 114,
+        "head.2.weight": 912,
+        "head.2.bias": 8
+      },
+      "conv_backward_exposure": true,
+      "phase": 29,
+      "driver": "achieved_diversity_training.py",
+      "config": "802b0f6af3397e182aece1b7b4adfe0219f43b8441b0e85b3d6bc6628c35f14d",
+      "dev": {
+        "success": 23,
+        "steps": 4566,
+        "tape": "a3a8d468395f3997ea5f24159b2e76ddf324b73015fed3eff34b47b5c85e2e77"
+      },
+      "trainer": "registered",
+      "budget": 16384
+    },
+    "X32": {
+      "path": "results/E-0103/runs/grpo-g4-goal-count-all-extra-s95002-elite-transfer/65536/weights.pt",
+      "weight": "dd6a04f3f3bbb3391fdc361b84ed7b33af6751aefb41aca9075b3d604f375d9c",
+      "parent": "X23",
+      "conv_digest": "ca4b5ce48ed00477ba4caa0f235127bffeffb94aec89bcad5555ca7646896cf5",
+      "changes": {
+        "layers.0.weight": 1152,
+        "layers.0.bias": 16,
+        "layers.1.weight": 3312,
+        "layers.1.bias": 23,
+        "layers.2.weight": 6624,
+        "layers.2.bias": 32,
+        "head.0.weight": 67870,
+        "head.0.bias": 112,
+        "head.2.weight": 896,
+        "head.2.bias": 8
+      },
+      "conv_backward_exposure": true,
+      "phase": 29,
+      "driver": "achieved_diversity_training.py",
+      "config": "ef9c1d5d8145746c052f67889882765925a403782375ab4ea01a603e02bf31ae",
+      "dev": {
+        "success": 32,
+        "steps": 4986,
+        "tape": "78ef2af37272502057d9470612866ef3801214dcf4c161f1d6aa1829cc542e22"
+      },
+      "budgets": [
+        {
+          "budget": 4096,
+          "dev": 29,
+          "weight": "1c5ff15ba4d188cb133f3353072d80eebbfdd3002331c8575b8a89d9920ca6cc",
+          "commands": 4155
+        },
+        {
+          "budget": 16384,
+          "dev": 27,
+          "weight": "3b33d201922fc45c99eb6c06c09d27f1944a9561aec6b5d33f5c8e25ff98c707",
+          "commands": 16454
+        },
+        {
+          "budget": 65536,
+          "dev": 32,
+          "weight": "dd6a04f3f3bbb3391fdc361b84ed7b33af6751aefb41aca9075b3d604f375d9c",
+          "commands": 65598
+        }
+      ],
+      "updates": 1002,
+      "commands": 65598,
+      "latest_commands": 143515
+    },
+    "S37": {
+      "path": "results/E-0103/paired-orientation-student/models/warm/128/weights.pt",
+      "weight": "462eeceab9f60dbbdfc703e9108a7c7e55f676aef6730bcd3d0fbf375963bf05",
+      "parent": "R34",
+      "conv_digest": "e72ea30cd15827b81fd70b93e0dc7e28004b58730b6a3a0c4fcbc8ff8bae0890",
+      "changes": {
+        "layers.0.weight": 1152,
+        "layers.0.bias": 16,
+        "layers.1.weight": 3312,
+        "layers.1.bias": 23,
+        "layers.2.weight": 6624,
+        "layers.2.bias": 32,
+        "head.0.weight": 67285,
+        "head.0.bias": 111,
+        "head.2.weight": 888,
+        "head.2.bias": 8
+      },
+      "conv_backward_exposure": true,
+      "phase": 30,
+      "driver": "paired_orientation_student.py",
+      "config": "e9f3733caa29991b2ec646d1b5e504647c1cbecb4c58f997de0bae704781e0eb",
+      "dev": {
+        "success": 37,
+        "steps": 5373,
+        "tape": "6e49b01a80d9c568c2356163e01490df4102ddbffb70af61368abab1db80440f"
+      },
+      "trainer": "registered",
+      "budget": 128
+    },
+    "S38": {
+      "path": "results/E-0103/side-passage-student/prior/models/warm/2048/weights.pt",
+      "weight": "740149c9a5de8a6ea3e34fbe9403f3724324c5fda981866391401f83badeeae3",
+      "parent": "S37",
+      "conv_digest": "85acd694dfb3c795823cf44194576428a9649d22a4cb8a4f28a86255fceadba0",
+      "changes": {
+        "layers.0.weight": 1152,
+        "layers.0.bias": 16,
+        "layers.1.weight": 3364,
+        "layers.1.bias": 24,
+        "layers.2.weight": 6739,
+        "layers.2.bias": 32,
+        "head.0.weight": 68500,
+        "head.0.bias": 113,
+        "head.2.weight": 904,
+        "head.2.bias": 8
+      },
+      "conv_backward_exposure": true,
+      "phase": 41,
+      "driver": "side_passage_student.py",
+      "config": "d475ac8f18c2500889a656462ee2652d7cae994c81624578f42d7192f1267bf4",
+      "dev": {
+        "success": 38,
+        "steps": 4920,
+        "tape": "ddc86642c2674c91107a0ad206e7aaf6abd433c0212cb6d35078be6d6bf74b7c"
+      },
+      "trainer": "registered",
+      "budget": 2048
+    },
+    "R39": {
+      "path": "results/E-0103/runs/grpo-g4-side-choice-prior-2048-s95002-elite-transfer/4096/weights.pt",
+      "weight": "3cd2f707d9e2cc31b965d483bdf2a35c4bff8f82375db105cea161d4f9524e43",
+      "parent": "S38",
+      "conv_digest": "6f75c72f6dcf6f7dcf63acd780e702711a3f79c7639f6f926d97e6fa84586f7d",
+      "changes": {
+        "layers.0.weight": 1152,
+        "layers.0.bias": 16,
+        "layers.1.weight": 3312,
+        "layers.1.bias": 23,
+        "layers.2.weight": 6624,
+        "layers.2.bias": 32,
+        "head.0.weight": 67665,
+        "head.0.bias": 112,
+        "head.2.weight": 896,
+        "head.2.bias": 8
+      },
+      "conv_backward_exposure": true,
+      "phase": 41,
+      "driver": "side_passage_student.py",
+      "config": "bab4236036017c5911c0e186ef443d4525659fc8e2b7771f01509ad32bdb9ad2",
+      "dev": {
+        "success": 39,
+        "steps": 4853,
+        "tape": "cf3cdbd205f141d93107dd8da9c495e42128f1be12c93a29c4577c748200e5de"
+      },
+      "budgets": [
+        {
+          "budget": 4096,
+          "dev": 39,
+          "weight": "3cd2f707d9e2cc31b965d483bdf2a35c4bff8f82375db105cea161d4f9524e43",
+          "commands": 4353
+        }
+      ],
+      "updates": 116,
+      "commands": 4353,
+      "latest_commands": 131094
+    },
+    "L38": {
+      "path": "results/E-0103/leaf-departures/n16/models/warm/2048/weights.pt",
+      "weight": "ce4fa046fef97a3b8b7eb75dcefe8e6111103a109628710ac6d0ae4d03913994",
+      "parent": "R39",
+      "conv_digest": "5cac0c946e9e60aaaa820137b61c20245c66b371fb8d49bf7dff8025e9f5851a",
+      "changes": {
+        "layers.0.weight": 1152,
+        "layers.0.bias": 16,
+        "layers.1.weight": 3375,
+        "layers.1.bias": 24,
+        "layers.2.weight": 6756,
+        "layers.2.bias": 32,
+        "head.0.weight": 68462,
+        "head.0.bias": 113,
+        "head.2.weight": 899,
+        "head.2.bias": 8
+      },
+      "conv_backward_exposure": true,
+      "phase": 82,
+      "driver": "service_leaf_training.py",
+      "config": "c6ace58f3e5eb7ff733c2288baf472a2fc78db521d59331954a0688519ebf3f0",
+      "dev": {
+        "success": 38,
+        "steps": 5535,
+        "tape": "93c383f136be344e9a29840e12b24c496bdb947906053118fab9119486bd6342"
+      },
+      "trainer": "registered",
+      "budget": 2048
+    },
+    "R40": {
+      "path": "results/E-0103/runs/grpo-g4-leaves-prep-top-s95002-elite-transfer/16384/weights.pt",
+      "weight": "073d1bfaf5b4eb79e6579eff9d249ef2a6e08753b91d6a22336b9b362f4673b1",
+      "parent": "L38",
+      "conv_digest": "45fc0468ae24984b1d7452b145ad7c5e18a8cf31884d943e0c4bc8601b027261",
+      "changes": {
+        "layers.0.weight": 1152,
+        "layers.0.bias": 16,
+        "layers.1.weight": 3334,
+        "layers.1.bias": 24,
+        "layers.2.weight": 6697,
+        "layers.2.bias": 32,
+        "head.0.weight": 67919,
+        "head.0.bias": 112,
+        "head.2.weight": 896,
+        "head.2.bias": 8
+      },
+      "conv_backward_exposure": true,
+      "phase": 82,
+      "driver": "service_leaf_training.py",
+      "config": "ba470070db7c53aa2170b350564032115b65b157d9647783bfbd221e87601946",
+      "dev": {
+        "success": 40,
+        "steps": 10732,
+        "tape": "390bb3f09da3a861c54e0a965ecd7dbc33ed4f85133ec3a2f0a3d59796c968ed"
+      },
+      "budgets": [
+        {
+          "budget": 1024,
+          "dev": 37,
+          "weight": "c5aaabf416f6fe072ccc701c344d110ef3f0889d2139a1df5d3879d452548708",
+          "commands": 1233
+        },
+        {
+          "budget": 4096,
+          "dev": 38,
+          "weight": "1be267cfa83e00f766b228613a6290f2fd0c9907e11019c4d8c662d31d68e197",
+          "commands": 4123
+        },
+        {
+          "budget": 16384,
+          "dev": 40,
+          "weight": "073d1bfaf5b4eb79e6579eff9d249ef2a6e08753b91d6a22336b9b362f4673b1",
+          "commands": 16417
+        }
+      ],
+      "updates": 300,
+      "commands": 16417,
+      "latest_commands": 16417
+    },
+    "D43": {
+      "path": "results/E-0103/diagonal-restricted/long/four/8192/weights.pt",
+      "weight": "161c102c74c5a9c01720db887edf9a8d7f7323f36f754ba79849e6f17a21c2fa",
+      "parent": "R40",
+      "conv_digest": "45fc0468ae24984b1d7452b145ad7c5e18a8cf31884d943e0c4bc8601b027261",
+      "changes": {
+        "head.2.weight": 448,
+        "head.2.bias": 4
+      },
+      "conv_backward_exposure": false,
+      "phase": 88,
+      "driver": "diagonal_restricted.py",
+      "config": "d1183173540a06a61333ab7be20a4284147393cd64ef4a7649f05c60425fa790",
+      "dev": {
+        "success": 43,
+        "steps": 10757,
+        "tape": "74f45bc05ba3d357dfb46f057cc1ab982ee6ddfa1b006fbe2164619665b785a8"
+      },
+      "trainer": "registered",
+      "budget": 8192
+    },
+    "R43": {
+      "path": "results/E-0103/runs/grpo-g4-diagrl-long-four-s95002-elite-transfer/4096/weights.pt",
+      "weight": "33db405ee7331d79f9a69600421a4e214bb2e6c26a108a491506d8c6a0ad812d",
+      "parent": "D43",
+      "conv_digest": "45fc0468ae24984b1d7452b145ad7c5e18a8cf31884d943e0c4bc8601b027261",
+      "changes": {
+        "head.2.weight": 448,
+        "head.2.bias": 4
+      },
+      "conv_backward_exposure": false,
+      "phase": 88,
+      "driver": "diagonal_restricted.py",
+      "config": "4b052eb24e5e68f30fe3610d4aa4921fbb8ad6d59e470077d5818a4dda1e3c4f",
+      "dev": {
+        "success": 43,
+        "steps": 10757,
+        "tape": "ca90f448383d0c5ca1cbb8ff4c6f2445ff85d8e6421bec2c03dfe9435d28ab61"
+      },
+      "budgets": [
+        {
+          "budget": 1024,
+          "dev": 42,
+          "weight": "f72b46a414ffc02d5276538f8106b826d747b0bfb3a7f374dfc18526ae7ab1d6",
+          "commands": 1208
+        },
+        {
+          "budget": 4096,
+          "dev": 43,
+          "weight": "33db405ee7331d79f9a69600421a4e214bb2e6c26a108a491506d8c6a0ad812d",
+          "commands": 4302
+        }
+      ],
+      "updates": 104,
+      "commands": 4302,
+      "latest_commands": 16385
+    },
+    "W44": {
+      "path": "results/E-0103/window-training/first/models/warm/128/weights.pt",
+      "weight": "eebed2ebc7c8eaaf6dc06163f8e8b2280158d8b677daf816a25395efc2a1fdf1",
+      "parent": "R43",
+      "conv_digest": "45fc0468ae24984b1d7452b145ad7c5e18a8cf31884d943e0c4bc8601b027261",
+      "changes": {
+        "head.0.weight": 2016
+      },
+      "conv_backward_exposure": false,
+      "phase": 91,
+      "driver": "service_window_training.py",
+      "config": "3c6f46d3294ad7e04579cc4003ca52ae4005f10da8cb17e71b4991d2dc3da6a3",
+      "dev": {
+        "success": 44,
+        "steps": 10766,
+        "tape": "f8e9b16ba2a6c2d5a0ac9b17cf314b2335107917190ff17f21acb950d2b1e8de"
+      },
+      "trainer": "revision/code",
+      "budget": 128
+    },
+    "R44": {
+      "path": "results/E-0103/runs/grpo-g4-window-first-128-s95002-elite-transfer/1024/weights.pt",
+      "weight": "26ab308d33f9612b356afaf5662b8b27a4efc6a30c3b77eb0f2d3bb16130e0c8",
+      "parent": "W44",
+      "conv_digest": "45fc0468ae24984b1d7452b145ad7c5e18a8cf31884d943e0c4bc8601b027261",
+      "changes": {
+        "head.0.weight": 1967
+      },
+      "conv_backward_exposure": false,
+      "phase": 91,
+      "driver": "service_window_training.py",
+      "config": "e907219a72e68a9b29661d89a3025ca2d2ecbb325d9091a69464525af2927483",
+      "dev": {
+        "success": 44,
+        "steps": 10766,
+        "tape": "f8e9b16ba2a6c2d5a0ac9b17cf314b2335107917190ff17f21acb950d2b1e8de"
+      },
+      "budgets": [
+        {
+          "budget": 1024,
+          "dev": 44,
+          "weight": "26ab308d33f9612b356afaf5662b8b27a4efc6a30c3b77eb0f2d3bb16130e0c8",
+          "commands": 1208
+        }
+      ],
+      "updates": 34,
+      "commands": 1208,
+      "latest_commands": 4271
+    },
+    "W45": {
+      "path": "results/E-0103/margin44-training/walls-first/models/warm/128/weights.pt",
+      "weight": "62665009b62f49c1959e71b706ea18d8a50feb1e52c07ba4b6c1d1fc055b2b87",
+      "parent": "R44",
+      "conv_digest": "45fc0468ae24984b1d7452b145ad7c5e18a8cf31884d943e0c4bc8601b027261",
+      "changes": {
+        "head.0.weight": 894
+      },
+      "conv_backward_exposure": false,
+      "phase": 96,
+      "driver": "service_margin_training.py",
+      "config": "36d1ba8484c8eb01d15b2b666ebd13531c799b78e4d50a9747894e25732c77b5",
+      "dev": {
+        "success": 45,
+        "steps": 10713,
+        "tape": "42425db0c7cadc880696b56fdb00fd81951df2c5aef58e8ff768127fa8920902"
+      },
+      "trainer": "revision/archived_code",
+      "budget": 128
+    },
+    "R45": {
+      "path": "results/E-0103/runs/grpo-g4-wall45-wall-first-s95007-elite-transfer/1024/weights.pt",
+      "weight": "aa92ca7d5920b02710a52f777de62aecfdb73daf022d0ab989ea192812a3a71c",
+      "parent": "W45",
+      "conv_digest": "45fc0468ae24984b1d7452b145ad7c5e18a8cf31884d943e0c4bc8601b027261",
+      "changes": {
+        "head.0.weight": 893
+      },
+      "conv_backward_exposure": false,
+      "phase": 99,
+      "driver": "service_wall45_transfer.py",
+      "config": "65c96eaee6917bfa093b28cb7e26e487688c95a0eed8d8f6906b2e881149b09c",
+      "dev": {
+        "success": 45,
+        "steps": 10713,
+        "tape": "b17831e50f30081f92dd91245b8ed9e467550fd182fcf208f7019b5abf4397cc"
+      },
+      "budgets": [
+        {
+          "budget": 1024,
+          "dev": 45,
+          "weight": "aa92ca7d5920b02710a52f777de62aecfdb73daf022d0ab989ea192812a3a71c",
+          "commands": 1227
+        }
+      ],
+      "updates": 34,
+      "commands": 1227,
+      "latest_commands": 4376
+    },
+    "T46": {
+      "path": "results/E-0103/turn-start45/rotate/512/weights.pt",
+      "weight": "92cca601b93e45b2cca352d8f405d7e4dd701298e4f9bb966a094a5f43063e6d",
+      "parent": "R45",
+      "conv_digest": "45fc0468ae24984b1d7452b145ad7c5e18a8cf31884d943e0c4bc8601b027261",
+      "changes": {
+        "head.0.weight": 10032,
+        "head.0.bias": 16,
+        "head.2.weight": 128
+      },
+      "conv_backward_exposure": false,
+      "phase": 104,
+      "driver": "service_turn_start_train.py",
+      "config": "db36491ca110f1c7fcc3f842b12bc6159a15accde0611cb28b712138212facba",
+      "dev": {
+        "success": 46,
+        "steps": 10700,
+        "tape": "1d9f8e2df2983906f789bbe1d069999978da1cb347bd62e861fbc969fc2dc6f7"
+      },
+      "trainer": "revision/archived_code",
+      "budget": 512
+    },
+    "R46": {
+      "path": "results/E-0103/runs/grpo-g4-turnstart45-rotate-512-s95002-elite-transfer/1024/weights.pt",
+      "weight": "8b0307dfcf255c5c0a18f1b66ace2ed2ea6184babcd6b6d934d760a0dcf24d05",
+      "parent": "T46",
+      "conv_digest": "45fc0468ae24984b1d7452b145ad7c5e18a8cf31884d943e0c4bc8601b027261",
+      "changes": {
+        "head.0.weight": 9045,
+        "head.0.bias": 16,
+        "head.2.weight": 128
+      },
+      "conv_backward_exposure": false,
+      "phase": 104,
+      "driver": "service_turn_start_train.py",
+      "config": "11d30e6bf62b801230467fcfaf95d73c063f807b17a8d56db55fa5a4a458c9d1",
+      "dev": {
+        "success": 46,
+        "steps": 10700,
+        "tape": "51ba34beaad7e55b698d83678a8ca6ae38f06bc6680adea2dd216bf4e8f67f86"
+      },
+      "budgets": [
+        {
+          "budget": 1024,
+          "dev": 46,
+          "weight": "8b0307dfcf255c5c0a18f1b66ace2ed2ea6184babcd6b6d934d760a0dcf24d05",
+          "commands": 1256
+        }
+      ],
+      "updates": 30,
+      "commands": 1256,
+      "latest_commands": 4136
+    },
+    "A47": {
+      "path": "results/E-0103/azimuth46/window/16/weights.pt",
+      "weight": "bb3e129e50648bdf2815864bd037577d6d866e0e0232a81c39bad75b599e9d0f",
+      "parent": "R46",
+      "conv_digest": "45fc0468ae24984b1d7452b145ad7c5e18a8cf31884d943e0c4bc8601b027261",
+      "changes": {
+        "head.0.weight": 2688
+      },
+      "conv_backward_exposure": false,
+      "phase": 133,
+      "driver": "service_azimuth46.py",
+      "config": "58f7ad660a0b0650684b1da8ff3c525505af0d43dd1619c7cf5cbbd5eed5f903",
+      "dev": {
+        "success": 47,
+        "steps": 7627,
+        "tape": "56eb8dd79a453c4d7d8e4be7960612f68e3dca8f51e4df5434f1566db071aaff"
+      },
+      "trainer": "revision/archived_code",
+      "budget": 16
+    },
+    "R47": {
+      "path": "results/E-0103/runs/grpo-g4-azimuth46-window-16-s95002-elite-transfer/1024/weights.pt",
+      "weight": "01cbf267c5f780c02be9b41cc1930a5d2b8f642177b44684d464d594d0ec4519",
+      "parent": "A47",
+      "conv_digest": "45fc0468ae24984b1d7452b145ad7c5e18a8cf31884d943e0c4bc8601b027261",
+      "changes": {
+        "head.0.weight": 4068
+      },
+      "conv_backward_exposure": false,
+      "phase": 133,
+      "driver": "service_azimuth46.py",
+      "config": "df9aff700bc27bc3399b57c0e195bbad8de0f2795181e8e990421a9e16e9b6e6",
+      "dev": {
+        "success": 47,
+        "steps": 7627,
+        "tape": "56eb8dd79a453c4d7d8e4be7960612f68e3dca8f51e4df5434f1566db071aaff"
+      },
+      "budgets": [
+        {
+          "budget": 1024,
+          "dev": 47,
+          "weight": "01cbf267c5f780c02be9b41cc1930a5d2b8f642177b44684d464d594d0ec4519",
+          "commands": 1191
+        }
+      ],
+      "updates": 34,
+      "commands": 1191,
+      "latest_commands": 4116
+    },
+    "S47": {
+      "path": "results/E-0103/sweep47/rescuet040/64/weights.pt",
+      "weight": "5fc9fb6765b8fa301737567582f896e3b40615e47c035736dd8c7ca24faaabe6",
+      "parent": "R47",
+      "conv_digest": "45fc0468ae24984b1d7452b145ad7c5e18a8cf31884d943e0c4bc8601b027261",
+      "changes": {
+        "head.0.weight": 2688
+      },
+      "conv_backward_exposure": false,
+      "phase": 144,
+      "driver": "service_sweep47.py",
+      "config": "7bce2694f89f63bde93c8646b20214388c95020909fe3d3dcf60a9aec35170a9",
+      "dev": {
+        "success": 47,
+        "steps": 7707,
+        "tape": "fec493dc9326c75f0ac0fdee01023f987681e022bf3db7be24ccf51ee9625749"
+      },
+      "trainer": "registered",
+      "budget": 64
+    },
+    "R48": {
+      "path": "results/E-0103/runs/grpo-g4-sweep47-rescuet040-64-s95002-elite-transfer/1024/weights.pt",
+      "weight": "675533533fe3d67065984198cb710eec233a54bc5b4c4fd2fbaf8c7d6bb55406",
+      "parent": "S47",
+      "conv_digest": "45fc0468ae24984b1d7452b145ad7c5e18a8cf31884d943e0c4bc8601b027261",
+      "changes": {
+        "head.0.weight": 4077
+      },
+      "conv_backward_exposure": false,
+      "phase": 144,
+      "driver": "service_sweep47.py",
+      "config": "d105123a28b0f816974106ead461e7178b566e534774b5e895b5ce660acaf426",
+      "dev": {
+        "success": 48,
+        "steps": 7718,
+        "tape": "81e71b4d7fdf96e76c17aa9b1bac2f34de60816fdd76f02c393a3ab489195217"
+      },
+      "budgets": [
+        {
+          "budget": 1024,
+          "dev": 48,
+          "weight": "675533533fe3d67065984198cb710eec233a54bc5b4c4fd2fbaf8c7d6bb55406",
+          "commands": 1071
+        }
+      ],
+      "updates": 34,
+      "commands": 1071,
+      "latest_commands": 4156
+    },
+    "W48": {
+      "path": "results/E-0103/wake48/all7/0/weights.pt",
+      "weight": "9a51bdc8403d9b3c1d5b3179bb6490f1840b90877ee32f89e844a0832f9995d8",
+      "parent": "R48",
+      "conv_digest": "45fc0468ae24984b1d7452b145ad7c5e18a8cf31884d943e0c4bc8601b027261",
+      "changes": {
+        "head.0.weight": 56
+      },
+      "conv_backward_exposure": false,
+      "phase": 163,
+      "driver": "service_wake48.py",
+      "config": "98c51b3969907fdaf2ae48bd85434e3b0becc1b3e1c268ebd6b0449dcd2e2aa1",
+      "dev": {
+        "success": 48,
+        "steps": 5307,
+        "tape": "c8970f80ee1974b88b5d2ebb6b60b556393bf744e5b1cc616ebf748376f9f27e"
+      },
+      "trainer": "revision/code",
+      "budget": 0
+    },
+    "N49": {
+      "path": "results/E-0103/turntune48/eachnativefull/16/weights.pt",
+      "weight": "7b0f039ce105ab1459f201005f44d48bd0b5da91000d2b710acfcc151a69520d",
+      "parent": "W48",
+      "conv_digest": "45fc0468ae24984b1d7452b145ad7c5e18a8cf31884d943e0c4bc8601b027261",
+      "changes": {
+        "head.0.weight": 54
+      },
+      "conv_backward_exposure": false,
+      "phase": 176,
+      "driver": "service_turntune48.py",
+      "config": "e759ab2ee436ab30fa16f4ecf27003d576061a043df46a7199f12991e39eccab",
+      "dev": {
+        "success": 49,
+        "steps": 5312,
+        "tape": "5cfd8ba12428019181437c346763c50e5ee0d2e785fd3785c62a69cefc08b7fa"
+      },
+      "trainer": "revision/archived_code",
+      "budget": 16
+    },
+    "B49": {
+      "path": "results/E-0103/turntune48/eachbothfull/16/weights.pt",
+      "weight": "f9cbecc70f037a3c1eb165759a53e04f77643c9c19b92911e61f2c2799593855",
+      "parent": "W48",
+      "conv_digest": "45fc0468ae24984b1d7452b145ad7c5e18a8cf31884d943e0c4bc8601b027261",
+      "changes": {
+        "head.0.weight": 54
+      },
+      "conv_backward_exposure": false,
+      "phase": 176,
+      "driver": "service_turntune48.py",
+      "config": "e3f5c506ab275fcb3ba6a3b2459517064462da74d6332083081d535646b076d4",
+      "dev": {
+        "success": 49,
+        "steps": 5326,
+        "tape": "636553f2224444ef9bab951d70369a5dc73fd14a1a7ad7dc251f29e4ff0c62ab"
+      },
+      "trainer": "revision/archived_code",
+      "budget": 16
+    },
+    "RN49": {
+      "path": "results/E-0103/runs/grpo-g4-turntune48-eachnativefull-16-s95002-elite-transfer/1024/weights.pt",
+      "weight": "ec478d3d4923e1b2f0175e7acb3e3595caa14b28f3b238ad127444dea9f7faee",
+      "parent": "N49",
+      "conv_digest": "45fc0468ae24984b1d7452b145ad7c5e18a8cf31884d943e0c4bc8601b027261",
+      "changes": {
+        "head.0.weight": 2328
+      },
+      "conv_backward_exposure": false,
+      "phase": 176,
+      "driver": "service_turntune48.py",
+      "config": "579ea1368f3b642d59e2a412207525871ec1622264e9084e9c983437135e4fc3",
+      "dev": {
+        "success": 49,
+        "steps": 5312,
+        "tape": "5cfd8ba12428019181437c346763c50e5ee0d2e785fd3785c62a69cefc08b7fa"
+      },
+      "budgets": [
+        {
+          "budget": 1024,
+          "dev": 49,
+          "weight": "ec478d3d4923e1b2f0175e7acb3e3595caa14b28f3b238ad127444dea9f7faee",
+          "commands": 1151
+        }
+      ],
+      "updates": 36,
+      "commands": 1151,
+      "latest_commands": 4142
+    },
+    "RB49": {
+      "path": "results/E-0103/runs/grpo-g4-turntune48-eachbothfull-16-s95002-elite-transfer/1024/weights.pt",
+      "weight": "2090bd823575c68f61b91668190396ba1ae5f4280cdc6b42e77d829ea6bc1ab6",
+      "parent": "B49",
+      "conv_digest": "45fc0468ae24984b1d7452b145ad7c5e18a8cf31884d943e0c4bc8601b027261",
+      "changes": {
+        "head.0.weight": 2367
+      },
+      "conv_backward_exposure": false,
+      "phase": 176,
+      "driver": "service_turntune48.py",
+      "config": "9df6f27df14da9a6df5f0d21a192d7e10b85d174947113e8b795dc377d0c1282",
+      "dev": {
+        "success": 49,
+        "steps": 5326,
+        "tape": "636553f2224444ef9bab951d70369a5dc73fd14a1a7ad7dc251f29e4ff0c62ab"
+      },
+      "budgets": [
+        {
+          "budget": 1024,
+          "dev": 49,
+          "weight": "2090bd823575c68f61b91668190396ba1ae5f4280cdc6b42e77d829ea6bc1ab6",
+          "commands": 1230
+        }
+      ],
+      "updates": 36,
+      "commands": 1230,
+      "latest_commands": 4099
+    },
+    "U46": {
+      "path": "results/E-0103/skillorder48/localreverse/128/weights.pt",
+      "weight": "01e1df9a8659bf38841e9d84deb553d8d445ce3e7cc1595004fcf1a3d1ee973d",
+      "parent": "R48",
+      "conv_digest": "45fc0468ae24984b1d7452b145ad7c5e18a8cf31884d943e0c4bc8601b027261",
+      "changes": {
+        "head.0.weight": 7210
+      },
+      "conv_backward_exposure": false,
+      "phase": 181,
+      "driver": "service_skillorder48.py",
+      "config": "48ed4f43951a49cca4bd642cfc80ee8f3d22b521f8774fa34581e4588a617e93",
+      "dev": {
+        "success": 46,
+        "steps": 17662,
+        "tape": "0eceec0f29c777ae94cebf9984d993384a2f34a53dc295dac336c814d7d1e719"
+      },
+      "trainer": "revision/code",
+      "budget": 128
+    },
+    "E50": {
+      "path": "results/E-0103/axisstart49/east128/0/weights.pt",
+      "weight": "3e64f055508d9f2058f8f7957cba575e7364b8e70e018a21cd9826db3e115d90",
+      "parent": "RN49",
+      "conv_digest": "45fc0468ae24984b1d7452b145ad7c5e18a8cf31884d943e0c4bc8601b027261",
+      "changes": {
+        "head.0.weight": 10032,
+        "head.0.bias": 16,
+        "head.2.weight": 128,
+        "head.2.bias": 8
+      },
+      "conv_backward_exposure": false,
+      "phase": 221,
+      "driver": "service_axisstart49.py",
+      "config": "8feb15958dc5012a418787d2947b7ec4649b28c3eb3dfc31018fc16ddc58e980",
+      "dev": {
+        "success": 50,
+        "steps": 9975,
+        "tape": "5465fb6667795402c36aad30c6e235783926e69d27d3c73f07670723e57741e6"
+      },
+      "trainer": "registered",
+      "budget": 0
+    },
+    "D100": {
+      "path": "results/E-0103/drop48/minus100/0/weights.pt",
+      "weight": "e989c51fc0f882194044571cfb27309333ddb3e066353511c5c1cbdbd6421f42",
+      "parent": "R48",
+      "conv_digest": "45fc0468ae24984b1d7452b145ad7c5e18a8cf31884d943e0c4bc8601b027261",
+      "changes": {
+        "head.0.weight": 56
+      },
+      "conv_backward_exposure": false,
+      "phase": 170,
+      "driver": "service_drop48.py",
+      "config": "c1c8addc5411439f2bd392996f927b91fe8ecb80d545746e588247970ba425bb",
+      "dev": {
+        "success": 49,
+        "steps": 5231,
+        "tape": "ab99512974c3352420055dce67a0e9d4667b52532c200bb3a55fe0f5b02742f7"
+      },
+      "trainer": "registered",
+      "budget": 0
+    },
+    "D50": {
+      "path": "results/E-0103/drop48/minus50/0/weights.pt",
+      "weight": "348b98c81ad9da9de1b570f243297d4dd3d9c1c1bf82c6b13244834a4cd501b1",
+      "parent": "R48",
+      "conv_digest": "45fc0468ae24984b1d7452b145ad7c5e18a8cf31884d943e0c4bc8601b027261",
+      "changes": {
+        "head.0.weight": 56
+      },
+      "conv_backward_exposure": false,
+      "phase": 170,
+      "driver": "service_drop48.py",
+      "config": "bcc5ba5de857b313bb63fcf8fab54d60897843bf4e500b7012b99c16d8db1f47",
+      "dev": {
+        "success": 49,
+        "steps": 5309,
+        "tape": "a921a4a7a59604a478594b96d6f96cbe01361b2ee2d3f8e4d55eb56ff042b0ce"
+      },
+      "trainer": "registered",
+      "budget": 0
+    },
+    "RD100": {
+      "path": "results/E-0103/runs/grpo-g4-drop48-minus100-0-s95002-elite-transfer/1024/weights.pt",
+      "weight": "61068b7082826b9b5ba5907ac4bed85ddf26b33810c9f109cc61e765e86312c3",
+      "parent": "D100",
+      "conv_digest": "45fc0468ae24984b1d7452b145ad7c5e18a8cf31884d943e0c4bc8601b027261",
+      "changes": {
+        "head.0.weight": 2216
+      },
+      "conv_backward_exposure": false,
+      "phase": 170,
+      "driver": "service_drop48.py",
+      "config": "32f12b1c10184d6cbcafbcd3a9cdfafcbc4a84de0c91840f32a089c1624a4b3e",
+      "dev": {
+        "success": 49,
+        "steps": 13976,
+        "tape": "a6da2ceb27eded042e412d7202067d5a69a3d76956d5753539b0fd665ad238e2"
+      },
+      "budgets": [
+        {
+          "budget": 1024,
+          "dev": 49,
+          "weight": "61068b7082826b9b5ba5907ac4bed85ddf26b33810c9f109cc61e765e86312c3",
+          "commands": 1231
+        }
+      ],
+      "updates": 34,
+      "commands": 1231,
+      "latest_commands": 4116
+    },
+    "RD50": {
+      "path": "results/E-0103/runs/grpo-g4-drop48-minus50-0-s95002-elite-transfer/1024/weights.pt",
+      "weight": "6e974b03ecdb44e49a15fccf8f699f03c54f0c82e39eb73a918e80a6107b8f34",
+      "parent": "D50",
+      "conv_digest": "45fc0468ae24984b1d7452b145ad7c5e18a8cf31884d943e0c4bc8601b027261",
+      "changes": {
+        "head.0.weight": 2102
+      },
+      "conv_backward_exposure": false,
+      "phase": 170,
+      "driver": "service_drop48.py",
+      "config": "1d021edcc8aff3ed5687365caa71651f9d5465187f2364dae5209d2c5971fc2b",
+      "dev": {
+        "success": 49,
+        "steps": 5309,
+        "tape": "a4547a29a7464055de7a5e80f877c520366402a0fcda31f61852a590a3445bea"
+      },
+      "budgets": [
+        {
+          "budget": 1024,
+          "dev": 49,
+          "weight": "6e974b03ecdb44e49a15fccf8f699f03c54f0c82e39eb73a918e80a6107b8f34",
+          "commands": 1219
+        }
+      ],
+      "updates": 30,
+      "commands": 1219,
+      "latest_commands": 4144
+    },
+    "M1": {
+      "path": "results/E-0103/runs/grpo-g4-axisstart49-east128-0-s95002-elite-transfer/1024/weights.pt",
+      "weight": "f1c97fbc299a2cb9c4553d0198368715c24dc5893050fb12cd06dce41fa630e5",
+      "parent": "E50",
+      "conv_digest": "45fc0468ae24984b1d7452b145ad7c5e18a8cf31884d943e0c4bc8601b027261",
+      "changes": {
+        "head.0.weight": 120
+      },
+      "conv_backward_exposure": false,
+      "phase": 221,
+      "driver": "service_axisstart49.py",
+      "config": "0307aed8ebfae6e88c22455c5da9fc51185a8310be60c4f194e2bbe6fc0f803f",
+      "dev": {
+        "success": 50,
+        "steps": 9975,
+        "tape": "5465fb6667795402c36aad30c6e235783926e69d27d3c73f07670723e57741e6"
+      },
+      "budgets": [
+        {
+          "budget": 1024,
+          "dev": 50,
+          "weight": "f1c97fbc299a2cb9c4553d0198368715c24dc5893050fb12cd06dce41fa630e5",
+          "commands": 1149
+        }
+      ],
+      "updates": 36,
+      "commands": 1149,
+      "latest_commands": 1149
+    },
+    "M2": {
+      "path": "results/E-0103/runs/grpo-g32-grouprecall49-eachbothfull-s95002-recall176/83872/weights.pt",
+      "weight": "14568d43f54dcad6a0310c14db7a855b550520c597dc7eb9bdd18e9a7f2330f6",
+      "parent": "RB49",
+      "conv_digest": "45fc0468ae24984b1d7452b145ad7c5e18a8cf31884d943e0c4bc8601b027261",
+      "changes": {
+        "head.0.weight": 56
+      },
+      "conv_backward_exposure": false,
+      "phase": 201,
+      "driver": "service_recall176.py",
+      "config": "c6975c4b45d38ad85216beebcb0d50ee38d898fc19b4d94c6e91e7a9e8fbf02d",
+      "dev": {
+        "success": 49,
+        "steps": 5276,
+        "tape": "bcdc15fe3fcce75143f6cd1e18efcaba6c6aabd017bc8fd4d893cdc66b2fb069"
+      },
+      "budgets": [
+        {
+          "budget": 48626,
+          "dev": 49,
+          "weight": "a85bd26e08bdafb8f2f665e7971fc94ef26cde8708cea4639442edd854b2392d",
+          "commands": 48626
+        },
+        {
+          "budget": 83872,
+          "dev": 49,
+          "weight": "14568d43f54dcad6a0310c14db7a855b550520c597dc7eb9bdd18e9a7f2330f6",
+          "commands": 83872
+        }
+      ],
+      "updates": 64,
+      "commands": 83872,
+      "latest_commands": 83872
+    },
+    "M3": {
+      "path": "results/E-0103/runs/grpo-g4-requiredlesson49-minus100-one-s95003-requiredlesson49/7620/weights.pt",
+      "weight": "ab75c86dd75fe2c8efadffac7d142640da853b21b433de9653279811c3110306",
+      "parent": "RD100",
+      "conv_digest": "45fc0468ae24984b1d7452b145ad7c5e18a8cf31884d943e0c4bc8601b027261",
+      "changes": {
+        "head.0.weight": 2369
+      },
+      "conv_backward_exposure": false,
+      "phase": 194,
+      "driver": "service_requiredlesson49.py",
+      "config": "8afc50884fcc4d3e8373b18ced4d09755bf839dfe0139fe5c4e576b8d8ba14fa",
+      "dev": {
+        "success": 49,
+        "steps": 5303,
+        "tape": "e5e9631c2241525179c76fcc5ef969374abc56112c69867f8bff5b617c0a71fa"
+      },
+      "budgets": [
+        {
+          "budget": 2371,
+          "dev": 49,
+          "weight": "acd6614ce7f033385d7c4226c67187584e44ed5928e4a13dd81e5ce78d8f35b4",
+          "commands": 2371
+        },
+        {
+          "budget": 7620,
+          "dev": 49,
+          "weight": "ab75c86dd75fe2c8efadffac7d142640da853b21b433de9653279811c3110306",
+          "commands": 7620
+        }
+      ],
+      "updates": 364,
+      "commands": 7620,
+      "latest_commands": 7620
+    },
+    "M4": {
+      "path": "results/E-0103/runs/grpo-g4-requiredlesson49-minus100-ordinary-s95003-requiredlesson49/10578/weights.pt",
+      "weight": "e1fa2e3d250ed19754c31274deee2f19870657199cd0bfe1df9a458f8513fb35",
+      "parent": "RD100",
+      "conv_digest": "45fc0468ae24984b1d7452b145ad7c5e18a8cf31884d943e0c4bc8601b027261",
+      "changes": {
+        "head.0.weight": 2334
+      },
+      "conv_backward_exposure": false,
+      "phase": 194,
+      "driver": "service_requiredlesson49.py",
+      "config": "a06b957474343cfa8e3b76a80a68b326c0197abe3239f346f52a976aa95294d5",
+      "dev": {
+        "success": 49,
+        "steps": 13963,
+        "tape": "09141acfa7b0f2fd3b92e9451c6da5c7fef4a13e80fa571eb1f88bf6ac9d0d51"
+      },
+      "budgets": [
+        {
+          "budget": 2678,
+          "dev": 49,
+          "weight": "0157fbf270ce06a0751aae61fee03023e1217a35c0a0842ff3e718190dcb1936",
+          "commands": 2678
+        },
+        {
+          "budget": 10578,
+          "dev": 49,
+          "weight": "e1fa2e3d250ed19754c31274deee2f19870657199cd0bfe1df9a458f8513fb35",
+          "commands": 10578
+        }
+      ],
+      "updates": 488,
+      "commands": 10578,
+      "latest_commands": 10578
+    },
+    "M5": {
+      "path": "results/E-0103/runs/grpo-g4-requiredlesson49-minus50-one-s95003-requiredlesson49/7382/weights.pt",
+      "weight": "ca35109affe4c58a458c8c6c515bd5aa23f4a54eed19e8564b2fea7c8b0fb7f4",
+      "parent": "RD50",
+      "conv_digest": "45fc0468ae24984b1d7452b145ad7c5e18a8cf31884d943e0c4bc8601b027261",
+      "changes": {
+        "head.0.weight": 2374
+      },
+      "conv_backward_exposure": false,
+      "phase": 194,
+      "driver": "service_requiredlesson49.py",
+      "config": "ecf2c51d258c7af24d73cbd56b00051d1174fc0ac277fb77fe6950a7affe1990",
+      "dev": {
+        "success": 49,
+        "steps": 5304,
+        "tape": "6eaf6973b46b88fd68d4a2da99fe2ee12ad93b0f3e2725cacca79b06e3055beb"
+      },
+      "budgets": [
+        {
+          "budget": 2446,
+          "dev": 49,
+          "weight": "3916a6c539666bb3b046b5678ed9fd03e0de4f158e5575ceb3df84013e0a4e2e",
+          "commands": 2446
+        },
+        {
+          "budget": 7382,
+          "dev": 49,
+          "weight": "ca35109affe4c58a458c8c6c515bd5aa23f4a54eed19e8564b2fea7c8b0fb7f4",
+          "commands": 7382
+        }
+      ],
+      "updates": 350,
+      "commands": 7382,
+      "latest_commands": 7382
+    }
+  },
+  "dependencies": 22,
+  "scores": {
+    "records": {
+      "RN49": {
+        "dev": {
+          "success": 49,
+          "steps": 5312,
+          "tape": "5cfd8ba12428019181437c346763c50e5ee0d2e785fd3785c62a69cefc08b7fa"
+        },
+        "stage": {
+          "success": 57,
+          "steps": 1874,
+          "tape": "b144b07497fc6a1ec1f5118c16028b41ba77cf3d4a59b86c6216fb322199c2a7",
+          "qualified": 52
+        }
+      },
+      "U46": {
+        "dev": {
+          "success": 46,
+          "steps": 17662,
+          "tape": "0eceec0f29c777ae94cebf9984d993384a2f34a53dc295dac336c814d7d1e719"
+        },
+        "stage": {
+          "success": 61,
+          "steps": 1935,
+          "tape": "6be523a4c7f60ea18632b1e76568205821a2e63c71647771a7b28e40e2373b68",
+          "qualified": 55
+        }
+      },
+      "E50": {
+        "dev": {
+          "success": 50,
+          "steps": 9975,
+          "tape": "5465fb6667795402c36aad30c6e235783926e69d27d3c73f07670723e57741e6"
+        },
+        "stage": {
+          "success": 57,
+          "steps": 1865,
+          "tape": "2ddf7a5b3f4c4ed90ba94c290e61302ccd6457adb8f707939d5b4dffdb5bbe15",
+          "qualified": 52
+        }
+      },
+      "M1": {
+        "dev": {
+          "success": 50,
+          "steps": 9975,
+          "tape": "5465fb6667795402c36aad30c6e235783926e69d27d3c73f07670723e57741e6"
+        },
+        "stage": {
+          "success": 57,
+          "steps": 1865,
+          "tape": "2ddf7a5b3f4c4ed90ba94c290e61302ccd6457adb8f707939d5b4dffdb5bbe15",
+          "qualified": 52
+        },
+        "win_types_from_review": {
+          "optional": 7,
+          "on_path": 41,
+          "detour": 2
+        }
+      },
+      "M2": {
+        "dev": {
+          "success": 49,
+          "steps": 5276,
+          "tape": "bcdc15fe3fcce75143f6cd1e18efcaba6c6aabd017bc8fd4d893cdc66b2fb069"
+        },
+        "stage": {
+          "success": 56,
+          "steps": 2026,
+          "tape": "681ee424614c0f72e2971bcee3de8bbbbf4a8e790d1360e0781aa5bb0441be7c",
+          "qualified": 51
+        },
+        "win_types_from_review": {
+          "optional": 7,
+          "on_path": 40,
+          "detour": 2
+        }
+      },
+      "M3": {
+        "dev": {
+          "success": 49,
+          "steps": 5303,
+          "tape": "e5e9631c2241525179c76fcc5ef969374abc56112c69867f8bff5b617c0a71fa"
+        },
+        "stage": {
+          "success": 56,
+          "steps": 2027,
+          "tape": "9c1538243437a05853896212ce1ba76540df6a5a83a8a36a2388c3fac4b9532c",
+          "qualified": 51
+        },
+        "win_types_from_review": {
+          "optional": 7,
+          "on_path": 40,
+          "detour": 2
+        }
+      },
+      "M4": {
+        "dev": {
+          "success": 49,
+          "steps": 13963,
+          "tape": "09141acfa7b0f2fd3b92e9451c6da5c7fef4a13e80fa571eb1f88bf6ac9d0d51"
+        },
+        "stage": {
+          "success": 56,
+          "steps": 2019,
+          "tape": "f3fc34c913f8d4d3d873a9769685013e1f3ee411f4f2dfa1eeeb9b23b06eafd1",
+          "qualified": 51
+        },
+        "win_types_from_review": {
+          "optional": 7,
+          "on_path": 40,
+          "detour": 2
+        }
+      },
+      "M5": {
+        "dev": {
+          "success": 49,
+          "steps": 5304,
+          "tape": "6eaf6973b46b88fd68d4a2da99fe2ee12ad93b0f3e2725cacca79b06e3055beb"
+        },
+        "stage": {
+          "success": 56,
+          "steps": 2026,
+          "tape": "681ee424614c0f72e2971bcee3de8bbbbf4a8e790d1360e0781aa5bb0441be7c",
+          "qualified": 51
+        },
+        "win_types_from_review": {
+          "optional": 7,
+          "on_path": 40,
+          "detour": 2
+        }
+      }
+    },
+    "RN49_to_E50": {
+      "first": 10,
+      "gained": [
+        "e18-dev-caverns-006",
+        "e18-dev-terraces-001"
+      ],
+      "lost": [
+        "e18-dev-estuaries-001"
+      ]
+    },
+    "M1_column": 623,
+    "B12": {
+      "success": 23,
+      "steps": 4476,
+      "tape": "b5318aa158ac732a13c9b1325f849c5cc257131748e06f3e89be07d4da394102"
+    }
+  },
+  "native_bank": {
+    "trajectories": 428,
+    "shards": 27,
+    "branches": {
+      "dapo-g16-grpo-s95002": {
+        "chosen": 2,
+        "cutoff": 65536,
+        "prefix": "10c115651d815f0370d4edb423b42dde9ed912259e847221d351cc55962f5dd3",
+        "groups": 160,
+        "commands": 66254,
+        "branch_weights": "384cba07c52d9a3ad1c58d1821ed0775f0150361c04b18fa23f8174302c7d0a9",
+        "last_used_group": 128
+      },
+      "dr-grpo-g16-grpo-s95002": {
+        "chosen": 1,
+        "cutoff": 262144,
+        "prefix": "824e8a3c5bb33003384a0826b616949555da69c673490debfee93226f3b44e3d",
+        "groups": 240,
+        "commands": 303776,
+        "branch_weights": "5153cbe6ae4e3747c4f97ef9ed5fd6b67222a021333d119dd6cf382786cd8476",
+        "last_used_group": 187
+      },
+      "dr-grpo-g16-grpo-s95003": {
+        "chosen": 2,
+        "cutoff": 262144,
+        "prefix": "f8cb8b4408c2c0ec65de427779e63930abfe666c503e119db68a1d6b78ff1645",
+        "groups": 504,
+        "commands": 262152,
+        "branch_weights": "9a8d8f877168c168ea10e77c6a9079200b82e2458c0f25611a9014340acdd12b",
+        "last_used_group": 406
+      },
+      "grpo-g16-grpo-s95002": {
+        "chosen": 1,
+        "cutoff": 262144,
+        "prefix": "6b92e55b19bc92658da9bd5d5be86aa8ec8a1ed0d75bd753a3b9139f89835314",
+        "groups": 610,
+        "commands": 331355,
+        "branch_weights": "9998200a05799a555274f7eac3f865ffefdb3445b9358176400c969b8dd7e301",
+        "last_used_group": 568
+      },
+      "grpo-g16-grpo-s95002-eight-starts": {
+        "chosen": 1,
+        "cutoff": 262144,
+        "prefix": "61fecafd2c972c1d7eb19f6c5b03002e1a7754673465ff2363751324c6358252",
+        "groups": 631,
+        "commands": 262156,
+        "branch_weights": "aaa5765dbce231f3c6133ab91505933b666761d86ecce9b09cfea9b8feb72d41",
+        "last_used_group": 98
+      },
+      "grpo-g16-grpo-s95002-obstacle-bridge": {
+        "chosen": 1,
+        "cutoff": 262144,
+        "prefix": "fcaf972b69af92d91e3546b46536359deca819553139a9a95066b16d1dade016",
+        "groups": 473,
+        "commands": 262228,
+        "branch_weights": "9eee0b3ff80075da2c3d7eb82be67960649cb18434f3bc37e1bfb3d7b5548a0f",
+        "last_used_group": 470
+      },
+      "grpo-g16-grpo-s95002-service-bridge": {
+        "chosen": 1,
+        "cutoff": 262144,
+        "prefix": "a383d3642909b3141d85fe7a0f283d36ae7472723f168065ce7f4cf17d5d0b76",
+        "groups": 640,
+        "commands": 262844,
+        "branch_weights": "dbf30e3f4e3ef8a2ef3ad39ff9a2ac028d5e3ddc23da44ebff1c295ee0fdbde5",
+        "last_used_group": 228
+      },
+      "grpo-g16-grpo-s95002-temperature-050": {
+        "chosen": 1,
+        "cutoff": 262144,
+        "prefix": "5c1d957e1206b8c58585e3aa34bac6c11c9ae96e62935d8e3e259c4ad88da3d3",
+        "groups": 430,
+        "commands": 262818,
+        "branch_weights": "83481650ff865e113b48a65318df159d9b00281669cfcc30c5c81d34ba2340a6",
+        "last_used_group": 158
+      },
+      "grpo-g16-grpo-s95003": {
+        "chosen": 2,
+        "cutoff": 262144,
+        "prefix": "a1d2f35703cef9aee74565d659ab52a3ffdd19aaa070c1a86c5d76c79279f88b",
+        "groups": 510,
+        "commands": 263039,
+        "branch_weights": "f08d78c88e00f69f2a2a1fd75cec869bff87170bbf6502da44819cee311af555",
+        "last_used_group": 386
+      },
+      "grpo-g16-grpo-s95003-eight-starts": {
+        "chosen": 6,
+        "cutoff": 262144,
+        "prefix": "e21ca5d18a802f6563f048f946543431d9d223f3cdeb5641e157dd0554b46f09",
+        "groups": 630,
+        "commands": 262330,
+        "branch_weights": "9b5508fddfe965ee855c34fcb214b3a43fe4d0b64fa793ecaca530587405fb39",
+        "last_used_group": 616
+      },
+      "grpo-g16-grpo-s95003-service-bridge": {
+        "chosen": 1,
+        "cutoff": 262144,
+        "prefix": "eff20656002f8e495bddf47407a4e45340db956b4106cbd685f0ad789d6625bb",
+        "groups": 528,
+        "commands": 272054,
+        "branch_weights": "b64abf1de63eba5b877e2cb9e8c5b4ad4730c729c1906c94f79c92106bba6d1f",
+        "last_used_group": 296
+      },
+      "grpo-g16-grpo-s95003-temperature-050": {
+        "chosen": 3,
+        "cutoff": 262144,
+        "prefix": "298e8ca420dbf23647fa9f077462c89728d039cb1bc9042ffcb1562c122034cd",
+        "groups": 579,
+        "commands": 263722,
+        "branch_weights": "b47ed52d96e7ffc79b474abae70ef73266ed5fd1c89b9625a7013e21f71ed6e1",
+        "last_used_group": 466
+      },
+      "grpo-g32-grpo-s95002": {
+        "chosen": 3,
+        "cutoff": 262144,
+        "prefix": "5a6786e152e39fb8712bf0888df5f2811a43830c7790ec2d1a95608be2f67648",
+        "groups": 313,
+        "commands": 263033,
+        "branch_weights": "2c8ee7cebf9e161d8448e120659d38d29ad6f9f2113330a97e4f2319387061b6",
+        "last_used_group": 240
+      },
+      "grpo-g32-grpo-s95003": {
+        "chosen": 2,
+        "cutoff": 262144,
+        "prefix": "9fe9bd90bafe26f71b8d43a165dc6a6285d2f7a01332a9cda2d8794a048c69bd",
+        "groups": 303,
+        "commands": 262580,
+        "branch_weights": "977a95dce29bae5356eff6e61e3a47a98858f3449ea42dd5c5b8dbb25a4ede37",
+        "last_used_group": 109
+      },
+      "grpo-g4-grpo-s95002": {
+        "chosen": 1,
+        "cutoff": 65536,
+        "prefix": "39b9e9a4e475a83bf704160f0ab1fc246e698177b405f57fb2391d145ed8f924",
+        "groups": 623,
+        "commands": 65773,
+        "branch_weights": "1215c233366b4b0c7e40fac17bc4c2ff723e4635e574856f86362977fada8ce2",
+        "last_used_group": 566
+      },
+      "grpo-g4-grpo-s95002-family-fixed": {
+        "chosen": 92,
+        "cutoff": 393216,
+        "prefix": "716dd7dc59034fd083e47af5d35eff2f6e6f3908c0aa899a2e0e3d4be77b1e9d",
+        "groups": 2660,
+        "commands": 393216,
+        "branch_weights": "fdce668b19cd8474a417a1699119192099bd1ffa699eadb71a756e2f0734a827",
+        "last_used_group": 2658
+      },
+      "grpo-g4-grpo-s95002-family-fixed-r2": {
+        "chosen": 167,
+        "cutoff": 720896,
+        "prefix": "8ce0c1c9062dba83d53243559eeefca2b2ecc55db6d30da8ad8c0d20d2991645",
+        "groups": 4641,
+        "commands": 721039,
+        "branch_weights": "d074578c16311c2b70dc19400f670761b797f5ecb2b91cfd890ac9d98cfdeea7",
+        "last_used_group": 4548
+      },
+      "grpo-g4-grpo-s95002-family-frontier": {
+        "chosen": 75,
+        "cutoff": 720896,
+        "prefix": "e90ba57d5bde3ed94a139367d43b7bac51cba6dd7ced827e6d6c15110ba5df0e",
+        "groups": 5958,
+        "commands": 721066,
+        "branch_weights": "7707cda12ea99eec080c60ca208a703bf9db080d244786523ea6f74b693bd64d",
+        "last_used_group": 5938
+      },
+      "grpo-g4-grpo-s95002-linked-continuous": {
+        "chosen": 12,
+        "cutoff": 262144,
+        "prefix": "4c906657eeaa63a6bef47c825c80364211f3a82012668b487c038c2cd21aba67",
+        "groups": 1320,
+        "commands": 262321,
+        "branch_weights": "43285b49602deb976fb5cc9e4360d707d2ab343a5a87b01b5ddc97d406529c98",
+        "last_used_group": 1306
+      },
+      "grpo-g4-grpo-s95002-linked-crossed": {
+        "chosen": 9,
+        "cutoff": 262144,
+        "prefix": "836ed5a997bd679e97b6585b174ea3e2628c1f5634352b4fff03f5e46855625e",
+        "groups": 1308,
+        "commands": 262988,
+        "branch_weights": "d986a8b594aaacfd5cdf14a9765080f7bf5a4204463c0c14720385ee08aa4238",
+        "last_used_group": 1264
+      },
+      "grpo-g4-grpo-s95002-retry-bump": {
+        "chosen": 5,
+        "cutoff": 262144,
+        "prefix": "bdce2464bb3f7ca25cf0b17e2d5515d14be90c978f7ea70cdb3b4a009be3574f",
+        "groups": 1337,
+        "commands": 275309,
+        "branch_weights": "6dcf23441a4062251c83a4527d634686083cc6b9ef60fc6808fdf29caaff91bf",
+        "last_used_group": 1310
+      },
+      "grpo-g4-grpo-s95002-retry-greedy": {
+        "chosen": 9,
+        "cutoff": 524288,
+        "prefix": "6ab65d99dea3ecc243cb4c82851a5b6ac30a12c8c9763e428b1de011f043e40f",
+        "groups": 2090,
+        "commands": 524558,
+        "branch_weights": "60ba08dd9db9ddad41dde9f95a9a5a1dfc07da4147b562d2820e7c597e20c27e",
+        "last_used_group": 1812
+      },
+      "grpo-g4-grpo-s95002-retry-group-gradient": {
+        "chosen": 14,
+        "cutoff": 524288,
+        "prefix": "78a74e9856b80b9bdc75fa7d961dff3e69ab1b828e8e09986bbaf13f6b90b7cd",
+        "groups": 3182,
+        "commands": 528238,
+        "branch_weights": "34a1086f1d64c3074fa9292a414771b1c2a3dc858a00132718a9cc9eaf7bc8b1",
+        "last_used_group": 3052
+      },
+      "grpo-g4-grpo-s95002-retry-retention": {
+        "chosen": 1,
+        "cutoff": 262144,
+        "prefix": "d86b9a6f2928868e54bac9200b9b464ff709fddc1abe6437034d253c3bb97ad3",
+        "groups": 1050,
+        "commands": 262260,
+        "branch_weights": "fc5c9bd1536a8444d8af5f54d002b92f6a5da6c6e8fe0979d546cf66d01e4e93",
+        "last_used_group": 858
+      },
+      "grpo-g4-grpo-s95002-retry-uniform": {
+        "chosen": 6,
+        "cutoff": 524288,
+        "prefix": "cdc8ce3a790691cb04e09fecada7b89295d89f3609db119190646194a2591685",
+        "groups": 3045,
+        "commands": 524605,
+        "branch_weights": "7cf24cc3b33601611566d60455ccfc8557c64529683d797590711425f0f4b6aa",
+        "last_used_group": 3035
+      },
+      "grpo-g4-grpo-s95003-retry-group-gradient": {
+        "chosen": 2,
+        "cutoff": 131072,
+        "prefix": "e60f9e55fa3e465845c3bf5601140992df6c3a83f052abbe569f323744366fc5",
+        "groups": 552,
+        "commands": 131094,
+        "branch_weights": "0711ecb7f1ebafae60ff249e1cb5d6955e3e3c82efeed457f662904ffcecb751",
+        "last_used_group": 533
+      },
+      "grpo-g4-grpo-s95003-retry-uniform": {
+        "chosen": 4,
+        "cutoff": 131072,
+        "prefix": "c8188ae704cc23fd28b334291dccbb1a923b6f5fd1f1713125e4cd3afc2e93de",
+        "groups": 626,
+        "commands": 131135,
+        "branch_weights": "8327cee2770a7bfe00fc514d3221b2de1b572b9c502c05b508567ca3d914af37",
+        "last_used_group": 573
+      },
+      "llds-g32-grpo-s95002": {
+        "chosen": 1,
+        "cutoff": 262144,
+        "prefix": "c953002af4e55ef279ca8cf27dd68b6ed162a5d9ca250bbf802450c2f704df86",
+        "groups": 313,
+        "commands": 262490,
+        "branch_weights": "9b19ff77808bb69dfb7e6489ecf865d497855dd7f80bd5561a754bcf463436dc",
+        "last_used_group": 250
+      },
+      "llds-g32-grpo-s95003": {
+        "chosen": 1,
+        "cutoff": 262144,
+        "prefix": "731289c19ef3589a7d14ad2a0d43cc18445ad09b90db2429b4c3a36d9b119cc0",
+        "groups": 296,
+        "commands": 269137,
+        "branch_weights": "8e0c44d4e84cc95a2d9d773945a0ac7d31d0cb720f6bdbe4c83da509d7567409",
+        "last_used_group": 158
+      },
+      "stratified-g16-grpo-s95002": {
+        "chosen": 2,
+        "cutoff": 65536,
+        "prefix": "5aa42ea1da0925e794ffc8485147f7da37d70d29fa27795def67060e76a14846",
+        "groups": 140,
+        "commands": 66471,
+        "branch_weights": "50eb7e9e9ed6c9a936119365ed98a7373cc7b1d6fccfd4dac1d39294fbc043dc",
+        "last_used_group": 140
+      }
+    }
+  },
+  "fixed": {
+    "original": "grpo-g4-grpo-s95002-family-fixed",
+    "replica": "grpo-g4-grpo-s95002-family-fixed-r2",
+    "first_different_loss": 1,
+    "group": 96,
+    "last_recorded": 438311,
+    "last_group": 2884,
+    "compared": [
+      {
+        "threshold": 65536,
+        "scores": [
+          17,
+          12
+        ]
+      },
+      {
+        "threshold": 131072,
+        "scores": [
+          19,
+          24
+        ]
+      },
+      {
+        "threshold": 196608,
+        "scores": [
+          13,
+          20
+        ]
+      },
+      {
+        "threshold": 262144,
+        "scores": [
+          19,
+          20
+        ]
+      },
+      {
+        "threshold": 327680,
+        "scores": [
+          18,
+          20
+        ]
+      },
+      {
+        "threshold": 393216,
+        "scores": [
+          17,
+          20
+        ]
+      }
+    ],
+    "adoption": {
+      "commands": 65993,
+      "groups": 408,
+      "state": "b8501ccefd4ab1837f6b179c7fa429beec09e16dbf47d6bbcbf7de8c27137f33",
+      "tape": "b86a00b4e1af823f1ebd4d954a710ee28b7613d888f7051ebf7be4d80fd28212",
+      "dev_evaluations_before_adoption": 0
+    }
+  }
+}

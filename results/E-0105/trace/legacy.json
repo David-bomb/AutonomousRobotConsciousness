@@ -1,0 +1,240 @@
+{
+  "mode": "legacy",
+  "config": {
+    "python": "3.13.2",
+    "numpy": "2.2.6",
+    "torch": "2.8.0+cu129",
+    "cuda": "12.9",
+    "cudnn": 91002,
+    "gpu": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+    "capability": [
+      8,
+      6
+    ],
+    "driver": "617.42",
+    "workspace": null,
+    "deterministic": false,
+    "warn_only": false,
+    "cudnn_deterministic": false,
+    "benchmark": false,
+    "tf32_conv": false,
+    "tf32_mm": false,
+    "threads": 1
+  },
+  "waves": [
+    {
+      "index": 1,
+      "first": {
+        "commands": 1297,
+        "updates": 56,
+        "loss": -0.0,
+        "tape": "985c9d76aead620a8f3e10c865eeeda0250d8e9fe51ff117c79a5d76d918743d",
+        "weights": "da01ce432bb76077b8900bed403687ba8b57bb0619f75b46d2b3b26d755d1c90",
+        "adam": "6b56484969353b1dc664e761f3c240c2cb4ef96a41f2438a32982820f2b21926",
+        "gpu": "a4b7a52cc9afc1efe22fb0d8599f21b56376dc0afc64b6262188383803196356",
+        "shuffle": "e64a6e2c299c349c0beff79bbfaee69d6814a65956513e29e5a13b12b5b8f6ef"
+      },
+      "second": {
+        "commands": 1297,
+        "updates": 56,
+        "loss": -0.0,
+        "tape": "985c9d76aead620a8f3e10c865eeeda0250d8e9fe51ff117c79a5d76d918743d",
+        "weights": "0f7e808ff1784e831451982786a5314fa51a38ee2931f06d0bd97900df243832",
+        "adam": "6460eb9459a712a78bf4f429347296fe71bcce2fb569612106900e726a130e3f",
+        "gpu": "a4b7a52cc9afc1efe22fb0d8599f21b56376dc0afc64b6262188383803196356",
+        "shuffle": "e64a6e2c299c349c0beff79bbfaee69d6814a65956513e29e5a13b12b5b8f6ef"
+      },
+      "different": [
+        "weights",
+        "adam"
+      ]
+    },
+    {
+      "index": 2,
+      "first": {
+        "commands": 2799,
+        "updates": 120,
+        "loss": -0.09685435891151428,
+        "tape": "4ee62d7e3084c7bd1b386dfe71b87662a9c0e8d94bcc610ecbc4d734f1f253a1",
+        "weights": "a1b2a32641158af748005f454fa7c9c6666fb4e77f268bc0b72e6e5dd740a6e4",
+        "adam": "f61e66bb2dd6afab8c7036b97845de111d945b0babb4de99ebf4d7be519ee79b",
+        "gpu": "d0da1aafafada65d37f18de05ab2ecbbde327acac6d7510d0802b5dc79242cba",
+        "shuffle": "164ea23ca7537d14fedbf36ec6e462b04e9b0836ff1ffa8c5030db77182c60a4"
+      },
+      "second": {
+        "commands": 2799,
+        "updates": 120,
+        "loss": -0.09685435891151428,
+        "tape": "4ee62d7e3084c7bd1b386dfe71b87662a9c0e8d94bcc610ecbc4d734f1f253a1",
+        "weights": "4ce66f5eec1d2d5566fb93e0e3be95d7bcad0f097b35b1575daa5b517156ac3e",
+        "adam": "ba64ec78a81f1867f5b3e6cbff925de826dde3e08f0982c0b6596b1c330f664f",
+        "gpu": "d0da1aafafada65d37f18de05ab2ecbbde327acac6d7510d0802b5dc79242cba",
+        "shuffle": "164ea23ca7537d14fedbf36ec6e462b04e9b0836ff1ffa8c5030db77182c60a4"
+      },
+      "different": [
+        "weights",
+        "adam"
+      ]
+    },
+    {
+      "index": 3,
+      "first": {
+        "commands": 5268,
+        "updates": 224,
+        "loss": 0.07882983982563019,
+        "tape": "1f224c7866c8ad4c9d1bcc21eaaaa3f9d66b4371eabd5c02388904b0510da4d7",
+        "weights": "ff953c9868fdeb1c50d3305c4e062503c098311067825a0e41666faf436c5409",
+        "adam": "eb5110a52bada6519b9fecd667a71b55364405b93cf272883ccffb93465b1ebe",
+        "gpu": "de158c714bc9d372913ecd543a68170912488e972e9d7b7793f9ec61076fc6e9",
+        "shuffle": "d29ce84d66f9d9e09156750af71630921e8bb77ae9f6f4ea0b9b8bae1f7e41aa"
+      },
+      "second": {
+        "commands": 5268,
+        "updates": 224,
+        "loss": 0.07882983237504959,
+        "tape": "1f224c7866c8ad4c9d1bcc21eaaaa3f9d66b4371eabd5c02388904b0510da4d7",
+        "weights": "136cc64da792ff050ece59b99120de4ced23583eaaafbf393862136fae3931ab",
+        "adam": "2519ec44a17c077afef58e66b96abce729b4e77f00643dbc9d787f0127bf3632",
+        "gpu": "de158c714bc9d372913ecd543a68170912488e972e9d7b7793f9ec61076fc6e9",
+        "shuffle": "d29ce84d66f9d9e09156750af71630921e8bb77ae9f6f4ea0b9b8bae1f7e41aa"
+      },
+      "different": [
+        "loss",
+        "weights",
+        "adam"
+      ]
+    },
+    {
+      "index": 4,
+      "first": {
+        "commands": 9493,
+        "updates": 402,
+        "loss": 0.1160036250948906,
+        "tape": "01120ef6b851d846f225ba3c09ea4017f5c116288746525028a7ef4a4565afad",
+        "weights": "fb66d01260a42d578b1c7ab3862082d412f42f6624c225198069dce075c41dfe",
+        "adam": "2e6ed71fd3e9abaf7787143b2edb18d61a89b4194bab7d42a4882783f36cf200",
+        "gpu": "719a3e9ea2ee762e0bfa643f8bceee56152258e1d720658ed3a9ff7487232c3d",
+        "shuffle": "efdde8b00dcf94354f54645f490338c3e69a8975360d6e0ac4419d555a40a9a8"
+      },
+      "second": {
+        "commands": 9493,
+        "updates": 402,
+        "loss": 0.1160036250948906,
+        "tape": "01120ef6b851d846f225ba3c09ea4017f5c116288746525028a7ef4a4565afad",
+        "weights": "eaf2d07bdb261155405c1ecd3254390df9116f03febce99d1932f5310eb3098a",
+        "adam": "8a3b7df04c67b32ce3ff99e7eec3a3ec2b2b62a9519c5cfb84ce5f63adeabcc1",
+        "gpu": "719a3e9ea2ee762e0bfa643f8bceee56152258e1d720658ed3a9ff7487232c3d",
+        "shuffle": "efdde8b00dcf94354f54645f490338c3e69a8975360d6e0ac4419d555a40a9a8"
+      },
+      "different": [
+        "weights",
+        "adam"
+      ]
+    },
+    {
+      "index": 5,
+      "first": {
+        "commands": 12187,
+        "updates": 516,
+        "loss": 0.0012578120222315192,
+        "tape": "b376bf8064e754b6372d0f291f51d41264ef3b3e7ab805658b26cc5a9ac0c097",
+        "weights": "8fa7ec70c9127308140823b3ee1c9e2a53291b9b32720ee17bec578c0a27eaee",
+        "adam": "9cd49a0b9ffe6c55ca11e66949e551b6f9d3c19ec4c610d276e89c07b5e6bf99",
+        "gpu": "3847c07c21994ea68b773bc99ca1c71f3207070094977bb810a245595e756197",
+        "shuffle": "0f5546c095e7d884dba0c93205950cb62d69d6b2fdcf190719e0d672a470310d"
+      },
+      "second": {
+        "commands": 12187,
+        "updates": 516,
+        "loss": 0.0011975219240412116,
+        "tape": "b376bf8064e754b6372d0f291f51d41264ef3b3e7ab805658b26cc5a9ac0c097",
+        "weights": "b70f86a40114135cecaffe3adaba9453671113af473ff3ff1d47dd4d137ca352",
+        "adam": "ded737b1564ec84ecfde4f9b71515b2dee9f162e264cf080957cb2dd6861190b",
+        "gpu": "3847c07c21994ea68b773bc99ca1c71f3207070094977bb810a245595e756197",
+        "shuffle": "0f5546c095e7d884dba0c93205950cb62d69d6b2fdcf190719e0d672a470310d"
+      },
+      "different": [
+        "loss",
+        "weights",
+        "adam"
+      ]
+    },
+    {
+      "index": 6,
+      "first": {
+        "commands": 14334,
+        "updates": 606,
+        "loss": -0.09488625079393387,
+        "tape": "01d97f087cdad1032f051b0b73a39332e9e43159a307b41bfa7fd44f6e289f00",
+        "weights": "35e97f8f4a8655597aba432f82289d1e82a95f0b25c03b21da7a3d24ee196f35",
+        "adam": "99a12fdc5dbcb9a6b4fd16a6871e108597c2b5b27c92cc61def37514edcdaf3c",
+        "gpu": "c91fc1778e27abbe898bb2c75ae2bec7a6c5dcc6f2e8283e7bb2366e8c86188c",
+        "shuffle": "4cfc3a4c446066d44f215ee547d072a1cb042c547f0539e239dde92ed5fb79a9"
+      },
+      "second": {
+        "commands": 14334,
+        "updates": 606,
+        "loss": -0.09675512462854385,
+        "tape": "9bd2a32724294b7e0200d92c635a1f5e95eb0329bc84afc4ed5acd82fc67ad6d",
+        "weights": "8f124fbc6a77205699191c094fa95ec3b1bb0c62afec4c567147886d50641e09",
+        "adam": "c46d627caa993e6f9708c9e0f79638b0af02a24d5fac9e92f6f5fc416680265b",
+        "gpu": "c91fc1778e27abbe898bb2c75ae2bec7a6c5dcc6f2e8283e7bb2366e8c86188c",
+        "shuffle": "4cfc3a4c446066d44f215ee547d072a1cb042c547f0539e239dde92ed5fb79a9"
+      },
+      "different": [
+        "loss",
+        "tape",
+        "weights",
+        "adam"
+      ]
+    }
+  ],
+  "first": {
+    "logits": {
+      "wave": 2,
+      "offset": 1297,
+      "max_abs": 5.960464477539063e-08
+    },
+    "command": {
+      "wave": 6,
+      "step": 12950,
+      "parallel_index": 3,
+      "before_calls": 1311,
+      "inputs": "9ddeb0401314b44ef1d90ce09eaa5d46d6477450b8a794f709ff334449a1c586",
+      "gpu": "c0e27056373d1f5258fad927219a11ddbdca07b5207c678adb4d285934c2fa2c",
+      "batch_size": 19,
+      "trials": [
+        {
+          "probabilities": [
+            0.11758203059434891,
+            0.07233648002147675,
+            0.1615612506866455,
+            0.09559481590986252,
+            0.12152806669473648,
+            0.1671256124973297,
+            0.10373523086309433,
+            0.16053654253482819
+          ],
+          "selected": 0,
+          "batch": "257b808595c69c0b8da82060b3a03f336f5224c354df87390dc4431577199de4"
+        },
+        {
+          "probabilities": [
+            0.11776071786880493,
+            0.07209420204162598,
+            0.16130653023719788,
+            0.09558984637260437,
+            0.12137503921985626,
+            0.1667146384716034,
+            0.10372781753540039,
+            0.16143126785755157
+          ],
+          "selected": 7,
+          "batch": "7314b98c284fea133b75f3af23ca45078446eaacdf2994954af15e1ee5da162e"
+        }
+      ]
+    }
+  },
+  "checked_calls": 1476,
+  "collector_pair": "E-0102 / E-0102"
+}

@@ -89,16 +89,29 @@ def check_links():
     print("Документов", len(SCOPE), dict(count))
 
 
+def registered_driver(name, revision=None):
+    """Хеш исходного исполнителя при проверенной ревизии его текущего кода."""
+    if revision is None:
+        revision = read(HERE / "phase-code-revision.json")
+    change = revision["code"].get(name) or revision["archived_code"].get(name)
+    actual = digest(HERE / name)
+    if not change:
+        return actual
+    require(actual == change["after"] and change["before"], name)
+    return change["before"]
+
+
 def check_queue():
     roster = read(HERE / "phase-roster.json")
     revision = read(HERE/"phase-code-revision.json")
     pending = {Path(row[1]).parent.name for row in roster[221:239]}
     require(set(revision["registrations"]) == pending, "Ревизия фаз 222–239")
-    for name, change in revision["code"].items():
+    for name, change in {**revision["archived_code"], **revision["code"]}.items():
         require(Path(name).name == name and digest(HERE/name) == change["after"], name)
-        archive = HERE/"review-20261215/before"/(name+".txt")
-        if archive.exists():
-            require(digest(archive) == change["before"], archive)
+        for day in (15, 16):
+            archive = HERE / f"review-202612{day}/before" / (name + ".txt")
+            if archive.exists():
+                require(digest(archive) == change["before"], archive)
     journal = text(LOG).splitlines() + text(EXP / "E-0103-journal-20261213.md").splitlines()
     for day, expected in ((14, 247), (15, 57)):
         archive = text(EXP / f"E-0103-journal-202612{day}.md")
@@ -129,11 +142,7 @@ def check_queue():
         require(digest(after) == admission["roster"], n)
         if folder.name in pending:
             require(digest(config) == revision["registrations"][folder.name], n)
-        if folder.name in pending and script in revision["code"]:
-            archived = HERE/"review-20261215/before"/(script+".txt")
-            require(read(config)["driver"] == digest(archived) == revision["code"][script]["before"], n)
-        else:
-            require(read(config)["driver"] == digest(HERE / script), n)
+        require(read(config)["driver"] == registered_driver(script, revision), n)
         require(digest(config) == admission["registration"] == read(base / "check.json")["registration"], n)
         require(digest(base / "check.json") == admission["check"], n)
         ref = f"{folder.name}/registration.json"
@@ -1677,7 +1686,7 @@ def check_limits_and_rewards():
             require(wins(f)==before and read(f/"dev-native-cpu-replay.json")["weights"]==v["weights"],f)
     root=HERE/"fitdouble49"
     cfg=read(root/"registration.json")
-    require(cfg["driver"]==digest(HERE/"service_fitdouble49.py"),root)
+    require(cfg["driver"]==registered_driver("service_fitdouble49.py"),root)
     pts=read(root/"nominations.json")["points"]
     p={(v["arm"],v["step"]):v for v in pts}
     require(len(p)==31,root)
@@ -1714,7 +1723,7 @@ def check_target221():
     table = text(REPORT).split("### Как получены 50 финишей\n", 1)[1].split("\n### ", 1)[0]
     require(digest(result) == final["verified_target"] == phase["marker"], result)
     require(phase["actual_marker"] == result.name and phase["reason"] == "verified-target", result)
-    require(phase["code"] == digest(HERE / "service_close221.py") and
+    require(phase["code"] == registered_driver("service_close221.py") and
             phase["verified"] == digest(root / "online.json"), "Сверка фазы 221")
     require((phase["planned_arms"], phase["evaluated_arms"], len(phase["points"]),
              len(phase["prepared_without_optimizer"])) == (44, 8, 8, 22), "Охват фазы 221")
@@ -1733,7 +1742,7 @@ def check_target221():
     for record in (candidate, final):
         folder = HERE / record["source"]
         replay = folder / "dev-native-cpu-replay.json"
-        require(record["confirmed"] == digest(replay) and record["verifier"] == digest(HERE / "service_target_cpu.py"), replay)
+        require(record["confirmed"] == digest(replay) and record["verifier"] == registered_driver("service_target_cpu.py"), replay)
         require(record["all_records_equal"] and record["device"] == "cpu" and record["greedy"] and
                 record["inference_calls"] == record["commands"] == 9975 and record["params"] == 93152, replay)
         require(record["weights"] == digest(folder / "weights.pt") and

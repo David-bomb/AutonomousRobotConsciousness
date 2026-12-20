@@ -10,7 +10,7 @@ import return_pretraining as original
 import leader_transfer
 from frontier import probes
 from frontier_data import FOLDER
-from measure import event, measure
+from measure import event, measure, prepared
 from policy_impl import Navigator
 from protocol import DEV, DONORS, HERE, SEED, course, digest, read
 from replay_leader import replay
@@ -54,10 +54,10 @@ def registration():
 def train(arm, budget, data, ids, held):
     branch = OUT/"models"/arm
     folder = branch/str(budget)
-    if (folder/"summary.json").exists():
-        return read(folder/"summary.json")
-    folder.mkdir(parents=True, exist_ok=True)
     config = dict(arm=arm, beta=ARMS[arm], budget=budget, registration=digest(OUT/"registration.json"))
+    if (folder/"summary.json").exists():
+        return prepared(folder,config,replay,25,label="conservative-donor-measured")
+    folder.mkdir(parents=True, exist_ok=True)
     course.register(folder/"config.json", config)
     net = Navigator().cuda()
     net.load_state_dict(torch.load(DONORS["grpo"], map_location="cuda", weights_only=True)["state"])
@@ -103,9 +103,7 @@ def train(arm, budget, data, ids, held):
     probe = probes(folder, weights, held)
     point.update(config=config, adam_updates=step, mean_loss_huber_penalty=(sums/step).tolist(), probe=probe)
     course.register(folder/"summary.json", point)
-    event(folder, "conservative-donor-measured", dict(dev=point["dev"], stage=point["stage"],
-          held_native=probe["native"]["wins"], updates=step, weights=point["weights"]))
-    return point
+    return prepared(folder,config,replay,25,label="conservative-donor-measured")
 
 
 def main():
@@ -120,7 +118,10 @@ def main():
     candidates = []
     eligible = []
     for step in original.STEPS:
-        control = read(original.OUT/"models"/"achieved"/str(step)/"summary.json")
+        source=original.OUT/"models"/"achieved"/str(step)
+        cfg=dict(arm="achieved",init=digest(original.DONORS["grpo"]),
+                 registration=digest(original.OUT/"registration.json"),budget=step)
+        control=prepared(source,cfg,replay,24,label="return-donor-measured")
         for arm in ARMS:
             point = train(arm, step, data, ids, held)
             folder = OUT/"models"/arm/str(step)

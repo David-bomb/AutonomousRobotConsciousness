@@ -123,8 +123,9 @@ def check():
 def point(z,arm,n):
     folder=OUT/arm/str(n)
     cfg=dict(arm=arm,budget=n,registration=digest(OUT/"registration.json"))
+    if (folder/"summary.json").exists():
+        return head.cached(folder,cfg)
     course.register(folder/"config.json",cfg)
-    if (folder/"summary.json").exists():return read(folder/"summary.json")
     key=arm if n else ("scalar01"if arm=="direct"else "scalar11")
     d=z["x"].new_zeros(len(LAYERS[ARMS[key][0]])+1)
     if n:

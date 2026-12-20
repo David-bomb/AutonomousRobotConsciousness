@@ -1,5 +1,6 @@
 """Проверка новых учебных вариантов на физических лентах и в обоих общих отчётах."""
 import json
+from review_revision import check_report
 from pathlib import Path
 import tempfile
 from unittest.mock import patch
@@ -77,7 +78,7 @@ def main():
         assert proof["unique_training_cost"]==dict(commands=commands,rides=len(lines),updates=0)
         assert proof["confirmed_by_tapes"]==base["dev"]
     assert reporter.audit(source)==read(source/"tape-audit.json")
-    course.register(OUT/"report-check.json",dict(code=digest(Path(__file__)),bank=key,historical_readers=previous,
+    check_report(OUT/"report-check.json",dict(code=digest(Path(__file__)),bank=key,historical_readers=previous,
                     readers={k:digest(HERE/k) for k in previous},verified_tapes=checks,isolated_rides=len(lines),
                     isolated_commands=commands,training_updates=0,old_36_compatible=True))
     print("Width records and historical readers verified",checks,len(lines),commands,flush=True)

@@ -73,6 +73,28 @@ results/E-0102/source-revision-v3.json text eol=lf
 docs/experiments/E-0103-journal-20261214.md text eol=lf
 docs/experiments/E-0103-journal-20261215.md text eol=lf
 
+# Keep the bytes used by the resume and replay checks stable on Windows.
+results/E-0018/seal-revision.json text eol=lf
+results/E-0094/train.py text eol=lf
+results/E-0094/checkpoint-bindings.json text eol=lf
+results/E-0094/registrations/C94-[0-9]*.json text eol=crlf
+results/E-0094/runs/C94-BASE/subsets.json text eol=crlf
+results/E-0094/runs/C94-[0-9]*/config.json text eol=crlf
+results/E-0095/block_restore.py text eol=lf
+results/E-0095/matrix.json text eol=crlf
+results/E-0095/qa.json text eol=crlf
+results/E-0095/data/manifest.json text eol=crlf
+results/E-0095/qualification-revision.json text eol=lf
+results/E-0095/cohort-recheck.json text eol=lf
+results/E-0095/legacy-checkpoints.json text eol=lf
+results/E-0096/legacy-blocks.json text eol=lf
+results/E-0096/block-revision.json text eol=lf
+results/E-0100/registration.json text eol=crlf
+results/E-0100/resume-revision.json text eol=lf
+results/E-0096/legacy-evaluations.json text eol=lf
+results/E-0101/legacy-evaluations.json text eol=lf
+results/E-0102/source-revision-v4.json text eol=lf
+
 # The frozen series mixes LF and CRLF even within the same extension.
 results/E-0103/** -text whitespace=cr-at-eol
 results/E-0103/**/*.md text eol=lf
@@ -82,3 +104,61 @@ results/E-0103/**/*.json linguist-generated=true
 results/E-0103/**/*.jsonl linguist-generated=true
 results/E-0103/**/*.pt binary linguist-generated=true
 docs/experiments/E-0103-blocks.md linguist-generated=true
+results/E-0021/conditional/guarded/direction_base.py text eol=lf
+results/E-0021/conditional/guarded/route_base.py text eol=lf
+results/E-0039/actor-lock.json text eol=crlf
+results/E-0039/choose_snapshot.py text eol=lf
+results/E-0039/common.py text eol=lf
+results/E-0039/devrun.py text eol=lf
+results/E-0039/hypothesis.md text eol=lf
+results/E-0039/policy_impl.py text eol=lf
+results/E-0039/ppo.py text eol=lf
+results/E-0039/protocol.md text eol=lf
+results/E-0039/review-response.md text eol=lf
+results/E-0039/rollout.py text eol=lf
+results/E-0039/runs/**/episodes.jsonl text eol=crlf
+results/E-0039/sanity.py text eol=lf
+results/E-0039/source-revision.json text eol=lf
+results/E-0039/train.py text eol=lf
+results/E-0039/training-lock.json text eol=crlf
+results/E-0094/binding-revision.json text eol=lf
+
+# Exact input bytes recorded in review-20261216/verification.json.
+docs/experiments/E-0103-blocks.md text eol=crlf
+results/E-0039/analyze.py text eol=lf
+results/E-0039/package.py text eol=lf
+results/E-0039/replay_dev.py text eol=lf
+results/E-0039/selection.json text eol=crlf
+results/E-0039/test_selection.py text eol=lf
+results/E-0094/series.py text eol=lf
+results/E-0094/test_bound_result.py text eol=lf
+results/E-0095/close_report.py text eol=lf
+results/E-0095/test_jsonl_resume.py text eol=lf
+results/E-0095/test_matrix_review.py text eol=lf
+results/E-0095/test_report_review.py text eol=lf
+results/E-0095/wait_report.py text eol=lf
+results/E-0098/test_seed_registration.py text eol=lf
+results/E-0100/test_verified_resume.py text eol=lf
+results/E-0101/group_curriculum.py text eol=lf
+results/E-0101/hindsight.py text eol=lf
+results/E-0101/matrix.py text eol=lf
+results/E-0101/q_service.py text eol=lf
+results/E-0101/qualify.py text eol=lf
+results/E-0101/series_driver.py text eol=lf
+results/E-0101/service_course.py text eol=lf
+results/E-0101/test_review_e101_december16.py text eol=lf
+results/E-0101/test_review_fixes.py text eol=lf
+results/E-0102/test_review.py text eol=lf
+results/E-0102/test_review_december15.py text eol=lf
+results/E-0102/test_review_e102_december16.py text eol=lf
+results/E-0102/verify.py text eol=lf
+
+# Preserve the bytes hashed by the CUDA experiments and the M1 audit.
+results/E-010[4-9]/**/*.py -text whitespace=cr-at-eol
+results/E-010[4-9]/**/*.json -text whitespace=cr-at-eol linguist-generated=true
+results/E-010[4-9]/**/*.md -text whitespace=cr-at-eol
+results/E-011[0-2]/**/*.py -text whitespace=cr-at-eol
+results/E-011[0-2]/**/*.json -text whitespace=cr-at-eol linguist-generated=true
+results/E-011[0-2]/**/*.md -text whitespace=cr-at-eol
+"docs/tasks/Audit Problems.md" text eol=lf
+docs/tasks/audit_journal.md text eol=lf

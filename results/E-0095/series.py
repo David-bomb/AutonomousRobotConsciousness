@@ -8,44 +8,23 @@ import time
 import traceback
 
 import torch
-from common import (BUDGET, DEV, HERE, LEGACY, ROOT, SEED, SIZES, VAL_N, VALID_HASH, append,
-                    digest, event, lines, read, save)
-from learning import FREQUENCY, LANES, ROLLOUT, WARMUP, Learner, configurations
+from common import (BUDGET, DEV, HERE, LEGACY, ROOT, SEED, SIZES, VAL_N, VALID_HASH, append, resume_lines,
+                    digest, event, lines, matrix_settings, read, save, verified_matrix,
+                    evaluation_info, nomination_for, registration)
+from block_restore import (apply_state, donor_state, restore_tape, resume_block, initial_weights, checkpoint_binding,
+                           check_records, checked_summary, require_plan, verified_candidate)
+from learning import LANES, ROLLOUT, Learner
 from runtime import Ride, assess_rows, bank, encode, passed, summarize, tensors, train_pool
 
 def register_matrix():
-    files=[HERE/name for name in ("common.py","learning.py","runtime.py","series.py","bank.py","qa.py")]
-    files.extend([LEGACY/"episodes.py",LEGACY/"policy_impl.py",ROOT/"results/E-0018/policy.py"])
-    files.extend(ROOT/"maze"/(name+".py") for name in ("environment","memory","grid","levels","interface"))
-    assert read(HERE/"qa.json")["device"]=="cuda:0"
-    values=dict(seed=SEED,bank=digest(HERE/"data/manifest.json"),qa=digest(HERE/"qa.json"),
-                cuda=read(HERE/"qa.json")["gpu"],code={str(p.relative_to(ROOT)):digest(p) for p in files},
-                reward="finish-v1",gamma=1.,grad_clip=1.,lanes=LANES,rollout=ROLLOUT,
-                warmup=WARMUP,update_every=FREQUENCY,budget=BUDGET,common_seed=SEED,
-                near="half additional stage-1 draws prefer near during first 8192 commands",
-                schedule="70/30 by episode in groups of ten after stage 1; round-robin shuffled maps",
-                fresh="fresh complete rides; PPO three epochs, REINFORCE one aggregate update",
-                baselines="previous fresh batch mean; divide by max(.01, current return standard deviation)",
-                official_sha256=VALID_HASH,configs=configurations())
     target=HERE/"matrix.json"
-    if target.exists():
-        registered=read(target)
-        if values!=registered:
-            revision=read(HERE/"qualification-revision.json")
-            recovery=read(HERE/"decision-recheck.json")
-            if (recovery["previous"]!=digest(HERE/"qualification-revision.json")
-                    or recovery["before"]!=revision["series.py"]["after"]):
-                raise ValueError("Wrong predecessor of the decision recheck")
-            revision["series.py"]["after"]=recovery["after"]
-            for name, hashes in revision.items():
-                key=str((HERE/name).relative_to(ROOT))
-                if (registered["code"].get(key),values["code"].get(key))==(hashes["before"],hashes["after"]):
-                    values["code"][key]=hashes["before"]
-        if values!=registered:
-            raise RuntimeError("Matrix or source drift. Reconcile before resuming.")
-    else:
-        save(target,values)
-        event("C95-MATRIX","До обучения","80 конфигураций, 32 набора DQN, два порядка, общий seed 95002. Бюджет на размер 65 536 команд плюс завершение поездок и охват.",target)
+    if target.is_file() or (HERE/"cohort-recheck.json").exists():
+        return verified_matrix()
+    values=matrix_settings()
+    save(target,values)
+    event("C95-MATRIX","До обучения","80 конфигураций, 32 набора DQN, два порядка, общий seed 95002. Бюджет на размер 65 536 команд плюс завершение поездок и охват.",target)
+    return values
+
 
 class Deck:
     def __init__(self,current,prior,seed,near):
@@ -100,7 +79,11 @@ def freeze(net,path):
     torch.save(dict(encoder="cnn",state={k:v.detach().cpu() for k,v in net.state_dict().items()}),tmp)
     tmp.replace(path)
 
-def snapshot(path,learner,deck,covered,steps,records_size):
+def snapshot(path,learner,deck,covered,steps,records_size,*,initial):
+    track=path.parent/"train.jsonl"
+    if not initial or not track.is_file() or track.stat().st_size!=records_size:
+        raise ValueError("Cannot bind a checkpoint to an incomplete block")
+    binding=checkpoint_binding(path.parent,initial,digest(track))
     tmp=path.with_suffix(".tmp")
     with gzip.open(tmp,"wb",compresslevel=1) as out:
         torch.save(dict(weights=learner.net.state_dict(),optimizer=learner.optim.state_dict(),
@@ -109,49 +92,30 @@ def snapshot(path,learner,deck,covered,steps,records_size):
                         commands=learner.commands,updates=learner.updates,loss=learner.last_loss,
                         baseline=learner.baseline,random=learner.rng.getstate(),
                         torch=torch.get_rng_state(),gpu=torch.cuda.get_rng_state(),
-                        deck=deck,covered=covered,local=steps,records_size=records_size),out)
+                        deck=deck,covered=covered,local=steps,records_size=records_size,binding=binding),out)
     tmp.replace(path)
 
-def restore(path,learner):
-    with gzip.open(path,"rb") as src:
-        state=torch.load(src,weights_only=False,map_location="cpu")
-    learner.net.load_state_dict(state["weights"])
-    learner.optim.load_state_dict(state["optimizer"])
-    if learner.target:
-        learner.target.load_state_dict(state["target"])
-    for k in ("replay","cursor","credit","commands","updates","baseline"):
-        setattr(learner,k,state[k])
-    learner.last_loss=state["loss"]
-    learner.rng.setstate(state["random"])
-    torch.set_rng_state(state["torch"])
-    torch.cuda.set_rng_state(state["gpu"])
-    return state
+def restore(path,learner,*,expected_weights=None):
+    return apply_state(learner,donor_state(path,expected_weights=expected_weights))
+
 
 def register(folder,rid,purpose,info):
     path=folder/"registered.json"
-    if not path.exists():
-        save(path,dict(id=rid,purpose=purpose,matrix=digest(HERE/"matrix.json"),
-                       bank=digest(HERE/"data/manifest.json"),**info))
+    expected=registration(HERE,rid,purpose,info)
+    if path.exists():
+        if read(path)!=expected:
+            raise ValueError(f"Changed registration: {path}")
+    else:
+        save(path,expected)
         event(rid,purpose,info["decision"],path)
 
-def official_decision(folder,rid,weights,names):
-    registration=read(folder/"registered.json")
-    stats=read(folder/"result.json")
-    stream=folder/"rides.jsonl"
-    weight_hash=digest(weights)
-    if (registration["purpose"]!="Зачёт E-0020" or registration["id"]!=rid
-            or registration["maps"]!=names or registration["weights"]!=weight_hash
-            or stats["hash_weights"]!=weight_hash or stats["hash_rides"]!=digest(stream)):
-        raise ValueError("Official result is not bound to the registered weights and tape")
-    records=lines(stream)
-    if (len(names)!=100 or len(records)!=100 or stats["episodes"]!=100
-            or {r["name"] for r in records}!=set(names) or len(set(names))!=100
-            or any(r["status"] not in {"SUCCESS","EMPTY","BROKEN","LIMIT"}
-                   or r["success"]!=int(r["status"]=="SUCCESS") for r in records)
-            or stats["successes"]!=sum(r["success"] for r in records)):
-        raise ValueError("Official summary and registered rides differ")
+
+def _save_decision(folder,rid,stats):
+    """Only called after validation of the plan, every action and the full summary."""
+    if stats["episodes"]!=100:
+        raise ValueError("Expected 100 official rides")
     reached=stats["successes"]>=50
-    decision=dict(threshold_reached=reached,total=len(names),weights=weight_hash)
+    decision=dict(threshold_reached=reached,total=100,weights=stats["hash_weights"])
     public=folder/"decision.json"
     if public.exists():
         stored=read(public)
@@ -159,22 +123,38 @@ def official_decision(folder,rid,weights,names):
             raise ValueError("Saved threshold decision differs from the verified result")
     else:
         save(public,decision)
-        event(rid,registration["purpose"],"Порог достигнут." if reached else "Порог пока не достигнут.",public)
+        event(rid,"Зачёт E-0020","Порог достигнут." if reached else "Порог пока не достигнут.",public)
     return decision
+
+
+def evaluation_stats(records,rows,purpose,weights,stream):
+    stats=summarize(records)
+    if purpose=="Валидация этапа":
+        stages=sorted({r["stage"] for r in rows})
+        stats["stages"]={str(s):passed(s,[r for r in records if r["stage"]==s]) for s in stages}
+    stats.update(hash_weights=digest(weights),hash_rides=digest(stream))
+    return stats
 
 
 @torch.no_grad()
 def evaluate(net,rows,folder,rid,weights,purpose):
     result=folder/"result.json"
     official=purpose=="Зачёт E-0020"
-    if result.exists():
-        return official_decision(folder,rid,weights,[r["name"] for r in rows]) if official else read(result)
-    register(folder,rid,purpose,dict(weights=digest(weights),seed=SEED,device="cuda:0",
-             maps=[r["name"] for r in rows],decision=f"Одна жадная поездка на каждой из {len(rows)} карт."))
-    net.eval()
     stream=folder/"rides.jsonl"
-    previous=lines(stream) if stream.exists() else []
-    done={r["name"] for r in previous}
+    if official and len(rows)!=100:
+        raise ValueError("Expected 100 official maps")
+    if (folder/"decision.json").exists() and not result.is_file():
+        raise ValueError("Threshold decision without the original result")
+    require_plan(folder/"registered.json",stream,result,folder/"decision.json")
+    register(folder,rid,purpose,evaluation_info(rows,weights))
+    if result.exists() and not stream.is_file():
+        raise ValueError("Missing evaluation rides")
+    previous=lines(stream) if result.exists() else resume_lines(stream)
+    done=check_records(rows,previous,Ride,partial=not result.exists())
+    if result.exists():
+        saved=checked_summary(result,evaluation_stats(previous,rows,purpose,weights,stream))
+        return _save_decision(folder,rid,saved) if official else saved
+    net.eval()
     todo=deque(r for r in rows if r["name"] not in done)
     active=[]
     # Memoize the greedy output on identical public snapshots of this frozen policy.
@@ -200,14 +180,10 @@ def evaluate(net,rows,folder,rid,weights,purpose):
         if len(cache)>8192:
             cache.clear()
     assert len(previous)==len(rows)==len({r["name"] for r in previous})
-    stats=summarize(previous)
-    if purpose=="Валидация этапа":
-        stages=sorted({r["stage"] for r in rows})
-        stats["stages"]={str(s):passed(s,[r for r in previous if r["stage"]==s]) for s in stages}
-    stats.update(hash_weights=digest(weights),hash_rides=digest(stream))
+    stats=evaluation_stats(previous,rows,purpose,weights,stream)
     save(result,stats)
     if official:
-        stats=official_decision(folder,rid,weights,[r["name"] for r in rows])
+        stats=_save_decision(folder,rid,stats)
     else:
         event(rid,purpose,f"Финиши {stats['successes']}/{len(rows)}, столкновения {stats['bump_rate']:.3f}.",result)
     net.train()
@@ -217,6 +193,8 @@ def train_block(learner,current,prior,stage,tier,out,config_id):
     train_pool(current+prior)
     folder=out/f"s{stage}-n{len(current)}"
     rid=f"{config_id}-S{stage}-N{len(current)}"
+    require_plan(folder/"registered.json",*(folder/name for name in
+                 ("state.pt.gz","initial.json","train.jsonl","train-result.json","weights.pt")))
     register(folder,rid,"Обучение "+learner.method,dict(config=learner.cfg,stage=stage,tier=tier,
              current=[r["name"] for r in current],review=[r["name"] for r in prior],
              gpu=torch.cuda.get_device_name(),budget=BUDGET,decision=f"{len(current)} карт текущей выборки. После бюджета и охвата — проверка навыка."))
@@ -224,22 +202,18 @@ def train_block(learner,current,prior,stage,tier,out,config_id):
     ctl=folder/"state.pt.gz"
     final=folder/"train-result.json"
     if final.exists():
-        restore(ctl,learner)
+        resume_block(folder,learner,current,prior,BUDGET)
         return folder,rid
+    initial=initial_weights(learner.net.state_dict())
     deck=Deck(current,prior,SEED+2+stage*10+tier,stage==1)
     covered=set()
     local=0
     if ctl.exists():
-        state=restore(ctl,learner)
+        state=resume_block(folder,learner,current,prior,BUDGET)
         deck,covered,local=state["deck"],state["covered"],state["local"]
-        if track.exists() and track.stat().st_size>state["records_size"]:
-            with track.open("rb+") as f:
-                f.seek(state["records_size"])
-                tail=f.read()
-                (folder/f"interrupted-{time.time_ns()}.jsonl").write_bytes(tail)
-                f.truncate(state["records_size"])
+        restore_tape(track,state["records_size"])
     elif track.exists():
-        track.rename(folder/f"interrupted-{time.time_ns()}.jsonl")
+        restore_tape(track,0)
     mandatory={r["name"] for r in current}
     start_updates=learner.updates if not local else read(folder/"initial.json")["updates"]
     if not (folder/"initial.json").exists():
@@ -256,7 +230,7 @@ def train_block(learner,current,prior,stage,tier,out,config_id):
              updates=learner.updates,covered=len(mandatory&covered),required=len(current),
              wave=summarize(records),last_loss=learner.last_loss,pid=os.getpid(),unix=time.time()))
         if local-last_saved>=8192 or (local>=BUDGET and mandatory<=covered):
-            snapshot(ctl,learner,deck,covered,local,track.stat().st_size)
+            snapshot(ctl,learner,deck,covered,local,track.stat().st_size,initial=initial)
             last_saved=local
     frozen=folder/"weights.pt"
     freeze(learner.net,frozen)
@@ -264,7 +238,7 @@ def train_block(learner,current,prior,stage,tier,out,config_id):
     stats=summarize(records)
     assert stats["commands"]==local
     stats.update(all_updates=learner.updates,updates=learner.updates-start_updates,excess=local-BUDGET,
-                 covered=sorted(covered),weights=digest(frozen),state=digest(ctl))
+                 covered=sorted(covered),weights=digest(frozen),state=digest(ctl),tape_sha256=digest(track))
     save(final,stats)
     event(rid,"Обучение завершено",f"{stats['successes']}/{stats['episodes']} финишей, {local} команд, {stats['updates']} обновлений.",final)
     return folder,rid
@@ -273,7 +247,7 @@ def run_config(cfg):
     out=HERE/"runs"/cfg["id"]
     result=out/"result.json"
     if result.exists():
-        return read(result)
+        return verified_candidate(HERE,cfg,read(result),assess_rows("dev"))
     learner=Learner(cfg)
     if not (out/"initial.pt").exists():
         out.mkdir(parents=True,exist_ok=True)
@@ -321,8 +295,7 @@ def main():
 
 
 def run_series():
-    register_matrix()
-    matrix=read(HERE/"matrix.json")["configs"]
+    matrix=register_matrix()["configs"]
     results=[]
     for block in ("baseline","dqn","q","sarsa","ppo","reinforce"):
         group=[c for c in matrix if c["block"]==block]
@@ -334,14 +307,13 @@ def run_series():
             if res["eligible"]:
                 eligible.append(res)
         if eligible:
-            chosen=min(eligible,key=lambda a:(-a["score"],a["collisions"],a["id"]))
+            nomination=nomination_for(HERE,block,eligible,LEGACY/"policy_impl.py",VALID_HASH)
+            chosen=nomination["candidate"]
             f=HERE/chosen["weights"]
             if digest(f)!=chosen["sha256"]:
                 raise ValueError("Candidate weights changed")
             dest=HERE/"official"/chosen["sha256"]
             # Registration of the frozen candidate precedes opening the final validation.
-            nomination=dict(candidate=chosen,block=block,eligible=eligible,
-                            inference=digest(LEGACY/"policy_impl.py"),validation=VALID_HASH,matrix=digest(HERE/"matrix.json"))
             if not (dest/"nomination.json").exists():
                 if any((dest/name).exists() for name in ("registered.json","rides.jsonl","result.json","decision.json")):
                     raise ValueError("Missing original nomination")
@@ -349,15 +321,13 @@ def run_series():
                 event(chosen["id"]+"-N","Кандидат зафиксирован",f"Выбран по dev в блоке {block}.",dest/"nomination.json")
             elif read(dest/"nomination.json")!=nomination:
                 raise ValueError("Official nomination mismatch")
-            if (dest/"result.json").exists():
-                registration=read(dest/"registered.json")
-                decision=official_decision(dest,chosen["id"]+"-V100",f,registration["maps"])
-            elif (dest/"decision.json").exists():
-                raise ValueError("Threshold decision without the original result")
-            else:
+            net=None
+            if not (dest/"result.json").exists():
+                if (dest/"decision.json").exists():
+                    raise ValueError("Threshold decision without the original result")
                 net=Learner(group[0]).net
                 net.load_state_dict(torch.load(f,map_location="cuda",weights_only=True)["state"])
-                decision=evaluate(net,assess_rows("official"),dest,chosen["id"]+"-V100",f,"Зачёт E-0020")
+            decision=evaluate(net,assess_rows("official"),dest,chosen["id"]+"-V100",f,"Зачёт E-0020")
             if decision["threshold_reached"]:
                 save(HERE/"terminal.json",dict(reason="threshold",candidate=chosen,official=dest.relative_to(HERE).as_posix()))
                 return

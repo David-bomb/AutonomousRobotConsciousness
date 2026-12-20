@@ -82,8 +82,7 @@ def nominate():
             with torch.inference_mode():s=measure.measure(net,saved,folder)
             s.update(config=cfg,probe=probes(folder,saved,held))
             course.register(folder/"summary.json",s)
-            measure.event(folder,"weight-merge-measured",dict(dev=s["dev"],stage=s["stage"],held_native=s["probe"]["native"]["wins"],weights=s["weights"]))
-        p=read(folder/"summary.json")
+        p=measure.prepared(folder,cfg,None,None,label="weight-merge-measured")
         assert p["weights"]==digest(saved)
         results[key]=dict(arm=key,dev=p["dev"],stage=p["stage"],bumps=p["bumps"],weights=p["weights"],
                              **{k:p["probe"][k]["wins"] for k in ("native","d32","d16")})
@@ -118,7 +117,7 @@ def main():
     register()
     assert read(OUT/"admission.json")["check"]==digest(OUT/"check.json")
     assert read(OUT/"check.json")["registration"]==digest(OUT/"registration.json")
-    if not (OUT/"nominations.json").exists():nominate()
+    nominate()
     chosen=read(OUT/"nominations.json")["picks"]
     results=[]
     for b in ONLINE:

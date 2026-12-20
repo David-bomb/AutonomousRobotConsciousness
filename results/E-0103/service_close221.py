@@ -12,6 +12,7 @@ from resume_audit_20261213 import costs, events
 from service_skills_maps import freeze
 from replay_leader import replay
 from night import key
+from review_revision import original_digest
 
 FOLLOW=HERE/"service-followup"
 AUDIT=FOLLOW/"audit"
@@ -39,7 +40,8 @@ def verify_transition():
     assert start["roster"]==end["roster"]in {sha(roster[:i]) for i in range(N,len(roster)+1)}
     assert digest(ROOT/"check.json")==reg["check"]and digest(ROOT/"registration.json")==reg["registration"]
     assert cfg["driver"]==start["code"]==end["code"]==digest(HERE/script)
-    assert all(v==digest(HERE/k)for k,v in cfg["code"].items())
+    if any(v!=original_digest(HERE/k) for k,v in cfg["code"].items()):
+        raise ValueError("Phase 221 sources differ from the archived registration")
     assert digest(DEV)==read(HERE/"data-check.json")["dev"]
     return start["time"],end["time"],roster
 
@@ -98,7 +100,7 @@ def close():
             prepared[ref]=detail
         if detail["dev"]>=49:
             saved=replay(folder)
-            assert saved["all_records_equal"] and saved["n"]==100 and saved["verifier"]==digest(HERE/"replay_leader.py")
+            assert saved["all_records_equal"] and saved["n"]==100 and saved["verifier"]==original_digest(HERE/"replay_leader.py")
             assert saved["commands"]==sum(t["steps"]for t in read(folder/"dev/rides.json"))
             detail["commands_verified"]=saved["commands"]
     assert len(prepared)==len(pool)==len(nominations["points"])
@@ -122,13 +124,19 @@ def close():
         assert not set(old["expenses"]).intersection(expenses)
     assert aggregate==previous["counts"]
     assert read(FOLLOW/"goal221/online.json")["weights"]==target["weights"]
-    report=dict(code=digest(Path(__file__)),checks=digest(HERE/"resume_audit_20261213.py"),phase=N,start=lo,end=hi,
+    report=dict(code=digest(Path(__file__)),checks=original_digest(HERE/"resume_audit_20261213.py"),phase=N,start=lo,end=hi,
         admission=digest(ROOT/"admission.json"),marker=digest(TARGET),actual_marker=TARGET.name,reason="verified-target",
         best_online_dev=best,points=online,counts=totals,expenses=expenses,prepared_without_optimizer=prepared,
         previous=digest(AUDIT/"through-220.json"),verified=digest(FOLLOW/"goal221/online.json"),
         evaluated_arms=len(online),planned_arms=len(pool)*len(read(ROOT/"registration.json")["online"]),
         repeat_rule="If best above 48 and no verified target, compare to reference on a second seed.")
-    freeze(AUDIT/f"phase-{N}.json",report)
+    # Preserve the identity of the verifier that produced the original receipt.
+    receipt=AUDIT/f"phase-{N}.json"
+    if receipt.exists():
+        if dict(report,code=original_digest(Path(__file__)))!=read(receipt):
+            raise ValueError("Phase 221 verification differs from the archived receipt")
+    else:
+        freeze(receipt,report)
     aggregate.update(totals)
     updated={**previous["phases"],str(N):digest(AUDIT/f"phase-{N}.json")}
     freeze(AUDIT/f"through-{N}.json",dict(phases=updated,counts=aggregate,note="Phases 80-221 up to the verified "

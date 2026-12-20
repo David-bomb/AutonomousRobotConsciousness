@@ -3,6 +3,8 @@ import json
 
 import torch
 from protocol import digest, read
+from family_report import training_rows
+from tape_checks import check_group
 
 
 def counters(row):
@@ -63,6 +65,9 @@ def resume_state(parent, cfg):
         raise ValueError("Checkpoint predates a recorded budget or progress point")
 
     # Check the credited prefix only. A crashed collector may leave a partial next line.
+    if "branch" not in state and (not frozen or counters(summary)!=(groups,commands,updates)):
+        raise ValueError("Legacy checkpoint lacks a matching frozen snapshot")
+    rows = training_rows(cfg)
     expected = set(points)
     count = last_update = 0
     with tape.open("rb") as stream:
@@ -71,6 +76,9 @@ def resume_state(parent, cfg):
             if not line.endswith(b"\n") or stream.tell() > state["tape"]:
                 raise ValueError("Incomplete group in checkpoint tape")
             entry = json.loads(line)
+            if entry.get("task") not in rows:
+                raise ValueError(f"Unknown training task at group {i}")
+            check_group(entry,rows[entry["task"]],cfg,i,last_update)
             rides = entry["rides"]
             if ((i in limits and count >= limits[i])
                     or (i == groups and "budget" in cfg and count >= cfg["budget"])):

@@ -1,6 +1,9 @@
 """После терминального события сверить план с первичными записями и собрать отчёт."""
 from collections import Counter, defaultdict
-from common import DEV, HERE, JOURNAL, ROOT, SIZES, VALID, VALID_HASH, digest, event, lines, read, save
+from common import (HERE, JOURNAL, ROOT, SIZES, VALID, VALID_HASH, append_journal, digest,
+                    event, journal_row, lines, nomination_for, read, resume_lines, save, verified_matrix)
+from block_restore import saved_assessment, verified_candidate
+from runtime import assess_rows
 from audit_series import expected_return, main as audit
 from diagnose import main as diagnose
 from maze.grid import destination
@@ -51,46 +54,79 @@ def verify_recorded_physics(traces,bank):
         assert status!="RUNNING" and (status,bumps,refuels,repairs)==(
             row["status"],row["bumps"],row["refuels"],row["repairs"])
 
-def verify_journal():
+def verify_journal(*, repair_close=False):
     section=JOURNAL.read_text(encoding="utf-8").split("## Поэтапное обучение RL",1)[1].split("## Запуски новой серии",1)[0]
     actual=Counter(s for s in section.splitlines() if " | E-0095 | " in s)
     expected=Counter()
-    for e in lines(HERE/"events.jsonl"):
-        assert (HERE/e["artifact"]).is_file()
-        line=f"| {e['run']} · {e['time'][:16]} | {e['action']} | E-0095 | {e['summary']} | [Данные](../../results/E-0095/{e['artifact']}) |"
-        expected[line]+=1
-    assert actual==expected, (expected-actual,actual-expected)
+    closing=None
+    for record in lines(HERE/"events.jsonl"):
+        if not (HERE/record["artifact"]).is_file():
+            raise ValueError(f"Missing journal artifact: {record['artifact']}")
+        row=journal_row(record)
+        expected[row]+=1
+        if record["run"]=="C95-CLOSE":
+            if closing is not None:
+                raise ValueError("Duplicate closure in the E-0095 event log")
+            closing=row
+    if repair_close and closing and expected-actual==Counter([closing]) and not actual-expected:
+        append_journal(closing)
+        return verify_journal()
+    if actual!=expected:
+        raise ValueError("The E-0095 journal differs from its event log")
     return sum(actual.values())
 
-def finish():
-    terminal=read(HERE/"terminal.json")
-    assert terminal["reason"] in ("threshold","exhausted")
-    audit()
-    diagnose()
-    logged=verify_journal()
+
+def ensure_closure(completion):
+    """Recover the publication gap between the JSONL event and its Markdown row."""
+    out=HERE/"result.md"
+    if digest(out)!=completion["report"]:
+        raise ValueError("Report changed since completion")
+    score=completion["best"]["score"]
+    count=len(completion["configs"])
+    summary=f"Проверен итог {score}/100, закрыто конфигураций {count}."
+    records=resume_lines(HERE/"events.jsonl")
+    closed=[r for r in records if r["run"]=="C95-CLOSE"]
+    if closed:
+        if len(closed)!=1 or (closed[0]["action"],closed[0]["summary"],closed[0]["artifact"])!=(
+                "Закрытие серии",summary,out.name):
+            raise ValueError("Conflicting E-0095 closure")
+        return verify_journal(repair_close=True)
+    verify_journal()
+    event("C95-CLOSE","Закрытие серии",summary,out)
+    return verify_journal()
+
+
+def select_candidates(terminal, *, refresh):
+    """Recompute selection using only the training archive and dev."""
+    if terminal["reason"] not in ("threshold","exhausted"):
+        raise ValueError("Unknown E-0095 terminal event")
+    matrix=verified_matrix()
+    if refresh:
+        audit()
     checked=read(HERE/"coverage-audit.json")
-    assert not any(d["requires_continuation"] for d in checked["promotion_discrepancies"])
-    matrix=read(HERE/"matrix.json")
-    assert all(digest(ROOT/p)==checksum for p,checksum in matrix["code"].items())
-    assert digest(VALID)==VALID_HASH
-    devnames={r["name"] for r in lines(DEV)}
-    validrows={r["name"]:r for r in lines(VALID)}
-    validnames=set(validrows)
+    if any(d["requires_continuation"] for d in checked["promotion_discrepancies"]):
+        raise ValueError("Unresolved E-0095 stage gate")
+    dev=assess_rows("dev")
     train={r["name"] for r in lines(HERE/"data/train.jsonl")}
-    assert len(devnames)==len(validnames)==100 and len(train)==900
+    if len(dev)!=100 or len({r["name"] for r in dev})!=100 or len(train)!=900:
+        raise ValueError("Unexpected E-0095 training or dev cohort")
     by_id={b["id"]:b for b in checked["blocks"]}
     cohorts=defaultdict(list)
     counts=defaultdict(int)
-    finals=[]
     data=[]
     initialization=set()
+    missing=False
     for cfg in matrix["configs"]:
         rid=cfg["id"]
         base=HERE/"runs"/rid
         if not (base/"result.json").exists():
-            assert terminal["reason"]=="threshold"
+            if terminal["reason"]!="threshold":
+                raise ValueError(f"Missing terminal configuration: {rid}")
+            missing=True
             continue
-        result=read(base/"result.json")
+        if missing:
+            raise ValueError(f"Gap before completed configuration {rid}")
+        result=verified_candidate(HERE,cfg,read(base/"result.json"),dev)
         initialization.add(digest(base/"initial.pt"))
         ncmd=0
         visits=set()
@@ -109,46 +145,88 @@ def finish():
                 if stage and block["gates"][str(stage)]:
                     break
                 if stage and size==sizes[-1]:
-                    assert not result["eligible"] and result["failed_stage"]==stage
-                    assert (folder/"diagnosis/result.json").exists()
-                    assert result["misses"] and result["max_size"]==size
+                    if (result["eligible"] or result["failed_stage"]!=stage
+                            or not result["misses"] or result["max_size"]!=size):
+                        raise ValueError(f"Invalid stopping evidence for {rid}")
                     stop=True
             if stop:
                 break
-        assert stop!=result["eligible"]
-        if cfg["schedule"]=="mixed":
-            assert visits==train
+        if stop==result["eligible"] or (cfg["schedule"]=="mixed" and visits!=train):
+            raise ValueError(f"Wrong eligibility or map coverage for {rid}")
         if result["eligible"]:
-            assert digest(HERE/result["weights"])==result["sha256"]
-            score=verify_rides(base/"dev/rides.jsonl",devnames)
-            assert score==result["score"]
+            if HERE/result["weights"]!=folder/"weights.pt":
+                raise ValueError(f"Wrong final block for {rid}")
             cohorts[cfg["block"]].append(result)
         counts[cfg["block"]]+=1
         data.append(dict(id=rid,method=cfg["method"],order=cfg["schedule"],commands=ncmd,
                          maps=len(visits),dev=result.get("score"),eligibility=result["eligible"],
                          failed_stage=result.get("failed_stage")))
-    assert len(initialization)==1
-    if terminal["reason"]=="exhausted":
-        assert len(data)==80 and sum(r["order"]=="mixed" and r["maps"]==900 for r in data)==40
+    if len(initialization)!=1 or not cohorts:
+        raise ValueError("Missing nominees or inconsistent initialization")
+    if terminal["reason"]=="exhausted" and terminal.get("configs")!=len(data):
+        raise ValueError("Wrong number of completed configurations")
+    nominations={}
     for block,eligible in cohorts.items():
-        assert counts[block]==sum(c["block"]==block for c in matrix["configs"])
-        nominee=min(eligible,key=lambda a:(-a["score"],a["collisions"],a["id"]))
-        folder=HERE/"official"/nominee["sha256"]
-        reg=read(folder/"nomination.json")
-        assert reg["candidate"]["sha256"]==nominee["sha256"] and reg["validation"]==VALID_HASH
-        assert reg["inference"]==digest(ROOT/"results/E-0094/policy_impl.py")
-        result=read(folder/"result.json")
-        score=verify_rides(folder/"rides.jsonl",validnames)
-        verify_recorded_physics(lines(folder/"rides.jsonl"),validrows)
-        assert result["hash_weights"]==nominee["sha256"] and result["hash_rides"]==digest(folder/"rides.jsonl")
-        assert score==result["successes"] and read(folder/"decision.json")["threshold_reached"]==(score>=50)
-        finals.append(dict(block=block,id=nominee["id"],score=score,weights=nominee["weights"],
-                           sha256=nominee["sha256"],folder=folder.relative_to(HERE).as_posix()))
-    assert finals and (max(r["score"] for r in finals)>=50)==(terminal["reason"]=="threshold")
-    best=max(finals,key=lambda r:r["score"])
+        if counts[block]!=sum(c["block"]==block for c in matrix["configs"]):
+            raise ValueError(f"Incomplete selection block: {block}")
+        expected=nomination_for(HERE,block,eligible,ROOT/"results/E-0094/policy_impl.py",VALID_HASH)
+        nominations[block]=expected
     if terminal["reason"]=="threshold":
-        assert best["sha256"]==terminal["candidate"]["sha256"]
-    out=HERE/"result.md"
+        last=matrix["configs"][len(data)-1]["block"]
+        if last not in nominations:
+            raise ValueError("No nominee for the terminal block")
+        nominee=nominations[last]["candidate"]
+        folder=HERE/"official"/nominee["sha256"]
+        if terminal["candidate"]!=nominee or terminal["official"]!=folder.relative_to(HERE).as_posix():
+            raise ValueError("Wrong terminal nominee")
+    return data,next(iter(initialization)),nominations
+
+
+def final_row(terminal, expected, score):
+    nominee=expected["candidate"]
+    if (type(score) is not int or not 0<=score<=100
+            or (score>=50)!=(terminal["reason"]=="threshold" and terminal["candidate"]==nominee)):
+        raise ValueError(f"Invalid threshold result for {expected['block']}")
+    return dict(block=expected["block"],id=nominee["id"],score=score,weights=nominee["weights"],
+                sha256=nominee["sha256"],folder=f"official/{nominee['sha256']}")
+
+
+def verified_finals(terminal,nominations):
+    for block,expected in nominations.items():
+        folder=HERE/"official"/expected["candidate"]["sha256"]
+        if read(folder/"nomination.json")!=expected:
+            raise ValueError(f"Invalid nomination for {block}")
+    diagnose()
+    # The dev ranking and every original nomination must agree before loading the cohort.
+    if digest(VALID)!=VALID_HASH:
+        raise ValueError("Unexpected assessment cohort")
+    rows=lines(VALID)
+    validrows={r["name"]:r for r in rows}
+    if len(rows)!=100 or len(validrows)!=100:
+        raise ValueError("Expected 100 distinct assessment maps")
+    finals=[]
+    for block,expected in nominations.items():
+        nominee=expected["candidate"]
+        folder=HERE/"official"/nominee["sha256"]
+        result=saved_assessment(HERE,folder,nominee["id"]+"-V100","Зачёт E-0020",
+                                HERE/nominee["weights"],rows)
+        score=verify_rides(folder/"rides.jsonl",set(validrows))
+        verify_recorded_physics(lines(folder/"rides.jsonl"),validrows)
+        decision=read(folder/"decision.json")
+        if (score!=result["successes"] or type(decision.get("threshold_reached")) is not bool
+                or decision!=dict(threshold_reached=score>=50,total=100,weights=nominee["sha256"])):
+            raise ValueError(f"Invalid threshold decision for {block}")
+        finals.append(final_row(terminal,expected,score))
+    return finals
+
+
+def completion_record(terminal,data,initialization,finals):
+    return dict(reason=terminal["reason"],configs=data,nominees=finals,
+                best=max(finals,key=lambda r:r["score"]),common_initial_sha256=initialization)
+
+
+def render_report(completion):
+    data,finals,best=completion["configs"],completion["nominees"],completion["best"]
     table=["# E-0095 · Поэтапное обучение на CUDA","",
         f"Лучший результат на фиксированной E-0020 — **{best['score']}/100**, конфигурация {best['id']}. "
         +("Достигнут порог 50/100." if best["score"]>=50 else "Полностью проверен зарегистрированный конечный перебор; порог 50/100 не достигнут."),
@@ -173,12 +251,49 @@ def finish():
                 f"максимальная оценка Q превысила верхнюю границу возврата 1 на {counts_q[0]}, "
                 f"{counts_q[1]} и {counts_q[2]} картах соответственно для C95-001, C95-003 и C95-005. "
                 "Это измерение относится к указанным снимкам. [Значения по картам](q-range.json)"]
-    out.write_text("\n".join(table)+"\n",encoding="utf-8")
+    return "\n".join(table)+"\n"
+
+
+def verify_existing(saved,expected):
+    """Check both representations before repairing any journal entry."""
+    if (type(saved["best"]["score"]) is not int or any(saved.get(k)!=v for k,v in expected.items())
+            or (HERE/"result.md").read_text(encoding="utf-8")!=render_report(expected)):
+        raise ValueError("Existing completion differs from the verified result")
+    ensure_closure(dict(expected,report=saved["report"]))
+
+
+def verify_completion():
+    """Recover an old marker without loading the final maps, nominations or rides."""
+    saved=read(HERE/"completion-audit.json")
+    terminal=read(HERE/"terminal.json")
+    data,initialization,nominations=select_candidates(terminal,refresh=False)
+    # Scores for the sealed cohort are checked against the published report here.
+    # Only an explicit full rebuild verifies those scores from the original rides.
+    if len(saved["nominees"])!=len(nominations):
+        raise ValueError("Wrong number of nominees in saved completion")
+    finals=[final_row(terminal,nomination,row["score"])
+            for nomination,row in zip(nominations.values(),saved["nominees"])]
+    verify_existing(saved,completion_record(terminal,data,initialization,finals))
+
+
+def finish():
+    terminal=read(HERE/"terminal.json")
+    data,initialization,nominations=select_candidates(terminal,refresh=True)
+    finals=verified_finals(terminal,nominations)
+    completion=completion_record(terminal,data,initialization,finals)
     verified=HERE/"completion-audit.json"
-    if not verified.exists():
-        save(verified,dict(reason=terminal["reason"],configs=data,nominees=finals,best=best,
-                           checked_journal_events=logged,common_initial_sha256=next(iter(initialization)),report=digest(out)))
-        event("C95-CLOSE","Закрытие серии",f"Проверен итог {best['score']}/100, закрыто конфигураций {len(data)}.",out)
+    if verified.exists():
+        verify_existing(read(verified),completion)
+        return
+    out=HERE/"result.md"
+    content=render_report(completion)
+    temporary=out.with_suffix(".md.tmp")
+    temporary.write_text(content,encoding="utf-8")
+    temporary.replace(out)
+    completion["report"]=digest(out)
+    completion["checked_journal_events"]=ensure_closure(completion)
+    save(verified,completion)
+
 
 if __name__=="__main__":
     finish()

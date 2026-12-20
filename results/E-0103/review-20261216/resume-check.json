@@ -1,0 +1,1426 @@
+{
+  "date": "2026-12-16",
+  "scope": "Загрузка на CUDA и сравнение с архивом без обучения, новых заездов и доступа к закрытым наборам.",
+  "env": {
+    "torch": "2.8.0+cu129",
+    "device": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+    "pytorch_threads": 1
+  },
+  "git_baseline": "c5f327e3d",
+  "inputs": {
+    "results/E-0095/legacy-checkpoints.json": "7bc4309d19ee3b9543d35c614cc8b22c01e7b82c191870333a71dc362f0a171b",
+    "results/E-0101/legacy-evaluations.json": "521b9b76723b8a398d8b305fab5407ea81f103eb46663f53f928ea1c51ac363b",
+    "results/E-0102/short-navigation-audit.json": "1be654c87c5a93018fcff822fade2c1c615c339fd113497266ae186e3e8b4e8d",
+    "results/E-0103/phase-code-revision.json": "13c6507115619c5f471e2ca7cda4d8587e2dc79701fdc7207f5ac2969fea6706",
+    "results/E-0103/phase-roster.json": "aafba849276c76ea50081756a0fdc5c663b7419c3ff2df1d5199fa5b7f943e18",
+    "results/E-0103/verified-target.json": "c5d7bd062ed8d523ebc08512f0ae2e02a27cfac71c7e12cfa4f25b4e8585b3dd",
+    "results/E-0103/axisstart49/registration.json": "3e90e4d804b98660834f1d81f276055732d5099a08fe0e1ed2829db6312e4727",
+    "results/E-0103/axisstart49/east128/0/weights.pt": "3e64f055508d9f2058f8f7957cba575e7364b8e70e018a21cd9826db3e115d90",
+    "results/E-0103/family49/registration.json": "c366038bb2ae034722660263699885938a7233f517697985e8419295df0a1ee4",
+    "results/E-0103/recovery-distance-20261211/replica-registration.json": "fc9f464642475a457bbe936685bb7f42e0cd5673fb5129103a2688b74d47caa8"
+  },
+  "runtime": {
+    "results/E-0094/policy_impl.py": "ebe3cb3cd3cc9a8a57e2178d958bb7c1018555d0fbabd9a455ffe079a5750832",
+    "results/E-0095/runtime.py": "6ded6f46b8c2d9da23c1869b8dd0050ecfd87b32a12cd754c7f50c2806462b7c",
+    "results/E-0095/learning.py": "94a4a73da32f222785b7d949c040d8e072e0de2ac617543ebe9ac96f4057e4b3",
+    "results/E-0095/series.py": "b832c2c8804eb7bf27c7818f824d1c76eb9d076146f351fcd3cc10c0d4e732a2",
+    "results/E-0095/block_restore.py": "c253c903ac2cd4ab099dfe632fca10cf7ec6ec1f719063a345028cedbfd87369",
+    "results/E-0096/open_field.py": "87eb8f6897b3005be35a7946aa073cc06f10b3f809d2ce78a7d4cc553f8ecdde",
+    "results/E-0099/sampling.py": "1a17b6a903517da8051adf642e5d99b32bc3a540b7c2241096fc6a4658370633",
+    "results/E-0100/open_stage.py": "77fac44e049871e76f94cc2c8e93f4e484a686b4314784f0146dae1252aa5a79",
+    "results/E-0101/route_length.py": "53db49a12b4771f8823fd063b35e92117e65c3c54642f186aed32f8ee3909f39",
+    "results/E-0101/alternatives.py": "e71ef02a0acbe4357c7f225c5cf2a9ec3b12472d858aea7d4e6f786610aa2c62",
+    "results/E-0101/course.py": "c9beb8eee2d75e82877eebcf29a8296cafb7089efa5a5f22a0091e8b8acf3d4d",
+    "results/E-0102/verify.py": "42a7e7b3d5ce069d6c481c37db298f6883978184cdc866041c070bb2f64497ff",
+    "results/E-0103/night.py": "8f1cd8355397e517ce49ed075b1c9cdbf84108272631283c16f86bf03af65f51",
+    "results/E-0103/objectives.py": "9f301d3b0bbbab39e4590b72fcba98e2ff9deb32de40895f1b067372716513a0",
+    "results/E-0103/llds_batched.py": "9f5556a7b6f2f7f3b90c0c710f0a5bea5ca6f137eb8a120de1607349ea6e54b9",
+    "results/E-0103/resume_guard.py": "f5cef5abcf45675b480b6fa79a1977b89dc387a88c248a6659dab2f6deab3146",
+    "results/E-0103/service_countpool49.py": "7fac5af21cb51f5445f01b89e5c6d3e2b61251075a23461fa8b7891902c98022",
+    "results/E-0103/service_axisstart49.py": "f8563422314f7abb3452a21fe149d21f394cf3b61dcb6c2438c056e1a7bd7769"
+  },
+  "reference": "8a450554cb19d3b609df1866f20f886316157260",
+  "branch": "RL-2steps",
+  "runtime_changed_since_baseline": [
+    "results/E-0095/series.py",
+    "results/E-0100/open_stage.py",
+    "results/E-0101/course.py",
+    "results/E-0102/verify.py",
+    "results/E-0103/llds_batched.py",
+    "results/E-0103/night.py",
+    "results/E-0103/resume_guard.py",
+    "results/E-0103/service_countpool49.py"
+  ],
+  "runtime_changed_since_commit": [
+    "results/E-0095/series.py",
+    "results/E-0100/open_stage.py",
+    "results/E-0101/course.py",
+    "results/E-0102/verify.py",
+    "results/E-0103/night.py",
+    "results/E-0103/resume_guard.py",
+    "results/E-0103/service_countpool49.py"
+  ],
+  "points": {
+    "M1": "runs/grpo-g4-axisstart49-east128-0-s95002-elite-transfer/1024",
+    "M2": "runs/grpo-g32-grouprecall49-eachbothfull-s95002-recall176/83872",
+    "M3": "runs/grpo-g4-requiredlesson49-minus100-one-s95003-requiredlesson49/7620",
+    "M4": "runs/grpo-g4-requiredlesson49-minus100-ordinary-s95003-requiredlesson49/10578",
+    "M5": "runs/grpo-g4-requiredlesson49-minus50-one-s95003-requiredlesson49/7382"
+  },
+  "E0103": {
+    "roster": {
+      "registered": 239,
+      "complete": 221,
+      "pending": 18,
+      "verified_dev": 50
+    },
+    "inventory": {
+      "name": "inventory",
+      "branches": 2281,
+      "events": "238a408c8fd717378d64b622020e0c6a45ab59cdb9a89ac1c980e5ef6c320781",
+      "counts": {
+        "frozen": 4833,
+        "individual_state": 0,
+        "at_progress": 2296,
+        "earlier_budget": 2531,
+        "damaged_branch_snapshots": 6,
+        "at_progress_but_not_latest": 16
+      },
+      "mismatched_weights": [],
+      "damaged": [
+        [
+          "runs/grpo-g4-grpo-s95002-family-fixed",
+          "JSONDecodeError"
+        ]
+      ],
+      "old39": [
+        [
+          "runs/grpo-g4-side-choice-prior-2048-s95002-elite-transfer/4096",
+          39,
+          4353
+        ],
+        [
+          "runs/grpo-g4-side-choice-prior-2048-s95002-elite-transfer/16384",
+          34,
+          16404
+        ],
+        [
+          "runs/grpo-g4-side-choice-prior-2048-s95002-elite-transfer/65536",
+          28,
+          66150
+        ],
+        [
+          "runs/grpo-g4-side-choice-prior-2048-s95002-elite-transfer/131072",
+          32,
+          131094
+        ]
+      ]
+    },
+    "pins": {
+      "name": "sources",
+      "pins": 221,
+      "errors": [],
+      "prior_proof": "d44ea1ac05c568c3110f75999aaf380c8a8e8e2703cf10459dc44d9620fb3155",
+      "dev": "c4dc05ceba00c75b70904efadc36bfd6a0fbb7fc3574ae751117041fe33c3537",
+      "classification": "f156bc9d4647cc87907d1415953ad84f5caa6f5b810d6ea210544f9184e2e123",
+      "head": "8a450554cb19d3b609df1866f20f886316157260",
+      "selection": "37850df97e0ffd6d272aa9ac9f2211761589ff96f4a9742b93f685ea5c9b6b4e"
+    },
+    "static_check": {
+      "method": "Проверены поля, счётчики, сохранённые веса и конечность тензоров. Классы расписаний разбирались как данные. В трёх непересекающихся группах 2252, 24, 4 использовались разные типы контейнеров.",
+      "branches": 2280,
+      "matching_snapshots": 2296,
+      "passive_read_by_group": [
+        {
+          "stats": {
+            "read": 2252,
+            "state_fields_match": 2252,
+            "matching_branches": 2252,
+            "requires_driver_binding": 241
+          },
+          "snapshots": {
+            "matching_snapshots": 2268
+          },
+          "multiplicity": {
+            "1": 2244,
+            "3": 8
+          },
+          "container": "default"
+        },
+        {
+          "stats": {
+            "read": 24,
+            "state_fields_match": 24,
+            "matching_branches": 24
+          },
+          "snapshots": {
+            "matching_snapshots": 24
+          },
+          "multiplicity": {
+            "1": 24
+          },
+          "container": "defaultdict"
+        },
+        {
+          "stats": {
+            "read": 4,
+            "state_fields_match": 4,
+            "matching_branches": 4
+          },
+          "snapshots": {
+            "matching_snapshots": 4
+          },
+          "multiplicity": {
+            "1": 4
+          },
+          "container": "deque as sequence"
+        }
+      ],
+      "need_original_driver_class": 241,
+      "bad_branches": 1
+    },
+    "cold_checks": "Две загрузки из файлов. Сеть, оптимизатор, RNG, счётчики, порядок карт. M1 — 32 выдачи без новых исходов, M2–M5 — исчерпанный список, 6 методов и ветвь 39 — 12 выдач.",
+    "leaders": [
+      {
+        "name": "M1",
+        "commands": 1149,
+        "updates": 36,
+        "adam_steps": [
+          36
+        ],
+        "lr": 0.000025,
+        "adam_params": 1,
+        "sha": "f1c97fbc299a2cb9c4553d0198368715c24dc5893050fb12cd06dce41fa630e5",
+        "groups": 18,
+        "order_remaining": "32 verified",
+        "changed": {
+          "head.0.weight": 120
+        },
+        "source": "results/E-0103/axisstart49/east128/0",
+        "opt": "Adam",
+        "plan": "retry_course",
+        "width": 1,
+        "wins": {
+          "optional": 7,
+          "on_path": 41,
+          "detour": 2
+        },
+        "dev_equals_east128": true,
+        "stage_equals_east128": true,
+        "state": "031bc332c1eed69f7adf6247dd6d48d58299c727ea6ce742559f47b88fa72782",
+        "dev_records": "5465fb6667795402c36aad30c6e235783926e69d27d3c73f07670723e57741e6",
+        "stage_records": "2ddf7a5b3f4c4ed90ba94c290e61302ccd6457adb8f707939d5b4dffdb5bbe15"
+      },
+      {
+        "name": "M2",
+        "commands": 83872,
+        "updates": 64,
+        "adam_steps": [
+          64
+        ],
+        "lr": 0.003,
+        "adam_params": 1,
+        "sha": "14568d43f54dcad6a0310c14db7a855b550520c597dc7eb9bdd18e9a7f2330f6",
+        "groups": 32,
+        "order_remaining": 0,
+        "changed": {
+          "head.0.weight": 56
+        },
+        "source": "results/E-0103/runs/grpo-g4-turntune48-eachbothfull-16-s95002-elite-transfer/1024",
+        "opt": "ThresholdAdam",
+        "plan": "service_grouprecall49",
+        "width": 8,
+        "wins": {
+          "optional": 7,
+          "on_path": 40,
+          "detour": 2
+        },
+        "dev_equals_east128": false,
+        "stage_equals_east128": false,
+        "state": "25bb09075c70ececae2ae4731cb9f5dae790ae76cda8182a37b535b46ab2af08",
+        "dev_records": "bcdc15fe3fcce75143f6cd1e18efcaba6c6aabd017bc8fd4d893cdc66b2fb069",
+        "stage_records": "681ee424614c0f72e2971bcee3de8bbbbf4a8e790d1360e0781aa5bb0441be7c"
+      },
+      {
+        "name": "M3",
+        "commands": 7620,
+        "updates": 364,
+        "adam_steps": [
+          364
+        ],
+        "lr": 0.000025,
+        "adam_params": 1,
+        "sha": "ab75c86dd75fe2c8efadffac7d142640da853b21b433de9653279811c3110306",
+        "groups": 42,
+        "order_remaining": 0,
+        "changed": {
+          "head.0.weight": 2369
+        },
+        "source": "results/E-0103/runs/grpo-g4-drop48-minus100-0-s95002-elite-transfer/1024",
+        "opt": "Adam",
+        "plan": "service_requiredlesson49",
+        "width": 20,
+        "wins": {
+          "optional": 7,
+          "on_path": 40,
+          "detour": 2
+        },
+        "dev_equals_east128": false,
+        "stage_equals_east128": false,
+        "state": "8ad08a5312042bfeffa98a17befb874b2ff70681cfccefc2ebfdb2f6e146e637",
+        "dev_records": "e5e9631c2241525179c76fcc5ef969374abc56112c69867f8bff5b617c0a71fa",
+        "stage_records": "9c1538243437a05853896212ce1ba76540df6a5a83a8a36a2388c3fac4b9532c"
+      },
+      {
+        "name": "M4",
+        "commands": 10578,
+        "updates": 488,
+        "adam_steps": [
+          488
+        ],
+        "lr": 0.000025,
+        "adam_params": 1,
+        "sha": "e1fa2e3d250ed19754c31274deee2f19870657199cd0bfe1df9a458f8513fb35",
+        "groups": 42,
+        "order_remaining": 0,
+        "changed": {
+          "head.0.weight": 2334
+        },
+        "source": "results/E-0103/runs/grpo-g4-drop48-minus100-0-s95002-elite-transfer/1024",
+        "opt": "Adam",
+        "plan": "service_requiredlesson49",
+        "width": 20,
+        "wins": {
+          "optional": 7,
+          "on_path": 40,
+          "detour": 2
+        },
+        "dev_equals_east128": false,
+        "stage_equals_east128": false,
+        "state": "417915c122387b7aabf25addde0b61d3de9704c6e9b4116083fa13a05dc1844a",
+        "dev_records": "09141acfa7b0f2fd3b92e9451c6da5c7fef4a13e80fa571eb1f88bf6ac9d0d51",
+        "stage_records": "f3fc34c913f8d4d3d873a9769685013e1f3ee411f4f2dfa1eeeb9b23b06eafd1"
+      },
+      {
+        "name": "M5",
+        "commands": 7382,
+        "updates": 350,
+        "adam_steps": [
+          350
+        ],
+        "lr": 0.000025,
+        "adam_params": 1,
+        "sha": "ca35109affe4c58a458c8c6c515bd5aa23f4a54eed19e8564b2fea7c8b0fb7f4",
+        "groups": 42,
+        "order_remaining": 0,
+        "changed": {
+          "head.0.weight": 2374
+        },
+        "source": "results/E-0103/runs/grpo-g4-drop48-minus50-0-s95002-elite-transfer/1024",
+        "opt": "Adam",
+        "plan": "service_requiredlesson49",
+        "width": 20,
+        "wins": {
+          "optional": 7,
+          "on_path": 40,
+          "detour": 2
+        },
+        "dev_equals_east128": false,
+        "stage_equals_east128": false,
+        "state": "8a0d8d573b3b126d412ac34944b47fe3715d7c2af76230e1a3c1db6ae7d277be",
+        "dev_records": "6eaf6973b46b88fd68d4a2da99fe2ee12ad93b0f3e2725cacca79b06e3055beb",
+        "stage_records": "681ee424614c0f72e2971bcee3de8bbbbf4a8e790d1360e0781aa5bb0441be7c"
+      }
+    ],
+    "family49_minus100_g4_seed95002": [
+      {
+        "name": "grpo",
+        "commands": 4146,
+        "updates": 192,
+        "adam_steps": [
+          192
+        ],
+        "lr": 0.000025,
+        "adam_params": 1,
+        "sha": "e82d4f29f633914a353fba8a42b83a40ffcf6074135834549e84a39d7c7e8e8f",
+        "groups": 19
+      },
+      {
+        "name": "llds",
+        "commands": 8720,
+        "updates": 380,
+        "adam_steps": [
+          380
+        ],
+        "lr": 0.000025,
+        "adam_params": 1,
+        "sha": "4031ff62f5a0140abef41449be888d271f19aec63159c658d48ea8346444f13b",
+        "groups": 18
+      },
+      {
+        "name": "sapo",
+        "commands": 13296,
+        "updates": 572,
+        "adam_steps": [
+          572
+        ],
+        "lr": 0.000025,
+        "adam_params": 1,
+        "sha": "00526dd986939d5d39f2091101213460ef6e643e5e029b7d3b2134f0bb11a645",
+        "groups": 18
+      },
+      {
+        "name": "gspo",
+        "commands": 4129,
+        "updates": 28,
+        "adam_steps": [
+          28
+        ],
+        "lr": 0.000025,
+        "adam_params": 1,
+        "sha": "9d72e36910da7d99e89b4a5526afa8eca7e16539124722f2ac47418ff2a8af19",
+        "groups": 14
+      },
+      {
+        "name": "dcpo",
+        "commands": 13296,
+        "updates": 572,
+        "adam_steps": [
+          572
+        ],
+        "lr": 0.000025,
+        "adam_params": 1,
+        "sha": "be9278dbe1d98c15ff68ad9f46541b6c994664b6b9339698e1563d197aa63efd",
+        "groups": 18
+      },
+      {
+        "name": "dapo",
+        "commands": 4272,
+        "updates": 90,
+        "adam_steps": [
+          90
+        ],
+        "lr": 0.000025,
+        "adam_params": 1,
+        "sha": "dc1f785bba35446cb7be5f917b373c71261da3161e9cc5a6c705e1e653ffe6d9",
+        "groups": 20
+      }
+    ],
+    "milestones": [
+      {
+        "name": "first34",
+        "point": "runs/grpo-g4-own-achieved-more-s95002-achieved-elite-transfer/65536",
+        "original_commands": 65550,
+        "latest_dev": 28,
+        "latest": "runs/grpo-g4-own-achieved-more-s95002-achieved-elite-transfer/524288",
+        "commands": 524355,
+        "earlier": "Earlier budget has no frozen receipt",
+        "updates": 9394,
+        "groups": 4697,
+        "n_adam": 10,
+        "state": "54e206704a0a05755b5ff7d937c83c8b425e8f0bc32094259e35cd08ca4d8163"
+      },
+      {
+        "name": "first39",
+        "point": "runs/grpo-g4-side-choice-prior-2048-s95002-elite-transfer/4096",
+        "original_commands": 4353,
+        "latest_dev": 32,
+        "latest": "runs/grpo-g4-side-choice-prior-2048-s95002-elite-transfer/131072",
+        "commands": 131094,
+        "earlier": "Earlier budget has no frozen receipt",
+        "updates": 2110,
+        "groups": 1055,
+        "n_adam": 10,
+        "state": "16823715aa419a6a24ca2629903168b2729dfd5cc8e54d0628ce3b343139e0e5",
+        "two_restores": {
+          "commands": 131094,
+          "updates": 2110,
+          "adam_steps": [
+            2110
+          ],
+          "lr": 0.000025,
+          "adam_params": 10,
+          "sha": "5169a9fb3a02b67cbf108136eb3a43407a984b3d44119f1673a959053b5f4607"
+        }
+      },
+      {
+        "name": "first41",
+        "point": "runs/grpo-g4-leaves-4-s95002-elite-transfer/1024",
+        "original_commands": 1132,
+        "latest_dev": 34,
+        "latest": "runs/grpo-g4-leaves-4-s95002-elite-transfer/16384",
+        "commands": 16469,
+        "earlier": "Earlier budget has no frozen receipt",
+        "updates": 316,
+        "groups": 158,
+        "n_adam": 10,
+        "state": "ac8fa0bf9c92e787fa9b6ef2f54e6dd5e16e74594d385d4f207c635a220ad700"
+      },
+      {
+        "name": "first44",
+        "point": "runs/grpo-g4-window-first-128-s95002-elite-transfer/1024",
+        "original_commands": 1208,
+        "latest_dev": 44,
+        "latest": "runs/grpo-g4-window-first-128-s95002-elite-transfer/4096",
+        "commands": 4271,
+        "earlier": "Earlier budget has no frozen receipt",
+        "updates": 116,
+        "groups": 58,
+        "n_adam": 1,
+        "state": "597b99f8747f462916aa885688685239144061d0dae1f5aa9413c62f53f2bfa5"
+      },
+      {
+        "name": "first47",
+        "point": "runs/grpo-g4-azimuth46-window-16-s95002-elite-transfer/1024",
+        "original_commands": 1191,
+        "latest_dev": 47,
+        "latest": "runs/grpo-g4-azimuth46-window-16-s95002-elite-transfer/4096",
+        "commands": 4116,
+        "earlier": "Earlier budget has no frozen receipt",
+        "updates": 110,
+        "groups": 55,
+        "n_adam": 1,
+        "state": "245ca55b1981f4e38f73f9c3242fccab897a091ad712bd277f9707dda6f58c95"
+      },
+      {
+        "name": "first48",
+        "point": "runs/grpo-g4-sweep47-rescuet040-64-s95002-elite-transfer/1024",
+        "original_commands": 1071,
+        "latest_dev": 46,
+        "latest": "runs/grpo-g4-sweep47-rescuet040-64-s95002-elite-transfer/4096",
+        "commands": 4156,
+        "earlier": "Earlier budget has no frozen receipt",
+        "updates": 116,
+        "groups": 58,
+        "n_adam": 1,
+        "state": "6120575242d5a1292e25cb67f99953c513103aa4bdbf92de2a39871b9eab9d26"
+      },
+      {
+        "name": "first49",
+        "point": "runs/grpo-g4-drop48-minus100-0-s95002-elite-transfer/1024",
+        "original_commands": 1231,
+        "latest_dev": 49,
+        "latest": "runs/grpo-g4-drop48-minus100-0-s95002-elite-transfer/4096",
+        "commands": 4116,
+        "earlier": "Earlier budget has no frozen receipt",
+        "updates": 122,
+        "groups": 61,
+        "n_adam": 1,
+        "state": "9df91feb7d13401d6322dd10caa3e3265bf7ba93e7fa8a112648c82e7db3e3eb"
+      }
+    ],
+    "axisstart": [
+      {
+        "name": "parent176",
+        "location": "results/E-0103/runs/grpo-g4-turntune48-eachnativefull-16-s95002-elite-transfer/1024",
+        "gained_east128": [
+          "e18-dev-caverns-006",
+          "e18-dev-terraces-001"
+        ],
+        "lost_east128": [
+          "e18-dev-estuaries-001"
+        ],
+        "n_changed_detours": 0,
+        "same_moves": 90,
+        "diff_first": 10,
+        "sha": "ec478d3d4923e1b2f0175e7acb3e3595caa14b28f3b238ad127444dea9f7faee"
+      },
+      {
+        "name": "donor181",
+        "location": "results/E-0103/skillorder48/localreverse/128",
+        "gained_east128": [
+          "e18-dev-caverns-006",
+          "e18-dev-hubs-008",
+          "e18-dev-hubs-009",
+          "e18-dev-trees-001",
+          "e18-dev-terraces-005",
+          "e18-dev-caverns-003",
+          "e18-dev-chambers-004",
+          "e18-dev-caverns-010",
+          "e18-dev-rings-001",
+          "e18-dev-hubs-005",
+          "e18-dev-rings-002"
+        ],
+        "lost_east128": [
+          "e18-dev-islands-006",
+          "e18-dev-rings-008",
+          "e18-dev-hubs-003",
+          "e18-dev-rings-006",
+          "e18-dev-terraces-007",
+          "e18-dev-estuaries-001",
+          "e18-dev-mazes-001"
+        ],
+        "n_changed_detours": 0,
+        "same_moves": 22,
+        "diff_first": 32,
+        "sha": "01e1df9a8659bf38841e9d84deb553d8d445ce3e7cc1595004fcf1a3d1ee973d"
+      }
+    ]
+  },
+  "historical": {
+    "registry": "results/E-0095/legacy-checkpoints.json",
+    "repetitions": 2,
+    "draws_per_restore": 12,
+    "blocks": {
+      "E0095": {
+        "name": "95",
+        "n": 280,
+        "counts": {
+          "dqn": 224,
+          "q": 14,
+          "sarsa": 14,
+          "ppo": 14,
+          "reinforce": 14
+        },
+        "errors": 0,
+        "seconds": 796.61,
+        "checksum": "046cbd597462d4a7dba6664eacbc5e85a7e90bf28fa38ad624cef8723b5208f0",
+        "binding": "7bc4309d19ee3b9543d35c614cc8b22c01e7b82c191870333a71dc362f0a171b"
+      },
+      "E0096": 7,
+      "E0097": 4,
+      "E0098": 14,
+      "E0099": 7,
+      "E0100": 6,
+      "E0101": {
+        "name": "101",
+        "n": 199,
+        "counts": {
+          "grpo": 37,
+          "ppo": 30,
+          "q": 39,
+          "reinforce": 35,
+          "sarsa": 58
+        },
+        "errors": 0,
+        "checksum": "a240fa7ead849e9cf9c20dfe16e7792c72db4522d22bccef88f056843a0294c3",
+        "binding": "7bc4309d19ee3b9543d35c614cc8b22c01e7b82c191870333a71dc362f0a171b"
+      },
+      "E0102": 24
+    },
+    "checksum_method": "SHA-256 of Python json.dumps on ordered (path relative to Diplom, weights SHA-256, commands, updates) rows in legacy registry order for each of E0095 and E0101.",
+    "examples": [
+      {
+        "name": "95/dqn",
+        "commands": 270175,
+        "updates": 8426,
+        "adam_steps": [
+          8426
+        ],
+        "lr": 0.0001,
+        "adam_params": 10,
+        "sha": "74a78d802896bca27b8ec0967808849faea34e527f1dea10b7dffde641d6d156",
+        "replay": 65536,
+        "method": "dqn",
+        "path": "results/E-0095/runs/C95-046/s0-n900",
+        "deck": "Deck"
+      },
+      {
+        "name": "95/q",
+        "commands": 268195,
+        "updates": 5626,
+        "adam_steps": [
+          5626
+        ],
+        "lr": 0.0001,
+        "adam_params": 10,
+        "sha": "b6c7f2f5c4f9d269ae97ba91f2074eebd1d853a2c69b95f9fe4d9d56b42ca9f4",
+        "replay": 0,
+        "method": "q",
+        "path": "results/E-0095/runs/C95-068/s0-n900",
+        "deck": "Deck"
+      },
+      {
+        "name": "95/sarsa",
+        "commands": 269554,
+        "updates": 5659,
+        "adam_steps": [
+          5659
+        ],
+        "lr": 0.0003,
+        "adam_params": 10,
+        "sha": "ce2d8ffc06a586c67107c4fec200492a29cb67caebba6e9ef7f1d7c6ff65a4ff",
+        "replay": 0,
+        "method": "sarsa",
+        "path": "results/E-0095/runs/C95-070/s0-n900",
+        "deck": "Deck"
+      },
+      {
+        "name": "95/ppo",
+        "commands": 267063,
+        "updates": 16815,
+        "adam_steps": [
+          16815
+        ],
+        "lr": 0.0003,
+        "adam_params": 10,
+        "sha": "844c4010f7411b6604dcf8487f9244943642e310cbc345cda48c18567a36b3fd",
+        "replay": 0,
+        "method": "ppo",
+        "path": "results/E-0095/runs/C95-074/s0-n900",
+        "deck": "Deck"
+      },
+      {
+        "name": "95/reinforce",
+        "commands": 266982,
+        "updates": 78,
+        "adam_steps": [
+          78
+        ],
+        "lr": 0.0003,
+        "adam_params": 10,
+        "sha": "8f2a138e2d38ebea5d1c2576d775203b9d6189467a409178b33f977d3ebfd56c",
+        "replay": 0,
+        "method": "reinforce",
+        "path": "results/E-0095/runs/C95-078/s0-n900",
+        "deck": "Deck"
+      },
+      {
+        "name": "100/open",
+        "commands": 380635,
+        "updates": 8049,
+        "adam_steps": [
+          8049
+        ],
+        "lr": 0.0003,
+        "adam_params": 10,
+        "sha": "7e413046a4a6684c92c5fdf04136e3839536a2bd823e5e23a8aca8ea0561477a",
+        "replay": 0,
+        "method": "sarsa",
+        "path": "results/E-0100/block-006",
+        "deck": "RetryDeck"
+      },
+      {
+        "name": "101/sarsa-local-detours",
+        "commands": 738252,
+        "updates": 15577,
+        "adam_steps": [
+          15577
+        ],
+        "lr": 0.00005,
+        "adam_params": 10,
+        "sha": "074cee9af2164ec52851350e623fd21f3d12f3a2525c8436efd588386f061639",
+        "replay": 0,
+        "method": "sarsa",
+        "path": "results/E-0101/sarsa-local-detours/b004",
+        "deck": "CourseDeck"
+      },
+      {
+        "name": "101/ppo-families",
+        "commands": 418949,
+        "updates": 26478,
+        "adam_steps": [
+          26478
+        ],
+        "lr": 0.0001,
+        "adam_params": 10,
+        "sha": "02605eddaac36d12fae6cc0f32bf09fa03443ba5b2976f71b5c1bc17fcbd3012",
+        "replay": 0,
+        "method": "ppo",
+        "path": "results/E-0101/ppo-families/b004",
+        "deck": "CourseDeck"
+      },
+      {
+        "name": "101/grpo-adaptive-distance",
+        "commands": 1549556,
+        "updates": 65474,
+        "adam_steps": [
+          65474
+        ],
+        "lr": 0.0001,
+        "adam_params": 10,
+        "sha": "d2497b41e64e0c3a6a61080710e9da438f222c84141e93a678e22cce23d793c1",
+        "replay": 0,
+        "method": "grpo",
+        "path": "results/E-0101/grpo-adaptive-distance/b007",
+        "deck": "CourseDeck"
+      },
+      {
+        "name": "101/reinforce-mixed-normal",
+        "commands": 258892,
+        "updates": 94,
+        "adam_steps": [
+          94
+        ],
+        "lr": 0.0003,
+        "adam_params": 10,
+        "sha": "b168960188a4454bf69c7e1b6279f769bb566e71f1032eada34e2169d4d5da14",
+        "replay": 0,
+        "method": "reinforce",
+        "path": "results/E-0101/reinforce-mixed-normal/b005-s0-n900-r1",
+        "deck": "CourseDeck"
+      },
+      {
+        "name": "101/q-service-adaptive",
+        "commands": 377458,
+        "updates": 7933,
+        "adam_steps": [
+          7933
+        ],
+        "lr": 0.00006,
+        "adam_params": 10,
+        "sha": "f1327aaf965420eb4ed9a46f607008fb5377f8654fdf9b8bd6ec9460bfd1d7a0",
+        "replay": 0,
+        "method": "q",
+        "path": "results/E-0101/q-service-adaptive/b009",
+        "deck": "CourseDeck"
+      },
+      {
+        "name": "102/scratch",
+        "commands": 2616596,
+        "updates": 110192,
+        "adam_steps": [
+          110192
+        ],
+        "lr": 0.0001,
+        "adam_params": 10,
+        "sha": "0b9bf7b682e3156fea037cc3c31e3bb078f44a4769bd1315373a3a82d7ad3d12",
+        "replay": 0,
+        "method": "grpo",
+        "path": "results/E-0102/scratch/b12",
+        "deck": "CourseDeck"
+      },
+      {
+        "name": "102/sarsa",
+        "commands": 1576371,
+        "updates": 66566,
+        "adam_steps": [
+          66566
+        ],
+        "lr": 0.0001,
+        "adam_params": 10,
+        "sha": "5e52345cdddbf7331b2d5c381ac38593ef47d9c843c035694d5ace15cc088d87",
+        "replay": 0,
+        "method": "grpo",
+        "path": "results/E-0102/sarsa/b12",
+        "deck": "CourseDeck"
+      }
+    ],
+    "older_archives": [
+      {
+        "name": "18",
+        "selected": "linear",
+        "dev": {
+          "linear": 65,
+          "neural": 55
+        },
+        "manifest": "ad802c5c7489f87105049e544cb12dae9b0115b8a273e0c8f3f085dfb37ca88b"
+      },
+      {
+        "name": "39/192",
+        "actor": "27635c9f679d4d141de8e8e425b28241c3fb8ebef2d018ffaa1e265671f2395a",
+        "resume": "82e0406bb5e6eaa32b72b11b5b3fd80386f57faaa362e64a7ab1de34554f5158",
+        "adam_params": 21,
+        "u": 192
+      },
+      {
+        "name": "39/384",
+        "actor": "17510cb01875bc7de4ea73a905eebcc559f23d070783f9023af1377379d6e8bc",
+        "resume": "6cc46429adb2d07cc18085246d36087633ccf59ed3ce2b0e6ebfb4eef87b6b79",
+        "adam_params": 21,
+        "u": 384
+      },
+      {
+        "name": "39/768",
+        "actor": "f7a8aafad5897fa6329a28f56415e7fba5c1468a66ca21f5cc36302bdb93f2d3",
+        "resume": "9b2da3b114ffec35c5600eb497f4e3e471a4dd77338e1ba2e07c062fb0fbee2f",
+        "adam_params": 21,
+        "u": 768
+      },
+      {
+        "name": "39/P04b",
+        "n": 100,
+        "wins": 58,
+        "commands": 5809,
+        "action_diff": 0,
+        "selected": {
+          "phase": "P04b",
+          "weights": "runs\\P03\\u-0384\\actor.pt",
+          "sha256": "17510cb01875bc7de4ea73a905eebcc559f23d070783f9023af1377379d6e8bc",
+          "score": 58,
+          "all_scores": {
+            "P04a": 58,
+            "P04b": 58,
+            "P04c": 58
+          }
+        }
+      },
+      {
+        "name": "94",
+        "registered": 22,
+        "snapshots": 44,
+        "encoders": {
+          "cnn": 44
+        },
+        "bindings": "16e633f6fcb069747e2e5bc922f58289a16ca436469325beb61ee6a7b85c5fed"
+      }
+    ]
+  },
+  "policy_comparison": {
+    "series": "E0095–E0103",
+    "summary": {
+      "95": {
+        "assessments": 5,
+        "rides": 500,
+        "commands": 36502,
+        "action_diff": 0,
+        "record_diff": 0
+      },
+      "96": {
+        "assessments": 7,
+        "rides": 112,
+        "commands": 1427,
+        "action_diff": 0,
+        "record_diff": 0
+      },
+      "97": {
+        "assessments": 4,
+        "rides": 64,
+        "commands": 1079,
+        "action_diff": 0,
+        "record_diff": 0
+      },
+      "98": {
+        "assessments": 22,
+        "rides": 512,
+        "commands": 8857,
+        "action_diff": 0,
+        "record_diff": 0
+      },
+      "99": {
+        "assessments": 42,
+        "rides": 1820,
+        "commands": 25555,
+        "action_diff": 0,
+        "record_diff": 0
+      },
+      "100": {
+        "assessments": 9,
+        "rides": 360,
+        "commands": 1182,
+        "action_diff": 0,
+        "record_diff": 0
+      },
+      "101": {
+        "assessments": 5,
+        "rides": 500,
+        "commands": 31938,
+        "action_diff": 0,
+        "record_diff": 0
+      },
+      "102": {
+        "assessments": 28,
+        "rides": 1540,
+        "commands": 70118,
+        "action_diff": 0,
+        "record_diff": 0
+      },
+      "103": {
+        "assessments": 56,
+        "rides": 5600,
+        "commands": 284066,
+        "action_diff": 0,
+        "record_diff": 0
+      },
+      "all": {
+        "assessments": 178,
+        "rides": 11008,
+        "commands": 460724,
+        "action_diff": 0,
+        "record_diff": 0
+      }
+    },
+    "by_set": [
+      [95, "95/dqn/dev", 100, 14348, 0, 0],
+      [95, "95/q/dev", 100, 3289, 0, 0],
+      [95, "95/sarsa/dev", 100, 11892, 0, 0],
+      [95, "95/ppo/dev", 100, 3824, 0, 0],
+      [95, "95/reinforce/dev", 100, 3149, 0, 0],
+      [96, "0096/excess-v1/p1-n16", 16, 16, 16, 16],
+      [96, "0096/excess-v1/p2-n16", 16, 1024, 6, 6],
+      [96, "0096/excess-v1/p2-n32", 16, 163, 15, 10],
+      [96, "0096/excess-v1/p2-n80", 16, 62, 16, 10],
+      [96, "0096/finish-v1/p1-n16", 16, 18, 16, 15],
+      [96, "0096/finish-v1/p1-n32", 16, 19, 16, 13],
+      [96, "0096/finish-v1/p1-n80", 16, 125, 15, 9],
+      [97, "0097/log-v1/p1-n16", 16, 16, 16, 16],
+      [97, "0097/log-v1/p2-n16", 16, 757, 9, 5],
+      [97, "0097/log-v1/p2-n32", 16, 156, 15, 10],
+      [97, "0097/log-v1/p2-n80", 16, 150, 15, 13],
+      [98, "0098/coverage-training/balanced/p1", 16, 16, 16, 16],
+      [98, "0098/coverage-training/balanced/p2", 16, 45, 16, 16],
+      [98, "0098/coverage-training/balanced/p3", 16, 201, 15, 14],
+      [98, "0098/coverage-training/balanced/transfer", 16, 70, 16, 16],
+      [98, "0098/coverage-training/balanced/novel", 96, 843, 90, 86],
+      [98, "0098/coverage-training/original/p1", 16, 16, 16, 16],
+      [98, "0098/coverage-training/original/p2", 16, 151, 15, 12],
+      [98, "0098/coverage-training/original/p3", 16, 387, 13, 11],
+      [98, "0098/coverage-training/original/transfer", 16, 259, 14, 12],
+      [98, "0098/coverage-training/original/novel", 96, 660, 92, 83],
+      [98, "0098/excess-v1-95003/p1-n16", 16, 16, 16, 16],
+      [98, "0098/excess-v1-95003/p2-n16", 16, 1034, 6, 3],
+      [98, "0098/excess-v1-95003/p2-n32", 16, 356, 13, 8],
+      [98, "0098/excess-v1-95003/p2-n80", 16, 351, 13, 10],
+      [98, "0098/finish-only-95002/p1-n16", 16, 116, 15, 14],
+      [98, "0098/finish-only-95002/p2-n16", 16, 1132, 5, 3],
+      [98, "0098/finish-only-95002/p2-n32", 16, 1125, 5, 3],
+      [98, "0098/finish-only-95002/p2-n80", 16, 152, 15, 14],
+      [98, "0098/log-v1-95003/p1-n16", 16, 16, 16, 16],
+      [98, "0098/log-v1-95003/p2-n16", 16, 1023, 6, 5],
+      [98, "0098/log-v1-95003/p2-n32", 16, 836, 8, 4],
+      [98, "0098/log-v1-95003/p2-n80", 16, 52, 16, 14],
+      [99, "0099/order-check/uniform-200/p1", 16, 19, 16, 13],
+      [99, "0099/order-check/uniform-200/p2", 16, 61, 16, 10],
+      [99, "0099/order-check/uniform-200/p3", 16, 329, 14, 7],
+      [99, "0099/order-check/uniform-200/transfer", 16, 734, 9, 5],
+      [99, "0099/order-check/uniform-200/novel", 96, 962, 90, 54],
+      [99, "0099/order-check/uniform-200/fresh100", 100, 1036, 93, 61],
+      [99, "0099/order-check/uniform-80/p1", 16, 229, 14, 9],
+      [99, "0099/order-check/uniform-80/p2", 16, 59, 16, 13],
+      [99, "0099/order-check/uniform-80/p3", 16, 132, 16, 10],
+      [99, "0099/order-check/uniform-80/transfer", 16, 187, 15, 10],
+      [99, "0099/order-check/uniform-80/novel", 96, 1086, 88, 69],
+      [99, "0099/order-check/uniform-80/fresh100", 100, 1215, 91, 68],
+      [99, "0099/retry-80/p1", 16, 121, 15, 12],
+      [99, "0099/retry-80/p2", 16, 53, 16, 14],
+      [99, "0099/retry-80/p3", 16, 403, 13, 10],
+      [99, "0099/retry-80/transfer", 16, 181, 15, 12],
+      [99, "0099/retry-80/novel", 96, 359, 95, 89],
+      [99, "0099/retry-80/fresh100", 100, 289, 100, 95],
+      [99, "0099/uniform-100/p1", 16, 320, 13, 9],
+      [99, "0099/uniform-100/p2", 16, 59, 16, 10],
+      [99, "0099/uniform-100/p3", 16, 313, 14, 8],
+      [99, "0099/uniform-100/transfer", 16, 92, 16, 9],
+      [99, "0099/uniform-100/novel", 96, 521, 94, 72],
+      [99, "0099/uniform-100/fresh100", 100, 493, 98, 85],
+      [99, "0099/uniform-200/p1", 16, 220, 14, 10],
+      [99, "0099/uniform-200/p2", 16, 929, 7, 4],
+      [99, "0099/uniform-200/p3", 16, 1421, 2, 2],
+      [99, "0099/uniform-200/transfer", 16, 937, 7, 5],
+      [99, "0099/uniform-200/novel", 96, 6033, 37, 25],
+      [99, "0099/uniform-200/fresh100", 100, 4735, 55, 33],
+      [99, "0099/uniform-500/p1", 16, 121, 15, 13],
+      [99, "0099/uniform-500/p2", 16, 47, 16, 16],
+      [99, "0099/uniform-500/p3", 16, 225, 15, 10],
+      [99, "0099/uniform-500/transfer", 16, 90, 16, 10],
+      [99, "0099/uniform-500/novel", 96, 271, 96, 89],
+      [99, "0099/uniform-500/fresh100", 100, 273, 100, 99],
+      [99, "0099/uniform-80/p1", 16, 22, 16, 11],
+      [99, "0099/uniform-80/p2", 16, 60, 16, 13],
+      [99, "0099/uniform-80/p3", 16, 137, 16, 8],
+      [99, "0099/uniform-80/transfer", 16, 92, 16, 11],
+      [99, "0099/uniform-80/novel", 96, 353, 96, 65],
+      [99, "0099/uniform-80/fresh100", 100, 336, 100, 74],
+      [100, "100/p1", 16, 16, 16, 16],
+      [100, "100/p2", 16, 45, 16, 16],
+      [100, "100/p3", 16, 104, 16, 16],
+      [100, "100/transfer", 16, 74, 16, 15],
+      [100, "100/novel", 96, 345, 95, 94],
+      [100, "100/fresh100", 100, 252, 100, 100],
+      [100, "100/confirm-p1", 32, 32, 32, 32],
+      [100, "100/confirm-p2", 32, 83, 32, 32],
+      [100, "100/confirm-p3", 36, 231, 36, 34],
+      [101, "101/sarsa-local-detours/dev", 100, 4129, 6, 6],
+      [101, "101/ppo-families/dev", 100, 4341, 6, 6],
+      [101, "101/grpo-adaptive-distance/dev", 100, 4763, 13, 13],
+      [101, "101/reinforce-mixed-normal/dev", 100, 3557, 1, 1],
+      [101, "101/q-service-adaptive/dev", 100, 15148, 0, 0],
+      [102, "102/scratch/dev", 100, 4476, 23, 23],
+      [102, "102/scratch/before", 100, 6326, 2, 2],
+      [102, "102/scratch/b01", 100, 6075, 6, 6],
+      [102, "102/scratch/b02", 100, 5574, 12, 12],
+      [102, "102/scratch/b03", 100, 5493, 13, 13],
+      [102, "102/scratch/b04", 100, 5434, 14, 14],
+      [102, "102/scratch/b05", 100, 4896, 25, 14],
+      [102, "102/scratch/b06", 10, 445, 0, 0],
+      [102, "102/scratch/b07", 10, 463, 0, 0],
+      [102, "102/scratch/b08", 10, 425, 0, 0],
+      [102, "102/scratch/b09", 10, 425, 0, 0],
+      [102, "102/scratch/b10", 10, 479, 3, 3],
+      [102, "102/scratch/b11", 10, 458, 2, 2],
+      [102, "102/scratch/b12", 10, 403, 1, 1],
+      [102, "102/sarsa/dev", 100, 4586, 15, 15],
+      [102, "102/sarsa/before", 100, 4433, 23, 22],
+      [102, "102/sarsa/b01", 100, 4334, 26, 23],
+      [102, "102/sarsa/b02", 100, 3861, 31, 27],
+      [102, "102/sarsa/b03", 100, 3333, 37, 32],
+      [102, "102/sarsa/b04", 100, 2757, 44, 39],
+      [102, "102/sarsa/b05", 100, 2357, 50, 44],
+      [102, "102/sarsa/b06", 10, 434, 1, 1],
+      [102, "102/sarsa/b07", 10, 436, 0, 0],
+      [102, "102/sarsa/b08", 10, 434, 1, 1],
+      [102, "102/sarsa/b09", 10, 445, 1, 1],
+      [102, "102/sarsa/b10", 10, 454, 3, 3],
+      [102, "102/sarsa/b11", 10, 441, 3, 3],
+      [102, "102/sarsa/b12", 10, 441, 3, 3],
+      [103, "M1/dev", 100, 9975, 50, 50],
+      [103, "M1/stage", 100, 1865, 57, 52],
+      [103, "M2/dev", 100, 5276, 49, 49],
+      [103, "M2/stage", 100, 2026, 56, 51],
+      [103, "M3/dev", 100, 5303, 49, 49],
+      [103, "M3/stage", 100, 2027, 56, 51],
+      [103, "M4/dev", 100, 13963, 49, 49],
+      [103, "M4/stage", 100, 2019, 56, 51],
+      [103, "M5/dev", 100, 5304, 49, 49],
+      [103, "M5/stage", 100, 2026, 56, 51],
+      [103, "east128/dev", 100, 9975, 50, 50],
+      [103, "east128/stage", 100, 1865, 57, 52],
+      [103, "grpo1024/dev", 100, 5231, 49, 49],
+      [103, "grpo1024/stage", 100, 2026, 56, 51],
+      [103, "grpo4096/dev", 100, 7666, 47, 47],
+      [103, "grpo4096/stage", 100, 1848, 57, 52],
+      [103, "llds1024/dev", 100, 5231, 49, 49],
+      [103, "llds1024/stage", 100, 2026, 56, 51],
+      [103, "llds4096/dev", 100, 13877, 49, 49],
+      [103, "llds4096/stage", 100, 1866, 57, 52],
+      [103, "sapo1024/dev", 100, 5231, 49, 49],
+      [103, "sapo1024/stage", 100, 2026, 56, 51],
+      [103, "sapo4096/dev", 100, 13903, 48, 48],
+      [103, "sapo4096/stage", 100, 1866, 57, 52],
+      [103, "gspo1024/dev", 100, 5231, 49, 49],
+      [103, "gspo1024/stage", 100, 2026, 56, 51],
+      [103, "gspo4096/dev", 100, 5231, 49, 49],
+      [103, "gspo4096/stage", 100, 2019, 56, 51],
+      [103, "dcpo1024/dev", 100, 5231, 49, 49],
+      [103, "dcpo1024/stage", 100, 2026, 56, 51],
+      [103, "dcpo4096/dev", 100, 16353, 48, 48],
+      [103, "dcpo4096/stage", 100, 1848, 57, 52],
+      [103, "dapo1024/dev", 100, 5231, 49, 49],
+      [103, "dapo1024/stage", 100, 2026, 56, 51],
+      [103, "dapo4096/dev", 100, 5231, 49, 49],
+      [103, "dapo4096/stage", 100, 2026, 56, 51],
+      [103, "first34/dev", 100, 8082, 34, 34],
+      [103, "first34/stage", 100, 2000, 56, 49],
+      [103, "first39/dev", 100, 4853, 39, 39],
+      [103, "first39/stage", 100, 1982, 56, 49],
+      [103, "later39/dev", 100, 4880, 32, 32],
+      [103, "later39/stage", 100, 1973, 57, 50],
+      [103, "first41/dev", 100, 5196, 41, 41],
+      [103, "first41/stage", 100, 1904, 57, 50],
+      [103, "first44/dev", 100, 10766, 44, 44],
+      [103, "first44/stage", 100, 1788, 58, 53],
+      [103, "first47/dev", 100, 7627, 47, 47],
+      [103, "first47/stage", 100, 1849, 57, 52],
+      [103, "first48/dev", 100, 7718, 48, 48],
+      [103, "first48/stage", 100, 1770, 58, 53],
+      [103, "first49/dev", 100, 13976, 49, 49],
+      [103, "first49/stage", 100, 2019, 56, 51],
+      [103, "parent176/dev", 100, 5312, 49, 49],
+      [103, "parent176/stage", 100, 1874, 57, 52],
+      [103, "donor181/dev", 100, 17662, 46, 46],
+      [103, "donor181/stage", 100, 1935, 61, 55]
+    ],
+    "columns": [
+      "series",
+      "set",
+      "rides",
+      "commands",
+      "wins",
+      "qualified"
+    ]
+  },
+  "recorded_training_rescored": {
+    "details": [
+      {
+        "name": "102",
+        "total": {
+          "blocks": 24,
+          "n": 99904,
+          "wins": 32717,
+          "steps": 4192967,
+          "groups": 24976,
+          "short": 28360,
+          "short_finishes": 14196,
+          "qualified_short": 12325,
+          "service_qualified_diff": 1
+        },
+        "methods": {
+          "grpo": {
+            "blocks": 24,
+            "n": 99904,
+            "wins": 32717,
+            "steps": 4192967,
+            "groups": 24976,
+            "short": 28360,
+            "short_finishes": 14196,
+            "qualified_short": 12325,
+            "service_qualified_diff": 1
+          }
+        },
+        "examples": [],
+        "maps": 2792,
+        "arms_changed": 0,
+        "arms": 2,
+        "focus": {
+          "scratch": {
+            "blocks": 12,
+            "n": 49952,
+            "wins": 11359,
+            "steps": 2616596,
+            "groups": 12488,
+            "short": 14316,
+            "short_finishes": 4813,
+            "qualified_short": 4322,
+            "service_qualified_diff": 1
+          },
+          "sarsa": {
+            "blocks": 12,
+            "n": 49952,
+            "wins": 21358,
+            "steps": 1576371,
+            "groups": 12488,
+            "short": 14044,
+            "short_finishes": 9383,
+            "qualified_short": 8003
+          }
+        }
+      },
+      {
+        "name": "101",
+        "total": {
+          "blocks": 199,
+          "n": 272992,
+          "wins": 133523,
+          "steps": 8713578,
+          "length_diff": 45119,
+          "short": 78736,
+          "short_finishes": 54106,
+          "qualified_short": 48678,
+          "groups": 28440,
+          "award_change": 915,
+          "sum_delta": 21.64063363080086,
+          "up": 915,
+          "groups_with_reward_delta": 110,
+          "advantage_change": 102,
+          "retry_condition": 40,
+          "service_qualified_diff": 1,
+          "impossible": 515,
+          "impossible_short": 515
+        },
+        "methods": {
+          "grpo": {
+            "blocks": 37,
+            "n": 113760,
+            "wins": 56292,
+            "steps": 3731907,
+            "length_diff": 17504,
+            "short": 36720,
+            "short_finishes": 27042,
+            "qualified_short": 24142,
+            "groups": 28440,
+            "award_change": 215,
+            "sum_delta": 1.3465128905153625,
+            "up": 215,
+            "groups_with_reward_delta": 110,
+            "advantage_change": 102,
+            "retry_condition": 8
+          },
+          "ppo": {
+            "blocks": 30,
+            "n": 27855,
+            "wins": 16607,
+            "steps": 721666,
+            "short": 9123,
+            "short_finishes": 6858,
+            "qualified_short": 6133,
+            "length_diff": 3188,
+            "award_change": 12,
+            "sum_delta": 0.03670041710692096,
+            "up": 12
+          },
+          "q": {
+            "blocks": 39,
+            "n": 31351,
+            "wins": 13628,
+            "steps": 1020873,
+            "short": 7443,
+            "short_finishes": 4377,
+            "qualified_short": 3872,
+            "length_diff": 6371,
+            "award_change": 547,
+            "sum_delta": 14.691082693415687,
+            "up": 547,
+            "retry_condition": 22,
+            "service_qualified_diff": 1
+          },
+          "reinforce": {
+            "blocks": 35,
+            "n": 32631,
+            "wins": 10682,
+            "steps": 1284632,
+            "short": 6945,
+            "short_finishes": 2973,
+            "qualified_short": 2627,
+            "length_diff": 9565,
+            "award_change": 91,
+            "sum_delta": 5.262703625685985,
+            "up": 91,
+            "retry_condition": 2
+          },
+          "sarsa": {
+            "blocks": 58,
+            "n": 67395,
+            "wins": 36314,
+            "steps": 1954500,
+            "short": 18505,
+            "short_finishes": 12856,
+            "qualified_short": 11904,
+            "length_diff": 8491,
+            "award_change": 50,
+            "sum_delta": 0.303634004076911,
+            "up": 50,
+            "retry_condition": 8,
+            "impossible": 515,
+            "impossible_short": 515
+          }
+        },
+        "examples": [
+          [
+            "grpo-adaptive-distance",
+            "b002",
+            "e18-train-chambers-011-local-F",
+            4,
+            5,
+            5,
+            0.9945870218188496,
+            1
+          ],
+          [
+            "grpo-adaptive-distance",
+            "b002",
+            "e18-train-islands-041-local-F",
+            3,
+            4,
+            4,
+            0.9945870218188496,
+            1
+          ],
+          [
+            "grpo-adaptive-distance",
+            "b002",
+            "e18-train-islands-041-local-F",
+            3,
+            4,
+            4,
+            0.9945870218188496,
+            1
+          ]
+        ],
+        "maps": 9138,
+        "arms_changed": 17,
+        "arms": 33,
+        "focus": {
+          "grpo-adaptive-distance": {
+            "blocks": 7,
+            "n": 28992,
+            "wins": 12505,
+            "steps": 953346,
+            "length_diff": 4528,
+            "short": 9984,
+            "short_finishes": 6182,
+            "qualified_short": 6182,
+            "groups": 7248,
+            "award_change": 140,
+            "sum_delta": 0.8325759856649723,
+            "up": 140,
+            "groups_with_reward_delta": 67,
+            "advantage_change": 60,
+            "retry_condition": 2
+          },
+          "grpo-mixed-low": {
+            "blocks": 5,
+            "n": 20864,
+            "wins": 9240,
+            "steps": 596210,
+            "length_diff": 5608,
+            "groups": 5216,
+            "short": 4056,
+            "short_finishes": 3295,
+            "qualified_short": 1862,
+            "award_change": 8,
+            "sum_delta": 0.10086422539473616,
+            "up": 8,
+            "groups_with_reward_delta": 7,
+            "advantage_change": 7
+          },
+          "sarsa-local-detours": {
+            "blocks": 4,
+            "n": 7004,
+            "wins": 3472,
+            "steps": 270388,
+            "length_diff": 1265,
+            "award_change": 24,
+            "sum_delta": 0.1723307906842979,
+            "up": 24,
+            "retry_condition": 3
+          }
+        }
+      }
+    ],
+    "infeasible_with_inherited_stocks": {
+      "name": "infeasible",
+      "uses": {
+        "sarsa-families": 113,
+        "sarsa-mixed-low": 200,
+        "sarsa-mixed-normal": 202
+      },
+      "distinct_grid_fuel_health": 251,
+      "parent_names": 203,
+      "still_infeasible_with_feasible_rule": 0
+    },
+    "reward_tolerance": 1e-10,
+    "advantage_tolerance": 1e-8,
+    "advantage_eps": 0.0001,
+    "comparison": "Одни и те же учебные поездки. Отсутствующие счётчики различий равны нулю. Поле maps считает уникальные сочетания сетки, топлива и исправности."
+  },
+  "E0101_eval_current_rule": {
+    "name": "101-eval-current",
+    "summary": {
+      "stage": {
+        "sets": 253,
+        "rides": 9960,
+        "steps": 372130,
+        "wins": 3764,
+        "current_wins": 3764,
+        "old_qualified": 3575,
+        "new_qualified": 3575,
+        "old_length_diff": 2684,
+        "changed_reward": 7,
+        "changed_qualified": 0,
+        "stage_gates": 613,
+        "changed_gate": 0
+      },
+      "dev": {
+        "sets": 24,
+        "rides": 2400,
+        "steps": 104009,
+        "wins": 50,
+        "current_wins": 50,
+        "old_qualified": 50,
+        "new_qualified": 50,
+        "old_length_diff": 192,
+        "changed_reward": 0,
+        "changed_qualified": 0
+      },
+      "open": {
+        "sets": 21,
+        "rides": 1008,
+        "steps": 7833,
+        "wins": 971,
+        "current_wins": 971,
+        "old_qualified": 828,
+        "new_qualified": 828,
+        "old_length_diff": 0,
+        "changed_reward": 0,
+        "changed_qualified": 0
+      }
+    },
+    "fields": {
+      "shortest": 2876,
+      "penalty": 7,
+      "actual_return": 7
+    },
+    "examples": []
+  },
+  "limits": "Исторические награды не перезаписывались. Проверка не включает следующий шаг оптимизатора, повтор обучения от начальной инициализации или итоговый тест."
+}

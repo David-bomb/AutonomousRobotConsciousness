@@ -98,7 +98,7 @@ def main():
     check=read(OUT/"check.json")
     assert read(OUT/"admission.json")["check"]==digest(OUT/"check.json") and check["registration"]==digest(OUT/"registration.json")
     with patch.object(merge,"OUT",OUT),patch.object(merge,"DESIGN",DESIGN),patch.object(merge,"SOURCES44",PARENTS):
-        if not (OUT/"per-parent.json").exists():nominate()
+        nominate()
         picks=read(OUT/"per-parent.json")["picks"]
         results=[]
         repeat=[]
