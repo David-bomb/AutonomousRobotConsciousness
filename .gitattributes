@@ -162,3 +162,38 @@ results/E-011[0-2]/**/*.json -text whitespace=cr-at-eol linguist-generated=true
 results/E-011[0-2]/**/*.md -text whitespace=cr-at-eol
 "docs/tasks/Audit Problems.md" text eol=lf
 docs/tasks/audit_journal.md text eol=lf
+
+# v3 hashes source bytes. E-0066 has a single CRLF amid LF in each of the five files.
+results/E-0066/actor66.py -text whitespace=cr-at-eol
+results/E-0066/common66.py -text whitespace=cr-at-eol
+results/E-0066/evaluate66.py -text whitespace=cr-at-eol
+results/E-0066/gate66.py -text whitespace=cr-at-eol
+results/E-0066/ppo66.py -text whitespace=cr-at-eol
+results/E-0047/direction_base.py text eol=lf
+results/E-0047/guard_base.py text eol=lf
+results/E-0047/route_base.py text eol=lf
+results/E-0058/itinerary_base.py text eol=lf
+results/E-0095/audit_series.py text eol=lf
+results/E-0095/bank.py text eol=lf
+results/E-0095/diagnose.py text eol=lf
+results/E-0095/qa.py text eol=lf
+results/E-0098/coverage_training.py text eol=lf
+results/E-0098/probe.py text eol=lf
+results/E-0101/course_registered_v1.py text eol=lf
+results/E-0101/detours.py text eol=lf
+scripts/rl_revision/*.py text eol=lf
+scripts/rl_revision/sources.json text eol=lf
+
+# T-0004 plans, registered source and review records retain their recorded bytes.
+docs/tasks/T-0004*.md text eol=lf
+results/E-0113/*.py text eol=lf
+results/E-0113/design/*.py text eol=lf
+results/E-0113/delivery-j-0[12]/*.py text eol=lf
+results/E-0113/delivery-j-0[12]/*.json text eol=lf
+results/E-0113/reports/series-*.json text eol=lf linguist-generated=true
+results/E-0114/kit/*.py text eol=lf
+results/E-0114/kit/recipe.json text eol=lf
+results/E-011[4-9]/control/**/*.md text eol=lf
+results/E-011[4-9]/control/**/*.py text eol=lf
+results/E-011[4-9]/control/**/*.json text eol=lf
+results/E-011[4-9]/control/v3-SHA256SUMS text eol=lf

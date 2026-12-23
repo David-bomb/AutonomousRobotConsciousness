@@ -1,0 +1,255 @@
+{
+  "study": "E-0118",
+  "plan": "PLAN_SHA",
+  "base": "a8f2532e30a8469e3a647c9499f747eb4cadcb0a889882cf6d85c95e2f308c19",
+  "root_seed": 96203,
+  "train_sha256": "d27c18c72bc38056257a63799e0a6e30cb84efc38620d72a0f2f1f3aca01c6e2",
+  "dev_sha256": "c4dc05ceba00c75b70904efadc36bfd6a0fbb7fc3574ae751117041fe33c3537",
+  "rng": "SHA-256 ASCII 96203|comparison|purpose|index; big-endian first 8 bytes; 32-bit uses low 32",
+  "ordinals": "zero-based wave/group/ride/step. PCG64 random array per ride (steps,8), Gumbel-max. See stage registries for enumerations.",
+  "rng_keys": {
+    "init": "96203 torch CPU and CUDA weights",
+    "global_python": "runtime|python|0",
+    "global_numpy": "runtime|numpy|0",
+    "py_deck": "course|decks|0",
+    "py_exercises": "course|tasks|0",
+    "py_shuffle": "{pilot,course}|permute|0 (same shuffle stream in CE and GRPO)",
+    "repeat": "course|repeat|draws-1 modulo seen retry pool",
+    "slots": "direction|slots|floor(ordinal/32) Python Random.shuffle on short indices",
+    "direction": "direction|exercise|ordinal Python Random.shuffle 900 names, then random permutations of ordinary cells per name until first valid, row major.",
+    "tail": "{pilot,course}|tail|ordinal.a.u PCG64 after first Move index a, occurrence u from zero, at T=.8",
+    "actions": "{pilot,course}|action|ordinal.j for turn and onward or i|action|uid.j, PCG64, Gumbel for each step and 8 labels",
+    "panels": "skills|stage|j, skills|approach|source, skills|exit|stage. Freeze all 14 panels. Use only a1..a6, i1..i3.",
+    "approach": "approach|{F,R}|name.i and approach|type|name.kind",
+    "practice": "practice|{base-cards,base-times,goal-cards,goal-mark,goal-goal,goal-time,goal-other}|0",
+    "I": "i|order|stage(0..2), curriculum|native|0, i|mixed|0 (stored only), i|permute|0. Ordered only.",
+    "samplers": "{k,k2,k3}|action|uid.j (PCG64). Bank index = first window consuming parent. R greedy and probes deterministic.",
+    "pairs": "w{1,2,3}|{ks,rs,kp,rp,rw}-{order,time}|0 Python Random. No time draws for kp/rp. rw only w1/w3. Shuffle sorted identifiers on exhaustion, pop from end.",
+    "family": "w2|{rs,rp}-family-order|0, w2|{rs,rp}-within-{family}-order|0. Sorted family names, separate queues per source and family. Moment stream w2|rs-time|0 as card control, timestamp from own length."
+  },
+  "windows": [
+    [
+      "a54",
+      "d-exits",
+      "i-ordered"
+    ],
+    [
+      "m-plain",
+      "e-plain",
+      "m-full",
+      "e-full",
+      "m-tail",
+      "e-tail"
+    ],
+    [
+      "card-pair",
+      "card-ce",
+      "card-mix",
+      "family-pair",
+      "family-ce",
+      "family-mix"
+    ],
+    [
+      "plain-base",
+      "tail-base",
+      "plain-post",
+      "tail-post"
+    ]
+  ],
+  "order": [
+    "-wins",
+    "-math.fsum(rewards ordered by name)",
+    "bumps",
+    "steps",
+    "ordinal"
+  ],
+  "tie_action": "first Move",
+  "policy": "Select #3..9 (W1), then admit #10..15 and #16..19 only if support passes each window. Strict improvements only in W2, W3. No repeat of an effective identity on dev, no fall-through. At >=50 seal alpha, run clean beta from scratch with external state and action verification.",
+  "budget": {
+    "probe": [
+      2,
+      2,
+      32,
+      8
+    ],
+    "course": [
+      [
+        54
+      ],
+      8,
+      32,
+      8
+    ],
+    "ce": [
+      17,
+      512,
+      128
+    ],
+    "approach": [
+      1,
+      2631,
+      8
+    ],
+    "k": [
+      3,
+      900,
+      8,
+      2
+    ],
+    "repair": [
+      3,
+      900,
+      2,
+      8
+    ],
+    "per_lane": {
+      "train": 204540,
+      "monitor": 1900,
+      "diagnostic": 144,
+      "ready": 8704
+    },
+    "max_scheduled": 414508,
+    "max_commands": 5725376512
+  },
+  "storage": {
+    "floor_gib": 9,
+    "minimum_available_ram_gib": 2,
+    "forecast": "3.5 GiB per line, 0.5 GiB for pilot and temporary copies. Recheck before each stage, 9 GiB floor and more than 2 GiB RAM."
+  },
+  "cuda": {
+    "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "PYTHONHASHSEED": "0"
+  },
+  "course": {
+    "arm": [
+      "a54"
+    ],
+    "head": [
+      "direction"
+    ],
+    "params": [
+      33605
+    ],
+    "pilot": "continuous vs restart over touch and turn with review at each boundary",
+    "touch": {
+      "epochs": 2,
+      "temp": 0.8,
+      "first": [
+        "0..7"
+      ],
+      "label": "first recorded one-step win per group",
+      "loss": "mean raw-logit CE over winning groups. Shuffle same list again after first epoch. No step or permutation if none.",
+      "lr": 0.0016,
+      "order": "OFFSETS repeated four times on shuffled indices",
+      "stocks": [
+        1,
+        1
+      ]
+    },
+    "direction": {
+      "turn": [
+        2,
+        3,
+        4
+      ],
+      "near": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        8
+      ],
+      "format": "Quadrants in Move[4:] order, (r,r),(r,r-1),(r-1,r) then in turn again (r,r). Radius cycles from wave 0 of each stage. d8=r, d4>r; stocks 2r,r."
+    },
+    "grpo": "schedule114.STAGES after touch. Two epochs with tail up to 256 transitions, informed groups only, Adam clip1. Preserve Adam."
+  },
+  "pairs": {
+    "support": {
+      "ordinary_min": 32,
+      "contrast_min": 16,
+      "tails_min": 32,
+      "required": [
+        [
+          "k",
+          "margin",
+          "early"
+        ],
+        [
+          "k",
+          "margin"
+        ],
+        [
+          "k",
+          "margin"
+        ]
+      ],
+      "continued": [
+        [
+          "margin",
+          "early"
+        ],
+        [],
+        [
+          "margin"
+        ]
+      ],
+      "binding": "Bank index = stage(parent) + 1. On prior bank require identical parent and approved original start, fresh support each window. Reuse only within same lane."
+    },
+    "width": 32,
+    "actors": 16,
+    "K": {
+      "n": 8,
+      "temperature": 0.8,
+      "last_deviation": true
+    },
+    "R": {
+      "strategies": [
+        "margin",
+        "early"
+      ],
+      "budget_each": 8,
+      "early_extras": 3
+    },
+    "slots": [
+      [
+        "ks",
+        64
+      ],
+      [
+        "rs",
+        56
+      ],
+      [
+        "kp",
+        4
+      ],
+      [
+        "rp",
+        4
+      ]
+    ],
+    "windows": {
+      "1": "choice M/E x ordinary/full-except-edit/tail",
+      "2": "R ordinary and M pair by card/family x M pair/CE/mix, K fixed",
+      "3": "M, ordinary/tail x base/post"
+    },
+    "defaults": "Save all 128 original slots. In w1/w3 draw 16 rw items after others even if unused. For each, save uid, whole index excluding edit, tail index strictly after edit. Replace 104..119 in place only where registered.",
+    "loss": "Mean over 128. Positive R times CE on ordinary decisions. Positive R times softplus(zneg-zpos) on differences. Only w2 slots 124..127 vary pair vs CE vs equal mixture.",
+    "lr": 0.0002,
+    "clip": 1,
+    "adam": "fresh foreach=False fused=False",
+    "updates": 512,
+    "params": {
+      "direction": 33605,
+      "base": 43781,
+      "post": 43781
+    },
+    "effective": "If extra weight is zero or disabled and exactly zero, compare core as direction. Post otherwise. Every slot must pass provenance.",
+    "state": "Only verified same-generation model, Adam, queues, counters, global RNG, shuffle and actions with canonical tape. Branch parents transfer weights alone.",
+    "common": "Checksum of shared effective draws. W1 baseline[:104] + baseline[120:124]. W2 baseline[:64] + baseline[120:124]. W3 baseline[:104] + baseline[120:128]. Check the entire baseline and alternate streams separately."
+  }
+}

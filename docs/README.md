@@ -1,17 +1,31 @@
 # Документация проекта
 
-[Текущее состояние и результаты](status.md) · [Запуск и просмотр поездки](../README.md) · [Журнал новых экспериментов](experiments/journal.md) · [Реестр опытов с автоматом](experiments/README.md#реестр) · [Рукопись ICIICE 2027, рисунки и требования](../Articles/Scopus_template/README.md)
+[Текущее состояние и результаты](status.md) · [Запуск и просмотр поездки](../README.md) · [Журнал новых экспериментов](experiments/journal.md) · [Реестр экспериментов](experiments/README.md#реестр)
 
 ## RL-навигация со скрытыми запасами
 
-[Архивная M1](experiments/E-0103-grpo-family.md#итог-фазы-221) и [повтор от E50](experiments/E-0110-transfer.md#что-установлено) дали 50/100 на dev E-0018, включая 2/8 обязательных объездов. В [сквозном аудите](experiments/E-0112-reproducibility-audit.md) две линии с одинаковым seed прошли по 28/100 и 0/8 после изменения процедуры.
+**[T-0004 на паузе](experiments/E-0119-spatial.md#как-продолжить).** Для продолжения нужна новая команда пользователя. В [сводке оценок](experiments/README.md#обучение-с-нуля-по-t-0004) собраны все запуски на dev с нуля. [Перенос от архивных сетей](experiments/E-0113-recovery.md#итог-j-50-финишей-при-переносе) рассмотрен отдельно.
+
+| Что нужно узнать | Где смотреть |
+|---|---|
+| Что уже измерили и что запланировали | [Шесть версий плана](tasks/README.md#версии-t-0004) · [Ход E-0119](experiments/E-0119-spatial.md#ход-опыта) · [Журнал RL](experiments/journal.md#e-0119--память-и-выбор-решений) |
+| Что означают промежуточные панели, monitor и dev | [Условия оценок](experiments/README.md#как-читать-результаты-navigator) · [Результаты по классам обслуживания](experiments/README.md#обучение-с-нуля-по-t-0004) |
+| Как Navigator выбирает действие | [Наблюдение](architecture.md#что-видит-rl-политика) · [Сеть direction](architecture.md#оценка-направлений-в-t-0004) · [Первый ход J-transfer](architecture.md#первый-ход-j-transfer) |
+| Как отличить повтор от возобновления | [Критерии T-0004](tasks/T-0004-reproducible-50.md#как-засчитать-результат) · [Независимый повтор](tasks/T-0004-reproducible-50.md#независимый-повтор) · [Проверка G39](experiments/E-0119-spatial.md#как-продолжить) |
+| Как подготовить новый эксперимент | [Версия и проверка сборки](../scripts/rl_revision/README.md) · [Регистрация](experiments/README.md#что-фиксировать-до-запуска) · [Шаблон](templates/experiment.md#воспроизводимость) |
+| Что воспроизводится у J-transfer | [Сравнение с J-plain](experiments/E-0113-recovery.md#итог-j-50-финишей-при-переносе) · [Итоговый отчёт](../results/E-0113/reports/series-j.json) · [Локальные файлы и ограничения](experiments/E-0113-recovery.md#границы-воспроизводимости) |
+| Где искать проверки прежнего кода | [Ревью от 21 декабря](tasks/audit_journal.md#rl-review-20261221) · [План T-0003](tasks/T-0003-recover-grpo.md#план-исследований) · [Гипотезы I и K в E-0113](experiments/E-0113-recovery.md#резервные-гипотезы-для-собственного-курса) |
+
+### Воспроизводимость архивной M1
+
+[Архивная M1](experiments/E-0103-grpo-family.md#итог-фазы-221) и [повтор от E50](experiments/E-0110-transfer.md#что-установлено) дали 50/100 на dev E-0018. В [сквозном аудите](experiments/E-0112-reproducibility-audit.md) две линии с одинаковым seed прошли по 28/100 после изменения процедуры.
 
 | Вопрос об аудите | Где смотреть |
 |---|---|
 | Что воспроизводится в E-0112 | [Сравнение с архивом](experiments/E-0112-reproducibility-audit.md#что-именно-повторяли) · [Первое расхождение](experiments/E-0112-reproducibility-audit.md#где-разошлась-история) · [Обзор 108 пунктов](experiments/E-0112-reproducibility-audit.md#независимая-проверка-аудита) |
-| Чем различались два новых запуска до B12 | [Учителя и расписания](experiments/E-0112-reproducibility-audit.md#как-восстанавливали-два-запуска) · [Итог двух ветвей](tasks/audit_journal.md#b12-resumed) |
-| Какие проверки завершены и что отложено | [Исходные 11 направлений](tasks/Audit%20Problems.md#исходные-11-направлений) · [Открытые вопросы](tasks/Audit%20Problems.md#что-остаётся-открытым) · [Оценки M-04](tasks/Audit%20Problems.md#дополнительная-пара-m-04) |
-| Как проверить результат и продолжить после снятия паузы | [Журнал аудита](tasks/audit_journal.md) · [Исправления M-68 и M-70](tasks/audit_journal.md#checks-m68-m70) · [Передача работы](tasks/Audit%20Problems.md#передача-работы) |
+| Чем различались два новых запуска до B12, D25 и R2 | [Учителя и расписания](experiments/E-0112-reproducibility-audit.md#как-восстанавливали-два-запуска) · [Итог двух ветвей](tasks/audit_journal.md#b12-resumed) · [28 ранних и четыре дополнительные оценки](tasks/Audit%20Problems.md#дополнительная-пара-m-04) |
+| Какие проверки завершены и что отложено | [Исходные 11 направлений](tasks/Audit%20Problems.md#исходные-11-направлений) · [Открытые вопросы](tasks/Audit%20Problems.md#что-остаётся-открытым) |
+| Как сверить результаты и найти границы проверки | [Журнал аудита](tasks/audit_journal.md) · [Исправления M-68 и M-70](tasks/audit_journal.md#checks-m68-m70) · [Передача работы](tasks/Audit%20Problems.md#передача-работы) |
 | Что изменили собственные поездки к сервисам и подбор нейронов | [Сравнение трёх стартов R45](experiments/E-0111-service-adaptation.md) · [Объезды, которые выполнял учитель](experiments/E-0111-service-adaptation.md#объезды-которые-выполнял-учитель) · [Одинаковый бюджет и архив](experiments/E-0111-service-adaptation.md#бюджет-и-архив) |
 | Где изменилось преимущество исправленной S38 и какие карты потеряны | [Результаты 21 перехода](experiments/E-0110-transfer.md#сопоставление-по-этапам) · [Потери при двух бюджетах](experiments/E-0110-transfer.md#где-потеряны-финиши) · [Ограничения T46, U46 и E50](experiments/E-0110-transfer.md#границы-исторического-протокола) |
 | По каким данным готовили S38 | [Сборка банков W28 и A26](experiments/E-0106-family-fixed.md#изменившиеся-входы-w28-и-a26) · [Сравнение банков](experiments/E-0107-w28-a26.md) · [R28 и R34](experiments/E-0108-online-transfer.md) · [16 источников S38](experiments/E-0109-paired-decisions.md) |
@@ -27,7 +41,7 @@
 | Как достигнуты 50 финишей | [Разбор](experiments/E-0103-grpo-family.md#как-получены-50-финишей) · [Четыре маршрута на схеме](../results/E-0103/service-followup/goal221/routes.svg) · [Итоговые веса](../results/E-0103/runs/grpo-g4-axisstart49-east128-0-s95002-elite-transfer/1024/weights.pt) · [Проверка всех команд](../results/E-0103/service-followup/goal221/online.json) |
 | Где измерили 50/100, 57 финишей и 52 зачёта, 29/100 | [Назначение выборок](experiments/E-0103-grpo-family.md#итог-фазы-221) · [Шесть навыков](experiments/E-0103-grpo-family.md#финиши-и-зачёты-на-шести-этапах) · [Пять сетей на dev и diverse v2](experiments/E-0103-grpo-family.md#проверка-пяти-моделей-15-декабря) |
 | Где агент теряет финиш при обязательном сервисе | [Разбор A–D на dev](../results/E-0103/service-diagnosis-dev-20261215/README.md) · [425 поездок](../results/E-0103/service-diagnosis-dev-20261215/required-dev.csv) |
-| Какие проверки предложены после серии | [Гипотезы по Kaggle](experiments/E-0103-grpo-family.md#что-предложено-проверить-после-серии) · [План лаборатории](../../../pers_projects/Codex_research_lab/projects/blind-navigation-cnn-rl/night-plan-grpo-family.md#шаг-4-как-отделить-эффект-метода-от-подачи-карт) |
+| Какие проверки предложены после серии | [Гипотезы по Kaggle](experiments/E-0103-grpo-family.md#что-предложено-проверить-после-серии) · План лаборатории (лаборатория, `projects/blind-navigation-cnn-rl/night-plan-grpo-family.md`) |
 | Как сравнивали GRPO, LLDS, SAPO, GSPO, DCPO и DAPO | [Исходные веса и размер группы](experiments/E-0103-grpo-family.md#что-показали-сравнения) · [Удержание 49 финишей](experiments/E-0103-grpo-family.md#как-шесть-методов-удерживают-49-финишей) |
 | Что дала подготовка и сколько финишей добавил RL | [Пары до и после RL на dev](../results/E-0103/service-followup/README.md#что-дало-продолжение-rl) · [Нужен ли поворот до появления сервиса](experiments/E-0103-grpo-family.md#когда-учить-повороту-к-сервису) |
 | Как сравнивали размер группы и число учебных карт | [Шесть методов и охват стартов](experiments/E-0103-grpo-family.md#сколько-карт-видят-разные-методы) · [Что меняет поворот карты](experiments/E-0103-grpo-family.md#как-влияет-поворот-учебной-карты) |
@@ -39,9 +53,9 @@
 | На каком этапе остановился курс, как GRPO проходил шесть навыков и какой эталон длины исправили после обучения | [Результаты E-0101](experiments/E-0101-sarsa-to-50.md) · [GRPO по этапам](experiments/E-0101-sarsa-to-50.md#результат-grpo) · [Исправления по ревью](experiments/E-0101-sarsa-to-50.md#исправления-после-обучения) |
 | Когда повторять трудную учебную карту, увеличивать выборку или переходить к следующему навыку | [Правило выбора D-0013](decisions/0013-sarsa-training-maps.md) · [Сравнение на открытых полях E-0099](experiments/E-0099-sarsa-retry-size.md) |
 | Что получает RL-политика на каждом ходу и как среда учитывает расход и обслуживание | [Девять полей BlindView](architecture.md#что-видит-rl-политика) · [Порядок шага](architecture.md#порядок-шага) |
-| Как устроена CNN и чему учили агента на каждом этапе | [Входы и схема Navigator](architecture.md#как-navigator-выбирает-ход) · [Карты и критерии шести этапов E-0095](../../../pers_projects/Codex_research_lab/projects/blind-navigation-cnn-rl/curriculum-design.md) |
+| Как устроена CNN и чему учили агента на каждом этапе | [Входы и схема Navigator](architecture.md#как-navigator-выбирает-ход) · Карты и критерии шести этапов E-0095 (лаборатория, `projects/blind-navigation-cnn-rl/curriculum-design.md`) |
 | Как прошли отбор и зачёт пяти алгоритмов E-0095 | [Сравнение алгоритмов](experiments/E-0095-curriculum-rl.md) · [Все 80 конфигураций и веса](../results/E-0095/result.md) · [Журнал по алгоритмам](experiments/journal.md#поэтапное-обучение-rl) |
-| Как подбирали штраф в E-0094 и где приостановили серию | [Карточка E-0094](experiments/E-0094-cnn-rl.md) · [Результаты и траектории](../results/E-0094/result.md) · [Контрольная точка](../../../pers_projects/Codex_research_lab/projects/blind-navigation-cnn-rl/work/director-checkpoint.md) · [Журнал E-0094](experiments/journal.md#запуски-новой-серии) |
+| Как подбирали штраф в E-0094 и где приостановили серию | [Карточка E-0094](experiments/E-0094-cnn-rl.md) · [Результаты и траектории](../results/E-0094/result.md) · Контрольная точка (лаборатория, `projects/blind-navigation-cnn-rl/work/director-checkpoint.md`) · [Журнал E-0094](experiments/journal.md#запуски-новой-серии) |
 | Где найти результаты трёх исторических зачётов V01–V03 | [Серия E-0020](../results/E-0020/README.md) |
 | Какие близкие методы изучены, что видели агенты и как проверяли перенос | [Обзор первичных работ E-0019](../results/E-0019/literature.md) · [Первый исследовательский проход](../results/E-0019/README.md) |
 
@@ -66,7 +80,7 @@
 
 - [Требования к исследованию](project.md) · [Термины](glossary.md) · [Принятые решения](decisions/README.md) · [Открытые вопросы](questions.md)
 - [Наблюдение, память клеток и шаг среды](architecture.md) · [Варианты A–D](concepts/simulation-options.md) · [Граница среды и аппарата принятия решений](concepts/memory-and-decision-boundary.md)
-- [Библиотека Core и Related](../Articles/README.md) · [Синтез литературы](../Articles/main_ideas.md)
+- В отдельном репозитории `Articles` хранятся каталог `README.md`, синтез литературы `main_ideas.md` и материалы статьи `Scopus_template/README.md`.
 
 ## Сопровождение исследования
 

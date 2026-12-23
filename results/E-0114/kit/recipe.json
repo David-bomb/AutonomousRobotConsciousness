@@ -1,0 +1,131 @@
+{
+  "study": "E-0114",
+  "plan": "ad4dfd9883e8805a777be6b417960084388ef84ea7bbf42d73ed5c42d3f78692",
+  "base": "a8f2532e30a8469e3a647c9499f747eb4cadcb0a889882cf6d85c95e2f308c19",
+  "root_seed": 96203,
+  "train_sha256": "d27c18c72bc38056257a63799e0a6e30cb84efc38620d72a0f2f1f3aca01c6e2",
+  "dev_sha256": "c4dc05ceba00c75b70904efadc36bfd6a0fbb7fc3574ae751117041fe33c3537",
+  "rng": "SHA-256 ASCII 96203|comparison|purpose|index; big-endian first 8 bytes; 32-bit uses low 32",
+  "ordinals": "zero-based wave/group/ride/step. PCG64 random array per ride (steps,8), Gumbel-max. See stage registries for enumerations.",
+  "rng_keys": {
+    "init": "96203 torch CPU and CUDA weights",
+    "global_python": "runtime|python|0",
+    "global_numpy": "runtime|numpy|0",
+    "py_deck": "course|decks|0",
+    "py_exercises": "course|tasks|0",
+    "py_shuffle": "<arm>|permute|0",
+    "PCG64": "<comparison>|action|<group_index>.<member>",
+    "diagnostics": "skills|<stage>|<index>"
+  },
+  "windows": [
+    [
+      "a54",
+      "c-plain",
+      "d-uniform",
+      "d-exits",
+      "e-win",
+      "i-original",
+      "i-mixed",
+      "i-ordered",
+      "out-original",
+      "out-mixed",
+      "out-ordered"
+    ],
+    [
+      "k-random",
+      "k-win",
+      "k-pair",
+      "keep-100",
+      "keep-75",
+      "keep-50",
+      "keep-25",
+      "keep-half"
+    ],
+    [
+      "new54",
+      "old54",
+      "new-exits",
+      "old-exits",
+      "fixed-freeze",
+      "retry-freeze",
+      "fixed-last",
+      "retry-last",
+      "plain-before",
+      "transfer-before",
+      "plain-after",
+      "transfer-after"
+    ]
+  ],
+  "order": [
+    "-wins",
+    "-math.fsum(rewards ordered by name)",
+    "bumps",
+    "steps",
+    "ordinal"
+  ],
+  "tie_action": "first Move",
+  "policy": "one frozen per dev slot. Reuse identical policy within pass. Strict rank improvement. Stop at 50/100 for full replication.",
+  "budget": {
+    "probe": [
+      2,
+      2,
+      32,
+      8
+    ],
+    "course": [
+      54,
+      8,
+      32,
+      8
+    ],
+    "ce": [
+      512,
+      128
+    ],
+    "approach": [
+      3,
+      2631,
+      8
+    ],
+    "exit": [
+      3,
+      1540,
+      8
+    ],
+    "k": [
+      900,
+      8,
+      2
+    ],
+    "dual": [
+      2,
+      54,
+      8,
+      32,
+      8
+    ],
+    "p7": [
+      4,
+      384,
+      4
+    ],
+    "p8": [
+      2,
+      900,
+      4
+    ],
+    "max_scheduled": 917316
+  },
+  "storage": {
+    "floor_gib": 3,
+    "capacity_gib": 8,
+    "forecast": "max 3.75 GiB per complete pass incl. all receipts and 0.5 GiB pilot and temporary copies; test actual remaining before each block"
+  },
+  "cuda": {
+    "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "PYTHONHASHSEED": "0"
+  }
+}

@@ -1,0 +1,268 @@
+{
+  "criterion": {
+    "all_equivalent_inputs": "same argmax",
+    "position_cpu_margin": "min top-2 gap > 2 * max absolute deviation",
+    "position_cpu_max_abs": 1e-06,
+    "position_cpu_post_hoc": true,
+    "position_cuda": "bitwise float32",
+    "same_layout_and_repeat": "bitwise float32 within each device",
+    "starts": "Проверка наличия начальной поправки относительно базовой сети. Сравнение разных моделей исключено из проверки равенства."
+  },
+  "cross_device": {
+    "compared_values": 288,
+    "dev_measured_on_cpu": false,
+    "matching_commands": 36,
+    "max_absolute_error": 5.21540641784668e-07,
+    "synthetic_cases": 36
+  },
+  "experiment": "E-0113",
+  "initial_failure": {
+    "criterion": "Побитовое совпадение при смене позиции в пакете",
+    "device": "cpu",
+    "outcome": "ValueError: padded singleton",
+    "sha256": "2042b9a6abaf17ec5f3000d50308ed6be585481f7616b257006f8541f11c8f3f",
+    "source": "verify_synthetic.py",
+    "subsequent_diagnosis": "В независимой проверке перестановок различались 77 из 288 чисел при сравнении отдельного и группового вычисления. Выбранные действия совпали."
+  },
+  "policy": "j-transfer",
+  "results": {
+    "cpu": {
+      "cases": 36,
+      "check": "22e892069272b2c2adbf7e34f1b233c2551964b5bef81aea109513700ed4e323",
+      "device": "cpu",
+      "encoder": "ebe3cb3cd3cc9a8a57e2178d958bb7c1018555d0fbabd9a455ffe079a5750832",
+      "first": 12,
+      "fixtures": "2042b9a6abaf17ec5f3000d50308ed6be585481f7616b257006f8541f11c8f3f",
+      "hits": 12,
+      "loader": "60e06beeee0830491328e57dacf1f09dee51658fa370515b1f9f8547666575bb",
+      "logits_sha256": "c36c9e32ac7cedb77b3853a45387e99681828cb39c1e60ece37a5501068d50cf",
+      "measure": {
+        "fixed_position": {
+          "commands": 0,
+          "elements": 0,
+          "margin": 0.002406597137451172,
+          "maximum": 0,
+          "n": 36
+        },
+        "hits": {
+          "commands": 0,
+          "elements": 0,
+          "margin": 0.011863946914672852,
+          "maximum": 0,
+          "n": 12
+        },
+        "moved": {
+          "commands": 0,
+          "elements": 0,
+          "margin": 0.002406597137451172,
+          "maximum": 0,
+          "n": 12
+        },
+        "neighbors": {
+          "commands": 0,
+          "elements": 0,
+          "margin": 0.002406597137451172,
+          "maximum": 0,
+          "n": 36
+        },
+        "neighbors_positions": {
+          "commands": 0,
+          "elements": 2336,
+          "margin": 0.002406597137451172,
+          "maximum": 2.384185791015625e-07,
+          "n": 1152
+        },
+        "padding": {
+          "commands": 0,
+          "elements": 0,
+          "margin": 0.002406597137451172,
+          "maximum": 0,
+          "n": 36
+        },
+        "position": {
+          "commands": 0,
+          "elements": 2336,
+          "margin": 0.002406597137451172,
+          "maximum": 2.384185791015625e-07,
+          "n": 1116
+        },
+        "reorder": {
+          "commands": 0,
+          "elements": 358,
+          "margin": 0.002406597137451172,
+          "maximum": 2.384185791015625e-07,
+          "n": 88
+        },
+        "repeat": {
+          "commands": 0,
+          "elements": 0,
+          "margin": 0.002406597137451172,
+          "maximum": 0,
+          "n": 2464
+        },
+        "repeat_reference": {
+          "commands": 0,
+          "elements": 0,
+          "margin": 0.002406597137451172,
+          "maximum": 0,
+          "n": 2464
+        },
+        "same_batch": {
+          "commands": 0,
+          "elements": 0,
+          "margin": 0.002406597137451172,
+          "maximum": 0,
+          "n": 2464
+        },
+        "single": {
+          "commands": 0,
+          "elements": 77,
+          "margin": 0.002406597137451172,
+          "maximum": 2.384185791015625e-07,
+          "n": 36
+        },
+        "starts": {
+          "commands": 0,
+          "elements": 96,
+          "margin": 0.0008938312530517578,
+          "maximum": 0.0036528706550598145,
+          "n": 12
+        }
+      },
+      "moved": 12,
+      "net": "b1dda9de4cfb54cc689bef7b08ce6b50df3d57b8ba399fcb52b0d805fc7c4b45",
+      "panels_read": 0,
+      "profile": {
+        "device": "cpu",
+        "threads": 1,
+        "torch": "2.8.0+cu129"
+      },
+      "rejected": 4,
+      "weights": "8d130546be879c8377a7a66ece5cf49ccdaa373b18a8b605ccccdbe3c712db78"
+    },
+    "cuda": {
+      "cases": 36,
+      "check": "22e892069272b2c2adbf7e34f1b233c2551964b5bef81aea109513700ed4e323",
+      "device": "cuda",
+      "encoder": "ebe3cb3cd3cc9a8a57e2178d958bb7c1018555d0fbabd9a455ffe079a5750832",
+      "first": 12,
+      "fixtures": "2042b9a6abaf17ec5f3000d50308ed6be585481f7616b257006f8541f11c8f3f",
+      "hits": 12,
+      "loader": "60e06beeee0830491328e57dacf1f09dee51658fa370515b1f9f8547666575bb",
+      "logits_sha256": "a8e586d19921a351f354a52237101e89c10ac72d1f72d2b5d94ed0ba3d06a425",
+      "measure": {
+        "fixed_position": {
+          "commands": 0,
+          "elements": 0,
+          "margin": 0.002406597137451172,
+          "maximum": 0,
+          "n": 36
+        },
+        "hits": {
+          "commands": 0,
+          "elements": 0,
+          "margin": 0.011863946914672852,
+          "maximum": 0,
+          "n": 12
+        },
+        "moved": {
+          "commands": 0,
+          "elements": 0,
+          "margin": 0.002406597137451172,
+          "maximum": 0,
+          "n": 12
+        },
+        "neighbors": {
+          "commands": 0,
+          "elements": 0,
+          "margin": 0.002406597137451172,
+          "maximum": 0,
+          "n": 36
+        },
+        "neighbors_positions": {
+          "commands": 0,
+          "elements": 0,
+          "margin": 0.002406597137451172,
+          "maximum": 0,
+          "n": 1152
+        },
+        "padding": {
+          "commands": 0,
+          "elements": 0,
+          "margin": 0.002406597137451172,
+          "maximum": 0,
+          "n": 36
+        },
+        "position": {
+          "commands": 0,
+          "elements": 0,
+          "margin": 0.002406597137451172,
+          "maximum": 0,
+          "n": 1116
+        },
+        "reorder": {
+          "commands": 0,
+          "elements": 0,
+          "margin": 0.002406597137451172,
+          "maximum": 0,
+          "n": 88
+        },
+        "repeat": {
+          "commands": 0,
+          "elements": 0,
+          "margin": 0.002406597137451172,
+          "maximum": 0,
+          "n": 2464
+        },
+        "repeat_reference": {
+          "commands": 0,
+          "elements": 0,
+          "margin": 0.002406597137451172,
+          "maximum": 0,
+          "n": 2464
+        },
+        "same_batch": {
+          "commands": 0,
+          "elements": 0,
+          "margin": 0.002406597137451172,
+          "maximum": 0,
+          "n": 2464
+        },
+        "single": {
+          "commands": 0,
+          "elements": 0,
+          "margin": 0.002406597137451172,
+          "maximum": 0,
+          "n": 36
+        },
+        "starts": {
+          "commands": 0,
+          "elements": 96,
+          "margin": 0.000893712043762207,
+          "maximum": 0.0036526620388031006,
+          "n": 12
+        }
+      },
+      "moved": 12,
+      "net": "b1dda9de4cfb54cc689bef7b08ce6b50df3d57b8ba399fcb52b0d805fc7c4b45",
+      "panels_read": 0,
+      "profile": {
+        "allow_tf32_conv": false,
+        "allow_tf32_mm": false,
+        "cuda": "12.9",
+        "cudnn": 91002,
+        "device": 0,
+        "gpu": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+        "numpy": "2.2.6",
+        "python": "3.13.2",
+        "strict": true,
+        "threads": 1,
+        "torch": "2.8.0+cu129",
+        "workspace": ":4096:8"
+      },
+      "rejected": 4,
+      "weights": "8d130546be879c8377a7a66ece5cf49ccdaa373b18a8b605ccccdbe3c712db78"
+    }
+  },
+  "scope": "36 синтетических BlindView, без карт и заездов. Оценка 50/100 относится к исходной строгой CUDA."
+}
