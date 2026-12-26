@@ -1,0 +1,22 @@
+{
+  "driver": "936b125e4a3543768d7373fc475df3d17b76df1b1dec03cf0205539ca1f1b4b9",
+  "audit": "b63432119611b5fa0438c2cca754cd05b9e72a8d96d9a105fd8796dcb2315e19",
+  "paired": "e9c634ce30a186cb6ca1fa91d3fa53400ca908d4246e5f39bfced0a726c5bda2",
+  "trainer": "47a2d3b4a6172477455e34d98e7739097703c7242b47e9d7ea38e657cf00de75",
+  "controls": "e9669227d8eb1fec18b7a8fa8f7eb00803fda2e963562a26a17ec177add52ed7",
+  "seed": 95002,
+  "device": "cuda",
+  "budgets": [
+    128,
+    512,
+    2048
+  ],
+  "online": [
+    4096,
+    16384,
+    65536,
+    131072
+  ],
+  "donor": "ef553989adad6bc49eab7bdd51a97afaa8a98441559c5373a734d5df33ffac3a",
+  "design": "Change only the orientation shown for the final 24 disagreement labels of the established 96-example hard-target preparation; sample one of eight physically validated orientations per example. The other 48 native successes and 24 teacher anchor observations, sampled family, parent, physical decision, reward, source34, cross entropy/T=.25 and fresh Adam .0001 match the completed native-only preparation. Draw orientations from a disjoint jumped RNG without advancing the native sampler. Compare at the exact same effective 128/512/2048 updates. Nominate by held native40/d32/d16/earlier update and transfer one single network to the same ordinary G4 16-start online course for four budgets, compared with the completed native-only control. All rollout/evaluation inputs use the original single view. No rotated voting or teacher at inference."
+}

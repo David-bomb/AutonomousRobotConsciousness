@@ -1,0 +1,96 @@
+{
+  "eligible": false,
+  "failed_stage": 3,
+  "covered": 160,
+  "blocks": 10,
+  "directory": "b010-s3-n160-r1",
+  "stage": {
+    "stage": 3,
+    "block": 10,
+    "open": 44,
+    "checks": {
+      "2": {
+        "finish": 16,
+        "qualified": 16,
+        "passed": true
+      },
+      "3": {
+        "finish": 13,
+        "qualified": 13,
+        "passed": false
+      }
+    },
+    "passed": false
+  },
+  "training_diagnosis": {
+    "episodes": 160,
+    "commands": 6115,
+    "maps": 160,
+    "geometries": 137,
+    "successes": 120,
+    "qualified": 120,
+    "collisions": 1032,
+    "status": {
+      "SUCCESS": 120,
+      "EMPTY": 40
+    },
+    "refuels": 9,
+    "repairs": 19,
+    "reached_cap": 1,
+    "bump_rate": 0.1687653311529027,
+    "nonzero_fraction": 0.75,
+    "actual_return_quantiles": [
+      0.0,
+      0.9950908569647979,
+      1.0,
+      1.0
+    ],
+    "penalty_quantiles": [
+      0.0,
+      0.0014065678180585296,
+      0.022706099144119342,
+      0.15
+    ],
+    "coverage_quantiles": [
+      0.09090909090909091,
+      0.2403846153846154,
+      0.3746423751686909,
+      0.5357142857142857
+    ],
+    "steps_quantiles": [
+      7.0,
+      19.0,
+      100.0,
+      103.0
+    ],
+    "stale_quantiles": [
+      0.0,
+      0.0,
+      87.0,
+      98.0
+    ],
+    "success_penalty_quantiles": [
+      0.0,
+      0.003581336783825167,
+      0.025734508502169705,
+      0.15
+    ],
+    "patterns": {
+      "failures": 40,
+      "causes": {
+        "EMPTY": 40
+      },
+      "repeated_one": 3,
+      "alternating": 8,
+      "with_collision": 25,
+      "by_family": {
+        "s3-g3": 6,
+        "s3-g0": 2,
+        "s3-g5": 17,
+        "s3-g1": 5,
+        "s3-g4": 7,
+        "s3-g2": 3
+      }
+    }
+  }
+}

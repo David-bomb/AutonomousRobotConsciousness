@@ -1,0 +1,5 @@
+{
+  "purpose": "Measure how early and late action values interact on real trips after wave 4 was frozen.",
+  "train": "Use fit/pick only to select up to two variants. Every candidate uses the already frozen fuelreturn late correction. Vary early neural scores and whether v2 or phase leads the final approach. No historical trip is used to fit, label or select.",
+  "comparison": "Use the frozen wave4 candidate as the reference. Require its common dev result or better, at least its A+B combined, and at least its C+D combined, with a positive difference on at least one of these measures. Record results on two additional untouched training-side blocks, large[9400:9500] and [10900:11000], and require the sum on these to be at least wave4. Select by the total on these two new blocks, followed by dev, followed by the sum of A-D. A candidate identical to wave4 on all six training-side blocks is not promoted."
+}

@@ -1,0 +1,32 @@
+{
+  "driver": "d8cd31b21b00b38ba6719661fdd5e249f67b11c97216c17a56dfe73265633bfa",
+  "warm": "8cf83f382bd227cb4142423e3f3c76bf3d12b3f7b77b3944fa120e39e365b0a7",
+  "positive": "3f6f06e534f1569be7a1ac96885e301b118d56213e51d9668ffcfd7d2ea3e47d",
+  "data_check": "f95d7fbf8d3b7ba0b20635baa65f4275715b4f4706e99528625793c1cb6b6e84",
+  "calibration": "0fa2c2226cab5059269c292976588af55e95bfb0e63f1940d8d7cd95a6839a3d",
+  "schedule": "16100565ed819262b4e03da5f40de975acd5e833d92db01b015f1b8e3447fc8b",
+  "grpo": "3eb07197acec3259c8544132efd714e4779f1973cef73076aa10eb41c20a3392",
+  "seed": 95002,
+  "weights": {
+    "native-long-control": 0.0,
+    "native-long-replay010": 0.1,
+    "native-long-replay050": 0.5
+  },
+  "short": [
+    32768,
+    131072,
+    262144
+  ],
+  "long": [
+    524288,
+    1048576
+  ],
+  "device": "cuda",
+  "G": 4,
+  "starts": 16,
+  "lr": 2.5e-05,
+  "epochs": 2,
+  "design": "Same directed native curriculum, warming all three branches from the true online 28 with fresh Adam. Zero coefficient is the original pooled GRPO, with no auxiliary gradient. Other arms apply the unchanged physical rewards and online trajectory-weighted clipped GRPO plus lambda times return-weighted categorical cross entropy on 48 moves from the original native successful rollouts of the frozen parent. The two gradient contributions are summed before one common clipping and Adam step; no optimizer step or bank is reset between budgets.",
+  "sampling": "Offline examples use the checked multiple-route bank with 500 original native maps, up to 4 distinct real successes per map. Draw independently of the online policy RNG, keyed to seed and the absolute optimizer step. Log the number of replayed training moves separately from the fresh native commands. No demonstration, auxiliary memory or modified policy at inference.",
+  "extension": "At 262144 select the stronger replay coefficient by the latest dev, stage, then lower bumps. Continue the winner and original GRPO control through 524288 and 1048576 even if early budgets plateau. Evaluate a cold initialization for the chosen coefficient at 32768, 131072 and 262144. If the best warm branch exceeds its 28 parent, confirm its best budget with a fresh seed and matched control. Stop on first independently reproduced native dev>=50."
+}

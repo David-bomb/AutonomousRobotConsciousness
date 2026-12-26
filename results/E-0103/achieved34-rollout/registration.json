@@ -1,0 +1,49 @@
+{
+  "driver": "74bcd3c4028066f5e0ce57f3a4faabbb565717efecaba85ee66d1430c6b2f97f",
+  "new_source": "1465f2abef58324051a66855cce06abecb77ddebfdf4e7e827f0a4db9c1b63ed",
+  "donor": "ef553989adad6bc49eab7bdd51a97afaa8a98441559c5373a734d5df33ffac3a",
+  "schedule": "27abb494a220d25805885651cf1e7e767c01200ac23ba826889b6c621c846361",
+  "fit": "3eb07197acec3259c8544132efd714e4779f1973cef73076aa10eb41c20a3392",
+  "old_check": "62fd508505559df880045d9b3a90e96b4550eb95d7d7743827b0c7c2fcc689d4",
+  "seed": 95002,
+  "device": "cuda",
+  "cells": [
+    [
+      4,
+      16
+    ],
+    [
+      8,
+      8
+    ],
+    [
+      16,
+      4
+    ],
+    [
+      32,
+      2
+    ],
+    [
+      16,
+      1
+    ],
+    [
+      32,
+      1
+    ]
+  ],
+  "budgets": [
+    32768,
+    131072
+  ],
+  "long": [
+    262144,
+    524288
+  ],
+  "lr": 2.5e-05,
+  "T": 0.25,
+  "design": "Same directed native frontier calibrated with the true online34 donor. Compare G=4,8,16,32 independent episodes from a single training start. Collect 64 trajectories per frozen policy block from 16,8,4,2 distinct starts respectively. For G=16 and 32 include one-start controls with exactly the same optimizer accounting. Standard advantages within EACH actual G-sized start; pooled token minibatches preserve equal total weight per full trajectory. Two epochs and exactly two Adam steps per four trajectories at all G, including partial end blocks. Do not compare the groups as if their distinct map counts were equal.",
+  "schedule_rule": "Require at least forty native starts where greedy failed and a fresh sampled rollout completed, across at least four families. Four such starts, two uniform native, two physically attained goals, one earlier skill, one failure retry per ten. No gradients on held geometries. Frozen unmodified greedy dev every budget.",
+  "extend": "Run six warm cells at both short budgets. Select best of the four 64-trajectory cells at 131072. Continue it, its matching one-start control when registered, and baseline G4x16 to 262144. Extend those to 524288 if any retains 34 by 262144. Train selected configuration and G4x16 from scratch at short budgets. If a warm pooled winner exceeds parent 34, confirm winner and G4x16 (G16x4 when winner is G4x16) on next seed through the winner's best budget."
+}

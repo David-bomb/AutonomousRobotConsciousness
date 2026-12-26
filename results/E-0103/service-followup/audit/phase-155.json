@@ -1,0 +1,678 @@
+{
+  "code": "3d3b73d6c2e8fccfcad820d163f0534888d90e4f2bf01e5d41dde1446554abc2",
+  "checks": "24f020a4d88817e349c0805a8b2adf9ead67290022ff5500cf22a8819e412744",
+  "phase": 155,
+  "start": "2026-12-13T21:36:55.764686+00:00",
+  "end": "2026-12-13T21:52:03.501187+00:00",
+  "admission": "a3642585e158397366ef44bbb112ebfd3bc46f4c97885c55161f7a01139abf50",
+  "marker": "5c6c26f0fec06b887840949a976b98d70855870b476e9b8edb36c36ce70dd0fa",
+  "best_online_dev": 47,
+  "points": {
+    "runs/grpo-g4-residual48-direct-0-s95002-elite-transfer/1024": {
+      "weights": "a5338401bd30881b8e1f138d5e801012b2bcc9cfb385e514dd081858f23fe699",
+      "dev": 47,
+      "stage": 52,
+      "online": true,
+      "tapes": {
+        "dev": "805ae1d6d9982f55fe4c83469cc45b453a05710f5a2c0539a0abc8a2daf57f7e",
+        "stage": "d16a2a3847888c628306eb20fcb6417621d70b06ebe1ceb49f95b48a3395ff39"
+      },
+      "mean_return": 0.7943629070902053
+    },
+    "runs/grpo-g4-residual48-sapoconv100-0-s95002-elite-transfer/1024": {
+      "weights": "bfda6cb07f4f9ffd1ff19cd8cf89801eb78dbae8507b757453f4e800271d485f",
+      "dev": 39,
+      "stage": 51,
+      "online": true,
+      "tapes": {
+        "dev": "72de19934ccb57b57206260762dc4413aa3a6d2dc3ac505c09afc2b451a8ef71",
+        "stage": "2e72758ea211742fc8727c7ffdfc92e05a08c4cb1c9f870037dc4246fa442ef4"
+      },
+      "mean_return": 0.832008039844055
+    },
+    "runs/grpo-g4-residual48-grpoconv100-0-s95002-elite-transfer/1024": {
+      "weights": "8995d09d8f23918425303127a4d1cdaf4417218fd1d95b9f8a8637add5d6173f",
+      "dev": 44,
+      "stage": 52,
+      "online": true,
+      "tapes": {
+        "dev": "71c3a0dea929fd517d35dd6322383e89eb0c93eae43f6abae4beb6a5b8e2b769",
+        "stage": "4581ebba7c211150426e253d2e7d2cb95d762fdfee0a3fcd13bd80d83499f414"
+      },
+      "mean_return": 0.8990230909819124
+    },
+    "runs/grpo-g4-residual48-sapogrid100-0-s95002-elite-transfer/1024": {
+      "weights": "aef10b36a18248f20965eeac988a668b45efd9ef565218c89f05154b7d7ee986",
+      "dev": 42,
+      "stage": 53,
+      "online": true,
+      "tapes": {
+        "dev": "66279ad78c4075f5df5aa2fa4821a9566c5f56b2907e2966747ac29cec33422e",
+        "stage": "f9abda6f7b7fa96ecc7c32e3aded26fa8eb9057452a68b5641ea77f7bbeafda4"
+      },
+      "mean_return": 0.871455480088077
+    },
+    "runs/grpo-g4-residual48-grpogrid100-0-s95002-elite-transfer/1024": {
+      "weights": "5aee94d472ab82fdf9339a98851a51732f46440940cf0283ca56a1e7e0032bb1",
+      "dev": 43,
+      "stage": 53,
+      "online": true,
+      "tapes": {
+        "dev": "1ea1264e7859d5ad642c51b30011039294293701431cc6c0e6fbf11fbc793360",
+        "stage": "12e05d7ef3184ce9e724ca8ec177fe68590f22e63a38039e65bce6eedae5e725"
+      },
+      "mean_return": 0.7724379033371659
+    },
+    "runs/grpo-g4-residual48-sapocenter100-0-s95002-elite-transfer/1024": {
+      "weights": "a746da59c4fd0f0a7b02752c4f127fdd1a33aee305ffa903538bcf02690dfd40",
+      "dev": 47,
+      "stage": 53,
+      "online": true,
+      "tapes": {
+        "dev": "958df8ef07883b976a2d33a104a64abacb044a9c1506ecba3fce34e69ac6a3fe",
+        "stage": "3601a03a81e2bf20c9a0758efe6463b1d4a7f445fe1f04969fb9ac5250df199f"
+      },
+      "mean_return": 0.8440167245242528
+    },
+    "runs/grpo-g4-residual48-grpocenter100-0-s95002-elite-transfer/1024": {
+      "weights": "7c60761d495bdcb285de947a8ca937637d12f117f1c87574794af261ec959b63",
+      "dev": 47,
+      "stage": 53,
+      "online": true,
+      "tapes": {
+        "dev": "958df8ef07883b976a2d33a104a64abacb044a9c1506ecba3fce34e69ac6a3fe",
+        "stage": "3601a03a81e2bf20c9a0758efe6463b1d4a7f445fe1f04969fb9ac5250df199f"
+      },
+      "mean_return": 0.8587226068771939
+    },
+    "runs/grpo-g4-residual48-sapoexplicit100-0-s95002-elite-transfer/1024": {
+      "weights": "48ebcbc22991ae5b19323fdcdd01f52d14744d79976e8163ef3f4b7593d7a638",
+      "dev": 43,
+      "stage": 53,
+      "online": true,
+      "tapes": {
+        "dev": "1597dd8f70239361be5c6d4c969a22d801217d1641dfca1ad72dd20719403a4e",
+        "stage": "9ffa07e702559f8cfb43701a7597716702f2752792b65b8c12c4792335f7c0f3"
+      },
+      "mean_return": 0.8098983163143975
+    },
+    "runs/grpo-g4-residual48-grpoexplicit100-0-s95002-elite-transfer/1024": {
+      "weights": "d0f8ad6678572106dee87e47d256373449f108fcf7cbfe439445c58f5908cb79",
+      "dev": 41,
+      "stage": 53,
+      "online": true,
+      "tapes": {
+        "dev": "c2f602c3393712eb2bca87fb6e000e3a5b18d714d3ef3f14ef10874b527a45c9",
+        "stage": "186640a7adb7a905110e0d9c5c1e4afb37bb5830a96768c7cbf89a7e9d9524a8"
+      },
+      "mean_return": 0.7865573020252487
+    },
+    "runs/grpo-g4-residual48-sapooutput100-0-s95002-elite-transfer/1024": {
+      "weights": "a079db2453f6392a7e7d315ffc19d760bd01bd9c60459638e8f6dc7852fa0fd4",
+      "dev": 43,
+      "stage": 53,
+      "online": true,
+      "tapes": {
+        "dev": "ef66314cd8fc2fc18f0ce79bb93294c75bc8cf4b684fdc77b54bc6bb492f54cc",
+        "stage": "b06985c99d1cfee376c02c03fe4ec6f0736dd41503cdd7955b6d25bf211542b4"
+      },
+      "mean_return": 0.9077334028800415
+    },
+    "runs/grpo-g4-residual48-grpooutput100-0-s95002-elite-transfer/1024": {
+      "weights": "37ff434abddf697915223386cc61daa7dd011923ec2e24dd86df36eabc02e3df",
+      "dev": 44,
+      "stage": 53,
+      "online": true,
+      "tapes": {
+        "dev": "3552f8db0ba5ed4284002ffc84f024853d2bc6b38ea8b57ea937aedb5c671ba1",
+        "stage": "f7a3ee53a8048ad4bf112d45f0180299a7cb173fe04ad56ae0c089fb3cd1a5ac"
+      },
+      "mean_return": 0.7942023170136143
+    },
+    "runs/grpo-g4-residual48-sapocombined25-0-s95002-elite-transfer/1024": {
+      "weights": "653a9efa00b5c2d0657e4c9e89ae187750a1a25c2675914d8723309017a88ed2",
+      "dev": 41,
+      "stage": 52,
+      "online": true,
+      "tapes": {
+        "dev": "12733709d4b90f4c473c2ec62a95c12e36f4485b7f0701a379c6b8e91369581a",
+        "stage": "716de3090c98dd240858ea727de2364b19c3ba45748fb2f846dbd4e6a54ae2b4"
+      },
+      "mean_return": 0.7886437216946793
+    },
+    "runs/grpo-g4-residual48-grpocombined25-0-s95002-elite-transfer/1024": {
+      "weights": "8f15c31c989a79d58c56e59c94d7d002f731cf0ae4ea2cba617bf9b6509a7224",
+      "dev": 43,
+      "stage": 53,
+      "online": true,
+      "tapes": {
+        "dev": "80daa9ed0579f8809f3d46fa675fe9efb87fa917c52f8a3957217527c19b6b00",
+        "stage": "00c12e7a7cbf18a7713a1480f340040ce88932a1e9b8b87c2b4241f1c6eb878b"
+      },
+      "mean_return": 0.78346169932024
+    },
+    "runs/grpo-g4-residual48-sapocombined50-0-s95002-elite-transfer/1024": {
+      "weights": "9dbb2f23be05ba50c4ae036b9d2b11015d7cf45b16140fb9b9c0cac0f9132001",
+      "dev": 39,
+      "stage": 51,
+      "online": true,
+      "tapes": {
+        "dev": "6e9d8f1d79a7a0c2327e23e075829a410163895dbb1f220d2e73ed0c11ab0d07",
+        "stage": "d250a22b31b38fa38b029155255fc1933c40098ff2a1b2fd7d54ee234088dfab"
+      },
+      "mean_return": 0.8591279159256039
+    },
+    "runs/grpo-g4-residual48-grpocombined50-0-s95002-elite-transfer/1024": {
+      "weights": "875bf5555b51f40c826f2ce1a42dec59eb9574eb36be7dc17a0501e06154dd27",
+      "dev": 42,
+      "stage": 52,
+      "online": true,
+      "tapes": {
+        "dev": "07d35153ef10329b490cfcc6017732e1c7e03c29a23a2da9b8694dd9e0ed44a3",
+        "stage": "34871b89df12f9b5751c7e01d499fc1dc27d3cd36728646cbdca09165fd20e6b"
+      },
+      "mean_return": 0.8727064524548274
+    },
+    "runs/grpo-g4-residual48-sapocombined100-0-s95002-elite-transfer/1024": {
+      "weights": "90c680b35d2df6845f6f48b352d5610ca5f80f89fc8af7031d751cf3e660fa8c",
+      "dev": 36,
+      "stage": 50,
+      "online": true,
+      "tapes": {
+        "dev": "6475be1b91962d2c8dc8fbb287d3a93d5b71fe541ba115f3b6b6539d601edc91",
+        "stage": "55e3886068927cceaef8792a69424a3a5ff04c4304ba18c803097692c6d092ce"
+      },
+      "mean_return": 0.868805086034509
+    },
+    "runs/grpo-g4-residual48-grpocombined100-0-s95002-elite-transfer/1024": {
+      "weights": "2efbe8f3fc64d120be16f3111cd98f4c71d2094d1586606c7faf6bad090a6a49",
+      "dev": 38,
+      "stage": 51,
+      "online": true,
+      "tapes": {
+        "dev": "bd3848b3ef031135dae9283e9fda2c3700ed8a730470694e111fd92103848d8f",
+        "stage": "1f3c4731164ead193a0c16cbad59bdb156d379619883e796c7743eee675cfc23"
+      },
+      "mean_return": 0.8312194210154005
+    },
+    "runs/grpo-g4-residual48-sapomemory100-0-s95002-elite-transfer/1024": {
+      "weights": "5d200f1b4dc183394f99a59e3e3d716a80962f222aaeb59d0b98e7389ba97ca7",
+      "dev": 37,
+      "stage": 51,
+      "online": true,
+      "tapes": {
+        "dev": "f3fd7523acdf12cb1fa1f6095b6dbd9a6f1666de96626103638c7677a230ec8d",
+        "stage": "06cad4bfc347d37db5e2c32da243c423b107ec9812bc05817d98a62ec12472dd"
+      },
+      "mean_return": 0.8317830577191055
+    },
+    "runs/grpo-g4-residual48-grpomemory100-0-s95002-elite-transfer/1024": {
+      "weights": "600d9424c16fa2d6704b306e6b423e11b059afb68cb573fc89ce9b55dfcd7498",
+      "dev": 44,
+      "stage": 52,
+      "online": true,
+      "tapes": {
+        "dev": "082b61b38a31837444075827f6fbb5466daae44a364c8199edf90be42a39eab3",
+        "stage": "f1b1ac109c0115798d6132b90e2b1fb1131a9ef6a80fdcf52ee227c915bab54c"
+      },
+      "mean_return": 0.8718725782330248
+    },
+    "runs/grpo-g4-residual48-sapodense100-0-s95002-elite-transfer/1024": {
+      "weights": "6c603b1c09193eb9e022c1f12f453e3cc9b8147aabfd8883a6ab678e33a2c709",
+      "dev": 37,
+      "stage": 52,
+      "online": true,
+      "tapes": {
+        "dev": "610d7347dcc2fc59818ed245cd5ee6ba654d774e15e760d86ad8a7768de4acca",
+        "stage": "f5c78ea75d8a64a5f2248b3646e967901fbfe4d1ed7f18c10fa607ff359828ea"
+      },
+      "mean_return": 0.8219902857083738
+    },
+    "runs/grpo-g4-residual48-grpodense100-0-s95002-elite-transfer/1024": {
+      "weights": "d1115e9f1e89c1d20bdc046f56d97e3b8d3f2f8523dcbfad1c55c7fcfe7a05c6",
+      "dev": 35,
+      "stage": 51,
+      "online": true,
+      "tapes": {
+        "dev": "b6e0e481d73ee0c5693482f330d77f6c42ec13a68d76e33bf98303644cfec6f6",
+        "stage": "0a8dbf61bc6fe0ada04884ba6c14c091557f7c6c4ba916da1b88e56f4b2d6990"
+      },
+      "mean_return": 0.7689968211064966
+    },
+    "runs/grpo-g4-residual48-direct-0-s95002-elite-transfer/4096": {
+      "weights": "142adb15bc17aeb380bfdabf6927d9076b02269aa44d8d5a0d665e06c040b6dc",
+      "dev": 46,
+      "stage": 53,
+      "online": true,
+      "tapes": {
+        "dev": "f1f8c1d044394d69db35c4c789caf420b0950eaed3c0ed29b1c6dbac897d9b5b",
+        "stage": "3601a03a81e2bf20c9a0758efe6463b1d4a7f445fe1f04969fb9ac5250df199f"
+      },
+      "mean_return": 0.7692583206036518
+    },
+    "runs/grpo-g4-residual48-sapoconv100-0-s95002-elite-transfer/4096": {
+      "weights": "e996295d61d3228fe21f0b62735a268ad574875df7d06f13a84f73f5a988b919",
+      "dev": 40,
+      "stage": 51,
+      "online": true,
+      "tapes": {
+        "dev": "ebbebe012ebb09fceef2d3e8840a2ad8a6c0b4b22b643d945fe4ecfdb82c3aab",
+        "stage": "2e72758ea211742fc8727c7ffdfc92e05a08c4cb1c9f870037dc4246fa442ef4"
+      },
+      "mean_return": 0.7662697980901917
+    },
+    "runs/grpo-g4-residual48-grpoconv100-0-s95002-elite-transfer/4096": {
+      "weights": "cf3f4dddff0be6ae9fba93ddd97e8433c76da803c4d02bd820039d437f1c95be",
+      "dev": 44,
+      "stage": 52,
+      "online": true,
+      "tapes": {
+        "dev": "999c0cb95d41b319fe09273841224297fafe403959faa038da7a64299561689b",
+        "stage": "4581ebba7c211150426e253d2e7d2cb95d762fdfee0a3fcd13bd80d83499f414"
+      },
+      "mean_return": 0.7619844773564953
+    },
+    "runs/grpo-g4-residual48-sapogrid100-0-s95002-elite-transfer/4096": {
+      "weights": "6e5197a66d12818d8e740dad01721ecdd3b523f32b106c2603151291ecab9790",
+      "dev": 41,
+      "stage": 53,
+      "online": true,
+      "tapes": {
+        "dev": "f1ae1a1421373e55223d0951563ac200a5c2ecc3c0024a5c9a7685f2c2e5f59c",
+        "stage": "f9abda6f7b7fa96ecc7c32e3aded26fa8eb9057452a68b5641ea77f7bbeafda4"
+      },
+      "mean_return": 0.7848143259111687
+    },
+    "runs/grpo-g4-residual48-grpogrid100-0-s95002-elite-transfer/4096": {
+      "weights": "1720e8fdf1b8feb876bb8c7c64e19294830d1aeffe39721e372009aff73274d6",
+      "dev": 43,
+      "stage": 53,
+      "online": true,
+      "tapes": {
+        "dev": "c5c04eff5ba721e581fd53c06405077959188225fa7d152bd45dd2e4576e23e1",
+        "stage": "12e05d7ef3184ce9e724ca8ec177fe68590f22e63a38039e65bce6eedae5e725"
+      },
+      "mean_return": 0.7559001008441959
+    },
+    "runs/grpo-g4-residual48-sapocenter100-0-s95002-elite-transfer/4096": {
+      "weights": "a89b5c572a39b7bfef5a86b2f60a5c3e64dc20cd05b4e2f984ea3ccea3e03ef8",
+      "dev": 45,
+      "stage": 53,
+      "online": true,
+      "tapes": {
+        "dev": "c191b7148e81f01280b696c25a78b8841f811436171e7f08b4e93b5fbc444520",
+        "stage": "3601a03a81e2bf20c9a0758efe6463b1d4a7f445fe1f04969fb9ac5250df199f"
+      },
+      "mean_return": 0.7529512869747551
+    },
+    "runs/grpo-g4-residual48-grpocenter100-0-s95002-elite-transfer/4096": {
+      "weights": "be6af397a2776ba7ac5d66ca8a597e05fdf939411daadaaab54e54654b11335e",
+      "dev": 46,
+      "stage": 53,
+      "online": true,
+      "tapes": {
+        "dev": "a6796c1fdf8f9eaf2019aa250edd29ab51eb133dc100540981f7adb864ddaef5",
+        "stage": "3601a03a81e2bf20c9a0758efe6463b1d4a7f445fe1f04969fb9ac5250df199f"
+      },
+      "mean_return": 0.7572616318023413
+    },
+    "runs/grpo-g4-residual48-sapoexplicit100-0-s95002-elite-transfer/4096": {
+      "weights": "f16da4de8b296135f270add6685a0ca072acaf8181000c0a80ea6cbe449bbb25",
+      "dev": 43,
+      "stage": 53,
+      "online": true,
+      "tapes": {
+        "dev": "ea285ed40e59f57532e0e396ab70dabef6716865daa094dfee902cd8429453e6",
+        "stage": "7da550de25d1827294ea3bbfe6a5550b8ed015f8cb1178d2266f9c3ce656923a"
+      },
+      "mean_return": 0.7924955620330231
+    },
+    "runs/grpo-g4-residual48-grpoexplicit100-0-s95002-elite-transfer/4096": {
+      "weights": "2ddfd64945762a6ebed380b051dbff5b844c4eedbbbd9df77fafec057afcded9",
+      "dev": 41,
+      "stage": 53,
+      "online": true,
+      "tapes": {
+        "dev": "43355f1835d1db8c3be169e92b11cdce5a5697dd333804487c7200ac82834da4",
+        "stage": "186640a7adb7a905110e0d9c5c1e4afb37bb5830a96768c7cbf89a7e9d9524a8"
+      },
+      "mean_return": 0.7486449235895095
+    },
+    "runs/grpo-g4-residual48-sapooutput100-0-s95002-elite-transfer/4096": {
+      "weights": "19eaf14bd72ea6e015733e13a4e5a1869a070bdb2d970eabea04d0ba2769c09b",
+      "dev": 42,
+      "stage": 53,
+      "online": true,
+      "tapes": {
+        "dev": "3e52b137217fcd8605fdc0d0ba0ada5f1e9ddf8ce44e819ee57b69cfe6eea690",
+        "stage": "b06985c99d1cfee376c02c03fe4ec6f0736dd41503cdd7955b6d25bf211542b4"
+      },
+      "mean_return": 0.7715894369795169
+    },
+    "runs/grpo-g4-residual48-grpooutput100-0-s95002-elite-transfer/4096": {
+      "weights": "8c137472d9c92f69aa86a27365df6e6bdb74e99d77718aa1f3a7376600abede5",
+      "dev": 44,
+      "stage": 53,
+      "online": true,
+      "tapes": {
+        "dev": "7d39ca69b36c1004ac92582afbd307726da6a2ba96c5d0fcc7be91e8c181bd5d",
+        "stage": "f7a3ee53a8048ad4bf112d45f0180299a7cb173fe04ad56ae0c089fb3cd1a5ac"
+      },
+      "mean_return": 0.7732654303120796
+    },
+    "runs/grpo-g4-residual48-sapocombined25-0-s95002-elite-transfer/4096": {
+      "weights": "78d5617c1fe71fa5bc90ff3eab4a10e5b8ae26aa52e71fbd27372ac486646bd6",
+      "dev": 40,
+      "stage": 52,
+      "online": true,
+      "tapes": {
+        "dev": "2bfd2e927c05b7e7a5a32d3eb9b516482dca661c5c6a95051ce1f8b97b2f9108",
+        "stage": "f4874cec5292bbb6ca747e82073863d2b627f77ebde799c7fb3110e13b8b2cfc"
+      },
+      "mean_return": 0.8202736044345088
+    },
+    "runs/grpo-g4-residual48-grpocombined25-0-s95002-elite-transfer/4096": {
+      "weights": "484a7d7553f1236c7a40433a838900e37a6e55e07522eea80f7e562c8fc01db6",
+      "dev": 43,
+      "stage": 53,
+      "online": true,
+      "tapes": {
+        "dev": "0feeb340617ead8c638cc19bad746e8ed079d5945d17d42f6f8c191d51da20f8",
+        "stage": "00c12e7a7cbf18a7713a1480f340040ce88932a1e9b8b87c2b4241f1c6eb878b"
+      },
+      "mean_return": 0.7582194338046824
+    },
+    "runs/grpo-g4-residual48-sapocombined50-0-s95002-elite-transfer/4096": {
+      "weights": "75e070a59056d584c8273a217a73ce64f0fa2ec792008711247342c6b6f90725",
+      "dev": 39,
+      "stage": 51,
+      "online": true,
+      "tapes": {
+        "dev": "6c20985b07f34c108e57638f27f04742ea13177fedcd836d26f8934b1b2271c1",
+        "stage": "65ccb334619a29643cffa0e4b173e266fdf17f67cf05f98935fdfd4673145870"
+      },
+      "mean_return": 0.7679802030987424
+    },
+    "runs/grpo-g4-residual48-grpocombined50-0-s95002-elite-transfer/4096": {
+      "weights": "09f43be736fe06747ecbdd3a6e380138aee941faa18aa8f68dc895f022c5b7f8",
+      "dev": 42,
+      "stage": 52,
+      "online": true,
+      "tapes": {
+        "dev": "d711166e24293ddfc30275e15badc40412510a7d69abb4da2e170094a99e0bd7",
+        "stage": "3431ea7a5850828b05018b2d980af93ba9ce90567a28f0b02a585772ac279401"
+      },
+      "mean_return": 0.763358158715828
+    },
+    "runs/grpo-g4-residual48-sapocombined100-0-s95002-elite-transfer/4096": {
+      "weights": "afd4c424737c6bd21c397384e6fefd4145b676920ae4e06d6c449c03c7cdd5d6",
+      "dev": 36,
+      "stage": 50,
+      "online": true,
+      "tapes": {
+        "dev": "8583ea1a29c845c23202833784a91dbbf515eec6ec76ca1e22ea28babd3e3334",
+        "stage": "55e3886068927cceaef8792a69424a3a5ff04c4304ba18c803097692c6d092ce"
+      },
+      "mean_return": 0.7711988182272838
+    },
+    "runs/grpo-g4-residual48-grpocombined100-0-s95002-elite-transfer/4096": {
+      "weights": "612ebeab8a402c11d9f65e033ef826b587caa448f574033ed0b1b1903c618964",
+      "dev": 37,
+      "stage": 51,
+      "online": true,
+      "tapes": {
+        "dev": "65530e79f32bd1fc31b9d13b4637cb1fc33facbd9c9c344899c771d62da7f1e5",
+        "stage": "10580f008fa8fde7cc22498f64149c14b720cb7a35c09def25dacc9a9aec2404"
+      },
+      "mean_return": 0.7747622141347524
+    },
+    "runs/grpo-g4-residual48-sapomemory100-0-s95002-elite-transfer/4096": {
+      "weights": "4bc9faeeb9844747334bd96dcb741d4cf17907876d53edb55c7546d2428aa9e3",
+      "dev": 37,
+      "stage": 51,
+      "online": true,
+      "tapes": {
+        "dev": "e985345cfc886849bf4c91d4c883cee76bd9f89e865e6184aae88379a16e8f54",
+        "stage": "2e435615cfb6ab889f832be8779dfb6398cc7041576e2471a24f2aac72628b11"
+      },
+      "mean_return": 0.7657029094221357
+    },
+    "runs/grpo-g4-residual48-grpomemory100-0-s95002-elite-transfer/4096": {
+      "weights": "48abdd232054f1e584b4f03cbe556e701acafb0b85d48b4ee172af03a172259d",
+      "dev": 44,
+      "stage": 52,
+      "online": true,
+      "tapes": {
+        "dev": "7ae8043d9503356aefdfe46a12f81601184cd661ff499a06e4bafd7b9cbae0f1",
+        "stage": "f1b1ac109c0115798d6132b90e2b1fb1131a9ef6a80fdcf52ee227c915bab54c"
+      },
+      "mean_return": 0.7692303360578473
+    },
+    "runs/grpo-g4-residual48-sapodense100-0-s95002-elite-transfer/4096": {
+      "weights": "87faf9dfa91617af6ff60e5ca30550d638754520719421d650e89ba0e78ac36e",
+      "dev": 37,
+      "stage": 51,
+      "online": true,
+      "tapes": {
+        "dev": "4f3cca1a7d76e494800747a9c35a70ad55a06f923eab6edbea5870bc0d5f95de",
+        "stage": "aaf99c3581d0478bb4ba96e3ce9ddf830a8252ed59dd146bb917528d8c829b25"
+      },
+      "mean_return": 0.8032361210436869
+    },
+    "runs/grpo-g4-residual48-grpodense100-0-s95002-elite-transfer/4096": {
+      "weights": "90ba613cea94f5de155ab755b544cd6de70387e415123aaf865fa043917d2630",
+      "dev": 35,
+      "stage": 51,
+      "online": true,
+      "tapes": {
+        "dev": "f1eaa9dc11deaade2c41bbf86cfb377eab2803514731cd94564f4acaddad336b",
+        "stage": "6b3441965245e6b4f1bc1824089d76b4e472477ff21a05052cd59cd08256cb3d"
+      },
+      "mean_return": 0.7606841592991456
+    }
+  },
+  "counts": {
+    "online": 42,
+    "prep_updates": 0,
+    "prep_runs": 0,
+    "branches": 21,
+    "groups": 1152,
+    "rides": 4608,
+    "commands": 88623,
+    "no_success": 99,
+    "wins": 3583,
+    "varied": 702,
+    "updates": 2304
+  },
+  "expenses": {
+    "runs/grpo-g4-residual48-direct-0-s95002-elite-transfer": {
+      "groups": 58,
+      "rides": 232,
+      "commands": 4156,
+      "no_success": 6,
+      "wins": 181,
+      "varied": 37,
+      "updates": 116
+    },
+    "runs/grpo-g4-residual48-sapoconv100-0-s95002-elite-transfer": {
+      "groups": 58,
+      "rides": 232,
+      "commands": 4248,
+      "no_success": 6,
+      "wins": 179,
+      "varied": 34,
+      "updates": 116
+    },
+    "runs/grpo-g4-residual48-grpoconv100-0-s95002-elite-transfer": {
+      "groups": 53,
+      "rides": 212,
+      "commands": 4108,
+      "no_success": 4,
+      "wins": 163,
+      "varied": 31,
+      "updates": 106
+    },
+    "runs/grpo-g4-residual48-sapogrid100-0-s95002-elite-transfer": {
+      "groups": 55,
+      "rides": 220,
+      "commands": 4121,
+      "no_success": 5,
+      "wins": 174,
+      "varied": 32,
+      "updates": 110
+    },
+    "runs/grpo-g4-residual48-grpogrid100-0-s95002-elite-transfer": {
+      "groups": 60,
+      "rides": 240,
+      "commands": 4260,
+      "no_success": 5,
+      "wins": 183,
+      "varied": 39,
+      "updates": 120
+    },
+    "runs/grpo-g4-residual48-sapocenter100-0-s95002-elite-transfer": {
+      "groups": 58,
+      "rides": 232,
+      "commands": 4158,
+      "no_success": 5,
+      "wins": 176,
+      "varied": 37,
+      "updates": 116
+    },
+    "runs/grpo-g4-residual48-grpocenter100-0-s95002-elite-transfer": {
+      "groups": 58,
+      "rides": 232,
+      "commands": 4157,
+      "no_success": 5,
+      "wins": 177,
+      "varied": 37,
+      "updates": 116
+    },
+    "runs/grpo-g4-residual48-sapoexplicit100-0-s95002-elite-transfer": {
+      "groups": 58,
+      "rides": 232,
+      "commands": 4138,
+      "no_success": 4,
+      "wins": 185,
+      "varied": 36,
+      "updates": 116
+    },
+    "runs/grpo-g4-residual48-grpoexplicit100-0-s95002-elite-transfer": {
+      "groups": 50,
+      "rides": 200,
+      "commands": 4117,
+      "no_success": 6,
+      "wins": 151,
+      "varied": 28,
+      "updates": 100
+    },
+    "runs/grpo-g4-residual48-sapooutput100-0-s95002-elite-transfer": {
+      "groups": 58,
+      "rides": 232,
+      "commands": 4547,
+      "no_success": 5,
+      "wins": 181,
+      "varied": 35,
+      "updates": 116
+    },
+    "runs/grpo-g4-residual48-grpooutput100-0-s95002-elite-transfer": {
+      "groups": 62,
+      "rides": 248,
+      "commands": 4131,
+      "no_success": 6,
+      "wins": 194,
+      "varied": 37,
+      "updates": 124
+    },
+    "runs/grpo-g4-residual48-sapocombined25-0-s95002-elite-transfer": {
+      "groups": 48,
+      "rides": 192,
+      "commands": 4460,
+      "no_success": 2,
+      "wins": 159,
+      "varied": 29,
+      "updates": 96
+    },
+    "runs/grpo-g4-residual48-grpocombined25-0-s95002-elite-transfer": {
+      "groups": 58,
+      "rides": 232,
+      "commands": 4383,
+      "no_success": 6,
+      "wins": 177,
+      "varied": 30,
+      "updates": 116
+    },
+    "runs/grpo-g4-residual48-sapocombined50-0-s95002-elite-transfer": {
+      "groups": 50,
+      "rides": 200,
+      "commands": 4130,
+      "no_success": 4,
+      "wins": 155,
+      "varied": 34,
+      "updates": 100
+    },
+    "runs/grpo-g4-residual48-grpocombined50-0-s95002-elite-transfer": {
+      "groups": 43,
+      "rides": 172,
+      "commands": 4141,
+      "no_success": 4,
+      "wins": 133,
+      "varied": 28,
+      "updates": 86
+    },
+    "runs/grpo-g4-residual48-sapocombined100-0-s95002-elite-transfer": {
+      "groups": 58,
+      "rides": 232,
+      "commands": 4595,
+      "no_success": 6,
+      "wins": 181,
+      "varied": 34,
+      "updates": 116
+    },
+    "runs/grpo-g4-residual48-grpocombined100-0-s95002-elite-transfer": {
+      "groups": 60,
+      "rides": 240,
+      "commands": 4129,
+      "no_success": 4,
+      "wins": 187,
+      "varied": 37,
+      "updates": 120
+    },
+    "runs/grpo-g4-residual48-sapomemory100-0-s95002-elite-transfer": {
+      "groups": 45,
+      "rides": 180,
+      "commands": 4111,
+      "no_success": 2,
+      "wins": 139,
+      "varied": 24,
+      "updates": 90
+    },
+    "runs/grpo-g4-residual48-grpomemory100-0-s95002-elite-transfer": {
+      "groups": 58,
+      "rides": 232,
+      "commands": 4323,
+      "no_success": 6,
+      "wins": 180,
+      "varied": 38,
+      "updates": 116
+    },
+    "runs/grpo-g4-residual48-sapodense100-0-s95002-elite-transfer": {
+      "groups": 46,
+      "rides": 184,
+      "commands": 4100,
+      "no_success": 3,
+      "wins": 150,
+      "varied": 28,
+      "updates": 92
+    },
+    "runs/grpo-g4-residual48-grpodense100-0-s95002-elite-transfer": {
+      "groups": 58,
+      "rides": 232,
+      "commands": 4110,
+      "no_success": 5,
+      "wins": 178,
+      "varied": 37,
+      "updates": 116
+    }
+  }
+}

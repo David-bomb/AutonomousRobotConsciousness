@@ -1,0 +1,64 @@
+{
+  "held": {
+    "all": {
+      "pairs": 6896,
+      "means": {
+        "closer_goal": 0.8054739542668028,
+        "A": 0.8107202214130865,
+        "B": 0.6519260644758843,
+        "A_original_eligible": 0.8116145417501791,
+        "A_other_action": 0.4883656675856179,
+        "B_other_action": 0.45185468481721824
+      }
+    },
+    "nonterminal_ordinary": {
+      "pairs": 4692,
+      "means": {
+        "closer_goal": 0.7119303121735403,
+        "A": 0.8113648677763484,
+        "B": 0.6464311906264699,
+        "A_original_eligible": 0.8124155373503131,
+        "A_other_action": 0.49269590010149783,
+        "B_other_action": 0.4585195161150996
+      }
+    },
+    "ordinary_with_alternative_action": {
+      "pairs": 4656,
+      "means": {
+        "closer_goal": 0.7134078210270662,
+        "A": 0.8124155373503131,
+        "B": 0.6468975276193634,
+        "A_original_eligible": 0.8124155373503131,
+        "A_other_action": 0.49269590010149783,
+        "B_other_action": 0.4585195161150996
+      }
+    }
+  },
+  "dev": {
+    "A_vs_B": {
+      "wins": 50,
+      "gained": 9,
+      "lost": 7,
+      "changed": 66
+    },
+    "A_vs_initial": {
+      "wins": 50,
+      "gained": 21,
+      "lost": 7,
+      "changed": 87
+    },
+    "B_vs_initial": {
+      "wins": 48,
+      "gained": 20,
+      "lost": 8,
+      "changed": 89
+    }
+  },
+  "source_sha256": {
+    "pair-results.npz": "7d6821f52a052b04b34140eb55ed8070f20ebaf2f9a042aa503f627c88630cd6",
+    "held.json": "352056595322af67ea7a595d5845f867b686e8523c7843129d247d0bbe24ad9c",
+    "A.jsonl": "6764a9607df40659ee2d46ec5966e39279d671ec0a9073f75aab746835fd0bbc",
+    "B.jsonl": "39b544f5058ee13ef5700ad426990877807fcffb5a0c4d431b484a6fb0c6748b",
+    "pair-maps.json": "d813dd5572def5070df79ab7b469e6f2973cd511c8fa1aae208562bb027d8bac"
+  }
+}

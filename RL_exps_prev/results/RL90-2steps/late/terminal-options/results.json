@@ -1,0 +1,455 @@
+{
+  "candidate": "effect-hybridwide-simple",
+  "decision": "Независимая проверка не подтвердила улучшение по заранее принятому правилу двух сотен.",
+  "transfer": false,
+  "both_at_least_90": false,
+  "counts": {
+    "original": {
+      "n": 600,
+      "success": 502,
+      "late": 20,
+      "difficult": 100,
+      "successful": 1094
+    },
+    "fit": {
+      "n": 599,
+      "success": 501,
+      "late": 19,
+      "difficult": 95,
+      "successful": 1123
+    }
+  },
+  "upper_on_training": {
+    "original": {
+      "n": 600,
+      "success": 502,
+      "after_actual_both": 20,
+      "public_station_coverage": 20,
+      "public_and_near_B": 20,
+      "upper_after_actual_both": 522,
+      "upper_public_station_coverage": 522,
+      "upper_public_and_near_B": 522
+    },
+    "fit": {
+      "n": 599,
+      "success": 501,
+      "after_actual_both": 19,
+      "public_station_coverage": 19,
+      "public_and_near_B": 17,
+      "upper_after_actual_both": 520,
+      "upper_public_station_coverage": 520,
+      "upper_public_and_near_B": 518
+    }
+  },
+  "augment": {
+    "n": 180,
+    "outcomes": {
+      "SUCCESS": 144,
+      "EMPTY": 26,
+      "BROKEN": 10
+    }
+  },
+  "calibration": {
+    "n": 200,
+    "success": 168,
+    "parent_success": 167,
+    "rescued": 1,
+    "lost": 0,
+    "edited": 23,
+    "once": 3,
+    "changes": 153,
+    "wins": [
+      174
+    ],
+    "losses": [],
+    "objective": 1.0
+  },
+  "held": {
+    "first": {
+      "effect-hybridwide-simple": {
+        "n": 100,
+        "success": 83,
+        "rescued": 0,
+        "lost": 1,
+        "edited": 9,
+        "swaps": 56
+      },
+      "effect-hybridwide-simple:one": {
+        "n": 100,
+        "success": 84,
+        "rescued": 0,
+        "lost": 0,
+        "edited": 9,
+        "swaps": 9
+      },
+      "parent": {
+        "n": 100,
+        "success": 84,
+        "rescued": 0,
+        "lost": 0,
+        "edited": 0,
+        "swaps": 0
+      }
+    },
+    "second": {
+      "effect-hybridwide-simple": {
+        "n": 100,
+        "success": 84,
+        "rescued": 1,
+        "lost": 3,
+        "edited": 11,
+        "swaps": 73
+      },
+      "effect-hybridwide-simple:one": {
+        "n": 100,
+        "success": 85,
+        "rescued": 0,
+        "lost": 1,
+        "edited": 11,
+        "swaps": 11
+      },
+      "parent": {
+        "n": 100,
+        "success": 86,
+        "rescued": 0,
+        "lost": 0,
+        "edited": 0,
+        "swaps": 0
+      }
+    }
+  },
+  "records": {
+    "reward-fit": null,
+    "advanced": null,
+    "causal": null,
+    "final-causal": {
+      "all": {
+        "n": 68,
+        "success": 39,
+        "rescued": 5,
+        "lost": 0,
+        "edited": 24,
+        "changes": 1070
+      },
+      "natural_loss": {
+        "n": 34,
+        "success": 5,
+        "rescued": 5,
+        "lost": 0,
+        "edited": 22,
+        "changes": 1057
+      },
+      "natural_success": {
+        "n": 34,
+        "success": 34,
+        "rescued": 0,
+        "lost": 0,
+        "edited": 2,
+        "changes": 13
+      }
+    },
+    "teacher-options": null
+  },
+  "heads": {
+    "teacher-fit": {
+      "train_states": 3670,
+      "hold_states": 670,
+      "hold_geometries": 126,
+      "brier": 0.073412224650383,
+      "seed": 7911288
+    },
+    "terminal-value-fit": {
+      "shared_states": 183,
+      "terminal_labels": 895,
+      "mixed_states": 64,
+      "geometries": 68,
+      "hold_states": 35,
+      "hold_brier": 0.3535861074924469,
+      "seed": 79112873
+    },
+    "hybrid-fit": {
+      "geometries": 38,
+      "states": 778,
+      "contrasting_moves": 75,
+      "hold": 130,
+      "brier": 0.12295371294021606,
+      "seed": 791128147
+    },
+    "risk-fit": {
+      "geometries": 345,
+      "n": 3359,
+      "hard": 1094,
+      "immediate": 74,
+      "hold": 728,
+      "brier": [
+        0.25784364342689514,
+        0.017664464190602303
+      ]
+    },
+    "evolution": {
+      "training": "observed terminal returns",
+      "scores": {
+        "exit": {
+          "wins": 1,
+          "losses": 2,
+          "objective": -2.4
+        },
+        "exitwide": {
+          "wins": 2,
+          "losses": 2,
+          "objective": -1.4
+        },
+        "joint": {
+          "wins": 12,
+          "losses": 9,
+          "objective": -3.299999999999999
+        },
+        "slowplan": {
+          "wins": 11,
+          "losses": 4,
+          "objective": 4.2
+        },
+        "plan": {
+          "wins": 10,
+          "losses": 5,
+          "objective": 1.5
+        },
+        "planfirm": {
+          "wins": 9,
+          "losses": 12,
+          "objective": -11.399999999999999
+        },
+        "both": {
+          "wins": 9,
+          "losses": 9,
+          "objective": -6.299999999999999
+        }
+      },
+      "elites": [
+        "slowplan",
+        "plan",
+        "exitwide"
+      ],
+      "seed": 7911287
+    },
+    "tree-evolution": {
+      "objectives": {
+        "tree-goal": {
+          "wins": 1.5,
+          "loss": 4.0,
+          "objective": -5.3
+        },
+        "tree-exit": {
+          "wins": 1.5,
+          "loss": 0.0,
+          "objective": 1.5
+        },
+        "tree-tight": {
+          "wins": 1.5,
+          "loss": 2.0,
+          "objective": -1.9
+        },
+        "tree-firm": {
+          "wins": 0.5,
+          "loss": 1.0,
+          "objective": -1.2
+        }
+      },
+      "elite": [
+        "tree-exit",
+        "tree-firm"
+      ],
+      "geometries": 51,
+      "n": 68,
+      "seed": 791128455
+    },
+    "frontier-evolution": {
+      "n": 86,
+      "reward": "actual SUCCESS from A; rescued - 1.7 lost",
+      "scores": {
+        "frontier-tail": -4.8,
+        "frontier-feasible": -2.4,
+        "frontier-fuel": -3.0999999999999996,
+        "frontier-fast": -4.8,
+        "frontier-strictfuel": -3.0999999999999996,
+        "frontier-stricttail": -3.0999999999999996,
+        "frontier-stock": -4.8,
+        "frontier-near": -4.8,
+        "frontier-exit": 1.0,
+        "frontier-strong": 1.0,
+        "frontier-latefuel": -4.8,
+        "frontier-lateexit": 1.0
+      },
+      "elite": [
+        "frontier-exit",
+        "frontier-strong",
+        "frontier-lateexit"
+      ],
+      "seed": 791128489
+    },
+    "proof-check": {
+      "states": 315,
+      "false_proofs": 0,
+      "true_doomed_baseline": 39,
+      "proved_doomed_baseline": 0,
+      "last": 39,
+      "proved_last": 0,
+      "known_next_view": 163
+    }
+  },
+  "weight_refit": {
+    "teacher-head.pt": {
+      "tensors": 10,
+      "max_absolute_difference": 0.0,
+      "exact": true
+    },
+    "terminal-value.pt": {
+      "tensors": 8,
+      "max_absolute_difference": 0.0,
+      "exact": true
+    },
+    "hybrid-head.pt": {
+      "tensors": 10,
+      "max_absolute_difference": 0.0,
+      "exact": true
+    },
+    "risk-head.pt": {
+      "tensors": 8,
+      "max_absolute_difference": 0.0,
+      "exact": true
+    }
+  },
+  "deployment": {
+    "smoke": "8a57a54592edb6e8e23b68ad1acd9f78e58a29b9d60bfe15466ecc8694fa5f0b",
+    "physical_actions": 58149,
+    "matches": 100
+  },
+  "one_versus_sustained": {
+    "held-first": {
+      "pair": {
+        "both": 83,
+        "one_only": 1,
+        "neither": 16
+      },
+      "terminal": {
+        "SUCCESS": 83,
+        "EMPTY": 16,
+        "LIMIT": 1
+      },
+      "witnesses": [
+        {
+          "geometry": "2d258b5d6002daa64e515bcbf900c5b1fe07bc43e3c3525da0dd3b7a9d44d96c",
+          "group": "from_A",
+          "step": 0,
+          "status": "one_only"
+        }
+      ]
+    },
+    "held-second": {
+      "pair": {
+        "both": 82,
+        "neither": 13,
+        "one_only": 3,
+        "sustained_only": 2
+      },
+      "terminal": {
+        "SUCCESS": 84,
+        "EMPTY": 14,
+        "BROKEN": 2
+      },
+      "witnesses": [
+        {
+          "geometry": "448f7c5ab097d2ee0d0713b8d4464cf15acb1a6cca4efcd5d4a822f3be8cddf7",
+          "group": "from_A",
+          "step": 0,
+          "status": "one_only"
+        },
+        {
+          "geometry": "c0b6f884d4b1a9b3c387e772a76076001a15f9cd70404b1b494f7b5aecc00374",
+          "group": "from_A",
+          "step": 0,
+          "status": "sustained_only"
+        },
+        {
+          "geometry": "d1ffa90d184a475981d114011b5255614c899ba9648357ba966cfb0b99161ed7",
+          "group": "from_A",
+          "step": 0,
+          "status": "one_only"
+        },
+        {
+          "geometry": "5a94d7d3f8cf1f557dc28ec11de0ea3d68aa24f103f1117d822538c1c171e8b8",
+          "group": "from_A",
+          "step": 0,
+          "status": "one_only"
+        },
+        {
+          "geometry": "384e14bf179839cb6be3d15d14b3bea112481bd3382d66c037849c79a03dd2ee",
+          "group": "from_A",
+          "step": 0,
+          "status": "sustained_only"
+        }
+      ]
+    },
+    "final-causal": {
+      "pair": {
+        "neither": 28,
+        "both": 35,
+        "sustained_only": 4,
+        "one_only": 1
+      },
+      "terminal": {
+        "BROKEN": 6,
+        "SUCCESS": 39,
+        "EMPTY": 22,
+        "LIMIT": 1
+      },
+      "witnesses": [
+        {
+          "geometry": "0d787a3b069d014569c852f808c677ca14398088231de2944f9107735f33a007",
+          "group": "natural_loss",
+          "step": 3643,
+          "status": "sustained_only"
+        },
+        {
+          "geometry": "0d787a3b069d014569c852f808c677ca14398088231de2944f9107735f33a007",
+          "group": "natural_loss",
+          "step": 3667,
+          "status": "sustained_only"
+        },
+        {
+          "geometry": "e7203953ff80388ac5dcf835c6ff0b1e25f74473c303f0c37dfc164b53fcf3b1",
+          "group": "natural_loss",
+          "step": 4327,
+          "status": "one_only"
+        },
+        {
+          "geometry": "19428c53fef4d53e822363ec9356897514d379291ce8dc484f1fd78f10972c84",
+          "group": "natural_loss",
+          "step": 271,
+          "status": "sustained_only"
+        },
+        {
+          "geometry": "9a2744af8cdd4c8e9a649376a8b94177d55d060713706fe18df6a93ee0447c35",
+          "group": "natural_loss",
+          "step": 4833,
+          "status": "sustained_only"
+        }
+      ]
+    }
+  },
+  "bank": {
+    "existing_training": 14400,
+    "first": {
+      "seed": 791128701,
+      "n": 100,
+      "overlap": 0,
+      "sha256": "62dd1e0e4dd10bbd22a557d7e43fb2345bf62bd750cd3ea25d14d6e25fd708e9"
+    },
+    "second": {
+      "seed": 791128702,
+      "n": 100,
+      "overlap": 0,
+      "sha256": "684ad231e341076c2aa01122567067154e680d188c3c9d592b83666f188e0786"
+    }
+  }
+}

@@ -1,0 +1,838 @@
+{
+  "phase": "extension",
+  "branches": 69,
+  "snapshots": 81,
+  "confirmed_by_tapes": 23,
+  "peak_snapshots": [
+    {
+      "branch": "llds-g32-grpo-s95002",
+      "budget": 65536,
+      "dev": 23,
+      "stage": 46,
+      "commands": 65748,
+      "updates": 2800,
+      "rides": 2048,
+      "weights": "736849f5dc600b7132aad92284e8a5918a58b5284a7d55221f9f1f1b3c0f726a"
+    }
+  ],
+  "unique_training_cost": {
+    "commands": 9824787,
+    "rides": 258436,
+    "updates": 400020
+  },
+  "dev_episodes": 8100,
+  "stage_episodes": 8100,
+  "dev_sha": "c4dc05ceba00c75b70904efadc36bfd6a0fbb7fc3574ae751117041fe33c3537",
+  "results": [
+    {
+      "branch": "dapo-g16-grpo-s95002",
+      "budget": 65536,
+      "dev": 19,
+      "stage": 46,
+      "commands": 66254,
+      "updates": 1042,
+      "rides": 2560,
+      "weights": "384cba07c52d9a3ad1c58d1821ed0775f0150361c04b18fa23f8174302c7d0a9"
+    },
+    {
+      "branch": "dapo-g16-sarsa-s95002",
+      "budget": 65536,
+      "dev": 0,
+      "stage": 15,
+      "commands": 66852,
+      "updates": 1810,
+      "rides": 1152,
+      "weights": "af13428a1a15281e4c31c2908c377ec4f185869e6abdf9e922a60d56458450b8"
+    },
+    {
+      "branch": "dapo-g16-scratch-s95002",
+      "budget": 65536,
+      "dev": 0,
+      "stage": 2,
+      "commands": 65536,
+      "updates": 1028,
+      "rides": 1040,
+      "weights": "7fedfadf9131e696d0e8ab307e953fe5c8ff7839fe8fbe0827b0c159a920f7f5"
+    },
+    {
+      "branch": "dapo-g32-grpo-s95002",
+      "budget": 65536,
+      "dev": 18,
+      "stage": 48,
+      "commands": 65726,
+      "updates": 1166,
+      "rides": 2496,
+      "weights": "72b78b2687c38cce958dd68619c1f52258403868a0edc473f18ea170954eb203"
+    },
+    {
+      "branch": "dapo-g32-sarsa-s95002",
+      "budget": 65536,
+      "dev": 0,
+      "stage": 14,
+      "commands": 66298,
+      "updates": 1968,
+      "rides": 1184,
+      "weights": "0620471a3d578de36791ecc8bf4d92e8d1c14e6d898a8e2bec1f48ccb4c78cda"
+    },
+    {
+      "branch": "dapo-g32-scratch-s95002",
+      "budget": 65536,
+      "dev": 0,
+      "stage": 2,
+      "commands": 68339,
+      "updates": 1572,
+      "rides": 1056,
+      "weights": "1375ea563b0482d75a295473a344617409639729eb88b9fd5c0b8e655a442bcb"
+    },
+    {
+      "branch": "dcpo-g16-grpo-s95002",
+      "budget": 65536,
+      "dev": 14,
+      "stage": 45,
+      "commands": 66146,
+      "updates": 2866,
+      "rides": 2128,
+      "weights": "b0a798bfa62db08ef9b0bd83ab81ff67fca6bfc4ea84b0a4d167a70d50a38b41"
+    },
+    {
+      "branch": "dcpo-g16-sarsa-s95002",
+      "budget": 65536,
+      "dev": 1,
+      "stage": 16,
+      "commands": 66893,
+      "updates": 2854,
+      "rides": 1184,
+      "weights": "976d62b1affcf779b3401289cedcfac1c844517e11010455873da46b444a5539"
+    },
+    {
+      "branch": "dcpo-g16-sarsa-s95002",
+      "budget": 262144,
+      "dev": 1,
+      "stage": 21,
+      "commands": 262204,
+      "updates": 11242,
+      "rides": 5632,
+      "weights": "e99dcb9b2ebc34b64e11eebdfbef2e730e12e3ab4a77da4a83cb44e122f3fbaf"
+    },
+    {
+      "branch": "dcpo-g16-sarsa-s95003",
+      "budget": 262144,
+      "dev": 0,
+      "stage": 13,
+      "commands": 262578,
+      "updates": 11230,
+      "rides": 4960,
+      "weights": "a9d08c7830969b9271226c8de7a623504529d60fd1bcc93a9a7d0c9edf8b0a9c"
+    },
+    {
+      "branch": "dcpo-g16-scratch-s95002",
+      "budget": 65536,
+      "dev": 0,
+      "stage": 6,
+      "commands": 66117,
+      "updates": 2814,
+      "rides": 1056,
+      "weights": "f4b6edff1d9732fc6b7a7ffaac63bb81a97ac53c7585e7e8c5dd7cf7bc577b93"
+    },
+    {
+      "branch": "dcpo-g32-grpo-s95002",
+      "budget": 65536,
+      "dev": 13,
+      "stage": 44,
+      "commands": 65693,
+      "updates": 2802,
+      "rides": 2464,
+      "weights": "1cd6dbc33a9bfb42de38c60bec0e5ac45f74935a166e1eb2dd1c579f34d24631"
+    },
+    {
+      "branch": "dcpo-g32-sarsa-s95002",
+      "budget": 65536,
+      "dev": 0,
+      "stage": 10,
+      "commands": 67680,
+      "updates": 2854,
+      "rides": 1184,
+      "weights": "f7979d1697b59d887b6f67741576a183f30bb023527b194f6361650ebcf90cab"
+    },
+    {
+      "branch": "dcpo-g32-scratch-s95002",
+      "budget": 65536,
+      "dev": 0,
+      "stage": 7,
+      "commands": 66633,
+      "updates": 2806,
+      "rides": 1184,
+      "weights": "2a2ecc8d95ca14b31dbba860628eaf5043c765bc3d0d46102a00305fd7983819"
+    },
+    {
+      "branch": "dcpo-g32-scratch-s95002",
+      "budget": 262144,
+      "dev": 0,
+      "stage": 4,
+      "commands": 264725,
+      "updates": 11138,
+      "rides": 4608,
+      "weights": "7b0fa65677f27ce806a0ecca2fc51c090f42be927c6456992ef0010c2740ef65"
+    },
+    {
+      "branch": "dcpo-g32-scratch-s95003",
+      "budget": 262144,
+      "dev": 0,
+      "stage": 13,
+      "commands": 262561,
+      "updates": 11056,
+      "rides": 4512,
+      "weights": "d2f4256602b8ebb4221cfa7cc8e48a65618b7fd188c5bfd58f8cc7ff069efb37"
+    },
+    {
+      "branch": "dr-grpo-g16-grpo-s95002",
+      "budget": 65536,
+      "dev": 22,
+      "stage": 47,
+      "commands": 65558,
+      "updates": 2830,
+      "rides": 1744,
+      "weights": "9824e2fd5004ec6d3699a2880d2fafebc8524f20f5440745d0bcfdbb71fb3f7a"
+    },
+    {
+      "branch": "dr-grpo-g16-grpo-s95002",
+      "budget": 262144,
+      "dev": 22,
+      "stage": 50,
+      "commands": 303776,
+      "updates": 12870,
+      "rides": 3840,
+      "weights": "5153cbe6ae4e3747c4f97ef9ed5fd6b67222a021333d119dd6cf382786cd8476"
+    },
+    {
+      "branch": "dr-grpo-g16-grpo-s95003",
+      "budget": 262144,
+      "dev": 15,
+      "stage": 46,
+      "commands": 262152,
+      "updates": 11356,
+      "rides": 8064,
+      "weights": "9a8d8f877168c168ea10e77c6a9079200b82e2458c0f25611a9014340acdd12b"
+    },
+    {
+      "branch": "dr-grpo-g16-sarsa-s95002",
+      "budget": 65536,
+      "dev": 3,
+      "stage": 31,
+      "commands": 66107,
+      "updates": 2816,
+      "rides": 1184,
+      "weights": "e81d947e1d78505e68116b8fabb26c2af2a890aab72302ecd0649edf0fa3ced6"
+    },
+    {
+      "branch": "dr-grpo-g16-scratch-s95002",
+      "budget": 65536,
+      "dev": 0,
+      "stage": 2,
+      "commands": 65575,
+      "updates": 2792,
+      "rides": 1056,
+      "weights": "6911523052b12a6dcb589fb83810178dbd5c7211f231cb1927ea7ce4094fd07b"
+    },
+    {
+      "branch": "dr-grpo-g32-grpo-s95002",
+      "budget": 65536,
+      "dev": 13,
+      "stage": 46,
+      "commands": 65941,
+      "updates": 2818,
+      "rides": 2368,
+      "weights": "75c11507ce18335e14a590e3c95d4f2a971fdca16688d81d244b583d172b1505"
+    },
+    {
+      "branch": "dr-grpo-g32-sarsa-s95002",
+      "budget": 65536,
+      "dev": 0,
+      "stage": 19,
+      "commands": 66261,
+      "updates": 2800,
+      "rides": 1312,
+      "weights": "926803d7604975723aa9546c5e79b6c2c8efed23127491dd35e6b50b20aec296"
+    },
+    {
+      "branch": "dr-grpo-g32-scratch-s95002",
+      "budget": 65536,
+      "dev": 0,
+      "stage": 3,
+      "commands": 67865,
+      "updates": 2858,
+      "rides": 1056,
+      "weights": "e72cb6197a786ca08bf0c55463407bcff253f8ce7dbd423d10baac9aeb9caaa4"
+    },
+    {
+      "branch": "grpo-g16-grpo-s95002",
+      "budget": 65536,
+      "dev": 22,
+      "stage": 49,
+      "commands": 65802,
+      "updates": 2856,
+      "rides": 2064,
+      "weights": "f2d079b62f2ce3cf626595f88e17c7cd446ce64b783abd50763fe2fb586d75c6"
+    },
+    {
+      "branch": "grpo-g16-grpo-s95002",
+      "budget": 262144,
+      "dev": 11,
+      "stage": 45,
+      "commands": 331355,
+      "updates": 14346,
+      "rides": 9760,
+      "weights": "9998200a05799a555274f7eac3f865ffefdb3445b9358176400c969b8dd7e301"
+    },
+    {
+      "branch": "grpo-g16-grpo-s95002-eight-starts",
+      "budget": 65536,
+      "dev": 18,
+      "stage": 49,
+      "commands": 65973,
+      "updates": 2770,
+      "rides": 2656,
+      "weights": "62940a3cf50bc3b569f05c72d825b68d4d2829f293ef07babb5db3483eb9b40a"
+    },
+    {
+      "branch": "grpo-g16-grpo-s95002-eight-starts",
+      "budget": 262144,
+      "dev": 14,
+      "stage": 49,
+      "commands": 262156,
+      "updates": 11004,
+      "rides": 10096,
+      "weights": "aaa5765dbce231f3c6133ab91505933b666761d86ecce9b09cfea9b8feb72d41"
+    },
+    {
+      "branch": "grpo-g16-grpo-s95002-obstacle-bridge",
+      "budget": 65536,
+      "dev": 18,
+      "stage": 46,
+      "commands": 65598,
+      "updates": 2874,
+      "rides": 2512,
+      "weights": "8a613ca7fc5259ec5ea3f0a20e6115b8e9b1c6de788f174d14f1c7087b1a5c1c"
+    },
+    {
+      "branch": "grpo-g16-grpo-s95002-obstacle-bridge",
+      "budget": 262144,
+      "dev": 18,
+      "stage": 48,
+      "commands": 262228,
+      "updates": 11342,
+      "rides": 7568,
+      "weights": "9eee0b3ff80075da2c3d7eb82be67960649cb18434f3bc37e1bfb3d7b5548a0f"
+    },
+    {
+      "branch": "grpo-g16-grpo-s95002-service-bridge",
+      "budget": 65536,
+      "dev": 19,
+      "stage": 47,
+      "commands": 65971,
+      "updates": 2880,
+      "rides": 2528,
+      "weights": "1888c208845d27abd60afa569c7846184be56129046b7c32f85582db823b3edf"
+    },
+    {
+      "branch": "grpo-g16-grpo-s95002-service-bridge",
+      "budget": 262144,
+      "dev": 18,
+      "stage": 50,
+      "commands": 262844,
+      "updates": 11526,
+      "rides": 10240,
+      "weights": "dbf30e3f4e3ef8a2ef3ad39ff9a2ac028d5e3ddc23da44ebff1c295ee0fdbde5"
+    },
+    {
+      "branch": "grpo-g16-grpo-s95002-temperature-050",
+      "budget": 65536,
+      "dev": 12,
+      "stage": 41,
+      "commands": 66473,
+      "updates": 2876,
+      "rides": 1808,
+      "weights": "accf2b2772fd645175ed3e78c2594ce428a6baadbfe0d66f72027ce6c9ea87bc"
+    },
+    {
+      "branch": "grpo-g16-grpo-s95002-temperature-050",
+      "budget": 262144,
+      "dev": 15,
+      "stage": 47,
+      "commands": 262818,
+      "updates": 11340,
+      "rides": 6880,
+      "weights": "83481650ff865e113b48a65318df159d9b00281669cfcc30c5c81d34ba2340a6"
+    },
+    {
+      "branch": "grpo-g16-grpo-s95003",
+      "budget": 262144,
+      "dev": 22,
+      "stage": 48,
+      "commands": 263039,
+      "updates": 11402,
+      "rides": 8160,
+      "weights": "f08d78c88e00f69f2a2a1fd75cec869bff87170bbf6502da44819cee311af555"
+    },
+    {
+      "branch": "grpo-g16-grpo-s95003-eight-starts",
+      "budget": 262144,
+      "dev": 15,
+      "stage": 47,
+      "commands": 262330,
+      "updates": 10998,
+      "rides": 10080,
+      "weights": "9b5508fddfe965ee855c34fcb214b3a43fe4d0b64fa793ecaca530587405fb39"
+    },
+    {
+      "branch": "grpo-g16-grpo-s95003-obstacle-bridge",
+      "budget": 262144,
+      "dev": 15,
+      "stage": 49,
+      "commands": 263309,
+      "updates": 11294,
+      "rides": 5696,
+      "weights": "1f487b6000bffa3863d293b90ca3009f545f6c000522651c702b31993698824e"
+    },
+    {
+      "branch": "grpo-g16-grpo-s95003-service-bridge",
+      "budget": 262144,
+      "dev": 16,
+      "stage": 47,
+      "commands": 272054,
+      "updates": 11796,
+      "rides": 8448,
+      "weights": "b64abf1de63eba5b877e2cb9e8c5b4ad4730c729c1906c94f79c92106bba6d1f"
+    },
+    {
+      "branch": "grpo-g16-grpo-s95003-temperature-050",
+      "budget": 262144,
+      "dev": 19,
+      "stage": 48,
+      "commands": 263722,
+      "updates": 11510,
+      "rides": 9264,
+      "weights": "b47ed52d96e7ffc79b474abae70ef73266ed5fd1c89b9625a7013e21f71ed6e1"
+    },
+    {
+      "branch": "grpo-g16-sarsa-s95002",
+      "budget": 65536,
+      "dev": 0,
+      "stage": 12,
+      "commands": 65612,
+      "updates": 2804,
+      "rides": 1184,
+      "weights": "c2d7bf984977d3580c1740e55b15cd89a9bb99e87b4cfced3b36600408756cfa"
+    },
+    {
+      "branch": "grpo-g16-sarsa-s95002",
+      "budget": 262144,
+      "dev": 0,
+      "stage": 19,
+      "commands": 262232,
+      "updates": 11220,
+      "rides": 5424,
+      "weights": "a15045b48bf714f6011a9ea6ff9ffd1b195b94b601aeceb5258c3d7a70cbcc7e"
+    },
+    {
+      "branch": "grpo-g16-sarsa-s95003",
+      "budget": 262144,
+      "dev": 0,
+      "stage": 9,
+      "commands": 263196,
+      "updates": 11246,
+      "rides": 4688,
+      "weights": "80d0ad206d53ba7b114355bf651f6df9ca563ff284412a49931209c6a1d2af55"
+    },
+    {
+      "branch": "grpo-g16-scratch-s95002",
+      "budget": 65536,
+      "dev": 0,
+      "stage": 1,
+      "commands": 66233,
+      "updates": 2822,
+      "rides": 1024,
+      "weights": "3f614e7b5f61be5eccbf373a74f0fd50d5c2e9c216f59c4c65f2750c2d284a92"
+    },
+    {
+      "branch": "grpo-g32-grpo-s95002",
+      "budget": 65536,
+      "dev": 16,
+      "stage": 49,
+      "commands": 67843,
+      "updates": 2892,
+      "rides": 2336,
+      "weights": "22902b7cfe02a7c4c50195cb435f0220ce24f309769b165bd19ed8dfdb82832f"
+    },
+    {
+      "branch": "grpo-g32-grpo-s95002",
+      "budget": 262144,
+      "dev": 12,
+      "stage": 50,
+      "commands": 263033,
+      "updates": 11240,
+      "rides": 10016,
+      "weights": "2c8ee7cebf9e161d8448e120659d38d29ad6f9f2113330a97e4f2319387061b6"
+    },
+    {
+      "branch": "grpo-g32-grpo-s95003",
+      "budget": 262144,
+      "dev": 7,
+      "stage": 41,
+      "commands": 262580,
+      "updates": 11218,
+      "rides": 9696,
+      "weights": "977a95dce29bae5356eff6e61e3a47a98858f3449ea42dd5c5b8dbb25a4ede37"
+    },
+    {
+      "branch": "grpo-g32-ppo-s95002",
+      "budget": 262144,
+      "dev": 5,
+      "stage": 36,
+      "commands": 271806,
+      "updates": 11576,
+      "rides": 9280,
+      "weights": "09dd8d2dcc371da01b5d2a048a40058d1ce6b96f66baafc9fb5f3f75331cd8eb"
+    },
+    {
+      "branch": "grpo-g32-sarsa-s95002",
+      "budget": 65536,
+      "dev": 0,
+      "stage": 8,
+      "commands": 65751,
+      "updates": 2776,
+      "rides": 1312,
+      "weights": "89c75050c678644af83147aacb2c3a615728e5ddc5d6fbf18a22cad345f4a398"
+    },
+    {
+      "branch": "grpo-g32-scratch-s95002",
+      "budget": 65536,
+      "dev": 0,
+      "stage": 2,
+      "commands": 66782,
+      "updates": 2806,
+      "rides": 1056,
+      "weights": "dc9f4af294c2d5a54b12916d49230422c990fa1ecd122e8a0f7503de0a6bec41"
+    },
+    {
+      "branch": "grpo-g32-scratch-s95002",
+      "budget": 262144,
+      "dev": 0,
+      "stage": 9,
+      "commands": 263716,
+      "updates": 11094,
+      "rides": 4256,
+      "weights": "7865caebb0ef69d6e11a2f6b7b4ee0ed43a4e462fd92e05d8773cc2b5e0a7d3d"
+    },
+    {
+      "branch": "grpo-g32-scratch-s95003",
+      "budget": 262144,
+      "dev": 0,
+      "stage": 7,
+      "commands": 264196,
+      "updates": 11112,
+      "rides": 4192,
+      "weights": "add3e3ec115016df8639d2f5060911d64a9e47f1ced0395943917b2bed9db367"
+    },
+    {
+      "branch": "grpo-g4-grpo-s95002",
+      "budget": 65536,
+      "dev": 20,
+      "stage": 48,
+      "commands": 65773,
+      "updates": 3362,
+      "rides": 2492,
+      "weights": "1215c233366b4b0c7e40fac17bc4c2ff723e4635e574856f86362977fada8ce2"
+    },
+    {
+      "branch": "grpo-g4-sarsa-s95002",
+      "budget": 65536,
+      "dev": 0,
+      "stage": 9,
+      "commands": 65549,
+      "updates": 3018,
+      "rides": 1144,
+      "weights": "2dbd8db04e8ff9db91b8bb74007caf22f0ca8d2d5ad4594ca1f8e5e52a70e044"
+    },
+    {
+      "branch": "grpo-g4-scratch-s95002",
+      "budget": 65536,
+      "dev": 0,
+      "stage": 6,
+      "commands": 65878,
+      "updates": 3008,
+      "rides": 1008,
+      "weights": "a61d6fecab1d81143de973ef9ba2ba459f37d2c7d01f7e9f5303edc2cfa51428"
+    },
+    {
+      "branch": "gspo-g16-grpo-s95002",
+      "budget": 65536,
+      "dev": 16,
+      "stage": 48,
+      "commands": 66840,
+      "updates": 1264,
+      "rides": 2528,
+      "weights": "382df391c0f62afb96221cd58bcdb3eb63c6f1fbe5850aa69258057dfc570c0c"
+    },
+    {
+      "branch": "gspo-g16-sarsa-s95002",
+      "budget": 65536,
+      "dev": 0,
+      "stage": 16,
+      "commands": 65565,
+      "updates": 560,
+      "rides": 1120,
+      "weights": "ffe1c909d49011a9614f3254e290d71aec083fe5a260ceef68b540eb340869eb"
+    },
+    {
+      "branch": "gspo-g16-scratch-s95002",
+      "budget": 65536,
+      "dev": 0,
+      "stage": 2,
+      "commands": 65625,
+      "updates": 544,
+      "rides": 1088,
+      "weights": "d9a584ac46a0c8145ed4d06c8982380f50ab42f9991fcc27d627d714b8b9d5f0"
+    },
+    {
+      "branch": "gspo-g32-grpo-s95002",
+      "budget": 65536,
+      "dev": 22,
+      "stage": 49,
+      "commands": 65763,
+      "updates": 1344,
+      "rides": 2688,
+      "weights": "bc9cf95abf2c9b81367d3c0b9e058a730a88b86bbc649f8dc86f39324928768d"
+    },
+    {
+      "branch": "gspo-g32-sarsa-s95002",
+      "budget": 65536,
+      "dev": 0,
+      "stage": 21,
+      "commands": 66858,
+      "updates": 592,
+      "rides": 1184,
+      "weights": "d3eca3c1743602b18f00474b29e0a3843316c1f9758818f8427b2157e9c8e9fc"
+    },
+    {
+      "branch": "gspo-g32-scratch-s95002",
+      "budget": 65536,
+      "dev": 0,
+      "stage": 2,
+      "commands": 68088,
+      "updates": 528,
+      "rides": 1056,
+      "weights": "48cc60d912855cc472e6e709e06090bb69c284e6f654d9276a089bc6ad28f002"
+    },
+    {
+      "branch": "llds-g16-grpo-s95002",
+      "budget": 65536,
+      "dev": 19,
+      "stage": 39,
+      "commands": 66599,
+      "updates": 2898,
+      "rides": 2368,
+      "weights": "ec4bfbb6bd3f64d006ca5ba1941cfefe20812c1417624f7a2fcdca6146a5c70d"
+    },
+    {
+      "branch": "llds-g16-sarsa-s95002",
+      "budget": 65536,
+      "dev": 0,
+      "stage": 20,
+      "commands": 66186,
+      "updates": 2822,
+      "rides": 1168,
+      "weights": "327153c6fc8bb4c1d96ec5d318ba8e5199ac5a39ced7b356466c623bf4366c9a"
+    },
+    {
+      "branch": "llds-g16-scratch-s95002",
+      "budget": 65536,
+      "dev": 0,
+      "stage": 2,
+      "commands": 65847,
+      "updates": 2798,
+      "rides": 1024,
+      "weights": "9d30bbae42b0395ff7eb0112c86cc0542302cdeff1d64d05d583cbb5d9026836"
+    },
+    {
+      "branch": "llds-g32-grpo-s95002",
+      "budget": 65536,
+      "dev": 23,
+      "stage": 46,
+      "commands": 65748,
+      "updates": 2800,
+      "rides": 2048,
+      "weights": "736849f5dc600b7132aad92284e8a5918a58b5284a7d55221f9f1f1b3c0f726a"
+    },
+    {
+      "branch": "llds-g32-grpo-s95002",
+      "budget": 262144,
+      "dev": 17,
+      "stage": 45,
+      "commands": 262490,
+      "updates": 11202,
+      "rides": 10016,
+      "weights": "9b19ff77808bb69dfb7e6489ecf865d497855dd7f80bd5561a754bcf463436dc"
+    },
+    {
+      "branch": "llds-g32-grpo-s95003",
+      "budget": 262144,
+      "dev": 10,
+      "stage": 43,
+      "commands": 269137,
+      "updates": 11476,
+      "rides": 9472,
+      "weights": "8e0c44d4e84cc95a2d9d773945a0ac7d31d0cb720f6bdbe4c83da509d7567409"
+    },
+    {
+      "branch": "llds-g32-ppo-s95002",
+      "budget": 262144,
+      "dev": 4,
+      "stage": 38,
+      "commands": 262626,
+      "updates": 11184,
+      "rides": 9152,
+      "weights": "7070f57f6a31d866758a96c72e396900d3055d7db0af04e5005bbc41ce5bc941"
+    },
+    {
+      "branch": "llds-g32-sarsa-s95002",
+      "budget": 65536,
+      "dev": 0,
+      "stage": 23,
+      "commands": 65915,
+      "updates": 2778,
+      "rides": 1184,
+      "weights": "81fdb529486213408e4e352f22d098ab9feec08b45d08699328dde29059605a0"
+    },
+    {
+      "branch": "llds-g32-scratch-s95002",
+      "budget": 65536,
+      "dev": 0,
+      "stage": 2,
+      "commands": 65743,
+      "updates": 2768,
+      "rides": 1024,
+      "weights": "6d96bf3c863a978aa7160f5f3f91e11f19b4f4a9aa46c5d5c3a729a22d5bb900"
+    },
+    {
+      "branch": "sapo-g16-grpo-s95002",
+      "budget": 65536,
+      "dev": 15,
+      "stage": 46,
+      "commands": 65946,
+      "updates": 2860,
+      "rides": 2176,
+      "weights": "10c1f9d17edda3d88149f6dc85475c76a9f1da8889f313f00124f854299e637f"
+    },
+    {
+      "branch": "sapo-g16-sarsa-s95002",
+      "budget": 65536,
+      "dev": 0,
+      "stage": 11,
+      "commands": 65838,
+      "updates": 2806,
+      "rides": 1152,
+      "weights": "ed2a6829ee670b0e27b36f3908ee2b59af145ddd2ab3ac9b2dab61dbbf3c0122"
+    },
+    {
+      "branch": "sapo-g16-scratch-s95002",
+      "budget": 65536,
+      "dev": 0,
+      "stage": 1,
+      "commands": 66287,
+      "updates": 2824,
+      "rides": 1056,
+      "weights": "e5ffa292f1c92f4315aa0d39f1a66574dade5e61adb4f57c216b87f86ebf4937"
+    },
+    {
+      "branch": "sapo-g32-grpo-s95002",
+      "budget": 65536,
+      "dev": 20,
+      "stage": 50,
+      "commands": 68349,
+      "updates": 2900,
+      "rides": 1792,
+      "weights": "43c3ef2eeb661a3ea225585a4f4d503ba38bf8d4f2093c82240ba379e337ca2f"
+    },
+    {
+      "branch": "sapo-g32-sarsa-s95002",
+      "budget": 65536,
+      "dev": 0,
+      "stage": 17,
+      "commands": 65741,
+      "updates": 2776,
+      "rides": 1280,
+      "weights": "814eeaf058b66242779fdc74b1a93f65a5c022a5c91c227638ef23151b016359"
+    },
+    {
+      "branch": "sapo-g32-scratch-s95002",
+      "budget": 65536,
+      "dev": 0,
+      "stage": 0,
+      "commands": 67127,
+      "updates": 2824,
+      "rides": 1056,
+      "weights": "5ac91989b02cd381f77604e22613f3de088660f526983e79a0f3c714cbe16591"
+    },
+    {
+      "branch": "stratified-g16-grpo-s95002",
+      "budget": 65536,
+      "dev": 13,
+      "stage": 48,
+      "commands": 66471,
+      "updates": 2890,
+      "rides": 2240,
+      "weights": "50eb7e9e9ed6c9a936119365ed98a7373cc7b1d6fccfd4dac1d39294fbc043dc"
+    },
+    {
+      "branch": "stratified-g16-sarsa-s95002",
+      "budget": 65536,
+      "dev": 0,
+      "stage": 13,
+      "commands": 66081,
+      "updates": 2816,
+      "rides": 1136,
+      "weights": "9b0bef8bcec9b60b1c1570d7d49ca7a7d3635c80c991b2ca51ef9a1062aacd9f"
+    },
+    {
+      "branch": "stratified-g16-scratch-s95002",
+      "budget": 65536,
+      "dev": 0,
+      "stage": 5,
+      "commands": 67017,
+      "updates": 2858,
+      "rides": 1104,
+      "weights": "43f6d926e3e659b0455502554887384e7446c8f4f17808a1799c61a78ea3a164"
+    },
+    {
+      "branch": "stratified-g32-grpo-s95002",
+      "budget": 65536,
+      "dev": 20,
+      "stage": 46,
+      "commands": 65658,
+      "updates": 2798,
+      "rides": 2400,
+      "weights": "58b71bc6999ab57ec0f3f843b30d0a8c24c6aac0a781d666edd5f776d028c4ef"
+    },
+    {
+      "branch": "stratified-g32-sarsa-s95002",
+      "budget": 65536,
+      "dev": 0,
+      "stage": 22,
+      "commands": 70035,
+      "updates": 2958,
+      "rides": 1344,
+      "weights": "4cc47b0c88281cda6af3533422aa7781e795dc7f5af8fe00c70a0fd5c4bc3aeb"
+    },
+    {
+      "branch": "stratified-g32-scratch-s95002",
+      "budget": 65536,
+      "dev": 0,
+      "stage": 2,
+      "commands": 66771,
+      "updates": 2804,
+      "rides": 992,
+      "weights": "e0eff1bf63f77f46936b6263b05102d9758627653970b287f20f15ecb3b67cb7"
+    }
+  ]
+}

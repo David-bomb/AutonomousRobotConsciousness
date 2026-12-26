@@ -1,0 +1,24 @@
+{
+  "code": "ae7f6d38bc75efaf825e98d1c95a2ceaa2c0120d66f5440037b2a88c5230cf0e",
+  "bank": "c6c7091bc0b6380687d61f7b56ff603ba906881644cee68c175d188ee5fe4f59",
+  "sources": "8c9815261cde35653dbba5d1fc121811b4e50c1f39c3e6baeb0968bf645a8daf",
+  "source_state": "bda88775f2403e26663165c9227cd37bfd829e7762418049c2d7f3b0ed0ae4d1",
+  "source_weights": "27a20a50ce133c152ec90d9425a4408e74c4fda3a6f4e737eb97dd6f80066b9a",
+  "control": "b51033dabe9f0e8f1711faa4b5f76241b53fc8c8cf59cf9d154b604142287d9c",
+  "seed": 95002,
+  "device": "cuda",
+  "prep": [
+    12288,
+    16384,
+    24576,
+    32768
+  ],
+  "online": [
+    4096,
+    16384,
+    65536,
+    131072
+  ],
+  "trainer": "47a2d3b4a6172477455e34d98e7739097703c7242b47e9d7ea38e657cf00de75",
+  "design": "Start from the exact 8192-step model, Adam moments and sample RNG of the previously successful achieved-goal preparation. Keep the same original 48 native and first 36 hindsight samples from all 1865 strata per 96-example batch. Replace the remaining 12 with true positive pre-action states: identical family, original parent on the 78-map subset, matched pair, orientation and continuous relative time. In one arm the target has a physically safe geodesic and requires service, in the other all shortest geometric paths are impossible and service requires a detour. The original 48+48 archived arm is a separate control. Unmodified native return-weighted objective, no planner labels, no held preparation examples. Report the 17 held pairs at each point, select by native40/d32/d16/earlier budget, and transfer each nominee to regular online G4/16-start GRPO. If an arm beats original online34, repeat it and the same-budget original nominee on seed+1."
+}

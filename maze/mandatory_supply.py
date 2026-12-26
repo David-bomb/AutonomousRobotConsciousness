@@ -5,6 +5,7 @@ from .frontier_automaton import _arrive
 from .frontier_reserve import _lengths, _optimistic, _relaxed_route
 from .grid import cell, destination, locations
 from .pilot_automaton import Mode
+from .planning_resources import planning_period
 from .resource_automaton import known_paths
 from .resource_automaton import Service, possible_directions
 from .route_shield import completion_status
@@ -34,7 +35,8 @@ class MandatoryProof(RankedStandby):
             return chosen
         stops = tuple((p,k) for k in "FR" for p in locations(view.memory,k)) + ((goal,"B"),)
         known = known_paths(view.memory,view.position)
-        next_stocks = _arrive(cell(view.memory,*q),1,*stocks)
+        period = planning_period(view)
+        next_stocks = _arrive(cell(view.memory,*q),1,*stocks,period)
         old = tuple(previous.get(m) if view.moved else None for m in (Mode.FUEL,Mode.REPAIR))
         best = None
         for index in urgent:
@@ -43,16 +45,16 @@ class MandatoryProof(RankedStandby):
                 if k!=symbol or p not in known:
                     continue
                 length,move = known[p]
-                after = _arrive(k,length,*stocks)
+                after = _arrive(k,length,*stocks,period)
                 if not after:
                     continue
                 # После подтверждённого заезда должен хотя бы оставаться
                 # возможен финиш при свободных неизвестных клетках.
                 floors = {s:max(0,d-length) for s,d in zip("FR",gauges) if d is not None}
-                if not _relaxed_route(optimistic,p,goal,*after,stops,floors):
+                if not _relaxed_route(optimistic,p,goal,*after,stops,floors,period):
                     continue
                 alternative = _lengths(view.memory,p).get(q,inf)
-                if q==p or (next_stocks and alternative<inf and _arrive(k,alternative,*next_stocks)):
+                if q==p or (next_stocks and alternative<inf and _arrive(k,alternative,*next_stocks,period)):
                     return chosen
                 key = stocks[index]-gauges[index],length,p
                 if best is None or key<best[0]:

@@ -1,0 +1,23 @@
+{
+  "driver": "c5a846bac63cb2cade49bd11251f996ad9eacf7385900bcb1ac8142577a306ad",
+  "data_plan": "8a70e62a4b475e31646502ae350a6e77ad543cd48be0f32178f0ebcd4181eff6",
+  "donor": "ef553989adad6bc49eab7bdd51a97afaa8a98441559c5373a734d5df33ffac3a",
+  "native": "62fd9969681f4d47654ae2427bab5d9f71fd4153d13792d2fc5a0cd7455897f0",
+  "preparer": "47a2d3b4a6172477455e34d98e7739097703c7242b47e9d7ea38e657cf00de75",
+  "transfer": "e73c433f1ae68e3efc3c243cbf8b4912abd7857fe59b39acd59a14b183b0e886",
+  "seed": 95002,
+  "device": "cuda",
+  "steps": [
+    128,
+    512,
+    2048,
+    8192
+  ],
+  "online": [
+    4096,
+    16384,
+    65536,
+    131072
+  ],
+  "design": "Start both branches from the same real online34 checkpoint and fresh Adam .0001. Per batch keep 48 matched actually rewarded native actions on the known 428 original parents. Other 48 are native-physics successes on the same randomly selected reached-goal parent, orientation and relative time; only how far along its same physical path the finish lies differs. Keep original T=.25 return-weighted categorical loss and 96-example batch. Choose each nominee by held native40, d32, d16, lower budget. Also evaluate held near/far pairs on each frozen preparation. Transfer both into regular online G4/16-start GRPO. Compare actual new commands and greedy fixed dev separately."
+}

@@ -1,0 +1,94 @@
+{
+  "protocol": {
+    "health_period": 2,
+    "threshold_per_original_bank": 90,
+    "tries": 1,
+    "move_order": [
+      "NORTH",
+      "EAST",
+      "SOUTH",
+      "WEST",
+      "NE",
+      "SE",
+      "SW",
+      "NW"
+    ]
+  },
+  "seal_sha256": "51b7192831575f572dcd726abd1e896213bf10cf9d2e13425c77dcf3c1bf3fb3",
+  "geometry_audit": {
+    "train": {
+      "source": "results/E-0016/data/train.jsonl",
+      "sha256_lf": "524c9b98b433779eb5cf51cbb654fe59c8a15ed78338deae6dd442785e2db0f5",
+      "sha256_raw": "524c9b98b433779eb5cf51cbb654fe59c8a15ed78338deae6dd442785e2db0f5",
+      "count": 800,
+      "distinct": 800,
+      "prior_overlap": 0,
+      "sorted_geometry_sha256": "9b894d7b2e9b1dba244af3518d9b5bd0907d6f30adce7bde870038317a4a734e"
+    },
+    "dev": {
+      "source": "results/E-0016/data/dev.jsonl",
+      "sha256_lf": "4ce3fcd9106332497bf6a6e6ad26040aae303fc297a77dc7606828c5edabe8a6",
+      "sha256_raw": "4ce3fcd9106332497bf6a6e6ad26040aae303fc297a77dc7606828c5edabe8a6",
+      "count": 100,
+      "distinct": 100,
+      "prior_overlap": 0,
+      "sorted_geometry_sha256": "c38140b4cb4b7e7d4b930e2f5bf4fd6201815a82308a4951f91a4f0733efc09f"
+    },
+    "I": {
+      "source": "results/ARC-dot/source/ARC-stress-100/maps.jsonl",
+      "sha256_lf": "ea09b467f486a64ffcabe20086c632da27c9c431e55d017be2732174971ef899",
+      "sha256_raw": "ea09b467f486a64ffcabe20086c632da27c9c431e55d017be2732174971ef899",
+      "count": 100,
+      "distinct": 100,
+      "prior_overlap": 0,
+      "sorted_geometry_sha256": "6602c3b05d48480e096d07d365cccedb72bead5dec9c794386819c4550473555"
+    },
+    "II": {
+      "source": "results/E-0007/fresh.jsonl",
+      "sha256_lf": "ed26050bcb1cd455e9fad8a19bd522e82426615ededac10dbf244e91d8c79e64",
+      "sha256_raw": "ed26050bcb1cd455e9fad8a19bd522e82426615ededac10dbf244e91d8c79e64",
+      "count": 100,
+      "distinct": 100,
+      "prior_overlap": 0,
+      "sorted_geometry_sha256": "d0f506e6f297ae480afa49924384717d03f9d91532d7769193981c5fc39962b1"
+    },
+    "III": {
+      "source": "results/E-0009/fresh.jsonl",
+      "sha256_lf": "daf93cb623f52361a60c89dac63ba29ee99bc6ec6a7231d4effd1ee48d73f9e3",
+      "sha256_raw": "daf93cb623f52361a60c89dac63ba29ee99bc6ec6a7231d4effd1ee48d73f9e3",
+      "count": 100,
+      "distinct": 100,
+      "prior_overlap": 0,
+      "sorted_geometry_sha256": "8552d3012063a4d5b28036c1c2b15f60fe11622ace8a8f64bb47928da0cf6206"
+    },
+    "extra_train_1": {
+      "source": "C:\\Users\\David\\University\\Diplom\\results\\E-0016\\sequence\\spatial\\large.jsonl",
+      "sha256_lf": "0bb741c6a1fe660e9c1f63cfd3df2b27fe9c6d73005c37aaeadea4ae05d47ec1",
+      "sha256_raw": "0bb741c6a1fe660e9c1f63cfd3df2b27fe9c6d73005c37aaeadea4ae05d47ec1",
+      "count": 12000,
+      "distinct": 12000,
+      "prior_overlap": 0,
+      "sorted_geometry_sha256": "525787bcf187eb7b88a601856fd44910301413e94c94bc32e5f8231938a4183e"
+    },
+    "extra_train_2": {
+      "source": "C:\\Users\\David\\University\\Diplom\\results\\E-0016\\sequence\\train.jsonl",
+      "sha256_lf": "6affb0aa46384b2f3485e630524bb0dc02abb5b5f9901adee4f786b0d1ada763",
+      "sha256_raw": "6affb0aa46384b2f3485e630524bb0dc02abb5b5f9901adee4f786b0d1ada763",
+      "count": 1600,
+      "distinct": 1600,
+      "prior_overlap": 0,
+      "sorted_geometry_sha256": "54d07d89454219af0daea828aad71dd36fb467bf3fb2a6db39393ff56288e762"
+    }
+  },
+  "evaluator": {
+    "evaluate.py": "cdf5601f48d1d8dffd0fdcab3ef4ce5af0b890aeb913e9d99806e3bb0b3c84ed",
+    "audit.py": "54345c64285596b11cf5652122f5941bee130e6a8a8805a4d998316fc807a3fb"
+  },
+  "physics": {
+    "maze/environment.py": "1c735a6ea91ef7bbcf68f17487974c42a35dc06f2fd53b2a7899bf344712372b",
+    "maze/memory.py": "026f40914da9f29b687b181884c11dcd1ba521a8b8aa06b4292e90f1bdb67b57",
+    "maze/interface.py": "71009a026fe9825b31c66f416bd0ae7e8fa21f780d08e42ac5b1ab3d7aab662f",
+    "maze/grid.py": "e0e0e0a3bc7912a2d08f68210d980cafe78aa810bd7a68bc9d57461d9661d867",
+    "maze/levels.py": "6b100178a475715d90399ca3aa9cf32530981d94af2ceaa0b6467bb6a247a842"
+  }
+}

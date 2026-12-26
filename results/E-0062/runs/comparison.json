@@ -1,0 +1,365 @@
+{
+  "selected": "CT03-u16",
+  "supervised": "CT02-g50",
+  "scores": {
+    "CT00-contingent": {
+      "success": 43,
+      "statuses": {
+        "SUCCESS": 43,
+        "BROKEN": 27,
+        "EMPTY": 26,
+        "LIMIT": 4
+      },
+      "families": {
+        "terraces": 3,
+        "chambers": 6,
+        "trees": 2,
+        "caverns": 9,
+        "hubs": 4,
+        "estuaries": 8,
+        "rings": 4,
+        "baffles": 4,
+        "islands": 3,
+        "mazes": 0
+      },
+      "steps": 31821,
+      "covered": 30253,
+      "maps": 100
+    },
+    "CT00-open": {
+      "success": 43,
+      "statuses": {
+        "SUCCESS": 43,
+        "BROKEN": 27,
+        "EMPTY": 26,
+        "LIMIT": 4
+      },
+      "families": {
+        "terraces": 3,
+        "chambers": 6,
+        "trees": 2,
+        "caverns": 9,
+        "hubs": 4,
+        "estuaries": 8,
+        "rings": 4,
+        "baffles": 4,
+        "islands": 3,
+        "mazes": 0
+      },
+      "steps": 31832,
+      "covered": 30264,
+      "maps": 100
+    },
+    "CT02-g50": {
+      "success": 30,
+      "statuses": {
+        "BROKEN": 35,
+        "EMPTY": 33,
+        "SUCCESS": 30,
+        "LIMIT": 2
+      },
+      "families": {
+        "terraces": 1,
+        "chambers": 4,
+        "trees": 1,
+        "caverns": 7,
+        "hubs": 3,
+        "estuaries": 6,
+        "rings": 3,
+        "baffles": 3,
+        "islands": 1,
+        "mazes": 1
+      },
+      "steps": 12674,
+      "covered": 10917,
+      "maps": 100
+    },
+    "CT02-g100": {
+      "success": 19,
+      "statuses": {
+        "BROKEN": 34,
+        "EMPTY": 46,
+        "SUCCESS": 19,
+        "LIMIT": 1
+      },
+      "families": {
+        "terraces": 1,
+        "chambers": 4,
+        "trees": 0,
+        "caverns": 5,
+        "hubs": 3,
+        "estuaries": 2,
+        "rings": 2,
+        "baffles": 0,
+        "islands": 2,
+        "mazes": 0
+      },
+      "steps": 6993,
+      "covered": 5079,
+      "maps": 100
+    },
+    "CT03p-u02": {
+      "success": 28,
+      "statuses": {
+        "BROKEN": 35,
+        "EMPTY": 34,
+        "SUCCESS": 28,
+        "LIMIT": 3
+      },
+      "families": {
+        "terraces": 1,
+        "chambers": 4,
+        "trees": 0,
+        "caverns": 7,
+        "hubs": 2,
+        "estuaries": 6,
+        "rings": 3,
+        "baffles": 3,
+        "islands": 1,
+        "mazes": 1
+      },
+      "steps": 14868,
+      "covered": 13083,
+      "maps": 100
+    },
+    "CT03-u08": {
+      "success": 29,
+      "statuses": {
+        "BROKEN": 34,
+        "EMPTY": 34,
+        "SUCCESS": 29,
+        "LIMIT": 3
+      },
+      "families": {
+        "terraces": 1,
+        "chambers": 4,
+        "trees": 1,
+        "caverns": 7,
+        "hubs": 2,
+        "estuaries": 6,
+        "rings": 3,
+        "baffles": 3,
+        "islands": 1,
+        "mazes": 1
+      },
+      "steps": 14851,
+      "covered": 13094,
+      "maps": 100
+    },
+    "CT03-u16": {
+      "success": 34,
+      "statuses": {
+        "EMPTY": 31,
+        "BROKEN": 32,
+        "SUCCESS": 34,
+        "LIMIT": 3
+      },
+      "families": {
+        "terraces": 2,
+        "chambers": 4,
+        "trees": 1,
+        "caverns": 7,
+        "hubs": 4,
+        "estuaries": 6,
+        "rings": 4,
+        "baffles": 3,
+        "islands": 2,
+        "mazes": 1
+      },
+      "steps": 14943,
+      "covered": 13193,
+      "maps": 100
+    },
+    "CT04-open": {
+      "success": 33,
+      "statuses": {
+        "EMPTY": 33,
+        "BROKEN": 31,
+        "SUCCESS": 33,
+        "LIMIT": 3
+      },
+      "families": {
+        "terraces": 2,
+        "chambers": 4,
+        "trees": 1,
+        "caverns": 7,
+        "hubs": 3,
+        "estuaries": 6,
+        "rings": 4,
+        "baffles": 3,
+        "islands": 2,
+        "mazes": 1
+      },
+      "steps": 14966,
+      "covered": 13239,
+      "maps": 100
+    }
+  },
+  "train": {
+    "pairs": 256,
+    "sampled": 113,
+    "control": 92,
+    "gains": 45,
+    "losses": 24
+  },
+  "paired": [
+    {
+      "control": "CT00-open",
+      "test": "CT00-contingent",
+      "gains": [],
+      "losses": [],
+      "changed_first": [],
+      "changed_commands": [
+        "e18-dev-chambers-001",
+        "e18-dev-caverns-007",
+        "e18-dev-baffles-010"
+      ]
+    },
+    {
+      "control": "CT00-contingent",
+      "test": "CT03-u16",
+      "gains": [
+        "e18-dev-hubs-005",
+        "e18-dev-islands-003",
+        "e18-dev-mazes-005"
+      ],
+      "losses": [
+        "e18-dev-terraces-006",
+        "e18-dev-caverns-009",
+        "e18-dev-estuaries-002",
+        "e18-dev-islands-010",
+        "e18-dev-caverns-004",
+        "e18-dev-baffles-010",
+        "e18-dev-chambers-004",
+        "e18-dev-chambers-010",
+        "e18-dev-islands-009",
+        "e18-dev-hubs-006",
+        "e18-dev-estuaries-007",
+        "e18-dev-trees-005"
+      ],
+      "changed_first": [
+        "e18-dev-caverns-009",
+        "e18-dev-baffles-003",
+        "e18-dev-islands-007",
+        "e18-dev-baffles-010",
+        "e18-dev-mazes-010",
+        "e18-dev-hubs-004",
+        "e18-dev-estuaries-007",
+        "e18-dev-mazes-004",
+        "e18-dev-terraces-009",
+        "e18-dev-caverns-001",
+        "e18-dev-baffles-006"
+      ],
+      "changed_commands": [
+        "e18-dev-terraces-006",
+        "e18-dev-chambers-005",
+        "e18-dev-terraces-008",
+        "e18-dev-hubs-009",
+        "e18-dev-rings-008",
+        "e18-dev-caverns-009",
+        "e18-dev-terraces-004",
+        "e18-dev-baffles-003",
+        "e18-dev-islands-001",
+        "e18-dev-caverns-002",
+        "e18-dev-islands-007",
+        "e18-dev-baffles-001",
+        "e18-dev-chambers-003",
+        "e18-dev-chambers-008",
+        "e18-dev-hubs-002",
+        "e18-dev-chambers-001",
+        "e18-dev-caverns-005",
+        "e18-dev-trees-007",
+        "e18-dev-islands-005",
+        "e18-dev-trees-001",
+        "e18-dev-baffles-007",
+        "e18-dev-estuaries-002",
+        "e18-dev-caverns-008",
+        "e18-dev-islands-010",
+        "e18-dev-caverns-007",
+        "e18-dev-caverns-004",
+        "e18-dev-trees-009",
+        "e18-dev-chambers-007",
+        "e18-dev-hubs-003",
+        "e18-dev-baffles-010",
+        "e18-dev-chambers-004",
+        "e18-dev-baffles-008",
+        "e18-dev-baffles-004",
+        "e18-dev-chambers-002",
+        "e18-dev-hubs-005",
+        "e18-dev-islands-002",
+        "e18-dev-baffles-005",
+        "e18-dev-islands-003",
+        "e18-dev-chambers-010",
+        "e18-dev-mazes-006",
+        "e18-dev-chambers-006",
+        "e18-dev-islands-009",
+        "e18-dev-mazes-010",
+        "e18-dev-estuaries-010",
+        "e18-dev-mazes-001",
+        "e18-dev-hubs-006",
+        "e18-dev-trees-002",
+        "e18-dev-hubs-004",
+        "e18-dev-estuaries-007",
+        "e18-dev-mazes-005",
+        "e18-dev-mazes-004",
+        "e18-dev-terraces-009",
+        "e18-dev-trees-010",
+        "e18-dev-mazes-002",
+        "e18-dev-caverns-001",
+        "e18-dev-trees-005",
+        "e18-dev-baffles-002",
+        "e18-dev-baffles-006",
+        "e18-dev-baffles-009",
+        "e18-dev-mazes-008"
+      ]
+    },
+    {
+      "control": "CT02-g50",
+      "test": "CT03-u16",
+      "gains": [
+        "e18-dev-terraces-005",
+        "e18-dev-rings-009",
+        "e18-dev-hubs-005",
+        "e18-dev-islands-003"
+      ],
+      "losses": [],
+      "changed_first": [],
+      "changed_commands": [
+        "e18-dev-terraces-006",
+        "e18-dev-rings-008",
+        "e18-dev-terraces-005",
+        "e18-dev-chambers-009",
+        "e18-dev-rings-009",
+        "e18-dev-hubs-005",
+        "e18-dev-baffles-005",
+        "e18-dev-islands-003",
+        "e18-dev-chambers-010",
+        "e18-dev-trees-010",
+        "e18-dev-baffles-006"
+      ]
+    },
+    {
+      "control": "CT04-open",
+      "test": "CT03-u16",
+      "gains": [
+        "e18-dev-hubs-003"
+      ],
+      "losses": [],
+      "changed_first": [
+        "e18-dev-baffles-010"
+      ],
+      "changed_commands": [
+        "e18-dev-baffles-003",
+        "e18-dev-chambers-003",
+        "e18-dev-chambers-001",
+        "e18-dev-hubs-003",
+        "e18-dev-baffles-010",
+        "e18-dev-hubs-005",
+        "e18-dev-caverns-003",
+        "e18-dev-chambers-010",
+        "e18-dev-hubs-004",
+        "e18-dev-caverns-001"
+      ]
+    }
+  ]
+}

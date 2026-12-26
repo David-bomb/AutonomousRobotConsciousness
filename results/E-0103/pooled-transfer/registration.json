@@ -1,0 +1,34 @@
+{
+  "seed": 95002,
+  "origin": "pooled25",
+  "parent": "runs\\grpo-g4-grpo-s95002-retry-16-groups\\131072",
+  "parent_weights": "202c22b66375579dbbc29aaafed88c64b43e190bfd65131616d93e227e9105c1",
+  "replay": "78d68a8831c86fdf474e5102a4c92fd6f7e14ec71f3d6f76a2418f0da3eee0ba",
+  "reason": "Matched gradient by 16 starts reached 25 on dev at 131181 actions and fell to 18 at the next freeze.",
+  "rates": {
+    "pooled-lr100": 0.0001,
+    "pooled-lr025": 2.5e-05
+  },
+  "budgets": [
+    32768,
+    65536,
+    131072,
+    262144
+  ],
+  "group": 4,
+  "starts": 16,
+  "T": 0.25,
+  "epochs": 2,
+  "adam": "fresh in both arms",
+  "device": "cuda",
+  "rule": "Run both rates to four budgets. If either exceeds parent 25, repeat both to best budget on seed+1.",
+  "source": "de3662ad388af196c493e6ebf2e8d51c5e0527d5ee32081e6e5ae178ef6b73e5",
+  "tasks": "6bc373ce62a447edba1e242af975b56bbb0c536f4472548cf421b759229cc7ea",
+  "code": {
+    "pooled_transfer.py": "b71e40ea4eff513feca86504494357b12e343724b907b01dcb81f5375b5121fd",
+    "pooled_groups.py": "3eb07197acec3259c8544132efd714e4779f1973cef73076aa10eb41c20a3392",
+    "night.py": "fb6bea40f5f4cbcecbb6f9d196a522c2e0a13220f431d4a0e2edee9c48a3c039",
+    "objectives.py": "9f301d3b0bbbab39e4590b72fcba98e2ff9deb32de40895f1b067372716513a0",
+    "retry_course.py": "c5c1058ca09d65195d573177b8c29d1dda6abe6a3c97a3c3dd2ebd64ebc032a5"
+  }
+}

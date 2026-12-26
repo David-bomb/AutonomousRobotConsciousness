@@ -1,0 +1,827 @@
+{
+  "registration": "21ca366e50e314bc42737c7aac13ed1cae42d5d7591d1b429e0c9f14818fddf6",
+  "outcomes": {
+    "native": {
+      "stats": {
+        "train": {
+          "n": 960,
+          "before": 313,
+          "after": 326,
+          "both": 249,
+          "gained": 77,
+          "lost": 64
+        },
+        "no-causal": {
+          "n": 875,
+          "before": 307,
+          "after": 271,
+          "both": 245,
+          "gained": 26,
+          "lost": 62
+        },
+        "no-decisions": {
+          "n": 812,
+          "before": 259,
+          "after": 237,
+          "both": 218,
+          "gained": 19,
+          "lost": 41
+        },
+        "no-direct-actions": {
+          "n": 532,
+          "before": 52,
+          "after": 56,
+          "both": 29,
+          "gained": 27,
+          "lost": 23
+        },
+        "family-baffles": {
+          "n": 96,
+          "before": 10,
+          "after": 13,
+          "both": 6,
+          "gained": 7,
+          "lost": 4
+        },
+        "direct-actions": {
+          "n": 428,
+          "before": 261,
+          "after": 270,
+          "both": 220,
+          "gained": 50,
+          "lost": 41
+        },
+        "decisions": {
+          "n": 148,
+          "before": 54,
+          "after": 89,
+          "both": 31,
+          "gained": 58,
+          "lost": 23
+        },
+        "causal": {
+          "n": 85,
+          "before": 6,
+          "after": 55,
+          "both": 4,
+          "gained": 51,
+          "lost": 2
+        },
+        "family-caverns": {
+          "n": 96,
+          "before": 26,
+          "after": 25,
+          "both": 19,
+          "gained": 6,
+          "lost": 7
+        },
+        "family-chambers": {
+          "n": 96,
+          "before": 24,
+          "after": 21,
+          "both": 20,
+          "gained": 1,
+          "lost": 4
+        },
+        "family-estuaries": {
+          "n": 96,
+          "before": 70,
+          "after": 71,
+          "both": 62,
+          "gained": 9,
+          "lost": 8
+        },
+        "family-hubs": {
+          "n": 96,
+          "before": 54,
+          "after": 60,
+          "both": 43,
+          "gained": 17,
+          "lost": 11
+        },
+        "family-islands": {
+          "n": 96,
+          "before": 31,
+          "after": 33,
+          "both": 25,
+          "gained": 8,
+          "lost": 6
+        },
+        "family-mazes": {
+          "n": 96,
+          "before": 8,
+          "after": 8,
+          "both": 5,
+          "gained": 3,
+          "lost": 3
+        },
+        "family-rings": {
+          "n": 96,
+          "before": 32,
+          "after": 37,
+          "both": 26,
+          "gained": 11,
+          "lost": 6
+        },
+        "family-terraces": {
+          "n": 96,
+          "before": 49,
+          "after": 49,
+          "both": 38,
+          "gained": 11,
+          "lost": 11
+        },
+        "family-trees": {
+          "n": 96,
+          "before": 9,
+          "after": 9,
+          "both": 5,
+          "gained": 4,
+          "lost": 4
+        },
+        "held": {
+          "n": 40,
+          "before": 11,
+          "after": 14,
+          "both": 9,
+          "gained": 5,
+          "lost": 2
+        }
+      },
+      "files": {
+        "native/train/0000.json": "02d994cfeaaa56ce1848287614582986052aa2acff40032bb0baea9256fafacc",
+        "native/train/0020.json": "e2dd9fc094a2fcd0697cef76677e6344bd40ce9644e386ff11da6cff3e945eff",
+        "native/train/0040.json": "14d02993ef0369d7bcba2bee6855436e0ade90436deccbd0e92ec06cfd7aad3a",
+        "native/train/0060.json": "f96c56282473586aa3f20abee507feade9ead2fcca58ff72e871ad5e94fca339",
+        "native/train/0080.json": "cc7101c9c76fa5ce6194d7e9f6a3840aca73cbb006970af4ad4bb3e014c3d1f3",
+        "native/train/0100.json": "1d81eb26ccb599c362378f4c753b3aba4d0b23819defd072860883ed094f23d3",
+        "native/train/0120.json": "66831a5c2f50548953ac2c96d1030e4a4f374f7f56451ee380f7e693aefe776f",
+        "native/train/0140.json": "4ed0dbd6b0d58b1629fa792a4a21d7f6abfdf779f122c8cea4ce41ec80e8163b",
+        "native/train/0160.json": "0f7b543c2cb2118940796857e41a74b1092faedc78cee51952aaccc957d7c207",
+        "native/train/0180.json": "45bb7a3271fba33bb200bc1a502dacd96f5d4dd3a290238641b912b5422622a2",
+        "native/train/0200.json": "b5c8743f995a445384e3bc253c5c716b6020edeff0a0626b0d6de619d6375754",
+        "native/train/0220.json": "c98584ca35c2823402521b07cf27461463e204b652149e42d85b43c0b63c3312",
+        "native/train/0240.json": "f578719a53de577e71d1db631e5b6c5f71dd74ae0a04f0b5763c447c71b4e673",
+        "native/train/0260.json": "65a7e2c8638cc33d48a48323951c403536766cab53b91ead8f102b4d926d4555",
+        "native/train/0280.json": "45b520c1adc1d2a362ce37512cf87571e003d3a7b24485aa91bf195169db238a",
+        "native/train/0300.json": "57177af4977b77505340e99a13bf63f5dfa5557102ac6d8f85f8a544c007111a",
+        "native/train/0320.json": "29b4c554540269b09b9d4451ec2e7fd8b1352a7f5c808d7bbf4e1cc349cfa3e3",
+        "native/train/0340.json": "b50970aa39493734fb675726013c7579db3eb7dd693b2266d36aa6dee3504fc1",
+        "native/train/0360.json": "044245f056dc4dc7f8379f9b06d084725b25817e73e89a5cc5f8fbeb29c00711",
+        "native/train/0380.json": "05c1e875bde845e9584470e403e58ec3830d45deb2233654bc2e3c0639a0f23b",
+        "native/train/0400.json": "2f67d04178ecf545583d3f1e261379dd37ed22b8f24543f4e57b15bbead57421",
+        "native/train/0420.json": "8ac6244c0a57cbbff3c02c62649743ae5345b2468dda8a4d7f839ddfefd325ef",
+        "native/train/0440.json": "0b04a6fc55ad26e2248a33c926ff6c0265f79aedc38da82312854ad2799d89f4",
+        "native/train/0460.json": "e1c738ae3b9a86e18e5ba857f468a97e1ef96a2cb9694d0eb2900b207b9444f7",
+        "native/train/0480.json": "eed8ab0785708bd8b1a52e7e389e831fab9ba068878a4c929daf735a2a162aa9",
+        "native/train/0500.json": "dbf0a387e4a205821827be7fa308279e4ac4c599e45d4d58162199018a01f4df",
+        "native/train/0520.json": "799442d384d8e5acb34b006a4e5cc80ded8463d9bd17889d8a81d1241c519a61",
+        "native/train/0540.json": "14681c3134746a158886f536b7504fb29ef28cc21ad3f85351ca172fca617dd5",
+        "native/train/0560.json": "06d1e6fab71e59d4575fed537281d81c9adae1d7b1ff58532e0541993feb6ca0",
+        "native/train/0580.json": "f607d07bac4fe5bd1c62336cd9bd0dd30bec25a1db426cb6de9507101d83ef01",
+        "native/train/0600.json": "d28a42dda4eb808decbca13ddbbc51ed50a3b0ccc3ea3d9f123b1602dfaad5ed",
+        "native/train/0620.json": "c555748f066556fc5853c80636447c260c0dd212a1df4513f3fb85007366c19c",
+        "native/train/0640.json": "23cd5e3683de16eb4fa522d4ecc80637e2b961d19a176b7923319550a2c1796f",
+        "native/train/0660.json": "a97810298bd6bf79bf6c8974bee8af1f39aab2cc75ee6cec3e2dafc82ae3a7cd",
+        "native/train/0680.json": "c0258d1ea6e7285fe4a033406c99a44c15a37a5545af2bd234def61a2ac52531",
+        "native/train/0700.json": "b8814cac7f6a52ee5e9fbb6cfb8de86652cd22ab00aa0f6b93df2157a2cbfebc",
+        "native/train/0720.json": "f41c36e8f1b4f62fc66cfcab0d7fda2e29367aa808f42b7537229749577fdca5",
+        "native/train/0740.json": "c97da3996a2fe0e0a84bf011c52d39f0cd8e64d1199093d135b74dd820eda8c3",
+        "native/train/0760.json": "00dc2bf6d6194cfdda86737ce1362fbe1aa5d8c27bbaf8aa91344e0b6ec184ed",
+        "native/train/0780.json": "4b858d5a1e89d059b0c8ec11121fbd3403cc7821741908f4a9971046a59e0e74",
+        "native/train/0800.json": "680657a2462cc61d9647e948286a4fe8931e84870a445ed45f2321b2ce30ae7f",
+        "native/train/0820.json": "178db40806ad0af47475678a847ef45b788f53bc66532c95659e59b809fd68e3",
+        "native/train/0840.json": "fe1430b0ca6a41f5606ae93f95264c2dc7a6b3a02e5c26cb15b5dae449845060",
+        "native/train/0860.json": "762e2134c01a439a4d993d85b295a6957f8d2cc7572928a79cb8c7e0e4c2abf3",
+        "native/train/0880.json": "ceea3a8b58d99ff0ab646388367ece14dbaf0b1b3be3dfc3fa222fe2193d3200",
+        "native/train/0900.json": "f7f49050b00179aa0b09252376112ad80c7cda58dbda770e323627807f227420",
+        "native/train/0920.json": "68f1ba48712e7cd87d163b0ed4abefc8003614a4b4df6d4ce9d83a9370f32a6b",
+        "native/train/0940.json": "69e500dc4b5c608b6551f82b0139aabc0e5e85bec4f6e90a4abbce7ca32be461",
+        "native/held/0000.json": "797ddb5f2c834f17af4b16e157f356cfe9fb8d8d50650e934cca26abf1eadbef",
+        "native/held/0020.json": "4ca373c77304a1068b8817a34c02fe6bc7e3bc53c99bba66791e95ba71f3a661"
+      }
+    },
+    "retain": {
+      "stats": {
+        "train": {
+          "n": 960,
+          "before": 313,
+          "after": 311,
+          "both": 293,
+          "gained": 18,
+          "lost": 20
+        },
+        "no-causal": {
+          "n": 875,
+          "before": 307,
+          "after": 295,
+          "both": 289,
+          "gained": 6,
+          "lost": 18
+        },
+        "no-decisions": {
+          "n": 812,
+          "before": 259,
+          "after": 255,
+          "both": 249,
+          "gained": 6,
+          "lost": 10
+        },
+        "no-direct-actions": {
+          "n": 532,
+          "before": 52,
+          "after": 54,
+          "both": 47,
+          "gained": 7,
+          "lost": 5
+        },
+        "family-baffles": {
+          "n": 96,
+          "before": 10,
+          "after": 10,
+          "both": 9,
+          "gained": 1,
+          "lost": 1
+        },
+        "direct-actions": {
+          "n": 428,
+          "before": 261,
+          "after": 257,
+          "both": 246,
+          "gained": 11,
+          "lost": 15
+        },
+        "decisions": {
+          "n": 148,
+          "before": 54,
+          "after": 56,
+          "both": 44,
+          "gained": 12,
+          "lost": 10
+        },
+        "causal": {
+          "n": 85,
+          "before": 6,
+          "after": 16,
+          "both": 4,
+          "gained": 12,
+          "lost": 2
+        },
+        "family-caverns": {
+          "n": 96,
+          "before": 26,
+          "after": 24,
+          "both": 24,
+          "gained": 0,
+          "lost": 2
+        },
+        "family-chambers": {
+          "n": 96,
+          "before": 24,
+          "after": 23,
+          "both": 20,
+          "gained": 3,
+          "lost": 4
+        },
+        "family-estuaries": {
+          "n": 96,
+          "before": 70,
+          "after": 71,
+          "both": 70,
+          "gained": 1,
+          "lost": 0
+        },
+        "family-hubs": {
+          "n": 96,
+          "before": 54,
+          "after": 55,
+          "both": 51,
+          "gained": 4,
+          "lost": 3
+        },
+        "family-islands": {
+          "n": 96,
+          "before": 31,
+          "after": 31,
+          "both": 28,
+          "gained": 3,
+          "lost": 3
+        },
+        "family-mazes": {
+          "n": 96,
+          "before": 8,
+          "after": 11,
+          "both": 8,
+          "gained": 3,
+          "lost": 0
+        },
+        "family-rings": {
+          "n": 96,
+          "before": 32,
+          "after": 33,
+          "both": 31,
+          "gained": 2,
+          "lost": 1
+        },
+        "family-terraces": {
+          "n": 96,
+          "before": 49,
+          "after": 47,
+          "both": 46,
+          "gained": 1,
+          "lost": 3
+        },
+        "family-trees": {
+          "n": 96,
+          "before": 9,
+          "after": 6,
+          "both": 6,
+          "gained": 0,
+          "lost": 3
+        },
+        "held": {
+          "n": 40,
+          "before": 11,
+          "after": 13,
+          "both": 11,
+          "gained": 2,
+          "lost": 0
+        }
+      },
+      "files": {
+        "retain/train/0000.json": "acdb536da6e8f9a8b259330fae09c5f85f95b4d3b4532060f161850571541f70",
+        "retain/train/0020.json": "f22d7854ec6394cf925a7f47b0e69574d6d018d0f1ad72909de1ec42bc6591d1",
+        "retain/train/0040.json": "33e6cb3d276cf6f8e1cebb901a950a28a1088c62cbac8466a7bf7b1104fcf0e3",
+        "retain/train/0060.json": "c8a9eeda1962799cd9569b24fcd9fa981966bb010a113df9c5538dbffcafeeec",
+        "retain/train/0080.json": "b063882a0454a975c93ed21e54e5074614db280156dd5fc1b40393be1808bc6a",
+        "retain/train/0100.json": "ec1fb22eed9591b4771bc13f29a5a9ef849473fca68419bafe72fef7c09c6b81",
+        "retain/train/0120.json": "d1eaa4c2a470126fb7362b8db7c77bc033e616ab0d49c403896d1678dbf0b563",
+        "retain/train/0140.json": "429f0700c1642ad276128691b64dba1e63f4ebe00eab01c9871f832c94ad38c9",
+        "retain/train/0160.json": "75392ae8d09687f31e73a3847f68414fd866f416ab2223fc81966628bcc31564",
+        "retain/train/0180.json": "ade361a78d349c4176b41625fcd1c3471ee3235e110cd8985649830922221390",
+        "retain/train/0200.json": "da3e43fc8ecf9d27f6badf510d72db9a43f5a9af402c7118518cd7c4fda80d82",
+        "retain/train/0220.json": "5b7c4939ee5c67d3aa7846c3fe471d96bd0eea35d294f2c68938b1d1a85b73f7",
+        "retain/train/0240.json": "8fe0fdf16f653a0c9c21b63731578f8db2508c2a4ed3ef9eb0b6a000d5fa93f1",
+        "retain/train/0260.json": "7f6b7332eee3cb004d2c7600b846e8786c97a06e0874a5f2e51bf6004fc95954",
+        "retain/train/0280.json": "5afa97c11fa9a2b2655085fe18f81eb28d3eb58ef5310742e5334c86f9e561de",
+        "retain/train/0300.json": "6213991f09d759f24453406b496be19e04724e3571650fa3dc27868c227c38a6",
+        "retain/train/0320.json": "802e77756e114faacfe10b50c6e9fe3bb750ef0fdea76b2b0af3fa2b05f7d718",
+        "retain/train/0340.json": "ccd719935e35d8cd44199f1e9a972983842dd466eeb2a0f99b871e013e058c17",
+        "retain/train/0360.json": "9094bb11569091b6a23d232207409edd915aaa3783776899a51f3a468d0d0cbd",
+        "retain/train/0380.json": "fed319fe99640f87f06d3ee7e8cb7d5d53aa39c8edc79f2a1bea2e0227c65a5b",
+        "retain/train/0400.json": "f3f018bde6f58d15cc675e8d20c2f13154d1b229c2012e8c157ca8eba3af241b",
+        "retain/train/0420.json": "24f41a65c977999fa37050b8fd6093d40cfab1d85e939c29067625992c0476e7",
+        "retain/train/0440.json": "0e34a3ccd320c6989cebf02be5d9f9917b6f9762e0d74a04043f234c5c299137",
+        "retain/train/0460.json": "7602fb016843cbbcf4acdb6e6cf6d74eb52fc3c49f077837d428eeb45a0ea9a2",
+        "retain/train/0480.json": "6bc23ce4e5fce13380aee172b37caaa168711eaf7387849bba5369278e068336",
+        "retain/train/0500.json": "ac447dc001a6e16b6baa91130d53b9a05f9846f8ad50fa1eeb1d82a6a6fd5e56",
+        "retain/train/0520.json": "4e313b3e361635fc7bd04b02511160fa86e0cb372fb47157414c4aa1fe95c09a",
+        "retain/train/0540.json": "0c351d58d91f5cdb26859acbd3e4b3ef578f856c9a8f830037c2344fdece5e8c",
+        "retain/train/0560.json": "57c72e3c1102af25f782d1b51fb9553656f8f7c497e216edfff240b2a7a5f01f",
+        "retain/train/0580.json": "dfe493a22ff1a886e62988d15465b2d86272be31184142107f87571796c2883c",
+        "retain/train/0600.json": "897fff297a8c02e8eadd3e20ad72d8006f7f1f9ad976d4eec673b718d85893b7",
+        "retain/train/0620.json": "ec12d497f094ac474e4e9434174a123a8210dbf2058640ee4ed7bd68b6b6beca",
+        "retain/train/0640.json": "ed1315428e717f2ee781b9b3ea6b242375d69a475c7e0d384cefaa7350f41449",
+        "retain/train/0660.json": "f80b4f26d526d24b00604ab9b0d4a68e428db6240db603fc007660b077bddd9a",
+        "retain/train/0680.json": "d8a40f111e001140279d85ceadc7674de7aaef7b662f7bbb3b060500340bf17d",
+        "retain/train/0700.json": "9062d93bcbb9d05d92d464f52ec0682ff76c3a493798534eeef1bcb07480f0d7",
+        "retain/train/0720.json": "e4b1d606481478b80ff5dbab583fe654e9c4e11606d75ac3e4211369630b1677",
+        "retain/train/0740.json": "fd7dc3a393893f42e9cd97a2ffb5dbee0f3e2042a4cff38c884ad5c288e9c06c",
+        "retain/train/0760.json": "79cd5836a7aff21c4c92796d87bdf2750d486cee27611f7344905ea7481631aa",
+        "retain/train/0780.json": "4bd8377384cfaf9d8697ab2b455097abc98de0c6badc4c20db4ad136449c32d2",
+        "retain/train/0800.json": "55a8dd093a29a41f8a353ac296d83fa5d3386721a39553ba5cb031c690bacfcb",
+        "retain/train/0820.json": "49abcd8d68e2f6772debf76e23225e6c8046c97d0f7c00af21843724369a0b72",
+        "retain/train/0840.json": "32c18afd7359d9ca6d30583ce3e7e879832f8b12604c433c554972b24154e30d",
+        "retain/train/0860.json": "40ce615eae2f0e755da77d3a696f25f3a111dcadbc6c243056f4af4683982c1e",
+        "retain/train/0880.json": "29ac5ca7ffefe913cf4d9fa50f242d1275f0c77c6a67296a19e6cd5c0749e174",
+        "retain/train/0900.json": "245472597254a3098225bf5ae0ccbc8d508430364fc0071cdf61a88eda7bda92",
+        "retain/train/0920.json": "737e1330327b778113ee9d27867f145eb2626e2c3ef9505638f38c81a7eba42a",
+        "retain/train/0940.json": "62220c6afb607a47b47e3be152c8d3489fd91893cbf82b04a180887a0f541291",
+        "retain/held/0000.json": "b692fc230d8c6d7abdfa4bb916d2614069c16393b22e07e4eed9ac43c8171641",
+        "retain/held/0020.json": "105bbdc96a10a40fddcf0bdbc881ac9aeeafad9672c6e3079509fa734d3143f0"
+      }
+    },
+    "oriented": {
+      "stats": {
+        "train": {
+          "n": 960,
+          "before": 313,
+          "after": 376,
+          "both": 276,
+          "gained": 100,
+          "lost": 37
+        },
+        "no-causal": {
+          "n": 875,
+          "before": 307,
+          "after": 314,
+          "both": 270,
+          "gained": 44,
+          "lost": 37
+        },
+        "no-decisions": {
+          "n": 812,
+          "before": 259,
+          "after": 272,
+          "both": 236,
+          "gained": 36,
+          "lost": 23
+        },
+        "no-direct-actions": {
+          "n": 532,
+          "before": 52,
+          "after": 83,
+          "both": 40,
+          "gained": 43,
+          "lost": 12
+        },
+        "family-baffles": {
+          "n": 96,
+          "before": 10,
+          "after": 18,
+          "both": 10,
+          "gained": 8,
+          "lost": 0
+        },
+        "direct-actions": {
+          "n": 428,
+          "before": 261,
+          "after": 293,
+          "both": 236,
+          "gained": 57,
+          "lost": 25
+        },
+        "decisions": {
+          "n": 148,
+          "before": 54,
+          "after": 104,
+          "both": 40,
+          "gained": 64,
+          "lost": 14
+        },
+        "causal": {
+          "n": 85,
+          "before": 6,
+          "after": 62,
+          "both": 6,
+          "gained": 56,
+          "lost": 0
+        },
+        "family-caverns": {
+          "n": 96,
+          "before": 26,
+          "after": 31,
+          "both": 23,
+          "gained": 8,
+          "lost": 3
+        },
+        "family-chambers": {
+          "n": 96,
+          "before": 24,
+          "after": 23,
+          "both": 18,
+          "gained": 5,
+          "lost": 6
+        },
+        "family-estuaries": {
+          "n": 96,
+          "before": 70,
+          "after": 80,
+          "both": 68,
+          "gained": 12,
+          "lost": 2
+        },
+        "family-hubs": {
+          "n": 96,
+          "before": 54,
+          "after": 61,
+          "both": 46,
+          "gained": 15,
+          "lost": 8
+        },
+        "family-islands": {
+          "n": 96,
+          "before": 31,
+          "after": 41,
+          "both": 27,
+          "gained": 14,
+          "lost": 4
+        },
+        "family-mazes": {
+          "n": 96,
+          "before": 8,
+          "after": 11,
+          "both": 6,
+          "gained": 5,
+          "lost": 2
+        },
+        "family-rings": {
+          "n": 96,
+          "before": 32,
+          "after": 41,
+          "both": 30,
+          "gained": 11,
+          "lost": 2
+        },
+        "family-terraces": {
+          "n": 96,
+          "before": 49,
+          "after": 60,
+          "both": 44,
+          "gained": 16,
+          "lost": 5
+        },
+        "family-trees": {
+          "n": 96,
+          "before": 9,
+          "after": 10,
+          "both": 4,
+          "gained": 6,
+          "lost": 5
+        },
+        "held": {
+          "n": 40,
+          "before": 11,
+          "after": 16,
+          "both": 11,
+          "gained": 5,
+          "lost": 0
+        }
+      },
+      "files": {
+        "oriented/train/0000.json": "f75d730275bd5cce531546377dbb99890afd46c00a93e9face99b83e27403698",
+        "oriented/train/0020.json": "563dea9768142512c1e2bf85a99062758646968ccf86882ab532e3e534cb50e0",
+        "oriented/train/0040.json": "ad4d26e40b8b8e0cb94a0efa1d352b654b92d32c69bc21cca047668df129f042",
+        "oriented/train/0060.json": "f8c307d3b0fe52cd93c140211c48532076c13ea682e87a899164038976b3ad49",
+        "oriented/train/0080.json": "e3bd8ea8e0253872bd3582af5f1ebff30d8ca814ecaa2471475a8fe5e27b2844",
+        "oriented/train/0100.json": "411b1f8eb11aeae0dff5a7915e675b6662d933a8d7e0decd9277ce7af714a867",
+        "oriented/train/0120.json": "0ee5dea24e440504121091eb4936ccfe05f54498034af90816248d01797481ad",
+        "oriented/train/0140.json": "f2cf15b25c650c3049b888080eae53fcfac984e7465899e8601e41073523f63f",
+        "oriented/train/0160.json": "ea61ac3aa41f4f338637efb9a1b773185793439e3967e80eea75fab63799828d",
+        "oriented/train/0180.json": "d278b04b7d93d41658205a60a1637bfc23acf608a14416e933df47c5e5e6a397",
+        "oriented/train/0200.json": "4bde15c13020c0b801d839045f8cc2bcc25da8bacc64333650258580329fb686",
+        "oriented/train/0220.json": "14cfb4eeb200e629aa0abc5259e39b94e317c1a1d35a956d50f882f561b6de73",
+        "oriented/train/0240.json": "393ef3a15405877bc75e7f492b3de6ca7136bd450e2ccde062e67a0ae6414027",
+        "oriented/train/0260.json": "4d7f81c47c96cc05b7f02546d0b868efdf029b472e0013304af874008564921f",
+        "oriented/train/0280.json": "e4abc4a270b292e86efbab64b295b90799654ee79ccebfcf82cf4eadc2cc551a",
+        "oriented/train/0300.json": "9cea2a2ba5fa4f9805323914f60b2c08f2dabdc530c8ccdd51a95b759804f336",
+        "oriented/train/0320.json": "980c7d4cb1d17c3aecb4e332473f654cd33588040d7594d52b02e78b854c8eb5",
+        "oriented/train/0340.json": "f69975e89b0e581fb7b6285d956cb5f2e5bc1e31b458e14c6a53b344127efeb8",
+        "oriented/train/0360.json": "450a1f359a45701da53ffd008370a1a5b71b2c1939db9cb405a907d2d56f2296",
+        "oriented/train/0380.json": "d9e0cfa2d68153ec5639e63194b0802a1c9c5a27f07f8fbe9235a58def9d3a20",
+        "oriented/train/0400.json": "3ff14f53f9a58cd4b1df3014b0f4425337262dbf08f313973c36a9f26e4fcc4f",
+        "oriented/train/0420.json": "fa10bb091226fc9a2a39eca68c44d0ffe7936269533e5d6bae53075314cacb44",
+        "oriented/train/0440.json": "904f4dbd90cf98d72343c3953f882bed59e559f6d0613512747b0c94b3830e79",
+        "oriented/train/0460.json": "9a76344669b2334cce34dcfa359e30b265054ebeddcedb268a4c3fcd31891c28",
+        "oriented/train/0480.json": "70e83586229d946d5616a64c8dd35f47a9f2f31a138d87851738de2b8fc43ef1",
+        "oriented/train/0500.json": "50d87219a98e5a6ad6a3441cd3b75a10c4b633265c5efc6303c38497ce3bd634",
+        "oriented/train/0520.json": "10b0d5f907179fcf1a1d47ede2a0e106e405b077f953fbdd8af4cb6f4da5ceb9",
+        "oriented/train/0540.json": "be4ea3831d5ebe38504fca646683a32f6cc8771c74fb36279d74fef48cf6a056",
+        "oriented/train/0560.json": "29ad7493596c8d4e6e815945c91e5e0206ecb5f1d0d04d6d9e476d6c9edfc5bb",
+        "oriented/train/0580.json": "8db8051a013856f3b82dc0cb7b1364830d41811e162db6f0cd98a7f1aca06b63",
+        "oriented/train/0600.json": "755481015467674b7603789b7f092abaee2c75056da7f5a0979ca68982ec073e",
+        "oriented/train/0620.json": "41c6547c5e631afa22b15b11c1f2fc7066909363747e530bed5a889ccaef7de8",
+        "oriented/train/0640.json": "b580f62e43439f1fe3c971430fe6e9b0bb2c1b52f9d072ef01183e3edf7d3e7c",
+        "oriented/train/0660.json": "d8b901d0568389891617586e2efe11351ef1e34ae7048fbf600d04dabce9ce1a",
+        "oriented/train/0680.json": "b2ef3033a6a314df937a6fcc98f98e6a6e46d36d9f76e3eff0d7b5eef3976474",
+        "oriented/train/0700.json": "776ec4be15f760a6ef9e4e6fcf13854abdd6b2031b44d7c3fc2071c63bfad4b5",
+        "oriented/train/0720.json": "2831b7180d49fdeb9090b88f856daac3474a4038f2b44b7a1110c5aac42ee6a6",
+        "oriented/train/0740.json": "ba69fbc3b4ff1707e224a3fcd029fde64941df7fb6d1dbf0394cdc589ded274b",
+        "oriented/train/0760.json": "221e0ed3a20297d22053bdd559d1abf13a637fd0d27c12c21ad70e8926fe3f78",
+        "oriented/train/0780.json": "7ebc0397115cf225ee9694f3d5e190c5155773f0bf531cfc1066a39cae6b6c68",
+        "oriented/train/0800.json": "e8a6ba7a200829f245d8deb67c5bf9bb38d8bc18eb95307663d9f52f3fe23c4b",
+        "oriented/train/0820.json": "71fe5ef009d0f5ed5dfdf818d4c3778584bbb1779dc6a495c0c9bdabc8656066",
+        "oriented/train/0840.json": "b3fd1e79b70b2c8e1e5eab5d8390e35f4a2eb99f3a3aae002e7c95cb6ae86c6c",
+        "oriented/train/0860.json": "be5aa946dc78f4f3fe3f19238d4316f96fdc956a7fd179c38ee380d6f2e0487a",
+        "oriented/train/0880.json": "4f806c55aacacd71474fa6297afe7b81d48e6502cd2f4cdc286af0ca3934f1fb",
+        "oriented/train/0900.json": "9fa3cbe35abe62323b33f1153ccb2b6aa9ace26378fa1a452811660ea15a2551",
+        "oriented/train/0920.json": "4c776cc04262de24edb5f094c42c2e4af2ea91cfd743900afe40660c5270e2c7",
+        "oriented/train/0940.json": "3598057e140caf0f37e234fc2ad7b5c5639dde2c545462f755b17bac91e88d5e",
+        "oriented/held/0000.json": "4c73c080b5948e8806770e8c67d51c94d63209022c141815ef2a98f71a54482f",
+        "oriented/held/0020.json": "f0a9034709b25b748e8ac441fffc50075011de71acca76aceaff2144d444ca71"
+      }
+    },
+    "online-oriented": {
+      "stats": {
+        "train": {
+          "n": 960,
+          "before": 313,
+          "after": 354,
+          "both": 279,
+          "gained": 75,
+          "lost": 34
+        },
+        "no-causal": {
+          "n": 875,
+          "before": 307,
+          "after": 306,
+          "both": 274,
+          "gained": 32,
+          "lost": 33
+        },
+        "no-decisions": {
+          "n": 812,
+          "before": 259,
+          "after": 267,
+          "both": 241,
+          "gained": 26,
+          "lost": 18
+        },
+        "no-direct-actions": {
+          "n": 532,
+          "before": 52,
+          "after": 75,
+          "both": 40,
+          "gained": 35,
+          "lost": 12
+        },
+        "family-baffles": {
+          "n": 96,
+          "before": 10,
+          "after": 14,
+          "both": 9,
+          "gained": 5,
+          "lost": 1
+        },
+        "direct-actions": {
+          "n": 428,
+          "before": 261,
+          "after": 279,
+          "both": 239,
+          "gained": 40,
+          "lost": 22
+        },
+        "decisions": {
+          "n": 148,
+          "before": 54,
+          "after": 87,
+          "both": 38,
+          "gained": 49,
+          "lost": 16
+        },
+        "causal": {
+          "n": 85,
+          "before": 6,
+          "after": 48,
+          "both": 5,
+          "gained": 43,
+          "lost": 1
+        },
+        "family-caverns": {
+          "n": 96,
+          "before": 26,
+          "after": 25,
+          "both": 22,
+          "gained": 3,
+          "lost": 4
+        },
+        "family-chambers": {
+          "n": 96,
+          "before": 24,
+          "after": 23,
+          "both": 19,
+          "gained": 4,
+          "lost": 5
+        },
+        "family-estuaries": {
+          "n": 96,
+          "before": 70,
+          "after": 78,
+          "both": 67,
+          "gained": 11,
+          "lost": 3
+        },
+        "family-hubs": {
+          "n": 96,
+          "before": 54,
+          "after": 60,
+          "both": 48,
+          "gained": 12,
+          "lost": 6
+        },
+        "family-islands": {
+          "n": 96,
+          "before": 31,
+          "after": 38,
+          "both": 26,
+          "gained": 12,
+          "lost": 5
+        },
+        "family-mazes": {
+          "n": 96,
+          "before": 8,
+          "after": 11,
+          "both": 6,
+          "gained": 5,
+          "lost": 2
+        },
+        "family-rings": {
+          "n": 96,
+          "before": 32,
+          "after": 36,
+          "both": 32,
+          "gained": 4,
+          "lost": 0
+        },
+        "family-terraces": {
+          "n": 96,
+          "before": 49,
+          "after": 59,
+          "both": 46,
+          "gained": 13,
+          "lost": 3
+        },
+        "family-trees": {
+          "n": 96,
+          "before": 9,
+          "after": 10,
+          "both": 4,
+          "gained": 6,
+          "lost": 5
+        },
+        "held": {
+          "n": 40,
+          "before": 11,
+          "after": 16,
+          "both": 11,
+          "gained": 5,
+          "lost": 0
+        }
+      },
+      "files": {
+        "online-oriented/train/0000.json": "7900017f873542b0e94c24fda1be17498bc988ef155f4709dde39ea273d3ff62",
+        "online-oriented/train/0020.json": "adc8a68301aef44faddfcf07d45cc91232f6da6181ef20475683ce8f46441639",
+        "online-oriented/train/0040.json": "acc101a35044401e6915b54fc283fb5b7d1850cb7528884b12859f048fdd6957",
+        "online-oriented/train/0060.json": "0ce65608bbf2ceb48d57c586719b62146c17539ed17c67603513e84a005f0033",
+        "online-oriented/train/0080.json": "798209dbae356b5694207e3535d0cf14aca5edd53f03f9efa3327f3073eee157",
+        "online-oriented/train/0100.json": "7e2e2aad44150042b28dcb9babc7cf3948fa1f3a042eef565e699fedda3aa8aa",
+        "online-oriented/train/0120.json": "f9172aa41430b071b00c6241e85fa625603509293adf9f73032063166a7f9ddf",
+        "online-oriented/train/0140.json": "afdd01dd722ea90326a1c8e85b3631a6c73288d81773c85cf78347b7f903286e",
+        "online-oriented/train/0160.json": "d8b3f2197bd458721303bf8c74dfb558f4ccb964c61baea39db9924ad26642bd",
+        "online-oriented/train/0180.json": "8ca4062eb8db256b7286f53a8eb6fd555c4b0e44df2bd3a68dec7ac3c189c905",
+        "online-oriented/train/0200.json": "d45c7f13ce6cd81a6f546feebefadd81e9146c4ffa5ebe90e1392ed58174a14d",
+        "online-oriented/train/0220.json": "90b3171806c5ce370a064bad5e92dda3544499ce37b3676f8cd74b8fc644974c",
+        "online-oriented/train/0240.json": "52f2be39956974f2f0eaf1374239a59438889bcf02d366b471728409e84725e1",
+        "online-oriented/train/0260.json": "923d7521cd794cb1d23f4dbb52fffa9a29bb7ff65c952168b1492965ee5abc93",
+        "online-oriented/train/0280.json": "a1faca329a29948111e1a745ae78ab19bbbe1dbc1104f5222d16f019fee89387",
+        "online-oriented/train/0300.json": "d7a1e6a4093b345f267fdadd6742ba7100d159fd75cfd61b4b5812f9debb6b1d",
+        "online-oriented/train/0320.json": "ba98d5e7e2de20d5023a88254d082b5baadbdd6967e894227f84e9747a3a57cd",
+        "online-oriented/train/0340.json": "4bde257b1808af521aeed551455ac8a4371b10a64f03ba21e4074ad54f857f89",
+        "online-oriented/train/0360.json": "c54a1368e7f293565de6344516409d23611353496ee99ea8cb3839c3d7080f62",
+        "online-oriented/train/0380.json": "2b2acf1a902a15d3e23fb89c7cb34e220d54b44e40c54879f1fb6a8728ecdf04",
+        "online-oriented/train/0400.json": "ee4da4b8800cb8a44042720ca6c1aab0de8847915e16061b9341a457476f6767",
+        "online-oriented/train/0420.json": "621f7ea5763b887c9607994b47c4c5709c31f746df85239054e78b2a3a5de8a4",
+        "online-oriented/train/0440.json": "ec01f5fe1f3194620889035703d7f28c2c0685ab790adcde0acf8828a67f97d3",
+        "online-oriented/train/0460.json": "f268e0be8d9d80a31b1514b8ee27ac85a8b817aac9749f2928dae50cb7dd60f9",
+        "online-oriented/train/0480.json": "35da10695e54f8af9b5907159019dc085f1d82c9e160f0569b23570c957cbbb5",
+        "online-oriented/train/0500.json": "227a1689b72b627999f0c4d135db4480d73578a3f63a0ee9aa42710b0aeebc43",
+        "online-oriented/train/0520.json": "1cb52e45e3a67ce9a352253ce71d99c086edb5ce0adbd702f2e48a05206f1323",
+        "online-oriented/train/0540.json": "f8aa5f5add26acf375f9921cef0affe7f9094a8fc27db7f7cdb2579303c98006",
+        "online-oriented/train/0560.json": "1b67a4f15d8528f937a1ef70abbf45ff084e8d57fa4186f1586d042c7ba3ae30",
+        "online-oriented/train/0580.json": "361c713e0288750e0ea210843db6cb833f8cd70b30c9d4c6ecd775fe3cc61bbb",
+        "online-oriented/train/0600.json": "72eadce7b7e038dd5f24fae273248c77af7b73ab032ba5777ebee719b5b34557",
+        "online-oriented/train/0620.json": "c30b70a60e8eff796f663c4ea4727f6543360cae0d04bab5e1e452036c77b82b",
+        "online-oriented/train/0640.json": "1292655f5382051ee4d7e427939191bde3536e8b24dda63d8c3e535d430328f2",
+        "online-oriented/train/0660.json": "e9b12043d1af8e43b423007971f311b4bc3bace9a34f1f670d5f0834ec5dc031",
+        "online-oriented/train/0680.json": "bdc61f794d12db4c170080543963b6cc89a01ff1f63d11fab4b492f4a24feb84",
+        "online-oriented/train/0700.json": "ca14bf2c1c759f2a9a63b9b9a34339fbcadaf8e7f48779ee4388d8526108bde3",
+        "online-oriented/train/0720.json": "3ed490510e28d5ebd2fa125ea435db958bea5673d6ae0f1467260b081b1adb60",
+        "online-oriented/train/0740.json": "bc5ea40b0948be01c52bc22d111c694b43e054e80d21731dd122006aaf217abe",
+        "online-oriented/train/0760.json": "2ee61c0be0c7e9ee293711ae55953a94862a667a01f80643c7bbe2b143907af3",
+        "online-oriented/train/0780.json": "d00fff1d6f2e048fb85129d389755a4669fcf495b289936445405a471f42b1e0",
+        "online-oriented/train/0800.json": "90eee517c560ba074df970653a5b76202613139b07b2fb679469e19f4d97864c",
+        "online-oriented/train/0820.json": "3dcd7b70fb7a9112d4d08cf83e23ae98dc313b9de81b54893177d73ffd44f9a0",
+        "online-oriented/train/0840.json": "903c10da15c9780ed1ca8f8e266b97c9ce28462529e95de91b53061ad2c3b1d4",
+        "online-oriented/train/0860.json": "84aa64ce92319afae8b1d38ab17b9280692d561a29a808d0d3d482e0245e4aca",
+        "online-oriented/train/0880.json": "7cfab76e367eee931e945f5af85c9267b707c69481d883c8d1a3eddb006f0522",
+        "online-oriented/train/0900.json": "817cfa83e2d1aed2278826af79f34c33481baaf052ab128e45b5bb55b296163d",
+        "online-oriented/train/0920.json": "177d763378c027b7349c1006f36787eaca8b67ba3bcd72abb908faa99f97ab76",
+        "online-oriented/train/0940.json": "8153499a11a91c12fc8b0a9762990101778522840cc5ea3aa387d44d65b4f95a",
+        "online-oriented/held/0000.json": "06a76524fcd86cb4bcf6a130e637ee58cea8cbec7567884977d4aa87961bf144",
+        "online-oriented/held/0020.json": "d3526901aba1f6b4d3d99d7172e450374f71616dd26f7e7006d90b30bd080c63"
+      }
+    }
+  },
+  "evaluated": {
+    "native": {
+      "dev": 31,
+      "held40": 14,
+      "train960": 326
+    },
+    "retain": {
+      "dev": 35,
+      "held40": 13,
+      "train960": 311
+    },
+    "oriented": {
+      "dev": 31,
+      "held40": 16,
+      "train960": 376
+    },
+    "online-oriented": {
+      "dev": 34,
+      "held40": 16,
+      "train960": 354
+    }
+  }
+}

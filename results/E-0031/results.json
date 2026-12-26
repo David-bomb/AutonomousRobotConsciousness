@@ -1,0 +1,662 @@
+{
+  "runs": {
+    "PO00": {
+      "maps": 100,
+      "success": 63,
+      "terminal": {
+        "SUCCESS": 63,
+        "BROKEN": 13,
+        "EMPTY": 23,
+        "LIMIT": 1
+      },
+      "exact": 100,
+      "seconds": 56.826521299997694,
+      "temperature_end": 54
+    },
+    "PO01p": {
+      "worker_seconds": 20.393092300000717,
+      "maps": 10,
+      "states": 30,
+      "cuda": {
+        "device": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+        "reserved": 23068672,
+        "states": 30,
+        "maps": 10
+      },
+      "seconds": 27.486974499999633,
+      "temperature_end": 53
+    },
+    "PO01d": {
+      "worker_seconds": 169.6240484000009,
+      "maps": 150,
+      "states": 297,
+      "seconds": 169.77644399999917,
+      "temperature_end": 51
+    },
+    "PO02": {
+      "device": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+      "reserved": 23068672,
+      "states": 238,
+      "maps": 92,
+      "seconds": 4.676307099998667,
+      "temperature_end": 53
+    },
+    "PO03": {
+      "worker_seconds": 39.795523000000685,
+      "maps": 100,
+      "success": 59,
+      "terminal": {
+        "SUCCESS": 59,
+        "BROKEN": 15,
+        "EMPTY": 26
+      },
+      "seconds": 39.87113949999912,
+      "temperature_end": 49
+    },
+    "PO04": {
+      "worker_seconds": 45.00677910000013,
+      "maps": 100,
+      "success": 61,
+      "terminal": {
+        "SUCCESS": 61,
+        "BROKEN": 13,
+        "EMPTY": 26
+      },
+      "seconds": 45.083621500001755,
+      "temperature_end": 50
+    },
+    "PO05": {
+      "worker_seconds": 33.23942760000136,
+      "maps": 30,
+      "states": 59,
+      "seconds": 33.46267159999843,
+      "temperature_end": 49
+    }
+  },
+  "signal": {
+    "pilot": {
+      "maps_total": 10,
+      "maps_with_states": 10,
+      "one": {
+        "maps": 10,
+        "states": 30,
+        "equal_map": 0.1,
+        "per_state": 0.1,
+        "transitions": {
+          "0_to_0": {
+            "maps": 10,
+            "states": 30,
+            "equal_map": 0.4,
+            "per_state": 0.4666666666666667
+          },
+          "0_to_1": {
+            "maps": 10,
+            "states": 30,
+            "equal_map": 0.1,
+            "per_state": 0.1
+          },
+          "1_to_0": {
+            "maps": 10,
+            "states": 30,
+            "equal_map": 0.0,
+            "per_state": 0.0
+          },
+          "1_to_1": {
+            "maps": 10,
+            "states": 30,
+            "equal_map": 0.5,
+            "per_state": 0.43333333333333335
+          }
+        }
+      },
+      "eight": {
+        "maps": 10,
+        "states": 30,
+        "equal_map": 0.175,
+        "per_state": 0.16666666666666666,
+        "transitions": {
+          "0_to_0": {
+            "maps": 10,
+            "states": 30,
+            "equal_map": 0.325,
+            "per_state": 0.4
+          },
+          "0_to_1": {
+            "maps": 10,
+            "states": 30,
+            "equal_map": 0.175,
+            "per_state": 0.16666666666666666
+          },
+          "1_to_0": {
+            "maps": 10,
+            "states": 30,
+            "equal_map": 0.0,
+            "per_state": 0.0
+          },
+          "1_to_1": {
+            "maps": 10,
+            "states": 30,
+            "equal_map": 0.5,
+            "per_state": 0.43333333333333335
+          }
+        }
+      },
+      "one_to_eight": {
+        "0_to_0": 12,
+        "0_to_1": 2,
+        "1_to_0": 0,
+        "1_to_1": 16
+      }
+    },
+    "fit": {
+      "maps_total": 120,
+      "maps_with_states": 92,
+      "one": {
+        "maps": 92,
+        "states": 238,
+        "equal_map": 0.09873188405797102,
+        "per_state": 0.09663865546218488,
+        "transitions": {
+          "0_to_0": {
+            "maps": 92,
+            "states": 238,
+            "equal_map": 0.38043478260869557,
+            "per_state": 0.41596638655462187
+          },
+          "0_to_1": {
+            "maps": 92,
+            "states": 238,
+            "equal_map": 0.06521739130434781,
+            "per_state": 0.06302521008403361
+          },
+          "1_to_0": {
+            "maps": 92,
+            "states": 238,
+            "equal_map": 0.03351449275362319,
+            "per_state": 0.03361344537815126
+          },
+          "1_to_1": {
+            "maps": 92,
+            "states": 238,
+            "equal_map": 0.5208333333333334,
+            "per_state": 0.48739495798319327
+          }
+        }
+      },
+      "eight": {
+        "maps": 92,
+        "states": 238,
+        "equal_map": 0.14492753623188404,
+        "per_state": 0.15126050420168066,
+        "transitions": {
+          "0_to_0": {
+            "maps": 92,
+            "states": 238,
+            "equal_map": 0.35054347826086957,
+            "per_state": 0.3739495798319328
+          },
+          "0_to_1": {
+            "maps": 92,
+            "states": 238,
+            "equal_map": 0.09510869565217392,
+            "per_state": 0.10504201680672269
+          },
+          "1_to_0": {
+            "maps": 92,
+            "states": 238,
+            "equal_map": 0.049818840579710144,
+            "per_state": 0.046218487394957986
+          },
+          "1_to_1": {
+            "maps": 92,
+            "states": 238,
+            "equal_map": 0.5045289855072465,
+            "per_state": 0.47478991596638653
+          }
+        }
+      },
+      "one_to_eight": {
+        "0_to_0": 94,
+        "0_to_1": 13,
+        "1_to_0": 6,
+        "1_to_1": 125
+      }
+    },
+    "hold": {
+      "maps_total": 30,
+      "maps_with_states": 25,
+      "one": {
+        "maps": 25,
+        "states": 59,
+        "equal_map": 0.07666666666666666,
+        "per_state": 0.0847457627118644,
+        "transitions": {
+          "0_to_0": {
+            "maps": 25,
+            "states": 59,
+            "equal_map": 0.27,
+            "per_state": 0.2542372881355932
+          },
+          "0_to_1": {
+            "maps": 25,
+            "states": 59,
+            "equal_map": 0.01,
+            "per_state": 0.01694915254237288
+          },
+          "1_to_0": {
+            "maps": 25,
+            "states": 59,
+            "equal_map": 0.06666666666666667,
+            "per_state": 0.06779661016949153
+          },
+          "1_to_1": {
+            "maps": 25,
+            "states": 59,
+            "equal_map": 0.6533333333333334,
+            "per_state": 0.6610169491525424
+          }
+        }
+      },
+      "eight": {
+        "maps": 25,
+        "states": 59,
+        "equal_map": 0.09,
+        "per_state": 0.11864406779661017,
+        "transitions": {
+          "0_to_0": {
+            "maps": 25,
+            "states": 59,
+            "equal_map": 0.25,
+            "per_state": 0.22033898305084745
+          },
+          "0_to_1": {
+            "maps": 25,
+            "states": 59,
+            "equal_map": 0.03,
+            "per_state": 0.05084745762711865
+          },
+          "1_to_0": {
+            "maps": 25,
+            "states": 59,
+            "equal_map": 0.05999999999999999,
+            "per_state": 0.06779661016949153
+          },
+          "1_to_1": {
+            "maps": 25,
+            "states": 59,
+            "equal_map": 0.66,
+            "per_state": 0.6610169491525424
+          }
+        }
+      },
+      "one_to_eight": {
+        "0_to_0": 16,
+        "0_to_1": 3,
+        "1_to_0": 1,
+        "1_to_1": 39
+      }
+    }
+  },
+  "held_quality": {
+    "zero_effect_mse_descriptive": {
+      "maps": 25,
+      "states": 59,
+      "equal_map": 0.08884154583333333,
+      "per_state": 0.11669406779661015
+    },
+    "different_decisions": {
+      "maps": 25,
+      "states": 59,
+      "equal_map": 0.35,
+      "per_state": 0.3220338983050847
+    },
+    "single": {
+      "mse": {
+        "maps": 25,
+        "states": 59,
+        "equal_map": 0.20897165181068617,
+        "per_state": 0.21609931826205817
+      },
+      "positive_fraction": {
+        "maps": 25,
+        "states": 59,
+        "equal_map": 0.44,
+        "per_state": 0.3898305084745763
+      },
+      "selected_gain": {
+        "maps": 17,
+        "states": 23,
+        "equal_map": -0.05891176470588236,
+        "per_state": -0.04491304347826088
+      }
+    },
+    "ensemble": {
+      "mse": {
+        "maps": 25,
+        "states": 59,
+        "equal_map": 0.1651151697090922,
+        "per_state": 0.17946791746466587
+      },
+      "positive_fraction": {
+        "maps": 25,
+        "states": 59,
+        "equal_map": 0.65,
+        "per_state": 0.6101694915254238
+      },
+      "selected_gain": {
+        "maps": 21,
+        "states": 36,
+        "equal_map": -0.04578769841269842,
+        "per_state": -0.029027777777777777
+      }
+    }
+  },
+  "execution": {
+    "committed_all": {
+      "maps": 25,
+      "states": 59,
+      "equal_map": -0.030956666666666664,
+      "per_state": -0.017711864406779663
+    },
+    "committed_recommended_C": {
+      "maps": 21,
+      "states": 36,
+      "equal_map": -0.04578769841269842,
+      "per_state": -0.029027777777777777
+    },
+    "limited_all": {
+      "maps": 25,
+      "states": 59,
+      "equal_map": -0.06227666666666666,
+      "per_state": -0.052635593220338985
+    },
+    "limited_recommended_C": {
+      "maps": 21,
+      "states": 36,
+      "equal_map": -0.06958531746031747,
+      "per_state": -0.05677777777777777
+    },
+    "full_all": {
+      "maps": 25,
+      "states": 59,
+      "equal_map": 0.027966666666666667,
+      "per_state": 0.04929661016949153
+    },
+    "full_recommended_C": {
+      "maps": 21,
+      "states": 36,
+      "equal_map": 0.04936706349206349,
+      "per_state": 0.0540138888888889
+    },
+    "diverged_by_8": {
+      "maps": 25,
+      "states": 59,
+      "equal_map": 0.2833333333333333,
+      "per_state": 0.3389830508474576
+    },
+    "diverged_by_8_selected_C": {
+      "maps": 21,
+      "states": 36,
+      "equal_map": 0.23809523809523808,
+      "per_state": 0.25
+    }
+  },
+  "dev": {
+    "PO00": {
+      "success": 63,
+      "terminal": {
+        "SUCCESS": 63,
+        "BROKEN": 13,
+        "EMPTY": 23,
+        "LIMIT": 1
+      },
+      "families": {
+        "baffles": 6,
+        "caverns": 10,
+        "chambers": 6,
+        "estuaries": 8,
+        "hubs": 7,
+        "islands": 6,
+        "mazes": 4,
+        "rings": 6,
+        "terraces": 6,
+        "trees": 4
+      },
+      "different_proposals": 1972,
+      "changes": 0,
+      "changed_maps": 0
+    },
+    "PO03": {
+      "success": 59,
+      "terminal": {
+        "SUCCESS": 59,
+        "BROKEN": 15,
+        "EMPTY": 26
+      },
+      "families": {
+        "baffles": 3,
+        "caverns": 9,
+        "chambers": 6,
+        "estuaries": 7,
+        "hubs": 7,
+        "islands": 7,
+        "mazes": 3,
+        "rings": 6,
+        "terraces": 6,
+        "trees": 5
+      },
+      "different_proposals": 941,
+      "changes": 608,
+      "changed_maps": 71
+    },
+    "PO04": {
+      "success": 61,
+      "terminal": {
+        "SUCCESS": 61,
+        "BROKEN": 13,
+        "EMPTY": 26
+      },
+      "families": {
+        "baffles": 5,
+        "caverns": 8,
+        "chambers": 6,
+        "estuaries": 7,
+        "hubs": 7,
+        "islands": 7,
+        "mazes": 3,
+        "rings": 6,
+        "terraces": 6,
+        "trees": 6
+      },
+      "different_proposals": 992,
+      "changes": 522,
+      "changed_maps": 60
+    }
+  },
+  "pairs": {
+    "PO00_PO03": {
+      "gained": [
+        "e18-dev-trees-007",
+        "e18-dev-islands-006",
+        "e18-dev-chambers-007",
+        "e18-dev-trees-010"
+      ],
+      "lost": [
+        "e18-dev-estuaries-002",
+        "e18-dev-baffles-010",
+        "e18-dev-baffles-008",
+        "e18-dev-chambers-002",
+        "e18-dev-mazes-001",
+        "e18-dev-caverns-001",
+        "e18-dev-trees-005",
+        "e18-dev-baffles-002"
+      ],
+      "identical": 29,
+      "first_difference": {
+        "e18-dev-trees-007": {
+          "turn": 9,
+          "old": "3",
+          "new": "0"
+        },
+        "e18-dev-islands-006": {
+          "turn": 1,
+          "old": "1",
+          "new": "3"
+        },
+        "e18-dev-chambers-007": {
+          "turn": 3,
+          "old": "4",
+          "new": "0"
+        },
+        "e18-dev-trees-010": {
+          "turn": 100,
+          "old": "3",
+          "new": "2"
+        },
+        "e18-dev-estuaries-002": {
+          "turn": 13,
+          "old": "2",
+          "new": "4"
+        },
+        "e18-dev-baffles-010": {
+          "turn": 1,
+          "old": "6",
+          "new": "0"
+        },
+        "e18-dev-baffles-008": {
+          "turn": 5,
+          "old": "7",
+          "new": "3"
+        },
+        "e18-dev-chambers-002": {
+          "turn": 12,
+          "old": "0",
+          "new": "3"
+        },
+        "e18-dev-mazes-001": {
+          "turn": 10,
+          "old": "0",
+          "new": "3"
+        },
+        "e18-dev-caverns-001": {
+          "turn": 1,
+          "old": "5",
+          "new": "6"
+        },
+        "e18-dev-trees-005": {
+          "turn": 1,
+          "old": "1",
+          "new": "3"
+        },
+        "e18-dev-baffles-002": {
+          "turn": 1,
+          "old": "2",
+          "new": "6"
+        }
+      }
+    },
+    "PO00_PO04": {
+      "gained": [
+        "e18-dev-trees-007",
+        "e18-dev-islands-006",
+        "e18-dev-chambers-007",
+        "e18-dev-trees-010"
+      ],
+      "lost": [
+        "e18-dev-caverns-006",
+        "e18-dev-estuaries-002",
+        "e18-dev-baffles-010",
+        "e18-dev-chambers-002",
+        "e18-dev-mazes-001",
+        "e18-dev-caverns-001"
+      ],
+      "identical": 40,
+      "first_difference": {
+        "e18-dev-trees-007": {
+          "turn": 77,
+          "old": "1",
+          "new": "2"
+        },
+        "e18-dev-islands-006": {
+          "turn": 1,
+          "old": "1",
+          "new": "3"
+        },
+        "e18-dev-chambers-007": {
+          "turn": 16,
+          "old": "6",
+          "new": "2"
+        },
+        "e18-dev-trees-010": {
+          "turn": 112,
+          "old": "2",
+          "new": "0"
+        },
+        "e18-dev-caverns-006": {
+          "turn": 15,
+          "old": "2",
+          "new": "7"
+        },
+        "e18-dev-estuaries-002": {
+          "turn": 11,
+          "old": "6",
+          "new": "5"
+        },
+        "e18-dev-baffles-010": {
+          "turn": 12,
+          "old": "3",
+          "new": "1"
+        },
+        "e18-dev-chambers-002": {
+          "turn": 12,
+          "old": "0",
+          "new": "3"
+        },
+        "e18-dev-mazes-001": {
+          "turn": 10,
+          "old": "0",
+          "new": "3"
+        },
+        "e18-dev-caverns-001": {
+          "turn": 1,
+          "old": "5",
+          "new": "6"
+        }
+      }
+    },
+    "PO04_PO03": {
+      "gained": [
+        "e18-dev-caverns-006"
+      ],
+      "lost": [
+        "e18-dev-baffles-008",
+        "e18-dev-trees-005",
+        "e18-dev-baffles-002"
+      ],
+      "identical": 57,
+      "first_difference": {
+        "e18-dev-caverns-006": {
+          "turn": 13,
+          "old": "5",
+          "new": "2"
+        },
+        "e18-dev-baffles-008": {
+          "turn": 1,
+          "old": "2",
+          "new": "6"
+        },
+        "e18-dev-trees-005": {
+          "turn": 23,
+          "old": "1",
+          "new": "3"
+        },
+        "e18-dev-baffles-002": {
+          "turn": 2,
+          "old": "5",
+          "new": "6"
+        }
+      }
+    }
+  },
+  "weights": "9fecdb9f54d15078334ef73b420545a089b25c5ce482baa3384c62cf2281f8e3"
+}

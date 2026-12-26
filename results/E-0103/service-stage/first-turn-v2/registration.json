@@ -1,0 +1,56 @@
+{
+  "files": {
+    "service_stage.py": "12f37161efa62be525a02f5602d116f098c5f4d4329e05cd9d9aa03ce2253d5f",
+    "service_stage_data.py": "a13c91e81005f88d1f06edefee1c79c0cc6b616c5af467b66acdacdcbb72adfa",
+    "service_stage_schedule.py": "f85a06fe6081d09d43eda312c97d06b4c92a10c9c633b191e88104aef2fc795a",
+    "service_stage_metrics.py": "38c59d274e4c063b3f89b25d02b83221419bdb7545130841990f61579dc4428b",
+    "service_stage_check.py": "ecbee2be248564f8888565d403cdbe5464197731162f95c61335c89c4a262928",
+    "night.py": "4a15394282be89c56ca8a370cc0111c06005c101b61770f97458e03fdc39b42d",
+    "objectives.py": "9f301d3b0bbbab39e4590b72fcba98e2ff9deb32de40895f1b067372716513a0",
+    "measure.py": "a6f58122fe17837e1bd42b7449eeff58e87937b379df705a08434e4d1692f285",
+    "pooled_groups.py": "3eb07197acec3259c8544132efd714e4779f1973cef73076aa10eb41c20a3392",
+    "retry_course.py": "c5c1058ca09d65195d573177b8c29d1dda6abe6a3c97a3c3dd2ebd64ebc032a5",
+    "family_report.py": "db7254ccb72aaea426992ea95d2cd778576ed2e7d83abb843e274447f9b8e71e",
+    "service-stage/design.json": "e9782f2d2f2bf529b869274425c014b19a6bf36b28ad86166584396eeeb82ec9",
+    "service-stage/data.json": "21b3c10a29d4e932ba99c86219c83a8c5ce16bb3aa5cfb68d9c02a2b28be6871",
+    "service-stage/probes.json": "0c92b416ef4a5f978f26b4b71881c0155f85bf946806446fb213ae163b902e91",
+    "train-pools.json": "9f5327a40d440c5feaab6ed8c02cb877101fffe9d84d195e2bdbcbaa8b167db5",
+    "service-bridge/train.json": "e2562532c70e80fb4dc3c8e0939fffc432fcda0efd1d5b2f4d20d6eaf7de33fb",
+    "family-frontier/train.json": "de3662ad388af196c493e6ebf2e8d51c5e0527d5ee32081e6e5ae178ef6b73e5",
+    "greedy-retry/candidates.json": "6bc373ce62a447edba1e242af975b56bbb0c536f4472548cf421b759229cc7ea",
+    "greedy-retry/decisions/uniform-diagnostic.json": "65f433708c17829de012ba6969bd81d618cd9ef1c4ccf897de3bd43c9347d9c4",
+    "service-positive-preparation/training-registration.json": "d82b4b08b6649b242534660ff27465944562251e11e83306ce13cf896787b395"
+  },
+  "donors": {
+    "side39": "3cd2f707d9e2cc31b965d483bdf2a35c4bff8f82375db105cea161d4f9524e43",
+    "recovery39": "bb49f33944df9b69fb5171f3bf811bcf3e20fe35dddb9a8052234a49c1c01969",
+    "long39": "c3d465d875bf4a659ee6f0d3c735f7c16d7af74e58625520c00ff105565336f3",
+    "route39": "8488f01a64f60bd6171877dc854b21c6f5a94ed582ced0481805870df7632a6b",
+    "two39": "92d0944cb875c80ac3a9030e884c578a7091b6af7ed35ff5d47605fd11d60fdf",
+    "achieved34": "ef553989adad6bc49eab7bdd51a97afaa8a98441559c5373a734d5df33ffac3a"
+  },
+  "device": "cuda",
+  "temperature": 0.25,
+  "epochs": 2,
+  "lr": 2.5e-05,
+  "fresh_adam": true,
+  "reward": "log-linear-exp",
+  "stages": {
+    "4": [
+      20,
+      40,
+      80,
+      160
+    ],
+    "5": [
+      20,
+      40,
+      80,
+      180
+    ]
+  },
+  "max_additional_blocks": 6,
+  "screen": "Fixed comparison at 4096 and 16384 physical commands. First maximum at 16384 by passed service gates, minimum group, total service credits, retained skills 1-3, dev and fewer dev bumps. Keep ordinary control even if better.",
+  "transfer": "Repeat the selected service arm and ordinary in each registered pair, including two future nominees. New Adam. Same seed and data within a pair. Always verify and stop on dev >=50.",
+  "lessons": "Stage 4 then 5. Advance at >=17/20 and >=4/5 per group with stage 4 retained. After both pass return to ordinary. On failure expand arm alone adds the next nested prefix after within-block retries. After screen, diagnostic extensions of expand and staged from the same donor at equal cumulative budgets. Keep these out of screening. Stop at exhausted bank or when gates pass. No held-out task or command is supplied to the sampler."
+}

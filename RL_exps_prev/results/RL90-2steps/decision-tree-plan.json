@@ -1,0 +1,6 @@
+{
+ "hypothesis":"Two candidate directions can be equally likely to approach a service on the next step yet differ in the number of uncertain forks before reaching it. Estimate the chance of completing the next seven downhill steps with a limited number of failed probes.",
+ "training":"Use first 6000 geometries from the spatial training bank. Cache observed path prefixes and real 3x3 windows along shortest routes to service cells and additional sampled targets. Key by measured distance, target displacement and lattice parity. At deployment retain only training routes compatible with the current public view; the active maze is not available. Partition hypothetical future observations by the window before choosing a common action. A failed probe is conservatively priced as two moves. The resulting value is an approximate empirical decision problem, not a guarantee for an actual maze.",
+ "selection":"Wave9 is the parent. Fit80, pick100, then two fresh balanced hundreds with 291130110 and 291130111. Promote only after four net additional wins and no losing hundred, followed by an independent fresh central gate. Check the decision-tree value against explicit enumeration on small artificial posteriors.",
+ "seeds":[291130110,291130111]
+}

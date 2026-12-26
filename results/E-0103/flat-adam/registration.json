@@ -1,0 +1,48 @@
+{
+  "driver": "56d97ba12f4fd5e2d40cb43574438caeb3d06c70f5df38f0d574eb4b5a88538a",
+  "implementation": "9f301d3b0bbbab39e4590b72fcba98e2ff9deb32de40895f1b067372716513a0",
+  "observed": "bc45c166b7fc12f5ac2b39f35334b02b8a447f4eefbc7f60e9f1ae6eaabb8d52",
+  "controls": "534b4ce85ad7066f99ea3b485244288afde98158755a58f64bdc3a60e6973821",
+  "cells": [
+    [
+      16,
+      "dcpo"
+    ],
+    [
+      16,
+      "grpo"
+    ],
+    [
+      16,
+      "gspo"
+    ],
+    [
+      16,
+      "sapo"
+    ],
+    [
+      32,
+      "dcpo"
+    ],
+    [
+      32,
+      "grpo"
+    ],
+    [
+      32,
+      "gspo"
+    ],
+    [
+      32,
+      "sapo"
+    ]
+  ],
+  "gpu": "cuda",
+  "seed": 95002,
+  "weights": "ef553989adad6bc49eab7bdd51a97afaa8a98441559c5373a734d5df33ffac3a",
+  "short": 65536,
+  "long": 131072,
+  "batch": 48,
+  "lr": 2.5e-05,
+  "design": "After family34 controls, re-use exactly its directed native task distribution, one starting map per group, temperature, two epochs and original GRPO, SAPO, GSPO or DCPO loss/gradient at G16/G32. Change only what Adam does when the complete currently backpropagated gradient is exactly zero in all parameters: skip optimizer.step, the moment/step updates and the actual-update counter. Still compute the full original loss/backpropagation, preserve all random permutations and count every native physical training command. On a nonzero gradient apply the original clipping and Adam step including every LLDS/SAPO/DCPO term of the registered implementation. At 65536 compare all eight eligible warm cells to the original same loss/G/seed. Continue best delta at each G and its control to 131072. Run best short cell against default from scratch to 65536. For any warm cell above 34 and ahead of its same-budget control repeat the best such comparison with seed+1 through peak budget. Report actual and skipped updates, actual groups/commands, stage and full ordinary native dev."
+}

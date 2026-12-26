@@ -1,0 +1,40 @@
+{
+  "driver": "423b47848b7aa590862ef081d41abde6510290bb878a4b91bd06384e78e14fe6",
+  "bank": "0a7beb2c1de5cb13db5c52bec345f271454a24781b20bfa86bee38640f405199",
+  "source": "3cd2f707d9e2cc31b965d483bdf2a35c4bff8f82375db105cea161d4f9524e43",
+  "train": "de3662ad388af196c493e6ebf2e8d51c5e0527d5ee32081e6e5ae178ef6b73e5",
+  "anchors": "2290fe85c9740fc3f82b3bfc7ef974f88c084fd9770cd6764b5731002ed8a9a8",
+  "ordinary": "62fd9969681f4d47654ae2427bab5d9f71fd4153d13792d2fc5a0cd7455897f0",
+  "software": {
+    "paired_policy_student.py": "3530ae6faf33769eb754c83bfdfc9a9c78e3c8406352221633125ad675e75f94",
+    "consensus_student.py": "145de6ad887ad8098fed4f08198a07efb1c72ac5e8ee83c15c921d09b85d1b47",
+    "elite_budget_checkpoint.py": "f9bd2560abcf63d17d6a8c453646dd66320e504d40595857fe4f7bf03e97d04d",
+    "own_grpo_transfer.py": "e73c433f1ae68e3efc3c243cbf8b4912abd7857fe59b39acd59a14b183b0e886",
+    "night.py": "4f1a69ad5e970b066dfa5faf2acf1b99873b1bd8686c8d7b178cff235b29db84",
+    "objectives.py": "9f301d3b0bbbab39e4590b72fcba98e2ff9deb32de40895f1b067372716513a0",
+    "pooled_groups.py": "3eb07197acec3259c8544132efd714e4779f1973cef73076aa10eb41c20a3392",
+    "midway_examples.py": "ede7ef2775a294f1e3ffc261e0f65b9d0a4e2d340ec0d41b7782b53b20d0337c"
+  },
+  "device": "cuda",
+  "seed": 95002,
+  "steps": [
+    16,
+    128,
+    512,
+    2048
+  ],
+  "online": [
+    1024,
+    4096,
+    16384
+  ],
+  "arms": [
+    "ongoing",
+    "restart",
+    "four"
+  ],
+  "T": 0.25,
+  "lr": 0.0001,
+  "batch": 96,
+  "design": "Same online39 initialization, same fresh Adam, same 48 successful native actions + 24 occupancy anchors as side-passage student. Sample 12 short and 12 long physically verified pairs, family then parent then orientation. Ongoing sees action from original view at cut. Restart sees same action from fresh A at cut. Four sees uniformly one of first four actions from fresh A. Same observed minimum of the two returns as paired sample weight. Same weighted cross entropy. Nominate per arm by native40/d32/d16/earlier and one overall by dev/stage/earlier. Transfer each distinct pick through standard G4 x16 GRPO lr .000025. Repeat overall leader above 39 and ongoing comparator to its best budget with online seed+1. Stop at verified online dev50."
+}

@@ -35,7 +35,7 @@ def mission_fields(memory,goal):
     return sites,samples
 
 
-def trip_length(origin,stocks,sites,fields,floors,initial_legs=None):
+def trip_length(origin,stocks,sites,fields,floors,initial_legs=None, *, period=1):
     queue=[(0,origin,*stocks)]
     seen={}
     best=inf
@@ -43,7 +43,7 @@ def trip_length(origin,stocks,sites,fields,floors,initial_legs=None):
         used,p,f,h=heappop(queue)
         if used>=best:
             break
-        previously_seen=seen.setdefault(p,[])
+        previously_seen=seen.setdefault((p, h % period),[])
         if any(a>=f and b>=h for a,b in previously_seen):
             continue
         previously_seen.append((f,h))
@@ -54,7 +54,7 @@ def trip_length(origin,stocks,sites,fields,floors,initial_legs=None):
             if p==q or leg>min(f,h) or used+leg>=best:
                 continue
             leg=int(leg)
-            after=_arrive(kind,leg,f,h)
+            after=_arrive(kind,leg,f,h,period)
             if after is not None:
                 if kind=="B":
                     best=used+leg

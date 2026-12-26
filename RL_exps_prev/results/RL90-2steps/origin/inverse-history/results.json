@@ -1,0 +1,275 @@
+{
+  "candidate": "rank-mid",
+  "freeze": "ebddbd60847d7726c7856e8545e79fb2bb78e12c8445eb2d2dc8f35a2f2fb28f",
+  "decision": "Парное правило переноса выполнено. Кандидат предложен директору для отдельной проверки.",
+  "outcomes": {
+    "cal-candidates": {
+      "parent": {
+        "n": 100,
+        "success": 85,
+        "rescued": 0,
+        "lost": 0,
+        "edited": 0,
+        "changes": 0
+      },
+      "none-mid": {
+        "n": 100,
+        "success": 86,
+        "rescued": 1,
+        "lost": 0,
+        "edited": 2,
+        "changes": 3
+      },
+      "none-opt": {
+        "n": 100,
+        "success": 88,
+        "rescued": 3,
+        "lost": 0,
+        "edited": 12,
+        "changes": 18
+      },
+      "old-mid": {
+        "n": 100,
+        "success": 86,
+        "rescued": 1,
+        "lost": 0,
+        "edited": 2,
+        "changes": 3
+      },
+      "old-opt": {
+        "n": 100,
+        "success": 87,
+        "rescued": 2,
+        "lost": 0,
+        "edited": 11,
+        "changes": 17
+      },
+      "true-mid": {
+        "n": 100,
+        "success": 87,
+        "rescued": 2,
+        "lost": 0,
+        "edited": 4,
+        "changes": 5
+      },
+      "true-open": {
+        "n": 100,
+        "success": 87,
+        "rescued": 3,
+        "lost": 1,
+        "edited": 10,
+        "changes": 19
+      },
+      "inv-mid": {
+        "n": 100,
+        "success": 85,
+        "rescued": 0,
+        "lost": 0,
+        "edited": 2,
+        "changes": 3
+      },
+      "inv-open": {
+        "n": 100,
+        "success": 86,
+        "rescued": 2,
+        "lost": 1,
+        "edited": 11,
+        "changes": 19
+      },
+      "rank-mid": {
+        "n": 100,
+        "success": 87,
+        "rescued": 2,
+        "lost": 0,
+        "edited": 4,
+        "changes": 5
+      },
+      "rank-opt": {
+        "n": 100,
+        "success": 87,
+        "rescued": 3,
+        "lost": 1,
+        "edited": 14,
+        "changes": 20
+      }
+    },
+    "held-first": {
+      "rank-mid": {
+        "n": 100,
+        "success": 86,
+        "rescued": 1,
+        "lost": 0,
+        "edited": 4,
+        "changes": 4
+      },
+      "parent": {
+        "n": 100,
+        "success": 85,
+        "rescued": 0,
+        "lost": 0,
+        "edited": 0,
+        "changes": 0
+      }
+    },
+    "held-second": {
+      "rank-mid": {
+        "n": 100,
+        "success": 90,
+        "rescued": 1,
+        "lost": 0,
+        "edited": 4,
+        "changes": 4
+      },
+      "parent": {
+        "n": 100,
+        "success": 89,
+        "rescued": 0,
+        "lost": 0,
+        "edited": 0,
+        "changes": 0
+      }
+    }
+  },
+  "cal_reconstruction": {
+    "n": 1259,
+    "origin_covered": 1259,
+    "joint_covered": 1259,
+    "old_exact": 796,
+    "inv_exact": 812,
+    "old_t_exact": 620,
+    "inv_t_exact": 833,
+    "old_xy_err": 539,
+    "inv_xy_err": 510,
+    "old_t_abs": 1375,
+    "inv_t_abs": 471,
+    "exact_search": 1259,
+    "inv_weighted_t_abs": 1623.0824038815583,
+    "possibilities": 114394,
+    "centers": 9792,
+    "tight_lower": 1248,
+    "maps": 100
+  },
+  "fit_reconstruction": {
+    "n": 6339,
+    "origin_covered": 6339,
+    "joint_covered": 6339,
+    "old_exact": 5220,
+    "inv_exact": 5244,
+    "old_t_exact": 3811,
+    "inv_t_exact": 4966,
+    "old_xy_err": 1247,
+    "inv_xy_err": 1224,
+    "old_t_abs": 8487,
+    "inv_t_abs": 3048,
+    "exact_search": 6324,
+    "inv_weighted_t_abs": 10152.676579551018,
+    "possibilities": 596457,
+    "centers": 48753,
+    "tight_lower": 6032,
+    "maps": 500
+  },
+  "cal_rank": {
+    "n": 1259,
+    "origin_exact": 874,
+    "t_exact": 912,
+    "xy_abs": 429,
+    "t_abs": 389
+  },
+  "ambiguity": {
+    "snapshots": 285,
+    "with_verified_alternative": 132,
+    "different_time": 118,
+    "different_parity": 114,
+    "different_small_kind": 0
+  },
+  "parity": {
+    "steps": 1259,
+    "viable_action_set_changes": 7,
+    "optimal_action_set_changes": 3,
+    "parent_action_viability_changes": 3,
+    "state_viability_changes": 3
+  },
+  "bank_audit": {
+    "previous_training_geometries": 14400,
+    "first": {
+      "hash": "e8f59c05f52654abe362429591b6ced1bb50b176a8c57dbd3efa336f0f7e2ca9",
+      "count": 100,
+      "prior_overlap": 0
+    },
+    "second": {
+      "hash": "43585d54be835defc88b944913e9b77e887e2c357e113479479a746c8943d6f1",
+      "count": 100,
+      "prior_overlap": 0
+    }
+  },
+  "held_reconstruction": {
+    "first": {
+      "states": 1178,
+      "joint_covered": 1178,
+      "old_A": 913,
+      "rank_A": 913,
+      "old_t": 680,
+      "rank_t": 904,
+      "old_time_error": 1187,
+      "rank_time_error": 340,
+      "known_A_min_t": 1165,
+      "small_resource_type_guaranteed": 1174
+    },
+    "second": {
+      "states": 1254,
+      "joint_covered": 1254,
+      "old_A": 880,
+      "rank_A": 846,
+      "old_t": 689,
+      "rank_t": 829,
+      "old_time_error": 1455,
+      "rank_time_error": 532,
+      "known_A_min_t": 1214,
+      "small_resource_type_guaranteed": 1236
+    }
+  },
+  "physical_branches": {
+    "critical": {
+      "n": 14,
+      "plus": 5,
+      "minus": 0,
+      "stable_success": 0,
+      "stable_failure": 9
+    },
+    "true-origin": {
+      "n": 14,
+      "plus": 0,
+      "minus": 0,
+      "stable_success": 14,
+      "stable_failure": 0
+    },
+    "inferred-origin": {
+      "n": 14,
+      "plus": 0,
+      "minus": 0,
+      "stable_success": 12,
+      "stable_failure": 2
+    },
+    "other": {
+      "n": 14,
+      "plus": 0,
+      "minus": 0,
+      "stable_success": 11,
+      "stable_failure": 3
+    }
+  },
+  "branch_audit": {
+    "maps": 56,
+    "actions": 59054,
+    "runs": 112
+  },
+  "frozen_policy_identical_histories": 20,
+  "phase_sensitive_witnesses": 6,
+  "exact_paired_two_sided_p": 0.5,
+  "predecessor_comparison": {
+    "n": 1259,
+    "disagreements": 0
+  },
+  "central_seal": "23129773e4fb8199560ccae96c3cb19bbc49c010ee22cc012244e9c0b7d9052a",
+  "smoke": "19e84847a25783ce0a32eaff9c2749c7fd194dd246f103011b8ee3879999b4fb"
+}

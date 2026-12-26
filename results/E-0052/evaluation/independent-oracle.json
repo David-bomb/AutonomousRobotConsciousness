@@ -1,0 +1,143 @@
+{
+  "scope": "constructed grids only",
+  "small": [
+    {
+      "grid": [
+        "AB"
+      ],
+      "limit": 3,
+      "root_states": 48,
+      "exact_options": 384,
+      "mixed_live_dead": 27,
+      "expanded_full_states": 69,
+      "terminal_edges": {
+        "EMPTY": 98,
+        "SUCCESS": 69,
+        "RUNNING": 189,
+        "BROKEN": 35,
+        "LIMIT": 161
+      }
+    },
+    {
+      "grid": [
+        "A.B"
+      ],
+      "limit": 5,
+      "root_states": 160,
+      "exact_options": 1280,
+      "mixed_live_dead": 86,
+      "expanded_full_states": 274,
+      "terminal_edges": {
+        "EMPTY": 405,
+        "RUNNING": 1065,
+        "SUCCESS": 137,
+        "BROKEN": 180,
+        "LIMIT": 405
+      }
+    },
+    {
+      "grid": [
+        "AFRB"
+      ],
+      "limit": 6,
+      "root_states": 288,
+      "exact_options": 2304,
+      "mixed_live_dead": 125,
+      "expanded_full_states": 579,
+      "terminal_edges": {
+        "EMPTY": 693,
+        "RUNNING": 2552,
+        "BROKEN": 424,
+        "SUCCESS": 193,
+        "LIMIT": 770
+      }
+    },
+    {
+      "grid": [
+        "A#.",
+        ".RB"
+      ],
+      "limit": 6,
+      "root_states": 384,
+      "exact_options": 3072,
+      "mixed_live_dead": 162,
+      "expanded_full_states": 732,
+      "terminal_edges": {
+        "EMPTY": 990,
+        "RUNNING": 3084,
+        "BROKEN": 551,
+        "LIMIT": 863,
+        "SUCCESS": 368
+      }
+    },
+    {
+      "grid": [
+        "A#R",
+        "..F",
+        "#.B"
+      ],
+      "limit": 7,
+      "root_states": 672,
+      "exact_options": 5376,
+      "mixed_live_dead": 281,
+      "expanded_full_states": 1411,
+      "terminal_edges": {
+        "EMPTY": 1680,
+        "RUNNING": 6195,
+        "BROKEN": 845,
+        "LIMIT": 1846,
+        "SUCCESS": 722
+      }
+    },
+    {
+      "grid": [
+        "A#B",
+        "###",
+        "F.R"
+      ],
+      "limit": 5,
+      "root_states": 320,
+      "exact_options": 2560,
+      "mixed_live_dead": 0,
+      "expanded_full_states": 583,
+      "terminal_edges": {
+        "EMPTY": 837,
+        "RUNNING": 2422,
+        "BROKEN": 374,
+        "LIMIT": 1031
+      }
+    }
+  ],
+  "all_small_roots": 1872,
+  "all_small_options": 14976,
+  "differences": [],
+  "corridor": {
+    "options": [
+      202,
+      -1,
+      202,
+      202,
+      202,
+      202,
+      202,
+      202
+    ],
+    "status": "SUCCESS",
+    "steps": 202,
+    "final_health": 0,
+    "refuels": 2,
+    "repairs": 1
+  },
+  "pins": {
+    "teacher52.cpp": "77f6576106b65d10033101c8f4980c3f94a62f6e6db39d4c054a5bf59df570ff",
+    "teacher52.dll": "d340b5a82bd8435c7eed6e53c68ef473008b63dc6475d5bac609b7ae1c8edb9c",
+    "oracle52.py": "140cbcd74aa8c3cc92b107b59d1b4de739c2b9d16f1f07ce2ab6072799d1dc0a"
+  },
+  "physics": {
+    "environment": "1c735a6ea91ef7bbcf68f17487974c42a35dc06f2fd53b2a7899bf344712372b",
+    "grid": "e0e0e0a3bc7912a2d08f68210d980cafe78aa810bd7a68bc9d57461d9661d867",
+    "levels": "6b100178a475715d90399ca3aa9cf32530981d94af2ceaa0b6467bb6a247a842",
+    "interface": "71009a026fe9825b31c66f416bd0ae7e8fa21f780d08e42ac5b1ab3d7aab662f"
+  },
+  "audit_sha256": "aa34bbb3a3a529dba554253b9ab82cd3dc618be0b88252e34b68b2ad0b5f06ea"
+}

@@ -1,0 +1,28 @@
+{
+  "code": "979a97bf424cc50e2698d49baff25c5e7a0f8768e3a35cbaf6ec463676cfa96b",
+  "data": "b2c8190a68a8d71af18246e02e1ec2764b74744405dd75584532221d08f62e61",
+  "source": "3cd2f707d9e2cc31b965d483bdf2a35c4bff8f82375db105cea161d4f9524e43",
+  "controls": "085a3ae9e8925972cc34e79dd2ccf70a37dc7b5473fc7571e16af06890ba0df0",
+  "trainer": "f9bd2560abcf63d17d6a8c453646dd66320e504d40595857fe4f7bf03e97d04d",
+  "seed": 95002,
+  "device": "cuda",
+  "prep": [
+    16,
+    64,
+    128,
+    512,
+    2048
+  ],
+  "online": [
+    1024,
+    4096,
+    16384,
+    65536,
+    131072
+  ],
+  "counts": {
+    "protective": 163,
+    "helpful": 138
+  },
+  "design": "From authenticated frozen online39 all preparations receive identical first 48 actual winning native commands and 24 original training occupancy anchors with probabilities refreshed at 39. The last 24 inputs sample 16 helpful and eight protective original free-route choices of THIS SAME actor, balanced by family and parent. Compare 2x2 prior vs a limited winner logit increase, native vs eight physically confirmed orientations. Add an exact one-hot winner control on the eight orientations. For the limited target increase ONLY the observed winning logit until its odds are at least 1.25 times the largest other action; if already above the margin preserve all probabilities exactly. Preserve every other pair of actions' odds ratios. Post-normalization the physically winning action is the greedy argmax. All arms use one actual-return weighted CE, T=.25, fresh Adam .0001. At 16/64/128/512/2048 updates freeze one policy, then nominate each arm by held native40/d32/d16/earlier plus best by allowed dev/stage/earlier. Continue distinct nominees and the unprepared 39 reference in the same standard G4x16 GRPO through 1024/4096/16384. Continue best prior and best corrected nominee by dev/stage/early to 65536/131072 alongside direct. Repeat both best corrected and direct on seed+1 up to peak budget if corrected exceeds 39 AND direct at matched budget. The direct branch is shared with the earlier registered retention study at the same freeze boundaries. No sampler, action override or stochastic draw in any assessment."
+}

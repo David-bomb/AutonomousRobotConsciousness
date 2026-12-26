@@ -1,0 +1,2726 @@
+{
+  "date": "2026-12-16",
+  "purpose": "Наследование весов и учебных материалов M1–M5. Работа с существующими файлами без оптимизации, поездок и закрытых наборов.",
+  "inputs": {
+    "results/E-0103/native-archive-256/result.json": "71281061840e8c0e79cc720ebd0e5582cf07232d2c8ac8a1559f91a8ee2fd942",
+    "results/E-0103/service-cut-native-bank/result.json": "9e723ea5f6a853f7427f023cf02d3fcbcd06e1ace1e71554249b3302c20d6a82",
+    "results/E-0103/native-exposure/snapshot-list.json": "47f1465e1af6f680aafd94aee74370eccb0b36babac01501289f0d22242a46ae",
+    "results/E-0103/native-exposure/through-registered.json": "c17e8e156ad5799b91318541a274ce11a2d31801fbaf63a9e73a6e82ee9bd947",
+    "results/E-0103/native-exposure/success-inventory.json": "0c48df18df42b417c0d4a2d7e2911401641217b8acc05424bb8a1cc46861cbe5",
+    "results/E-0103/elite-initialization/data-registration.json": "116716aec2d80a3a5f7ecaa8a2ea31a441347ac8a507a3f766f6052e2cab89f5",
+    "results/E-0103/elite-initialization/data.json": "62fd9969681f4d47654ae2427bab5d9f71fd4153d13792d2fc5a0cd7455897f0",
+    "results/E-0103/elite-initialization/models/warm/state.pt": "bda88775f2403e26663165c9227cd37bfd829e7762418049c2d7f3b0ed0ae4d1",
+    "results/E-0103/elite-initialization/registration.json": "c8812756cd3f8a76bd4ed1c7183ac07349ff0e52801f228d7ca72247b806948d",
+    "results/E-0103/verified-target.json": "c5d7bd062ed8d523ebc08512f0ae2e02a27cfac71c7e12cfa4f25b4e8585b3dd",
+    "results/E-0103/events.jsonl": "238a408c8fd717378d64b622020e0c6a45ab59cdb9a89ac1c980e5ef6c320781",
+    "results/E-0103/phase-roster.json": "aafba849276c76ea50081756a0fdc5c663b7419c3ff2df1d5199fa5b7f943e18",
+    "results/E-0103/phase-code-revision.json": "13c6507115619c5f471e2ca7cda4d8587e2dc79701fdc7207f5ac2969fea6706",
+    "results/E-0103/registration.json": "4f03912a08718ca8c1b819b993743cf34c933fb56f832c1be19404e6f07eabbb",
+    "results/E-0103/additional-donors.json": "4f5962f2d62355569e7a0bf7b88bfcd40cfa13fda7934df188636cdfbbe80212",
+    "results/E-0103/dev-top5-20261215/selection.json": "37850df97e0ffd6d272aa9ac9f2211761589ff96f4a9742b93f685ea5c9b6b4e",
+    "results/E-0103/family-frontier/check.json": "d7018b815e982becbe8b765fd3ea74b87e3bfdada7d1b7ac1552655f48ca61a6",
+    "results/E-0103/axisstart49/check.json": "026d3f1930425a694dbd3132a8b3110f97d3872340375fe1935215677d41c1b8",
+    "results/E-0103/service_axisstart49.py": "f8563422314f7abb3452a21fe149d21f394cf3b61dcb6c2438c056e1a7bd7769",
+    "results/E-0103/service_startdelta49.py": "5b97d150ee3a4e61f62e576691e79e3f3ff793e8becabbbe2369c1443a357a86",
+    "results/E-0103/objectives.py": "9f301d3b0bbbab39e4590b72fcba98e2ff9deb32de40895f1b067372716513a0",
+    "results/E-0103/night.py": "8f1cd8355397e517ce49ed075b1c9cdbf84108272631283c16f86bf03af65f51",
+    "results/E-0103/protocol.py": "532e706bca7ffabe4a3577c0c87e1e45c7e0f7556d4cc2ede45b7dcba8fe8e90",
+    "results/E-0103/elite_initializer.py": "1c25c6925e05f6840a78811984c754729dd5e941c1aa212c3bd12302e61aac6c",
+    "results/E-0103/native_success_inventory.py": "7e3a502b6c51cd96a9511b6f9ed1ab1dfa52a8b875e78cce80cc89a07a0b71ab",
+    "results/E-0103/frontier_data.py": "ef122a4803139095f9bdb1a2caf3bd3c2371ccd3c2d96daac05db434d0f51270",
+    "results/E-0103/review-20261216/resume-check.json": "a20c06e38663faa80bf37fbaa44d16733542da2c281746648b0752406e89bc29",
+    "results/E-0095/legacy-checkpoints.json": "7bc4309d19ee3b9543d35c614cc8b22c01e7b82c191870333a71dc362f0a171b",
+    "results/E-0101/grpo-adaptive-distance/expansion-clarification.json": "23261488d692ec2d36c3281d8e2da95b092e8072f0e0277e4f7afb5a5c433de0",
+    "results/E-0101/grpo-adaptive-distance/config.json": "9f9f4eef373b3f1ef6ad03c646b4445c6bb9c70c25363764610e0194dee162fc",
+    "results/E-0101/grpo-mixed-low/result.json": "b6de4b556f0ffcf58e5628091eb21bef649b1884f9540db52215500a17c45f60",
+    "results/E-0101/grpo-mixed-normal/result.json": "ae7d5b352c95a19bc59056bcf75433755d3c575ec598ae67eee780273867b7ee",
+    "results/E-0102/scratch/dev/rides.json": "b5318aa158ac732a13c9b1325f849c5cc257131748e06f3e89be07d4da394102",
+    "results/E-0101/grpo-adaptive-distance/b001/map-decisions.json": "f2b82b3fdd0cdf0bd7b8637e8dacd75594cc2612a547bd5657ada4624a278e7d",
+    "results/E-0101/grpo-adaptive-distance/b002/map-decisions.json": "e5af290c20d137edfe71ec27c05e36f4961716c061b720251fb63fdcab9df588",
+    "results/E-0101/grpo-adaptive-distance/b003/map-decisions.json": "17dcfe5dbd89846c332995cf4a6834c8b65056aa981d164288d881edf0f53147",
+    "results/E-0101/grpo-adaptive-distance/b004/map-decisions.json": "6c55352dbbca78d25bd0760411c38081beadc512f8af53cfaa9968ee34bbe82f",
+    "results/E-0101/grpo-adaptive-distance/b005/map-decisions.json": "23959388e7a8904935a1cc6db0cf97ac90b0607c35026529d7d605ff974ff1fa",
+    "results/E-0101/grpo-adaptive-distance/b006/map-decisions.json": "0c1595192ecaa53210f5a1ad571efe76560ee7676aebbc0eeb3bd76a91004457"
+  },
+  "archive": [
+    680,
+    703
+  ],
+  "head": "8a450554cb19d3b609df1866f20f886316157260",
+  "branch": "RL-2steps",
+  "scope": "E-0101, E-0102 scratch, измеренные точки E-0103, подготовка и учителя. Данные dev E-0018.",
+  "comparison": {
+    "trained_101": 199,
+    "distinct_states": 199,
+    "sha256_path_file_params": "6b7b45cdf2c4f116d023b51ca0e3f29f7cbf9421998317e1905f44f316380d7e",
+    "blocks": 199,
+    "distinct": 199,
+    "online": 4833,
+    "direct": [
+      {
+        "point": "runs/llds-g32-ppo-s95002/262144",
+        "dev": 4,
+        "origin": [
+          "E-0101/ppo-families/b004"
+        ],
+        "initial": "02605eddaac36d12fae6cc0f32bf09fa03443ba5b2976f71b5c1bc17fcbd3012",
+        "output": "7070f57f6a31d866758a96c72e396900d3055d7db0af04e5005bbc41ce5bc941",
+        "commands": 262626
+      },
+      {
+        "point": "runs/grpo-g32-ppo-s95002/262144",
+        "dev": 5,
+        "origin": [
+          "E-0101/ppo-families/b004"
+        ],
+        "initial": "02605eddaac36d12fae6cc0f32bf09fa03443ba5b2976f71b5c1bc17fcbd3012",
+        "output": "09dd8d2dcc371da01b5d2a048a40058d1ce6b96f66baafc9fb5f3f75331cd8eb",
+        "commands": 271806
+      }
+    ],
+    "online_from_two": [],
+    "files": 501,
+    "registry_references": {
+      "additional-donors.json": [
+        "02605eddaac36d12fae6cc0f32bf09fa03443ba5b2976f71b5c1bc17fcbd3012"
+      ]
+    },
+    "signature": "SHA-256 по отсортированным тензорам. Для каждого ключа добавлены json.dumps([name, str(dtype), list(shape)]).encode() и непрерывные байты. Общая сумма E-0101 по json.dumps списка [каталог, SHA-256 файла, SHA-256 тензоров] в порядке legacy-checkpoints.json.",
+    "matched_lineage_tensors_against_E0101": 0
+  },
+  "legend": "B00 = scratch/initial.pt, B01…B12 = блоки этой ветви. parent указывает путь переноса сети, track — [бюджет, финиши dev, SHA-256] в рамках одного обучения. reference, field и arm_registration указывают привязку исходных весов. Вспомогательные модели и учителя отмечены отдельно.",
+  "weights": {
+    "B00": {
+      "path": "results/E-0102/scratch/initial.pt",
+      "sha256": "5f6d661d8cb14b63c3495b8a06c85ec2f64f0bef78c313770b827344e40be67f",
+      "tensors": "6e97ef57f670e95994c02497720f056b27efaf2df313171672ba349106542fed",
+      "parent": null
+    },
+    "B01": {
+      "path": "results/E-0102/scratch/b01/weights.pt",
+      "sha256": "d8418d8b86ae99a18c98f7d76f88e7e32dd40c627a3bfa24988a141779272d1b",
+      "tensors": "8adf732f3240bc349ae2c4ea6c9d61a8a1bb5ecbbaad0c321708fd4d47e19483",
+      "parent": "B00"
+    },
+    "B02": {
+      "path": "results/E-0102/scratch/b02/weights.pt",
+      "sha256": "f5cc236613bf50be71cac3dab1fee1ef758511d80729b1fb2e428a638797d5bd",
+      "tensors": "8a6852d888af43427e85e36ca2d5e04ce29774b4884304f11a027f7143c24e82",
+      "parent": "B01"
+    },
+    "B03": {
+      "path": "results/E-0102/scratch/b03/weights.pt",
+      "sha256": "45ad55711acfb9f22a56d4fef82852c0886aaba4329ecd7774d4a8eaad88b361",
+      "tensors": "1939e05439486c3b91f3191939bfe48a445358d4b4110e949da40a3fc3994f26",
+      "parent": "B02"
+    },
+    "B04": {
+      "path": "results/E-0102/scratch/b04/weights.pt",
+      "sha256": "be8828f288d7e2681d009f163ad44adf4af63709115243e46eb2754f2e0ac805",
+      "tensors": "7c3154781f843edbc4dfbc6a71b05cd3af36ed0eff788af0d682426ed3c1b9b5",
+      "parent": "B03"
+    },
+    "B05": {
+      "path": "results/E-0102/scratch/b05/weights.pt",
+      "sha256": "437c1f7e75ff3a75aa1d5ef96966b1fe8e36991abbf3f3631aea16f01a5ba01f",
+      "tensors": "86ed7ce48619a2ee61a09356417e51bd688f5e6daee71f60c3786ddaa4932d1f",
+      "parent": "B04"
+    },
+    "B06": {
+      "path": "results/E-0102/scratch/b06/weights.pt",
+      "sha256": "78c9a274d9c951c0958adf1a805359190d2a605877cef1e15de04ed149dbe550",
+      "tensors": "1b16b065dedf00fdfbe19b77268c54303c01d7f875a29002c2c08de06c946166",
+      "parent": "B05"
+    },
+    "B07": {
+      "path": "results/E-0102/scratch/b07/weights.pt",
+      "sha256": "05de8f6fae5957a1e5749fd955f74d0781febb3a2f8be4cfa503c952fc014093",
+      "tensors": "e16d1ff685787a1d11a5764759ec10037aabe17c5eb5ba32488f8223666be94d",
+      "parent": "B06"
+    },
+    "B08": {
+      "path": "results/E-0102/scratch/b08/weights.pt",
+      "sha256": "edfbb338b524f25d078b2073d2ce9e5e754b51d9532cbc82b61f02a2bd566262",
+      "tensors": "14beeabe28c59ff77c166c86217979d1311a23ca420e692c11c3c1a3a2b7263a",
+      "parent": "B07"
+    },
+    "B09": {
+      "path": "results/E-0102/scratch/b09/weights.pt",
+      "sha256": "091f3f727947e2392d04f9b505e9a2aca619f70fd13c49ba57628b37c1b130ad",
+      "tensors": "c68eb5d964a00c01385b8ce2ae65b0963c6b1554fa69b584e9ed2a11c170ae78",
+      "parent": "B08"
+    },
+    "B10": {
+      "path": "results/E-0102/scratch/b10/weights.pt",
+      "sha256": "9055b79982f6fcf4f068a4831fbbe8de2e3fe6eadb1396e999e6dde32d1c64e5",
+      "tensors": "3bf669dd202f9f81c361c935aeac2f10f1f1a64186d7c0e145d975a58114da59",
+      "parent": "B09"
+    },
+    "B11": {
+      "path": "results/E-0102/scratch/b11/weights.pt",
+      "sha256": "733027b8c873ad566ae4f3aae7a2e57af2110e2437dd056199d0f48cd841b868",
+      "tensors": "b4b9d291ce12d0951f985cee2ad5e73f4285076128c2ace38679c8607c1fda63",
+      "parent": "B10"
+    },
+    "B12": {
+      "path": "results/E-0102/scratch/b12/weights.pt",
+      "sha256": "0b9bf7b682e3156fea037cc3c31e3bb078f44a4769bd1315373a3a82d7ad3d12",
+      "tensors": "a3ccbcefe7b420b9019f3f1ddb4e9f069a8d2c676486b63c58938ef82c7dbc52",
+      "parent": "B11"
+    },
+    "D25": {
+      "path": "results/E-0103/runs/grpo-g4-grpo-s95002-retry-16-groups/131072/weights.pt",
+      "sha256": "202c22b66375579dbbc29aaafed88c64b43e190bfd65131616d93e227e9105c1",
+      "tensors": "74a517833d28290b4a4615c0692799bf656bc2850c950384b64686606cc0fb8a",
+      "phase": 14,
+      "driver": "pooled_groups.py",
+      "parent": "B12",
+      "dev": 25,
+      "config": "c4d77a4697a6750851fa18fc2b1467150929493bccd44d384d83acdd519badc1",
+      "reference": "results/E-0103/runs/grpo-g4-grpo-s95002-retry-16-groups/131072/config.json",
+      "reference_sha": "c4d77a4697a6750851fa18fc2b1467150929493bccd44d384d83acdd519badc1",
+      "field": "initial",
+      "seed": 95002,
+      "group": 4,
+      "commands": 131181,
+      "updates": 1592,
+      "track": [
+        [
+          65536,
+          16,
+          "1db10aef2a536a5f7af9b8f6275f6d37f0e2de827a2d315e2b3b7818a3d5702f"
+        ],
+        [
+          131072,
+          25,
+          "202c22b66375579dbbc29aaafed88c64b43e190bfd65131616d93e227e9105c1"
+        ]
+      ],
+      "different_tensors": 10
+    },
+    "W28": {
+      "path": "results/E-0103/elite-initialization/models/warm/8192/weights.pt",
+      "sha256": "27a20a50ce133c152ec90d9425a4408e74c4fda3a6f4e737eb97dd6f80066b9a",
+      "tensors": "ba582272984b4241489614112c4f1fd06c6aa4ad6f50dcbf27d4cf73638053b6",
+      "phase": 21,
+      "driver": "elite_initializer.py",
+      "parent": "D25",
+      "dev": 28,
+      "config": "c2d0b8f7b308419400ce2a59aaa1a902287158618a415d8f68bc3136bcdec0ca",
+      "reference": "results/E-0103/elite-initialization/registration.json",
+      "reference_sha": "c8812756cd3f8a76bd4ed1c7183ac07349ff0e52801f228d7ca72247b806948d",
+      "field": "initial_warm",
+      "budget": 8192,
+      "different_tensors": 10
+    },
+    "R28": {
+      "path": "results/E-0103/runs/grpo-g4-elite-warm-s95002-elite-transfer/65536/weights.pt",
+      "sha256": "8cf83f382bd227cb4142423e3f3c76bf3d12b3f7b77b3944fa120e39e365b0a7",
+      "tensors": "82a0f5b35ad35add15c1ca553c277c0b778ced9df95bbd779e8600b78e577662",
+      "phase": 21,
+      "driver": "elite_initializer.py",
+      "parent": "W28",
+      "dev": 28,
+      "config": "6ce4c785c5b10194c9314b0354f3fa3d2424d9b363b385103fae28c03aa87968",
+      "reference": "results/E-0103/runs/grpo-g4-elite-warm-s95002-elite-transfer/65536/config.json",
+      "reference_sha": "6ce4c785c5b10194c9314b0354f3fa3d2424d9b363b385103fae28c03aa87968",
+      "field": "initial",
+      "seed": 95002,
+      "group": 4,
+      "commands": 70735,
+      "updates": 826,
+      "track": [
+        [
+          16384,
+          24,
+          "916aa608237cef6ac2c5ab3e2932d76b1c50ae27e3ff4c2e29c523fcf9c127be"
+        ],
+        [
+          65536,
+          28,
+          "8cf83f382bd227cb4142423e3f3c76bf3d12b3f7b77b3944fa120e39e365b0a7"
+        ]
+      ],
+      "different_tensors": 10
+    },
+    "A26": {
+      "path": "results/E-0103/achieved-elite/achieved-more/models/warm/24576/weights.pt",
+      "sha256": "0e49344ee580d2fb3bac0e97addcc79e03f4b6dd92eadbd54412700bc5df386b",
+      "tensors": "f026922cd44d7bb04f009e7b4f6311141254cc1ef13af2d466b4b3f9a0f56704",
+      "phase": 24,
+      "driver": "achieved_elite.py",
+      "parent": "W28",
+      "dev": 26,
+      "config": "0e81517e4d5aea098472b0e494d54f4c79df0f466fbbb0f4e7e47da03354eae8",
+      "reference": "results/E-0103/achieved-elite/registration.json",
+      "reference_sha": "73525eb4a89ed2ac750aaee15b048f327290f23a95fc5ef78f268a474875e994",
+      "field": "start_weights",
+      "arm_registration": "results/E-0103/achieved-elite/achieved-more/registration.json",
+      "arm_sha": "3caea210b02da23b1ef8f8a22c8302cd99f3ea315044cae9275e45277920b081",
+      "budget": 24576,
+      "different_tensors": 10
+    },
+    "R34": {
+      "path": "results/E-0103/runs/grpo-g4-own-achieved-more-s95002-achieved-elite-transfer/65536/weights.pt",
+      "sha256": "ef553989adad6bc49eab7bdd51a97afaa8a98441559c5373a734d5df33ffac3a",
+      "tensors": "794d48c8d3266807a3ad818013bcc986c332ee7c84cb6d83a0599783387d33c6",
+      "phase": 24,
+      "driver": "achieved_elite.py",
+      "parent": "A26",
+      "dev": 34,
+      "config": "bb0d4a681153d802bb3efbb433f49d97ccee3cd60317b2e2d34eb6d1031cb929",
+      "reference": "results/E-0103/runs/grpo-g4-own-achieved-more-s95002-achieved-elite-transfer/65536/config.json",
+      "reference_sha": "bb0d4a681153d802bb3efbb433f49d97ccee3cd60317b2e2d34eb6d1031cb929",
+      "field": "initial",
+      "seed": 95002,
+      "group": 4,
+      "commands": 65550,
+      "updates": 892,
+      "track": [
+        [
+          4096,
+          29,
+          "c379c9428963e8fd9fa4fb0c7a8add57a39b57c1c9afd73365b6361dc948ea3c"
+        ],
+        [
+          16384,
+          29,
+          "416939b3d2076c137afab2e32b519b0087cf63efcb1df0d8fd39bfd3886429f6"
+        ],
+        [
+          65536,
+          34,
+          "ef553989adad6bc49eab7bdd51a97afaa8a98441559c5373a734d5df33ffac3a"
+        ]
+      ],
+      "different_tensors": 10
+    },
+    "H29": {
+      "path": "results/E-0103/paired-policy-student/hard/models/warm/2048/weights.pt",
+      "sha256": "3ed0063c59429a410acec05eece5d9f24b44e634d614ac8221c6c321162f1691",
+      "tensors": "dd0cef8b0a6ffe006d00754b04f3a660e12718ec3d1cb27bf110abc6f735f960",
+      "phase": 27,
+      "driver": "paired_policy_student.py",
+      "parent": "R34",
+      "dev": 29,
+      "config": "d8b030118d1b39b53a2b662ecef7b37d5dc49a9c41316e1a3cf2aecfcff936ba",
+      "reference": "results/E-0103/paired-policy-student/training-registration.json",
+      "reference_sha": "e9c634ce30a186cb6ca1fa91d3fa53400ca908d4246e5f39bfced0a726c5bda2",
+      "field": "donor",
+      "arm_registration": "results/E-0103/paired-policy-student/hard/registration.json",
+      "arm_sha": "c9c670d842d13f6ac8d4faa355751f8df35c901cde1bb3964826f73696e5b1a7",
+      "budget": 2048,
+      "different_tensors": 10
+    },
+    "H33": {
+      "path": "results/E-0103/runs/grpo-g4-suffix-policy-hard-s95002-elite-transfer/4096/weights.pt",
+      "sha256": "3dbe88f31cc512cb38f5da7ccb2872481c4ebdaf096a02cdbcd94420aa6085e2",
+      "tensors": "3a684fcc6e38d36a050af92db99916f5b2b444074323531824e4e80b6a66eec8",
+      "phase": 27,
+      "driver": "paired_policy_student.py",
+      "parent": "H29",
+      "dev": 33,
+      "config": "ad01c74d4ce7db8563ba18cd8f7879b4784c253159f6e65ccf43f8ef1f26ee76",
+      "reference": "results/E-0103/runs/grpo-g4-suffix-policy-hard-s95002-elite-transfer/4096/config.json",
+      "reference_sha": "ad01c74d4ce7db8563ba18cd8f7879b4784c253159f6e65ccf43f8ef1f26ee76",
+      "field": "initial",
+      "seed": 95002,
+      "group": 4,
+      "commands": 4260,
+      "updates": 116,
+      "track": [
+        [
+          4096,
+          33,
+          "3dbe88f31cc512cb38f5da7ccb2872481c4ebdaf096a02cdbcd94420aa6085e2"
+        ]
+      ],
+      "different_tensors": 10
+    },
+    "X23": {
+      "path": "results/E-0103/achieved-goal-diversity/all-extra/models/warm/16384/weights.pt",
+      "sha256": "5d137a6f7af1dab795a98bdd8430ea78d689854021fb7691016da2dca4fd5af2",
+      "tensors": "9910b265eab1de0ab126b43d00a1827ed104add83c6f4a29743ca17b3384b303",
+      "phase": 29,
+      "driver": "achieved_diversity_training.py",
+      "parent": "W28",
+      "dev": 23,
+      "config": "802b0f6af3397e182aece1b7b4adfe0219f43b8441b0e85b3d6bc6628c35f14d",
+      "reference": "results/E-0103/achieved-goal-diversity/training-registration.json",
+      "reference_sha": "c661da48cd1c2ff8e06b7cb0f485c8732e8cb4ad1c6dff98c748401ae2942401",
+      "field": "original_weights",
+      "arm_registration": "results/E-0103/achieved-goal-diversity/all-extra/registration.json",
+      "arm_sha": "8f3bb4888010a9991d2c746cc820a2ce7741e2df79dc6b27cd1ca266a70e4dff",
+      "budget": 16384,
+      "different_tensors": 10
+    },
+    "X32": {
+      "path": "results/E-0103/runs/grpo-g4-goal-count-all-extra-s95002-elite-transfer/65536/weights.pt",
+      "sha256": "dd6a04f3f3bbb3391fdc361b84ed7b33af6751aefb41aca9075b3d604f375d9c",
+      "tensors": "85403a85480bc35f4d49dcf62e707eec50eb5cbd923f75b093f90ff7da3183d2",
+      "phase": 29,
+      "driver": "achieved_diversity_training.py",
+      "parent": "X23",
+      "dev": 32,
+      "config": "ef9c1d5d8145746c052f67889882765925a403782375ab4ea01a603e02bf31ae",
+      "reference": "results/E-0103/runs/grpo-g4-goal-count-all-extra-s95002-elite-transfer/65536/config.json",
+      "reference_sha": "ef9c1d5d8145746c052f67889882765925a403782375ab4ea01a603e02bf31ae",
+      "field": "initial",
+      "seed": 95002,
+      "group": 4,
+      "commands": 65598,
+      "updates": 1002,
+      "track": [
+        [
+          4096,
+          29,
+          "1c5ff15ba4d188cb133f3353072d80eebbfdd3002331c8575b8a89d9920ca6cc"
+        ],
+        [
+          16384,
+          27,
+          "3b33d201922fc45c99eb6c06c09d27f1944a9561aec6b5d33f5c8e25ff98c707"
+        ],
+        [
+          65536,
+          32,
+          "dd6a04f3f3bbb3391fdc361b84ed7b33af6751aefb41aca9075b3d604f375d9c"
+        ]
+      ],
+      "different_tensors": 10
+    },
+    "S37": {
+      "path": "results/E-0103/paired-orientation-student/models/warm/128/weights.pt",
+      "sha256": "462eeceab9f60dbbdfc703e9108a7c7e55f676aef6730bcd3d0fbf375963bf05",
+      "tensors": "077fb03f27c38d6f7d93a2b2d8d8670bebdd7b9d69f670faef888124cb24e484",
+      "phase": 30,
+      "driver": "paired_orientation_student.py",
+      "parent": "R34",
+      "dev": 37,
+      "config": "e9f3733caa29991b2ec646d1b5e504647c1cbecb4c58f997de0bae704781e0eb",
+      "reference": "results/E-0103/paired-orientation-student/registration.json",
+      "reference_sha": "67b111e70e18177863876f2fb8efd6a5df4936d796b10e64dbd54cd02c3001b4",
+      "field": "donor",
+      "budget": 128,
+      "different_tensors": 10
+    },
+    "S38": {
+      "path": "results/E-0103/side-passage-student/prior/models/warm/2048/weights.pt",
+      "sha256": "740149c9a5de8a6ea3e34fbe9403f3724324c5fda981866391401f83badeeae3",
+      "tensors": "c6c93670149005bcb987288471643c9293a9b10c197ad5241834d4d60a6c194c",
+      "phase": 41,
+      "driver": "side_passage_student.py",
+      "parent": "S37",
+      "dev": 38,
+      "config": "d475ac8f18c2500889a656462ee2652d7cae994c81624578f42d7192f1267bf4",
+      "reference": "results/E-0103/side-passage-student/registration.json",
+      "reference_sha": "d542527794abae5a5659cdce141a463356d1392fbc04dc732e851c6ae82c88c8",
+      "field": "source",
+      "arm_registration": "results/E-0103/side-passage-student/prior/registration.json",
+      "arm_sha": "d1ec2988a47d5228412b1dfc5d8452677c1036ffb6f1d2ac38b242c61db1260b",
+      "budget": 2048,
+      "different_tensors": 10
+    },
+    "R39": {
+      "path": "results/E-0103/runs/grpo-g4-side-choice-prior-2048-s95002-elite-transfer/4096/weights.pt",
+      "sha256": "3cd2f707d9e2cc31b965d483bdf2a35c4bff8f82375db105cea161d4f9524e43",
+      "tensors": "7a28c2edea74265f1ec449256ce525bdee14e9ca52f3ab2a17a083b93874fde3",
+      "phase": 41,
+      "driver": "side_passage_student.py",
+      "parent": "S38",
+      "dev": 39,
+      "config": "bab4236036017c5911c0e186ef443d4525659fc8e2b7771f01509ad32bdb9ad2",
+      "reference": "results/E-0103/runs/grpo-g4-side-choice-prior-2048-s95002-elite-transfer/4096/config.json",
+      "reference_sha": "bab4236036017c5911c0e186ef443d4525659fc8e2b7771f01509ad32bdb9ad2",
+      "field": "initial",
+      "seed": 95002,
+      "group": 4,
+      "commands": 4353,
+      "updates": 116,
+      "track": [
+        [
+          4096,
+          39,
+          "3cd2f707d9e2cc31b965d483bdf2a35c4bff8f82375db105cea161d4f9524e43"
+        ]
+      ],
+      "different_tensors": 10
+    },
+    "L38": {
+      "path": "results/E-0103/leaf-departures/n16/models/warm/2048/weights.pt",
+      "sha256": "ce4fa046fef97a3b8b7eb75dcefe8e6111103a109628710ac6d0ae4d03913994",
+      "tensors": "7f322bb6cccc844421486c486f21f32d9822d80908b30ee30d0549dae2b685e5",
+      "phase": 82,
+      "driver": "service_leaf_training.py",
+      "parent": "R39",
+      "dev": 38,
+      "config": "c6ace58f3e5eb7ff733c2288baf472a2fc78db521d59331954a0688519ebf3f0",
+      "reference": "results/E-0103/leaf-departures/registration.json",
+      "reference_sha": "a95bf4322d8881c19866cca752805e0f20df7ea71c6fc091274a67758ddf701b",
+      "field": "weights",
+      "arm_registration": "results/E-0103/leaf-departures/n16/registration.json",
+      "arm_sha": "d62d25fc080484121b211a1702bd7981fe04fa31664698652b75b796e5713d11",
+      "budget": 2048,
+      "different_tensors": 10
+    },
+    "R40": {
+      "path": "results/E-0103/runs/grpo-g4-leaves-prep-top-s95002-elite-transfer/16384/weights.pt",
+      "sha256": "073d1bfaf5b4eb79e6579eff9d249ef2a6e08753b91d6a22336b9b362f4673b1",
+      "tensors": "832c3789237b7af9d72708c1a3dd7d11b263f67199dddcc8e88df4e5edec557c",
+      "phase": 82,
+      "driver": "service_leaf_training.py",
+      "parent": "L38",
+      "dev": 40,
+      "config": "ba470070db7c53aa2170b350564032115b65b157d9647783bfbd221e87601946",
+      "reference": "results/E-0103/runs/grpo-g4-leaves-prep-top-s95002-elite-transfer/16384/config.json",
+      "reference_sha": "ba470070db7c53aa2170b350564032115b65b157d9647783bfbd221e87601946",
+      "field": "initial",
+      "seed": 95002,
+      "group": 4,
+      "commands": 16417,
+      "updates": 300,
+      "track": [
+        [
+          1024,
+          37,
+          "c5aaabf416f6fe072ccc701c344d110ef3f0889d2139a1df5d3879d452548708"
+        ],
+        [
+          4096,
+          38,
+          "1be267cfa83e00f766b228613a6290f2fd0c9907e11019c4d8c662d31d68e197"
+        ],
+        [
+          16384,
+          40,
+          "073d1bfaf5b4eb79e6579eff9d249ef2a6e08753b91d6a22336b9b362f4673b1"
+        ]
+      ],
+      "different_tensors": 10
+    },
+    "D43": {
+      "path": "results/E-0103/diagonal-restricted/long/four/8192/weights.pt",
+      "sha256": "161c102c74c5a9c01720db887edf9a8d7f7323f36f754ba79849e6f17a21c2fa",
+      "tensors": "7e25df4633a470f7d2660087d1859778074ae6eb9e599eb2c93e0b0618af8846",
+      "phase": 88,
+      "driver": "diagonal_restricted.py",
+      "parent": "R40",
+      "dev": 43,
+      "config": "d1183173540a06a61333ab7be20a4284147393cd64ef4a7649f05c60425fa790",
+      "reference": "results/E-0103/diagonal-restricted/registration.json",
+      "reference_sha": "f2cb16c000fa7c1a615baf9ccabe9e4fef56d6f9034a59ff7998d82f7b973b3a",
+      "field": "weights.long",
+      "arm_registration": "results/E-0103/diagonal-restricted/long/four/registration.json",
+      "arm_sha": "72304cc47ddb415bdead498dd576c58ad902381a748f865e4533fb88f36958b7",
+      "budget": 8192,
+      "changed": {
+        "head.2.weight": 448,
+        "head.2.bias": 4
+      },
+      "different_tensors": 2
+    },
+    "R43": {
+      "path": "results/E-0103/runs/grpo-g4-diagrl-long-four-s95002-elite-transfer/4096/weights.pt",
+      "sha256": "33db405ee7331d79f9a69600421a4e214bb2e6c26a108a491506d8c6a0ad812d",
+      "tensors": "707d19ab89f550639630583cfdb5a1d91827512bfb9f205c5cfb8a27231afc75",
+      "phase": 88,
+      "driver": "diagonal_restricted.py",
+      "parent": "D43",
+      "dev": 43,
+      "config": "4b052eb24e5e68f30fe3610d4aa4921fbb8ad6d59e470077d5818a4dda1e3c4f",
+      "reference": "results/E-0103/runs/grpo-g4-diagrl-long-four-s95002-elite-transfer/4096/config.json",
+      "reference_sha": "4b052eb24e5e68f30fe3610d4aa4921fbb8ad6d59e470077d5818a4dda1e3c4f",
+      "field": "initial",
+      "seed": 95002,
+      "group": 4,
+      "commands": 4302,
+      "updates": 104,
+      "track": [
+        [
+          1024,
+          42,
+          "f72b46a414ffc02d5276538f8106b826d747b0bfb3a7f374dfc18526ae7ab1d6"
+        ],
+        [
+          4096,
+          43,
+          "33db405ee7331d79f9a69600421a4e214bb2e6c26a108a491506d8c6a0ad812d"
+        ]
+      ],
+      "changed": {
+        "head.2.weight": 448,
+        "head.2.bias": 4
+      },
+      "different_tensors": 2
+    },
+    "W44": {
+      "path": "results/E-0103/window-training/first/models/warm/128/weights.pt",
+      "sha256": "eebed2ebc7c8eaaf6dc06163f8e8b2280158d8b677daf816a25395efc2a1fdf1",
+      "tensors": "bc5c99da188c3c563ae761e0ac70369212aa92af059f5f9cda20f64041cce7ae",
+      "phase": 91,
+      "driver": "service_window_training.py",
+      "parent": "R43",
+      "dev": 44,
+      "config": "3c6f46d3294ad7e04579cc4003ca52ae4005f10da8cb17e71b4991d2dc3da6a3",
+      "reference": "results/E-0103/window-training/registration.json",
+      "reference_sha": "f0eb0db3bbe5bce2ec0beb1bf70cf8c3a6104c95260d6cb87ff1789e63537cdb",
+      "field": "weights",
+      "arm_registration": "results/E-0103/window-training/first/registration.json",
+      "arm_sha": "99bf1a51022c1bdef0fc07216386097a873264c0c202649abc8c94d07fde4cc4",
+      "budget": 128,
+      "changed": {
+        "head.0.weight": 2016
+      },
+      "different_tensors": 1
+    },
+    "R44": {
+      "path": "results/E-0103/runs/grpo-g4-window-first-128-s95002-elite-transfer/1024/weights.pt",
+      "sha256": "26ab308d33f9612b356afaf5662b8b27a4efc6a30c3b77eb0f2d3bb16130e0c8",
+      "tensors": "a2a494df701be53ef97f3dbc61f2bda37532f9d2bf879aa4e3580300ebc93bfe",
+      "phase": 91,
+      "driver": "service_window_training.py",
+      "parent": "W44",
+      "dev": 44,
+      "config": "e907219a72e68a9b29661d89a3025ca2d2ecbb325d9091a69464525af2927483",
+      "reference": "results/E-0103/runs/grpo-g4-window-first-128-s95002-elite-transfer/1024/config.json",
+      "reference_sha": "e907219a72e68a9b29661d89a3025ca2d2ecbb325d9091a69464525af2927483",
+      "field": "initial",
+      "seed": 95002,
+      "group": 4,
+      "commands": 1208,
+      "updates": 34,
+      "track": [
+        [
+          1024,
+          44,
+          "26ab308d33f9612b356afaf5662b8b27a4efc6a30c3b77eb0f2d3bb16130e0c8"
+        ]
+      ],
+      "changed": {
+        "head.0.weight": 1967
+      },
+      "different_tensors": 1
+    },
+    "W45": {
+      "path": "results/E-0103/margin44-training/walls-first/models/warm/128/weights.pt",
+      "sha256": "62665009b62f49c1959e71b706ea18d8a50feb1e52c07ba4b6c1d1fc055b2b87",
+      "tensors": "576d15e4c2ba4d94748b554b3f17944ce778e2731c45d2e4c224ba3e17103dc4",
+      "phase": 96,
+      "driver": "service_margin_training.py",
+      "parent": "R44",
+      "dev": 45,
+      "config": "36d1ba8484c8eb01d15b2b666ebd13531c799b78e4d50a9747894e25732c77b5",
+      "reference": "results/E-0103/margin44-training/registration.json",
+      "reference_sha": "2329a34b78f2c4a3d93d137127c322a8c89176ba1ea4be864aa68267bb8870be",
+      "field": "weights",
+      "arm_registration": "results/E-0103/margin44-training/walls-first/registration.json",
+      "arm_sha": "757c13e09fc4fde80aeb4b6e3e553a63ff7ad2b5b936e367592ffce026c8647a",
+      "budget": 128,
+      "changed": {
+        "head.0.weight": 894
+      },
+      "different_tensors": 1
+    },
+    "R45": {
+      "path": "results/E-0103/runs/grpo-g4-wall45-wall-first-s95007-elite-transfer/1024/weights.pt",
+      "sha256": "aa92ca7d5920b02710a52f777de62aecfdb73daf022d0ab989ea192812a3a71c",
+      "tensors": "7d9b95ba9f845f8f0fa6c8175d980a437bdda124793e036cdeaf89b9ee1724cf",
+      "phase": 99,
+      "driver": "service_wall45_transfer.py",
+      "parent": "W45",
+      "dev": 45,
+      "config": "65c96eaee6917bfa093b28cb7e26e487688c95a0eed8d8f6906b2e881149b09c",
+      "reference": "results/E-0103/runs/grpo-g4-wall45-wall-first-s95007-elite-transfer/1024/config.json",
+      "reference_sha": "65c96eaee6917bfa093b28cb7e26e487688c95a0eed8d8f6906b2e881149b09c",
+      "field": "initial",
+      "seed": 95007,
+      "group": 4,
+      "commands": 1227,
+      "updates": 34,
+      "track": [
+        [
+          1024,
+          45,
+          "aa92ca7d5920b02710a52f777de62aecfdb73daf022d0ab989ea192812a3a71c"
+        ]
+      ],
+      "changed": {
+        "head.0.weight": 893
+      },
+      "different_tensors": 1
+    },
+    "T46": {
+      "path": "results/E-0103/turn-start45/rotate/512/weights.pt",
+      "sha256": "92cca601b93e45b2cca352d8f405d7e4dd701298e4f9bb966a094a5f43063e6d",
+      "tensors": "4519292d4da3d020cd8104a30a3e96d99ac133c97fc8d4445c950b6b37d83868",
+      "phase": 104,
+      "driver": "service_turn_start_train.py",
+      "parent": "R45",
+      "dev": 46,
+      "config": "db36491ca110f1c7fcc3f842b12bc6159a15accde0611cb28b712138212facba",
+      "reference": "results/E-0103/turn-start45/registration.json",
+      "reference_sha": "73ae19b7aae209b0a0b6c44a9911b460f5b39ffd20d3709f8313a643844cbe96",
+      "field": "weights",
+      "budget": 512,
+      "changed": {
+        "head.0.weight": 10032,
+        "head.0.bias": 16,
+        "head.2.weight": 128
+      },
+      "different_tensors": 3
+    },
+    "R46": {
+      "path": "results/E-0103/runs/grpo-g4-turnstart45-rotate-512-s95002-elite-transfer/1024/weights.pt",
+      "sha256": "8b0307dfcf255c5c0a18f1b66ace2ed2ea6184babcd6b6d934d760a0dcf24d05",
+      "tensors": "a329e38b5b9e091448fff84d3c5eb5c12545c7056988267c035ac1ae28606df4",
+      "phase": 104,
+      "driver": "service_turn_start_train.py",
+      "parent": "T46",
+      "dev": 46,
+      "config": "11d30e6bf62b801230467fcfaf95d73c063f807b17a8d56db55fa5a4a458c9d1",
+      "reference": "results/E-0103/runs/grpo-g4-turnstart45-rotate-512-s95002-elite-transfer/1024/config.json",
+      "reference_sha": "11d30e6bf62b801230467fcfaf95d73c063f807b17a8d56db55fa5a4a458c9d1",
+      "field": "initial",
+      "seed": 95002,
+      "group": 4,
+      "commands": 1256,
+      "updates": 30,
+      "track": [
+        [
+          1024,
+          46,
+          "8b0307dfcf255c5c0a18f1b66ace2ed2ea6184babcd6b6d934d760a0dcf24d05"
+        ]
+      ],
+      "changed": {
+        "head.0.weight": 9045,
+        "head.0.bias": 16,
+        "head.2.weight": 128
+      },
+      "different_tensors": 3
+    },
+    "A47": {
+      "path": "results/E-0103/azimuth46/window/16/weights.pt",
+      "sha256": "bb3e129e50648bdf2815864bd037577d6d866e0e0232a81c39bad75b599e9d0f",
+      "tensors": "648c0e5dd68f1428a8fcdcd0cb53dbbada21692373bb9dfe94d89e272c4d1d25",
+      "phase": 133,
+      "driver": "service_azimuth46.py",
+      "parent": "R46",
+      "dev": 47,
+      "config": "58f7ad660a0b0650684b1da8ff3c525505af0d43dd1619c7cf5cbbd5eed5f903",
+      "reference": "results/E-0103/azimuth46/registration.json",
+      "reference_sha": "c9e70225304c2c293f13c14cb2a0eeb435b407327aa0860ea5453939d304999d",
+      "field": "weights",
+      "budget": 16,
+      "changed": {
+        "head.0.weight": 2688
+      },
+      "different_tensors": 1
+    },
+    "R47": {
+      "path": "results/E-0103/runs/grpo-g4-azimuth46-window-16-s95002-elite-transfer/1024/weights.pt",
+      "sha256": "01cbf267c5f780c02be9b41cc1930a5d2b8f642177b44684d464d594d0ec4519",
+      "tensors": "04276c5a1d19f8dff9f0c67c9029a223c02c916df2b5b29791c9ad1addeb5c13",
+      "phase": 133,
+      "driver": "service_azimuth46.py",
+      "parent": "A47",
+      "dev": 47,
+      "config": "df9aff700bc27bc3399b57c0e195bbad8de0f2795181e8e990421a9e16e9b6e6",
+      "reference": "results/E-0103/runs/grpo-g4-azimuth46-window-16-s95002-elite-transfer/1024/config.json",
+      "reference_sha": "df9aff700bc27bc3399b57c0e195bbad8de0f2795181e8e990421a9e16e9b6e6",
+      "field": "initial",
+      "seed": 95002,
+      "group": 4,
+      "commands": 1191,
+      "updates": 34,
+      "track": [
+        [
+          1024,
+          47,
+          "01cbf267c5f780c02be9b41cc1930a5d2b8f642177b44684d464d594d0ec4519"
+        ]
+      ],
+      "changed": {
+        "head.0.weight": 4068
+      },
+      "different_tensors": 1
+    },
+    "S47": {
+      "path": "results/E-0103/sweep47/rescuet040/64/weights.pt",
+      "sha256": "5fc9fb6765b8fa301737567582f896e3b40615e47c035736dd8c7ca24faaabe6",
+      "tensors": "b4cb395cc50a0f77d4c0d36762c91908bb91b562e76389356db4965c407e1e77",
+      "phase": 144,
+      "driver": "service_sweep47.py",
+      "parent": "R47",
+      "dev": 47,
+      "config": "7bce2694f89f63bde93c8646b20214388c95020909fe3d3dcf60a9aec35170a9",
+      "reference": "results/E-0103/sweep47/registration.json",
+      "reference_sha": "9bc93805248a482a259eedbdbad7382dc0373794ce0b50d2c3fd4706fa42eccd",
+      "field": "weights",
+      "budget": 64,
+      "changed": {
+        "head.0.weight": 2688
+      },
+      "different_tensors": 1
+    },
+    "R48": {
+      "path": "results/E-0103/runs/grpo-g4-sweep47-rescuet040-64-s95002-elite-transfer/1024/weights.pt",
+      "sha256": "675533533fe3d67065984198cb710eec233a54bc5b4c4fd2fbaf8c7d6bb55406",
+      "tensors": "ab23735bfdfa80d3e13bba85efa44eef57a901d73bca6cd0eec75c989f3c3a00",
+      "phase": 144,
+      "driver": "service_sweep47.py",
+      "parent": "S47",
+      "dev": 48,
+      "config": "d105123a28b0f816974106ead461e7178b566e534774b5e895b5ce660acaf426",
+      "reference": "results/E-0103/runs/grpo-g4-sweep47-rescuet040-64-s95002-elite-transfer/1024/config.json",
+      "reference_sha": "d105123a28b0f816974106ead461e7178b566e534774b5e895b5ce660acaf426",
+      "field": "initial",
+      "seed": 95002,
+      "group": 4,
+      "commands": 1071,
+      "updates": 34,
+      "track": [
+        [
+          1024,
+          48,
+          "675533533fe3d67065984198cb710eec233a54bc5b4c4fd2fbaf8c7d6bb55406"
+        ]
+      ],
+      "changed": {
+        "head.0.weight": 4077
+      },
+      "different_tensors": 1
+    },
+    "W48": {
+      "path": "results/E-0103/wake48/all7/0/weights.pt",
+      "sha256": "9a51bdc8403d9b3c1d5b3179bb6490f1840b90877ee32f89e844a0832f9995d8",
+      "tensors": "3813482b5b74fc9363c5a6c650d891ecbdca6f6d8302fb3fbbb0a50273cdac29",
+      "phase": 163,
+      "driver": "service_wake48.py",
+      "parent": "R48",
+      "dev": 48,
+      "config": "98c51b3969907fdaf2ae48bd85434e3b0becc1b3e1c268ebd6b0449dcd2e2aa1",
+      "reference": "results/E-0103/wake48/registration.json",
+      "reference_sha": "53d818a2925555f62d367a6dd731b83f91d74ac4a3aefd273dd354be02136ba4",
+      "field": "weights",
+      "budget": 0,
+      "changed": {
+        "head.0.weight": 56
+      },
+      "different_tensors": 1
+    },
+    "N49": {
+      "path": "results/E-0103/turntune48/eachnativefull/16/weights.pt",
+      "sha256": "7b0f039ce105ab1459f201005f44d48bd0b5da91000d2b710acfcc151a69520d",
+      "tensors": "45117c19db45ab23f4ca485bdc7237df251f0a8b6642ffebc3d99ca0992a4a29",
+      "phase": 176,
+      "driver": "service_turntune48.py",
+      "parent": "W48",
+      "dev": 49,
+      "config": "e759ab2ee436ab30fa16f4ecf27003d576061a043df46a7199f12991e39eccab",
+      "reference": "results/E-0103/turntune48/registration.json",
+      "reference_sha": "deb8dd39035c3053fcbea9b2eb3b63f544a9c2177f53c15cc1236b0aae85aca0",
+      "field": "weights",
+      "budget": 16,
+      "changed": {
+        "head.0.weight": 54
+      },
+      "different_tensors": 1
+    },
+    "B49": {
+      "path": "results/E-0103/turntune48/eachbothfull/16/weights.pt",
+      "sha256": "f9cbecc70f037a3c1eb165759a53e04f77643c9c19b92911e61f2c2799593855",
+      "tensors": "76a24658b4ff0f8305935b1e00c273bfbe00e3fa93e02c99aae6c01d6da706cc",
+      "phase": 176,
+      "driver": "service_turntune48.py",
+      "parent": "W48",
+      "dev": 49,
+      "config": "e3f5c506ab275fcb3ba6a3b2459517064462da74d6332083081d535646b076d4",
+      "reference": "results/E-0103/turntune48/registration.json",
+      "reference_sha": "deb8dd39035c3053fcbea9b2eb3b63f544a9c2177f53c15cc1236b0aae85aca0",
+      "field": "weights",
+      "budget": 16,
+      "changed": {
+        "head.0.weight": 54
+      },
+      "different_tensors": 1
+    },
+    "RN49": {
+      "path": "results/E-0103/runs/grpo-g4-turntune48-eachnativefull-16-s95002-elite-transfer/1024/weights.pt",
+      "sha256": "ec478d3d4923e1b2f0175e7acb3e3595caa14b28f3b238ad127444dea9f7faee",
+      "tensors": "769825b96477e1584cfcd22675cab8d027e971b6b51b8dd4d6c6c26b1e824bf8",
+      "phase": 176,
+      "driver": "service_turntune48.py",
+      "parent": "N49",
+      "dev": 49,
+      "config": "579ea1368f3b642d59e2a412207525871ec1622264e9084e9c983437135e4fc3",
+      "reference": "results/E-0103/runs/grpo-g4-turntune48-eachnativefull-16-s95002-elite-transfer/1024/config.json",
+      "reference_sha": "579ea1368f3b642d59e2a412207525871ec1622264e9084e9c983437135e4fc3",
+      "field": "initial",
+      "seed": 95002,
+      "group": 4,
+      "commands": 1151,
+      "updates": 36,
+      "track": [
+        [
+          1024,
+          49,
+          "ec478d3d4923e1b2f0175e7acb3e3595caa14b28f3b238ad127444dea9f7faee"
+        ]
+      ],
+      "changed": {
+        "head.0.weight": 2328
+      },
+      "different_tensors": 1
+    },
+    "RB49": {
+      "path": "results/E-0103/runs/grpo-g4-turntune48-eachbothfull-16-s95002-elite-transfer/1024/weights.pt",
+      "sha256": "2090bd823575c68f61b91668190396ba1ae5f4280cdc6b42e77d829ea6bc1ab6",
+      "tensors": "32366b86693e796496c37942e9de63c1c79556b4d9824b71ac6012c71df488b3",
+      "phase": 176,
+      "driver": "service_turntune48.py",
+      "parent": "B49",
+      "dev": 49,
+      "config": "9df6f27df14da9a6df5f0d21a192d7e10b85d174947113e8b795dc377d0c1282",
+      "reference": "results/E-0103/runs/grpo-g4-turntune48-eachbothfull-16-s95002-elite-transfer/1024/config.json",
+      "reference_sha": "9df6f27df14da9a6df5f0d21a192d7e10b85d174947113e8b795dc377d0c1282",
+      "field": "initial",
+      "seed": 95002,
+      "group": 4,
+      "commands": 1230,
+      "updates": 36,
+      "track": [
+        [
+          1024,
+          49,
+          "2090bd823575c68f61b91668190396ba1ae5f4280cdc6b42e77d829ea6bc1ab6"
+        ]
+      ],
+      "changed": {
+        "head.0.weight": 2367
+      },
+      "different_tensors": 1
+    },
+    "U46": {
+      "path": "results/E-0103/skillorder48/localreverse/128/weights.pt",
+      "sha256": "01e1df9a8659bf38841e9d84deb553d8d445ce3e7cc1595004fcf1a3d1ee973d",
+      "tensors": "8916d1f339c02d193517f6905fe5eeea38e6548a636bcd6547bf417d05cafeb9",
+      "phase": 181,
+      "driver": "service_skillorder48.py",
+      "parent": "R48",
+      "dev": 46,
+      "config": "48ed4f43951a49cca4bd642cfc80ee8f3d22b521f8774fa34581e4588a617e93",
+      "reference": "results/E-0103/skillorder48/registration.json",
+      "reference_sha": "a9c9c761a268e316e96d354126ea49a0da777776d0e2f867ad57e1ba4774388d",
+      "field": "weights",
+      "budget": 128,
+      "changed": {
+        "head.0.weight": 7210
+      },
+      "different_tensors": 1
+    },
+    "E50": {
+      "path": "results/E-0103/axisstart49/east128/0/weights.pt",
+      "sha256": "3e64f055508d9f2058f8f7957cba575e7364b8e70e018a21cd9826db3e115d90",
+      "tensors": "164a6546d585db056761fc9d3c8374db848f55da73db087de34e8f6457dbc3cf",
+      "phase": 221,
+      "driver": "service_axisstart49.py",
+      "parent": "RN49",
+      "dev": 50,
+      "config": "8feb15958dc5012a418787d2947b7ec4649b28c3eb3dfc31018fc16ddc58e980",
+      "reference": "results/E-0103/axisstart49/registration.json",
+      "reference_sha": "3e90e4d804b98660834f1d81f276055732d5099a08fe0e1ed2829db6312e4727",
+      "field": "weights",
+      "budget": 0,
+      "different_tensors": 4
+    },
+    "D100": {
+      "path": "results/E-0103/drop48/minus100/0/weights.pt",
+      "sha256": "e989c51fc0f882194044571cfb27309333ddb3e066353511c5c1cbdbd6421f42",
+      "tensors": "d67c4be825844047613100f60064eda9b2c3767a890c990e89ace863c58a3c58",
+      "phase": 170,
+      "driver": "service_drop48.py",
+      "parent": "R48",
+      "dev": 49,
+      "config": "c1c8addc5411439f2bd392996f927b91fe8ecb80d545746e588247970ba425bb",
+      "reference": "results/E-0103/drop48/registration.json",
+      "reference_sha": "08f4d245352cc7b47fc17e77cf8e00984958ada5970c881fc7556e1e1de494f1",
+      "field": "weights",
+      "budget": 0,
+      "changed": {
+        "head.0.weight": 56
+      },
+      "different_tensors": 1
+    },
+    "D50": {
+      "path": "results/E-0103/drop48/minus50/0/weights.pt",
+      "sha256": "348b98c81ad9da9de1b570f243297d4dd3d9c1c1bf82c6b13244834a4cd501b1",
+      "tensors": "69a391894df3bfddf08711f4906a555dc7fb63fff1b5925ac423f70b764c197b",
+      "phase": 170,
+      "driver": "service_drop48.py",
+      "parent": "R48",
+      "dev": 49,
+      "config": "bcc5ba5de857b313bb63fcf8fab54d60897843bf4e500b7012b99c16d8db1f47",
+      "reference": "results/E-0103/drop48/registration.json",
+      "reference_sha": "08f4d245352cc7b47fc17e77cf8e00984958ada5970c881fc7556e1e1de494f1",
+      "field": "weights",
+      "budget": 0,
+      "changed": {
+        "head.0.weight": 56
+      },
+      "different_tensors": 1
+    },
+    "RD100": {
+      "path": "results/E-0103/runs/grpo-g4-drop48-minus100-0-s95002-elite-transfer/1024/weights.pt",
+      "sha256": "61068b7082826b9b5ba5907ac4bed85ddf26b33810c9f109cc61e765e86312c3",
+      "tensors": "c86dbb8dba9344c8192bf18c2ee62347619b467ce7746abb61b215cb48de1cd1",
+      "phase": 170,
+      "driver": "service_drop48.py",
+      "parent": "D100",
+      "dev": 49,
+      "config": "32f12b1c10184d6cbcafbcd3a9cdfafcbc4a84de0c91840f32a089c1624a4b3e",
+      "reference": "results/E-0103/runs/grpo-g4-drop48-minus100-0-s95002-elite-transfer/1024/config.json",
+      "reference_sha": "32f12b1c10184d6cbcafbcd3a9cdfafcbc4a84de0c91840f32a089c1624a4b3e",
+      "field": "initial",
+      "seed": 95002,
+      "group": 4,
+      "commands": 1231,
+      "updates": 34,
+      "track": [
+        [
+          1024,
+          49,
+          "61068b7082826b9b5ba5907ac4bed85ddf26b33810c9f109cc61e765e86312c3"
+        ]
+      ],
+      "changed": {
+        "head.0.weight": 2216
+      },
+      "different_tensors": 1
+    },
+    "RD50": {
+      "path": "results/E-0103/runs/grpo-g4-drop48-minus50-0-s95002-elite-transfer/1024/weights.pt",
+      "sha256": "6e974b03ecdb44e49a15fccf8f699f03c54f0c82e39eb73a918e80a6107b8f34",
+      "tensors": "ab1dc37ac3c214d4d68efd1f74566ecb79b43976b211b78b1211de1a1845588f",
+      "phase": 170,
+      "driver": "service_drop48.py",
+      "parent": "D50",
+      "dev": 49,
+      "config": "1d021edcc8aff3ed5687365caa71651f9d5465187f2364dae5209d2c5971fc2b",
+      "reference": "results/E-0103/runs/grpo-g4-drop48-minus50-0-s95002-elite-transfer/1024/config.json",
+      "reference_sha": "1d021edcc8aff3ed5687365caa71651f9d5465187f2364dae5209d2c5971fc2b",
+      "field": "initial",
+      "seed": 95002,
+      "group": 4,
+      "commands": 1219,
+      "updates": 30,
+      "track": [
+        [
+          1024,
+          49,
+          "6e974b03ecdb44e49a15fccf8f699f03c54f0c82e39eb73a918e80a6107b8f34"
+        ]
+      ],
+      "changed": {
+        "head.0.weight": 2102
+      },
+      "different_tensors": 1
+    },
+    "M1": {
+      "path": "results/E-0103/runs/grpo-g4-axisstart49-east128-0-s95002-elite-transfer/1024/weights.pt",
+      "sha256": "f1c97fbc299a2cb9c4553d0198368715c24dc5893050fb12cd06dce41fa630e5",
+      "tensors": "5f85253208b21a9d55915bd5a7f1841d97a66dee3a261eaf6dc08abab1087804",
+      "phase": 221,
+      "driver": "service_axisstart49.py",
+      "parent": "E50",
+      "dev": 50,
+      "config": "0307aed8ebfae6e88c22455c5da9fc51185a8310be60c4f194e2bbe6fc0f803f",
+      "reference": "results/E-0103/runs/grpo-g4-axisstart49-east128-0-s95002-elite-transfer/1024/config.json",
+      "reference_sha": "0307aed8ebfae6e88c22455c5da9fc51185a8310be60c4f194e2bbe6fc0f803f",
+      "field": "initial",
+      "seed": 95002,
+      "group": 4,
+      "commands": 1149,
+      "updates": 36,
+      "track": [
+        [
+          1024,
+          50,
+          "f1c97fbc299a2cb9c4553d0198368715c24dc5893050fb12cd06dce41fa630e5"
+        ]
+      ],
+      "changed": {
+        "head.0.weight": 120
+      },
+      "different_tensors": 1
+    },
+    "M2": {
+      "path": "results/E-0103/runs/grpo-g32-grouprecall49-eachbothfull-s95002-recall176/83872/weights.pt",
+      "sha256": "14568d43f54dcad6a0310c14db7a855b550520c597dc7eb9bdd18e9a7f2330f6",
+      "tensors": "97b8333a85a1533035cc80739e018eac478a8ca23d919bd047882af994f6593b",
+      "phase": 201,
+      "driver": "service_recall176.py",
+      "parent": "RB49",
+      "dev": 49,
+      "config": "c6975c4b45d38ad85216beebcb0d50ee38d898fc19b4d94c6e91e7a9e8fbf02d",
+      "reference": "results/E-0103/runs/grpo-g32-grouprecall49-eachbothfull-s95002-recall176/83872/config.json",
+      "reference_sha": "c6975c4b45d38ad85216beebcb0d50ee38d898fc19b4d94c6e91e7a9e8fbf02d",
+      "field": "initial",
+      "seed": 95002,
+      "group": 32,
+      "commands": 83872,
+      "updates": 64,
+      "track": [
+        [
+          48626,
+          49,
+          "a85bd26e08bdafb8f2f665e7971fc94ef26cde8708cea4639442edd854b2392d"
+        ],
+        [
+          83872,
+          49,
+          "14568d43f54dcad6a0310c14db7a855b550520c597dc7eb9bdd18e9a7f2330f6"
+        ]
+      ],
+      "changed": {
+        "head.0.weight": 56
+      },
+      "different_tensors": 1
+    },
+    "M3": {
+      "path": "results/E-0103/runs/grpo-g4-requiredlesson49-minus100-one-s95003-requiredlesson49/7620/weights.pt",
+      "sha256": "ab75c86dd75fe2c8efadffac7d142640da853b21b433de9653279811c3110306",
+      "tensors": "f0bb028fb8ca99c8d766c39d393f4f378cd03e3f346f4054d02c9660d7d62300",
+      "phase": 194,
+      "driver": "service_requiredlesson49.py",
+      "parent": "RD100",
+      "dev": 49,
+      "config": "8afc50884fcc4d3e8373b18ced4d09755bf839dfe0139fe5c4e576b8d8ba14fa",
+      "reference": "results/E-0103/runs/grpo-g4-requiredlesson49-minus100-one-s95003-requiredlesson49/7620/config.json",
+      "reference_sha": "8afc50884fcc4d3e8373b18ced4d09755bf839dfe0139fe5c4e576b8d8ba14fa",
+      "field": "initial",
+      "seed": 95003,
+      "group": 4,
+      "commands": 7620,
+      "updates": 364,
+      "track": [
+        [
+          2371,
+          49,
+          "acd6614ce7f033385d7c4226c67187584e44ed5928e4a13dd81e5ce78d8f35b4"
+        ],
+        [
+          7620,
+          49,
+          "ab75c86dd75fe2c8efadffac7d142640da853b21b433de9653279811c3110306"
+        ]
+      ],
+      "changed": {
+        "head.0.weight": 2369
+      },
+      "different_tensors": 1
+    },
+    "M4": {
+      "path": "results/E-0103/runs/grpo-g4-requiredlesson49-minus100-ordinary-s95003-requiredlesson49/10578/weights.pt",
+      "sha256": "e1fa2e3d250ed19754c31274deee2f19870657199cd0bfe1df9a458f8513fb35",
+      "tensors": "b56e39ccf95ee605c132225bad9de47bf7f898de3620657353cf9723d9d25dd1",
+      "phase": 194,
+      "driver": "service_requiredlesson49.py",
+      "parent": "RD100",
+      "dev": 49,
+      "config": "a06b957474343cfa8e3b76a80a68b326c0197abe3239f346f52a976aa95294d5",
+      "reference": "results/E-0103/runs/grpo-g4-requiredlesson49-minus100-ordinary-s95003-requiredlesson49/10578/config.json",
+      "reference_sha": "a06b957474343cfa8e3b76a80a68b326c0197abe3239f346f52a976aa95294d5",
+      "field": "initial",
+      "seed": 95003,
+      "group": 4,
+      "commands": 10578,
+      "updates": 488,
+      "track": [
+        [
+          2678,
+          49,
+          "0157fbf270ce06a0751aae61fee03023e1217a35c0a0842ff3e718190dcb1936"
+        ],
+        [
+          10578,
+          49,
+          "e1fa2e3d250ed19754c31274deee2f19870657199cd0bfe1df9a458f8513fb35"
+        ]
+      ],
+      "changed": {
+        "head.0.weight": 2334
+      },
+      "different_tensors": 1
+    },
+    "M5": {
+      "path": "results/E-0103/runs/grpo-g4-requiredlesson49-minus50-one-s95003-requiredlesson49/7382/weights.pt",
+      "sha256": "ca35109affe4c58a458c8c6c515bd5aa23f4a54eed19e8564b2fea7c8b0fb7f4",
+      "tensors": "87aac7bb39a7c5ede7a0dca002ad3833c991860f803251df3b29dce6082d18e2",
+      "phase": 194,
+      "driver": "service_requiredlesson49.py",
+      "parent": "RD50",
+      "dev": 49,
+      "config": "ecf2c51d258c7af24d73cbd56b00051d1174fc0ac277fb77fe6950a7affe1990",
+      "reference": "results/E-0103/runs/grpo-g4-requiredlesson49-minus50-one-s95003-requiredlesson49/7382/config.json",
+      "reference_sha": "ecf2c51d258c7af24d73cbd56b00051d1174fc0ac277fb77fe6950a7affe1990",
+      "field": "initial",
+      "seed": 95003,
+      "group": 4,
+      "commands": 7382,
+      "updates": 350,
+      "track": [
+        [
+          2446,
+          49,
+          "3916a6c539666bb3b046b5678ed9fd03e0de4f158e5575ceb3df84013e0a4e2e"
+        ],
+        [
+          7382,
+          49,
+          "ca35109affe4c58a458c8c6c515bd5aa23f4a54eed19e8564b2fea7c8b0fb7f4"
+        ]
+      ],
+      "changed": {
+        "head.0.weight": 2374
+      },
+      "different_tensors": 1
+    }
+  },
+  "training_dependencies": [
+    {
+      "file": "axisstart49/registration.json",
+      "sha": "3e90e4d804b98660834f1d81f276055732d5099a08fe0e1ed2829db6312e4727",
+      "field": "teacher",
+      "source": "U46"
+    },
+    {
+      "file": "sweep47/registration.json",
+      "sha": "9bc93805248a482a259eedbdbad7382dc0373794ce0b50d2c3fd4706fa42eccd",
+      "field": "teacher",
+      "source": "R46"
+    },
+    {
+      "file": "turntune48/registration.json",
+      "sha": "deb8dd39035c3053fcbea9b2eb3b63f544a9c2177f53c15cc1236b0aae85aca0",
+      "field": "reference",
+      "source": "R48"
+    },
+    {
+      "file": "recall176/registration.json",
+      "sha": "67c031c2ba7a8f67b5ac40bdc1bed93ce3d7bf8bda7807b6757952a133ccbcb8",
+      "field": "reference",
+      "source": "R48"
+    },
+    {
+      "file": "requiredlesson49/registration.json",
+      "sha": "4530848e10099b6ed0db29c4b95a04f5adb33e4a1c37d58a5c25e815b6890982",
+      "field": "weights.minus100",
+      "source": "RD100"
+    },
+    {
+      "file": "requiredlesson49/registration.json",
+      "sha": "4530848e10099b6ed0db29c4b95a04f5adb33e4a1c37d58a5c25e815b6890982",
+      "field": "weights.minus50",
+      "source": "RD50"
+    },
+    {
+      "file": "recall176/registration.json",
+      "sha": "67c031c2ba7a8f67b5ac40bdc1bed93ce3d7bf8bda7807b6757952a133ccbcb8",
+      "field": "weights.eachbothfull",
+      "source": "RB49"
+    },
+    {
+      "file": "paired-policy-student/data-registration.json",
+      "sha": "6b12846ebf346d44fcdde31a6d4d4cad0d958d15c211675f13b77f6922a60fdd",
+      "field": "sources.old",
+      "source": "R28"
+    },
+    {
+      "file": "paired-policy-student/data-registration.json",
+      "sha": "6b12846ebf346d44fcdde31a6d4d4cad0d958d15c211675f13b77f6922a60fdd",
+      "field": "sources.new",
+      "source": "R34"
+    },
+    {
+      "file": "second-policy-decisions/data-registration.json",
+      "sha": "6a1beacf8cc29519946cf274aa08d4a4023503def0a0fd164d992e3d0177b34b",
+      "field": "weights.new",
+      "source": "S37"
+    },
+    {
+      "file": "second-policy-decisions/data-registration.json",
+      "sha": "6a1beacf8cc29519946cf274aa08d4a4023503def0a0fd164d992e3d0177b34b",
+      "field": "weights.old",
+      "source": "H33"
+    },
+    {
+      "file": "side-passage-native-decisions/registration.json",
+      "sha": "eb278cf5b1c4c4c41e4351eea6f5efdcb24aa2c821bc36d1a384e139e8c0e242",
+      "field": "actor",
+      "source": "S37"
+    },
+    {
+      "file": "remaining-native-rollouts/registration.json",
+      "sha": "2ad29031d5150e37b95cf5772d3db7b09cb1f88dfe1b2d9244721e0b5a41a8a9",
+      "field": "actors.service",
+      "source": "X32"
+    },
+    {
+      "file": "remaining-native-rollouts/registration.json",
+      "sha": "2ad29031d5150e37b95cf5772d3db7b09cb1f88dfe1b2d9244721e0b5a41a8a9",
+      "field": "actors.ancestor",
+      "source": "R34"
+    },
+    {
+      "file": "remaining-native-rollouts/registration.json",
+      "sha": "2ad29031d5150e37b95cf5772d3db7b09cb1f88dfe1b2d9244721e0b5a41a8a9",
+      "field": "actors.broad",
+      "source": "H33"
+    },
+    {
+      "file": "leader-reexploration/registration.json",
+      "sha": "26228377d44ac062120c8a8088d5b71723517823d527950521a2478474b3eca1",
+      "field": "weights.old25",
+      "source": "D25"
+    },
+    {
+      "file": "leader-reexploration/registration.json",
+      "sha": "26228377d44ac062120c8a8088d5b71723517823d527950521a2478474b3eca1",
+      "field": "weights.online28",
+      "source": "R28"
+    },
+    {
+      "file": "orientation-exploration/registration.json",
+      "sha": "7f08f00803c89aaac3a7c3fba7920fb2689ed2d70162605290ff77c33b1c338c",
+      "field": "weights",
+      "source": "D25"
+    },
+    {
+      "file": "turn-start-bank/registration.json",
+      "sha": "96d1d97b80e891494a544592ce93c17dd822f2a123c91e6672b0d504b2d1aab6",
+      "field": "actor",
+      "source": "R45"
+    },
+    {
+      "file": "start44/registration.json",
+      "sha": "9416a05ba9655e44ec43835d0020c39b1f6d8b0e0101d2b7cfede6116b289f47",
+      "field": "actor",
+      "source": "R44"
+    },
+    {
+      "file": "twotapes48/registration.json",
+      "sha": "1c80338b319282e3669c7668f58df1fb18cf296363b4e9b0e0cc90bd575b9ad2",
+      "field": "actor",
+      "source": "R48"
+    },
+    {
+      "file": "postskills48/registration.json",
+      "sha": "dbc2239bdca22419e7170f2769ff90e3bff5a27b08242a554a544fc62c51cba0",
+      "field": "actor",
+      "source": "R48"
+    }
+  ],
+  "control_materials": "R28, H29 → H33 и X23 → X32 относятся к подготовке примеров. U46 — учитель E50. S47 использует R46 также как учителя. Привязки к файлам приведены в training_dependencies и lineage.md.",
+  "scratch": {
+    "name": "sources",
+    "seed": 95002,
+    "initial": "5f6d661d8cb14b63c3495b8a06c85ec2f64f0bef78c313770b827344e40be67f",
+    "n_files": 31,
+    "sources": {
+      "results/E-0102/registration.json": "91e278fec641dcce91a6a1eb79df608283d66680399cbe424fc08715e4099003",
+      "results/E-0102/compare.py": "144c130e4a1102a0cdb4b6a04d88b435f55818189180943d3adb14e5910813ad",
+      "results/E-0102/paired_curriculum.py": "93b6352d07aa8cca5f1d75708328e205d482250de0ce0691f6009e2b9b93b1c6",
+      "results/E-0101/group_curriculum.py": "420a1710291fb12eae64c5ee4ed633d6a23e778389877846abede27426c5c213",
+      "results/E-0101/families.py": "38b8ad2ec76f6d6262d70696c8493e78425a2fa34ad7df68ffd61454a98448ce",
+      "results/E-0103/data-check.json": "045fff82601468fa0f05cd4442587eacd4f10d48fe9500fc95f599f88f073f40",
+      "results/E-0103/train-pools.json": "9f5327a40d440c5feaab6ed8c02cb877101fffe9d84d195e2bdbcbaa8b167db5",
+      "results/E-0103/family-frontier/train.json": "de3662ad388af196c493e6ebf2e8d51c5e0527d5ee32081e6e5ae178ef6b73e5"
+    },
+    "blocks": [
+      {
+        "block": 1,
+        "original": "results/E-0101/grpo-mixed-low/b001-s0-n110-r0",
+        "sha": "d8418d8b86ae99a18c98f7d76f88e7e32dd40c627a3bfa24988a141779272d1b",
+        "starts": [
+          110,
+          0,
+          0
+        ],
+        "seed": 101002,
+        "updates": 1784,
+        "commands": 42321,
+        "weak_entries": 0,
+        "old_weak": 0,
+        "same_weak": true
+      },
+      {
+        "block": 2,
+        "original": "results/E-0101/grpo-mixed-low/b002-s0-n230-r0",
+        "sha": "f5cc236613bf50be71cac3dab1fee1ef758511d80729b1fb2e428a638797d5bd",
+        "starts": [
+          230,
+          0,
+          230
+        ],
+        "seed": 101003,
+        "updates": 6234,
+        "commands": 147906,
+        "weak_entries": 110,
+        "old_weak": 110,
+        "same_weak": false
+      },
+      {
+        "block": 3,
+        "original": "results/E-0101/grpo-mixed-low/b003-s0-n484-r0",
+        "sha": "45ad55711acfb9f22a56d4fef82852c0886aaba4329ecd7774d4a8eaad88b361",
+        "starts": [
+          484,
+          0,
+          484
+        ],
+        "seed": 101004,
+        "updates": 15248,
+        "commands": 361479,
+        "weak_entries": 230,
+        "old_weak": 228,
+        "same_weak": false
+      },
+      {
+        "block": 4,
+        "original": "results/E-0101/grpo-mixed-low/b004-s0-n900-r0",
+        "sha": "be8828f288d7e2681d009f163ad44adf4af63709115243e46eb2754f2e0ac805",
+        "starts": [
+          900,
+          0,
+          900
+        ],
+        "seed": 101005,
+        "updates": 30970,
+        "commands": 734238,
+        "weak_entries": 467,
+        "old_weak": 408,
+        "same_weak": false
+      },
+      {
+        "block": 5,
+        "original": "results/E-0101/grpo-mixed-low/b005-s0-n900-r1",
+        "sha": "437c1f7e75ff3a75aa1d5ef96966b1fe8e36991abbf3f3631aea16f01a5ba01f",
+        "starts": [
+          900,
+          0,
+          900
+        ],
+        "seed": 101006,
+        "updates": 47194,
+        "commands": 1118700,
+        "weak_entries": 818,
+        "old_weak": 698,
+        "same_weak": false
+      },
+      {
+        "block": 6,
+        "original": "results/E-0101/grpo-adaptive-distance/b001",
+        "sha": "78c9a274d9c951c0958adf1a805359190d2a605877cef1e15de04ed149dbe550",
+        "starts": [
+          100,
+          100,
+          86
+        ],
+        "seed": 101971,
+        "updates": 49758,
+        "commands": 1179423,
+        "weak_entries": 0,
+        "old_weak": 0,
+        "same_weak": true
+      },
+      {
+        "block": 7,
+        "original": "results/E-0101/grpo-adaptive-distance/b002",
+        "sha": "05de8f6fae5957a1e5749fd955f74d0781febb3a2f8be4cfa503c952fc014093",
+        "starts": [
+          200,
+          200,
+          177
+        ],
+        "seed": 101972,
+        "updates": 55542,
+        "commands": 1316511,
+        "weak_entries": 89,
+        "old_weak": 35,
+        "same_weak": false
+      },
+      {
+        "block": 8,
+        "original": "results/E-0101/grpo-adaptive-distance/b003",
+        "sha": "edfbb338b524f25d078b2073d2ce9e5e754b51d9532cbc82b61f02a2bd566262",
+        "starts": [
+          200,
+          200,
+          177
+        ],
+        "seed": 101973,
+        "updates": 64786,
+        "commands": 1536309,
+        "weak_entries": 185,
+        "old_weak": 110,
+        "same_weak": false
+      },
+      {
+        "block": 9,
+        "original": "results/E-0101/grpo-adaptive-distance/b004",
+        "sha": "091f3f727947e2392d04f9b505e9a2aca619f70fd13c49ba57628b37c1b130ad",
+        "starts": [
+          200,
+          200,
+          177
+        ],
+        "seed": 101974,
+        "updates": 72636,
+        "commands": 1722612,
+        "weak_entries": 182,
+        "old_weak": 134,
+        "same_weak": false
+      },
+      {
+        "block": 10,
+        "original": "results/E-0101/grpo-adaptive-distance/b005",
+        "sha": "9055b79982f6fcf4f068a4831fbbe8de2e3fe6eadb1396e999e6dde32d1c64e5",
+        "starts": [
+          200,
+          200,
+          177
+        ],
+        "seed": 101975,
+        "updates": 83834,
+        "commands": 1989226,
+        "weak_entries": 188,
+        "old_weak": 155,
+        "same_weak": false
+      },
+      {
+        "block": 11,
+        "original": "results/E-0101/grpo-adaptive-distance/b006",
+        "sha": "733027b8c873ad566ae4f3aae7a2e57af2110e2437dd056199d0f48cd841b868",
+        "starts": [
+          200,
+          200,
+          177
+        ],
+        "seed": 101976,
+        "updates": 98590,
+        "commands": 2341256,
+        "weak_entries": 172,
+        "old_weak": 148,
+        "same_weak": false
+      },
+      {
+        "block": 12,
+        "original": "results/E-0101/grpo-adaptive-distance/b007",
+        "sha": "0b9bf7b682e3156fea037cc3c31e3bb078f44a4769bd1315373a3a82d7ad3d12",
+        "starts": [
+          900,
+          0,
+          200
+        ],
+        "seed": 101977,
+        "updates": 110192,
+        "commands": 2616596,
+        "weak_entries": 178,
+        "old_weak": 161,
+        "same_weak": false
+      }
+    ]
+  },
+  "rescore": {
+    "notes": "Сравнение на одних и тех же поездках. awards — расхождение численной награды более 1e-10, advantages — группы GRPO с расхождением нормированных преимуществ более 1e-8, пропущенные счётчики равны нулю. Отдельно по E-0102 проверено точное соответствие актуальной длине и награде, scratch_new_reference_matters считает различия при возврате к геометрическому минимуму. Итоговые строки по ветвям повторяют сумму блоков.",
+    "blocks": [
+      {
+        "name": "grpo-mixed-low/b001-s0-n110-r0",
+        "counts": {
+          "n": 640,
+          "scratch_rides": 640
+        },
+        "award_tasks": {}
+      },
+      {
+        "name": "grpo-mixed-low/b002-s0-n230-r0",
+        "counts": {
+          "n": 1856,
+          "scratch_rides": 1856,
+          "scratch_short_label": 15
+        },
+        "award_tasks": {}
+      },
+      {
+        "name": "grpo-mixed-low/b003-s0-n484-r0",
+        "counts": {
+          "n": 3936,
+          "scratch_rides": 3904,
+          "scratch_short_label": 82
+        },
+        "award_tasks": {}
+      },
+      {
+        "name": "grpo-mixed-low/b004-s0-n900-r0",
+        "counts": {
+          "n": 7200,
+          "scratch_rides": 7200,
+          "scratch_short_label": 203
+        },
+        "award_tasks": {}
+      },
+      {
+        "name": "grpo-mixed-low/b005-s0-n900-r1",
+        "counts": {
+          "n": 7232,
+          "awards": 8,
+          "advantages": 7,
+          "scratch_rides": 7200,
+          "scratch_short_label": 191
+        },
+        "award_tasks": {
+          "original": 8
+        }
+      },
+      {
+        "name": "grpo-mixed-low",
+        "counts": {
+          "n": 20864,
+          "scratch_rides": 20800,
+          "scratch_short_label": 491,
+          "awards": 8,
+          "advantages": 7
+        },
+        "award_tasks": {
+          "original": 8
+        }
+      },
+      {
+        "name": "grpo-adaptive-distance/b001",
+        "counts": {
+          "n": 1888,
+          "scratch_rides": 1984,
+          "scratch_new_reference_matters": 1,
+          "distances": 100,
+          "advance": 88,
+          "scratch_different_band": 63,
+          "scratch_lower": 63
+        },
+        "award_tasks": {}
+      },
+      {
+        "name": "grpo-adaptive-distance/b002",
+        "counts": {
+          "n": 3936,
+          "awards": 10,
+          "advantages": 6,
+          "scratch_rides": 4000,
+          "scratch_new_reference_matters": 12,
+          "distances": 200,
+          "advance": 140,
+          "scratch_different_band": 136,
+          "scratch_lower": 130,
+          "scratch_higher": 6
+        },
+        "award_tasks": {
+          "local_F": 3,
+          "local_R": 7
+        }
+      },
+      {
+        "name": "grpo-adaptive-distance/b003",
+        "counts": {
+          "n": 4000,
+          "awards": 10,
+          "advantages": 4,
+          "scratch_rides": 4000,
+          "scratch_new_reference_matters": 28,
+          "distances": 200,
+          "advance": 116,
+          "scratch_different_band": 112,
+          "scratch_lower": 107,
+          "scratch_higher": 5
+        },
+        "award_tasks": {
+          "local_R": 6,
+          "local_F": 4
+        }
+      },
+      {
+        "name": "grpo-adaptive-distance/b004",
+        "counts": {
+          "n": 3968,
+          "awards": 25,
+          "advantages": 10,
+          "scratch_rides": 3968,
+          "scratch_new_reference_matters": 46,
+          "distances": 200,
+          "advance": 96,
+          "scratch_different_band": 91,
+          "scratch_lower": 75,
+          "scratch_higher": 16
+        },
+        "award_tasks": {
+          "local_R": 12,
+          "local_F": 9,
+          "original": 4
+        }
+      },
+      {
+        "name": "grpo-adaptive-distance/b005",
+        "counts": {
+          "n": 4000,
+          "awards": 43,
+          "advantages": 15,
+          "scratch_rides": 4000,
+          "scratch_new_reference_matters": 67,
+          "distances": 200,
+          "advance": 92,
+          "scratch_different_band": 66,
+          "scratch_higher": 16,
+          "scratch_lower": 50
+        },
+        "award_tasks": {
+          "original": 20,
+          "local_F": 11,
+          "local_R": 12
+        }
+      },
+      {
+        "name": "grpo-adaptive-distance/b006",
+        "counts": {
+          "n": 4000,
+          "awards": 31,
+          "advantages": 12,
+          "scratch_rides": 4000,
+          "scratch_new_reference_matters": 78,
+          "distances": 200,
+          "advance": 75,
+          "scratch_different_band": 63,
+          "scratch_higher": 24,
+          "scratch_lower": 39
+        },
+        "award_tasks": {
+          "original": 11,
+          "local_R": 10,
+          "local_F": 10
+        }
+      },
+      {
+        "name": "grpo-adaptive-distance/b007",
+        "counts": {
+          "n": 7200,
+          "awards": 21,
+          "retry": 2,
+          "advantages": 13,
+          "scratch_rides": 7200,
+          "scratch_new_reference_matters": 46
+        },
+        "award_tasks": {
+          "original": 21
+        }
+      },
+      {
+        "name": "grpo-adaptive-distance",
+        "counts": {
+          "n": 28992,
+          "scratch_rides": 29152,
+          "scratch_new_reference_matters": 278,
+          "distances": 1100,
+          "advance": 607,
+          "scratch_different_band": 531,
+          "scratch_lower": 464,
+          "awards": 140,
+          "advantages": 60,
+          "scratch_higher": 67,
+          "retry": 2
+        },
+        "award_tasks": {
+          "local_F": 37,
+          "local_R": 47,
+          "original": 56
+        }
+      },
+      {
+        "name": "ppo-mixed-low/b001-s0-n110-r0",
+        "counts": {
+          "n": 170
+        },
+        "award_tasks": {}
+      },
+      {
+        "name": "ppo-mixed-low/b002-s0-n230-r0",
+        "counts": {
+          "n": 492
+        },
+        "award_tasks": {}
+      },
+      {
+        "name": "ppo-mixed-low/b003-s0-n484-r0",
+        "counts": {
+          "n": 997
+        },
+        "award_tasks": {}
+      },
+      {
+        "name": "ppo-mixed-low/b004-s0-n900-r0",
+        "counts": {
+          "n": 1857
+        },
+        "award_tasks": {}
+      },
+      {
+        "name": "ppo-mixed-low/b005-s0-n900-r1",
+        "counts": {
+          "n": 1800
+        },
+        "award_tasks": {}
+      },
+      {
+        "name": "ppo-mixed-low",
+        "counts": {
+          "n": 5316
+        },
+        "award_tasks": {}
+      },
+      {
+        "name": "ppo-families/b001",
+        "counts": {
+          "n": 2717
+        },
+        "award_tasks": {}
+      },
+      {
+        "name": "ppo-families/b002",
+        "counts": {
+          "n": 925,
+          "awards": 3
+        },
+        "award_tasks": {
+          "local_R": 3
+        }
+      },
+      {
+        "name": "ppo-families/b003",
+        "counts": {
+          "n": 1221,
+          "awards": 1
+        },
+        "award_tasks": {
+          "original": 1
+        }
+      },
+      {
+        "name": "ppo-families/b004",
+        "counts": {
+          "n": 4936,
+          "awards": 7
+        },
+        "award_tasks": {
+          "local_R": 2,
+          "original": 4,
+          "local_F": 1
+        }
+      },
+      {
+        "name": "ppo-families",
+        "counts": {
+          "n": 9799,
+          "awards": 11
+        },
+        "award_tasks": {
+          "local_R": 5,
+          "original": 5,
+          "local_F": 1
+        }
+      }
+    ]
+  },
+  "band_probe": {
+    "notes": "По блокам независимо, от фактических начальных позиций, не имитация полной альтернативной программы. physical_diff — различие сетки, топлива или исправности.",
+    "totals": [
+      {
+        "name": "adapt1",
+        "counts": {
+          "old_advanced": 88,
+          "new_advanced": 27,
+          "before_n": 100,
+          "band_diff": 63,
+          "physical_diff": 63
+        },
+        "actual_next": 200,
+        "own_rule_next": 100
+      },
+      {
+        "name": "adapt2",
+        "counts": {
+          "old_advanced": 140,
+          "new_advanced": 37,
+          "before_n": 200,
+          "band_diff": 136,
+          "physical_diff": 136
+        },
+        "actual_next": 200,
+        "own_rule_next": 200
+      },
+      {
+        "name": "adapt3",
+        "counts": {
+          "old_advanced": 116,
+          "new_advanced": 42,
+          "before_n": 200,
+          "band_diff": 112,
+          "physical_diff": 111
+        },
+        "actual_next": 200,
+        "own_rule_next": 200
+      },
+      {
+        "name": "adapt4",
+        "counts": {
+          "old_advanced": 96,
+          "new_advanced": 46,
+          "before_n": 200,
+          "band_diff": 91,
+          "physical_diff": 87
+        },
+        "actual_next": 200,
+        "own_rule_next": 200
+      },
+      {
+        "name": "adapt5",
+        "counts": {
+          "old_advanced": 92,
+          "new_advanced": 69,
+          "before_n": 200,
+          "band_diff": 66,
+          "physical_diff": 63
+        },
+        "actual_next": 200,
+        "own_rule_next": 200
+      },
+      {
+        "name": "adapt6",
+        "counts": {
+          "old_advanced": 75,
+          "new_advanced": 62,
+          "before_n": 200,
+          "band_diff": 63,
+          "physical_diff": 60
+        },
+        "actual_next": 200,
+        "own_rule_next": 200
+      },
+      {
+        "name": "all-bands",
+        "counts": {
+          "old_advanced": 607,
+          "new_advanced": 283,
+          "before_n": 1100,
+          "band_diff": 531,
+          "physical_diff": 520
+        }
+      }
+    ]
+  },
+  "ppo_exclusion": {
+    "name": "with_ppo_removed",
+    "inventory": 84,
+    "no_ppo": 82,
+    "ppo": {
+      "grpo-g32-ppo-s95002": {
+        "counts": {
+          "groups": 22,
+          "rides": 704,
+          "commands": 38392,
+          "wins": 18
+        },
+        "source": "02605eddaac36d12fae6cc0f32bf09fa03443ba5b2976f71b5c1bc17fcbd3012",
+        "path": "runs/grpo-g32-ppo-s95002/262144/summary.json",
+        "sha": "866ac706712a05a1e6e6e8a5e414a8ab4dad0d1a15dc91fc42edc1e53ebb2839"
+      },
+      "llds-g32-ppo-s95002": {
+        "counts": {
+          "groups": 24,
+          "rides": 768,
+          "commands": 43723,
+          "wins": 10
+        },
+        "source": "02605eddaac36d12fae6cc0f32bf09fa03443ba5b2976f71b5c1bc17fcbd3012",
+        "path": "runs/llds-g32-ppo-s95002/262144/summary.json",
+        "sha": "e84e876f83d120c192ad9d8ee77dd54416fcdb28a4599cd5c7ec763c55a621d9"
+      }
+    },
+    "selected": 428,
+    "same_records_as_registered": true,
+    "n_branches": 30,
+    "origins": {
+      "0b9bf7b682e3156fea037cc3c31e3bb078f44a4769bd1315373a3a82d7ad3d12": 428
+    },
+    "source_counts": {
+      "grpo-g32-grpo-s95002": 3,
+      "grpo-g16-grpo-s95002-eight-starts": 1,
+      "dapo-g16-grpo-s95002": 2,
+      "dr-grpo-g16-grpo-s95002": 1,
+      "llds-g32-grpo-s95002": 1,
+      "grpo-g16-grpo-s95002-service-bridge": 1,
+      "grpo-g32-grpo-s95003": 2,
+      "dr-grpo-g16-grpo-s95003": 2,
+      "llds-g32-grpo-s95003": 1,
+      "grpo-g4-grpo-s95002-family-fixed": 92,
+      "grpo-g16-grpo-s95003": 2,
+      "grpo-g16-grpo-s95003-temperature-050": 3,
+      "grpo-g16-grpo-s95003-eight-starts": 6,
+      "grpo-g16-grpo-s95002-obstacle-bridge": 1,
+      "stratified-g16-grpo-s95002": 2,
+      "grpo-g4-grpo-s95002-retry-group-gradient": 14,
+      "grpo-g16-grpo-s95002": 1,
+      "grpo-g4-grpo-s95002-retry-uniform": 6,
+      "grpo-g4-grpo-s95002": 1,
+      "grpo-g16-grpo-s95002-temperature-050": 1,
+      "grpo-g4-grpo-s95002-family-fixed-r2": 167,
+      "grpo-g16-grpo-s95003-service-bridge": 1,
+      "grpo-g4-grpo-s95002-linked-continuous": 12,
+      "grpo-g4-grpo-s95002-family-frontier": 75,
+      "grpo-g4-grpo-s95002-linked-crossed": 9,
+      "grpo-g4-grpo-s95002-retry-bump": 5,
+      "grpo-g4-grpo-s95002-retry-greedy": 9,
+      "grpo-g4-grpo-s95003-retry-uniform": 4,
+      "grpo-g4-grpo-s95002-retry-retention": 1,
+      "grpo-g4-grpo-s95003-retry-group-gradient": 2
+    },
+    "sha": "0c48df18df42b417c0d4a2d7e2911401641217b8acc05424bb8a1cc46861cbe5"
+  },
+  "pool_analysis": {
+    "notes": "Форма лабиринта определена audit_splits.shape, физическое задание — protocol.identity. 530 вариантов соответствуют решениям по адаптивной длине, 390 уникальных для этого источника отделены исключением всех прочих стартов и family-frontier/train. Из этих 390 учтены 110 встреченных в 84 ветвях. Связи ограничены порядком событий. Они не оценивают величину вклада в результат.",
+    "base": {
+      "name": "pool_exposure",
+      "shapes": 978,
+      "same_fixed_geometries": true,
+      "frozen_training_tasks": 4182,
+      "adaptive_matched": 530,
+      "adaptive_only_in_bank": 530,
+      "overlap_ids": 104,
+      "joint_names": 74,
+      "n_distinct": 124,
+      "early_groups": {
+        "groups": 1366,
+        "rides": 25876
+      },
+      "exposed_branches": {
+        "dapo-g16-grpo-s95002": 11,
+        "dapo-g16-sarsa-s95002": 4,
+        "dapo-g16-scratch-s95002": 4,
+        "dapo-g32-grpo-s95002": 7,
+        "dapo-g32-sarsa-s95002": 2,
+        "dapo-g32-scratch-s95002": 2,
+        "dcpo-g16-grpo-s95002": 8,
+        "dcpo-g16-sarsa-s95002": 28,
+        "dcpo-g16-sarsa-s95003": 43,
+        "dcpo-g16-scratch-s95002": 4,
+        "dcpo-g32-grpo-s95002": 7,
+        "dcpo-g32-sarsa-s95002": 2,
+        "dcpo-g32-scratch-s95002": 7,
+        "dcpo-g32-scratch-s95003": 24,
+        "dr-grpo-g16-grpo-s95002": 19,
+        "dr-grpo-g16-grpo-s95003": 75,
+        "dr-grpo-g16-sarsa-s95002": 4,
+        "dr-grpo-g16-scratch-s95002": 4,
+        "dr-grpo-g32-grpo-s95002": 6,
+        "dr-grpo-g32-sarsa-s95002": 3,
+        "dr-grpo-g32-scratch-s95002": 2,
+        "grpo-g16-grpo-s95002": 66,
+        "grpo-g16-grpo-s95002-eight-starts": 71,
+        "grpo-g16-grpo-s95002-obstacle-bridge": 5,
+        "grpo-g16-grpo-s95002-service-bridge": 70,
+        "grpo-g16-grpo-s95002-temperature-050": 42,
+        "grpo-g16-grpo-s95003": 73,
+        "grpo-g16-grpo-s95003-eight-starts": 90,
+        "grpo-g16-grpo-s95003-obstacle-bridge": 10,
+        "grpo-g16-grpo-s95003-service-bridge": 82,
+        "grpo-g16-grpo-s95003-temperature-050": 86,
+        "grpo-g16-sarsa-s95002": 25,
+        "grpo-g16-sarsa-s95003": 43,
+        "grpo-g16-scratch-s95002": 4,
+        "grpo-g32-distance24-s95002-leader-transfer": 6,
+        "grpo-g32-grpo-s95002": 25,
+        "grpo-g32-grpo-s95003": 47,
+        "grpo-g32-ppo-s95002": 22,
+        "grpo-g32-sarsa-s95002": 3,
+        "grpo-g32-scratch-s95002": 6,
+        "grpo-g32-scratch-s95003": 21,
+        "grpo-g4-grpo-s95002": 63,
+        "grpo-g4-sarsa-s95002": 20,
+        "grpo-g4-scratch-s95002": 18,
+        "gspo-g16-grpo-s95002": 9,
+        "gspo-g16-sarsa-s95002": 4,
+        "gspo-g16-scratch-s95002": 4,
+        "gspo-g32-grpo-s95002": 7,
+        "gspo-g32-sarsa-s95002": 2,
+        "gspo-g32-scratch-s95002": 2,
+        "llds-g16-grpo-s95002": 11,
+        "llds-g16-sarsa-s95002": 4,
+        "llds-g16-scratch-s95002": 4,
+        "llds-g32-distance24-s95002-leader-transfer": 7,
+        "llds-g32-grpo-s95002": 27,
+        "llds-g32-grpo-s95003": 45,
+        "llds-g32-ppo-s95002": 20,
+        "llds-g32-sarsa-s95002": 2,
+        "llds-g32-scratch-s95002": 2,
+        "sapo-g16-grpo-s95002": 7,
+        "sapo-g16-sarsa-s95002": 4,
+        "sapo-g16-scratch-s95002": 4,
+        "sapo-g32-grpo-s95002": 5,
+        "sapo-g32-sarsa-s95002": 3,
+        "sapo-g32-scratch-s95002": 2,
+        "stratified-g16-grpo-s95002": 8,
+        "stratified-g16-sarsa-s95002": 4,
+        "stratified-g16-scratch-s95002": 4,
+        "stratified-g32-grpo-s95002": 6,
+        "stratified-g32-sarsa-s95002": 3,
+        "stratified-g32-scratch-s95002": 2
+      },
+      "intersect_best": {
+        "grpo-g32-grpo-s95002": 3,
+        "grpo-g16-grpo-s95002-eight-starts": 1,
+        "dapo-g16-grpo-s95002": 2,
+        "dr-grpo-g16-grpo-s95002": 1,
+        "llds-g32-grpo-s95002": 1,
+        "grpo-g16-grpo-s95002-service-bridge": 1,
+        "grpo-g32-grpo-s95003": 2,
+        "dr-grpo-g16-grpo-s95003": 2,
+        "llds-g32-grpo-s95003": 1,
+        "grpo-g16-grpo-s95003": 2,
+        "grpo-g16-grpo-s95003-temperature-050": 3,
+        "grpo-g16-grpo-s95003-eight-starts": 6,
+        "grpo-g16-grpo-s95002-obstacle-bridge": 1,
+        "stratified-g16-grpo-s95002": 2,
+        "grpo-g16-grpo-s95002": 1,
+        "grpo-g4-grpo-s95002": 1,
+        "grpo-g16-grpo-s95002-temperature-050": 1,
+        "grpo-g16-grpo-s95003-service-bridge": 1
+      },
+      "best_after_update": {
+        "grpo-g32-grpo-s95002": 3,
+        "grpo-g16-grpo-s95002-eight-starts": 1,
+        "dapo-g16-grpo-s95002": 2,
+        "dr-grpo-g16-grpo-s95002": 1,
+        "llds-g32-grpo-s95002": 1,
+        "grpo-g16-grpo-s95002-service-bridge": 1,
+        "grpo-g32-grpo-s95003": 2,
+        "dr-grpo-g16-grpo-s95003": 2,
+        "llds-g32-grpo-s95003": 1,
+        "grpo-g16-grpo-s95003": 2,
+        "grpo-g16-grpo-s95003-temperature-050": 3,
+        "grpo-g16-grpo-s95003-eight-starts": 6,
+        "grpo-g16-grpo-s95002-obstacle-bridge": 1,
+        "stratified-g16-grpo-s95002": 2,
+        "grpo-g16-grpo-s95002": 1,
+        "grpo-g4-grpo-s95002": 1,
+        "grpo-g16-grpo-s95002-temperature-050": 1,
+        "grpo-g16-grpo-s95003-service-bridge": 1
+      }
+    },
+    "isolated": {
+      "name": "exclusively_adaptive",
+      "shapes": 978,
+      "same_fixed_geometries": true,
+      "frozen_training_tasks": 4182,
+      "adaptive_matched": 390,
+      "adaptive_only_in_bank": 390,
+      "overlap_ids": 104,
+      "joint_names": 0,
+      "n_distinct": 110,
+      "early_groups": {
+        "groups": 1210,
+        "rides": 22824
+      },
+      "exposed_branches": {
+        "dapo-g16-grpo-s95002": 11,
+        "dapo-g16-sarsa-s95002": 4,
+        "dapo-g16-scratch-s95002": 4,
+        "dapo-g32-grpo-s95002": 7,
+        "dapo-g32-sarsa-s95002": 2,
+        "dapo-g32-scratch-s95002": 2,
+        "dcpo-g16-grpo-s95002": 8,
+        "dcpo-g16-sarsa-s95002": 26,
+        "dcpo-g16-sarsa-s95003": 34,
+        "dcpo-g16-scratch-s95002": 4,
+        "dcpo-g32-grpo-s95002": 7,
+        "dcpo-g32-sarsa-s95002": 2,
+        "dcpo-g32-scratch-s95002": 7,
+        "dcpo-g32-scratch-s95003": 17,
+        "dr-grpo-g16-grpo-s95002": 18,
+        "dr-grpo-g16-grpo-s95003": 63,
+        "dr-grpo-g16-sarsa-s95002": 4,
+        "dr-grpo-g16-scratch-s95002": 4,
+        "dr-grpo-g32-grpo-s95002": 6,
+        "dr-grpo-g32-sarsa-s95002": 3,
+        "dr-grpo-g32-scratch-s95002": 2,
+        "grpo-g16-grpo-s95002": 62,
+        "grpo-g16-grpo-s95002-eight-starts": 66,
+        "grpo-g16-grpo-s95002-obstacle-bridge": 5,
+        "grpo-g16-grpo-s95002-service-bridge": 65,
+        "grpo-g16-grpo-s95002-temperature-050": 39,
+        "grpo-g16-grpo-s95003": 62,
+        "grpo-g16-grpo-s95003-eight-starts": 77,
+        "grpo-g16-grpo-s95003-obstacle-bridge": 7,
+        "grpo-g16-grpo-s95003-service-bridge": 68,
+        "grpo-g16-grpo-s95003-temperature-050": 71,
+        "grpo-g16-sarsa-s95002": 23,
+        "grpo-g16-sarsa-s95003": 33,
+        "grpo-g16-scratch-s95002": 4,
+        "grpo-g32-distance24-s95002-leader-transfer": 6,
+        "grpo-g32-grpo-s95002": 23,
+        "grpo-g32-grpo-s95003": 38,
+        "grpo-g32-ppo-s95002": 20,
+        "grpo-g32-sarsa-s95002": 3,
+        "grpo-g32-scratch-s95002": 6,
+        "grpo-g32-scratch-s95003": 15,
+        "grpo-g4-grpo-s95002": 59,
+        "grpo-g4-sarsa-s95002": 18,
+        "grpo-g4-scratch-s95002": 17,
+        "gspo-g16-grpo-s95002": 9,
+        "gspo-g16-sarsa-s95002": 4,
+        "gspo-g16-scratch-s95002": 4,
+        "gspo-g32-grpo-s95002": 7,
+        "gspo-g32-sarsa-s95002": 2,
+        "gspo-g32-scratch-s95002": 2,
+        "llds-g16-grpo-s95002": 11,
+        "llds-g16-sarsa-s95002": 4,
+        "llds-g16-scratch-s95002": 4,
+        "llds-g32-distance24-s95002-leader-transfer": 7,
+        "llds-g32-grpo-s95002": 25,
+        "llds-g32-grpo-s95003": 35,
+        "llds-g32-ppo-s95002": 18,
+        "llds-g32-sarsa-s95002": 2,
+        "llds-g32-scratch-s95002": 2,
+        "sapo-g16-grpo-s95002": 7,
+        "sapo-g16-sarsa-s95002": 4,
+        "sapo-g16-scratch-s95002": 4,
+        "sapo-g32-grpo-s95002": 5,
+        "sapo-g32-sarsa-s95002": 3,
+        "sapo-g32-scratch-s95002": 2,
+        "stratified-g16-grpo-s95002": 8,
+        "stratified-g16-sarsa-s95002": 4,
+        "stratified-g16-scratch-s95002": 4,
+        "stratified-g32-grpo-s95002": 6,
+        "stratified-g32-sarsa-s95002": 3,
+        "stratified-g32-scratch-s95002": 2
+      },
+      "intersect_best": {
+        "grpo-g32-grpo-s95002": 3,
+        "grpo-g16-grpo-s95002-eight-starts": 1,
+        "dapo-g16-grpo-s95002": 2,
+        "dr-grpo-g16-grpo-s95002": 1,
+        "llds-g32-grpo-s95002": 1,
+        "grpo-g16-grpo-s95002-service-bridge": 1,
+        "grpo-g32-grpo-s95003": 2,
+        "dr-grpo-g16-grpo-s95003": 2,
+        "llds-g32-grpo-s95003": 1,
+        "grpo-g16-grpo-s95003": 2,
+        "grpo-g16-grpo-s95003-temperature-050": 3,
+        "grpo-g16-grpo-s95003-eight-starts": 6,
+        "grpo-g16-grpo-s95002-obstacle-bridge": 1,
+        "stratified-g16-grpo-s95002": 2,
+        "grpo-g16-grpo-s95002": 1,
+        "grpo-g4-grpo-s95002": 1,
+        "grpo-g16-grpo-s95002-temperature-050": 1,
+        "grpo-g16-grpo-s95003-service-bridge": 1
+      },
+      "best_after_update": {
+        "grpo-g32-grpo-s95002": 3,
+        "grpo-g16-grpo-s95002-eight-starts": 1,
+        "dapo-g16-grpo-s95002": 2,
+        "dr-grpo-g16-grpo-s95002": 1,
+        "llds-g32-grpo-s95002": 1,
+        "grpo-g16-grpo-s95002-service-bridge": 1,
+        "grpo-g32-grpo-s95003": 2,
+        "dr-grpo-g16-grpo-s95003": 2,
+        "llds-g32-grpo-s95003": 1,
+        "grpo-g16-grpo-s95003": 2,
+        "grpo-g16-grpo-s95003-temperature-050": 3,
+        "grpo-g16-grpo-s95003-eight-starts": 6,
+        "grpo-g16-grpo-s95002-obstacle-bridge": 1,
+        "stratified-g16-grpo-s95002": 2,
+        "grpo-g16-grpo-s95002": 1,
+        "grpo-g4-grpo-s95002": 1,
+        "grpo-g16-grpo-s95002-temperature-050": 1,
+        "grpo-g16-grpo-s95003-service-bridge": 1
+      }
+    },
+    "order_checks": {
+      "name": "stronger",
+      "sources": 30,
+      "count": 32,
+      "branches": 18,
+      "groups": {
+        "exclusive_draw": 507,
+        "accepted_varying": 379
+      },
+      "links": [
+        [
+          "dapo-g16-grpo-s95002",
+          8,
+          54,
+          "4b5a3d4d29507577309033b80c31b7bdfd8f0c6368c82acac3f8f68aa3f877ba",
+          116,
+          "8e3ab015e0b6cd6964ae6eb6133b6d4b1a060fb7831c16ab8c5982218bb412fb"
+        ],
+        [
+          "dapo-g16-grpo-s95002",
+          8,
+          54,
+          "4b5a3d4d29507577309033b80c31b7bdfd8f0c6368c82acac3f8f68aa3f877ba",
+          128,
+          "988d1af8fd4a1335c28b3e53c275c6326bb47781780c70adf4d1b7aa7ad36aee"
+        ],
+        [
+          "dr-grpo-g16-grpo-s95002",
+          8,
+          92,
+          "4b5a3d4d29507577309033b80c31b7bdfd8f0c6368c82acac3f8f68aa3f877ba",
+          187,
+          "7bde42fac06c6401718f0bf9db6871dd440c4b3b58071efb5a320e85e8ff5768"
+        ],
+        [
+          "dr-grpo-g16-grpo-s95003",
+          6,
+          78,
+          "749d240799ac466410ab9369f73a5cc47b14380b43c71053b4023356a6dec522",
+          66,
+          "c2b74b5e507c0aac3413f28e5e44c79a6d95e04ad6931c689805065a5ec7184d"
+        ],
+        [
+          "dr-grpo-g16-grpo-s95003",
+          6,
+          78,
+          "749d240799ac466410ab9369f73a5cc47b14380b43c71053b4023356a6dec522",
+          406,
+          "41bdcd25b6dba6ee230ba8bc9026e7e537c01849cfe503f2a4d99e20e5dcfdb5"
+        ],
+        [
+          "grpo-g16-grpo-s95002",
+          8,
+          92,
+          "4b5a3d4d29507577309033b80c31b7bdfd8f0c6368c82acac3f8f68aa3f877ba",
+          568,
+          "287b890a380672681f1fee0e778c7385c049f0219d0d8ba84127ca7e71bf8ceb"
+        ],
+        [
+          "grpo-g16-grpo-s95002-eight-starts",
+          8,
+          86,
+          "4b5a3d4d29507577309033b80c31b7bdfd8f0c6368c82acac3f8f68aa3f877ba",
+          98,
+          "c59ef300b2cfc9fd5f2bd2efb588dde8219dbc19469fadc52aecb1dc70c2851d"
+        ],
+        [
+          "grpo-g16-grpo-s95002-obstacle-bridge",
+          38,
+          384,
+          "4b5a3d4d29507577309033b80c31b7bdfd8f0c6368c82acac3f8f68aa3f877ba",
+          470,
+          "baf5b560368410a2500d8d0f9bb3a8052df5bd56c1034ae042032b3caa6a0687"
+        ],
+        [
+          "grpo-g16-grpo-s95002-service-bridge",
+          8,
+          78,
+          "4b5a3d4d29507577309033b80c31b7bdfd8f0c6368c82acac3f8f68aa3f877ba",
+          228,
+          "fa8e17f10630d90f5719d8d0b86496c96155129355f3c750ff7f30e8eaaf8356"
+        ],
+        [
+          "grpo-g16-grpo-s95002-temperature-050",
+          8,
+          104,
+          "4b5a3d4d29507577309033b80c31b7bdfd8f0c6368c82acac3f8f68aa3f877ba",
+          158,
+          "3d4af72e19bcd8e96b4156b13bb0ab14cbd4ddb9786252072f48315b0aa62e07"
+        ],
+        [
+          "grpo-g16-grpo-s95003",
+          6,
+          80,
+          "749d240799ac466410ab9369f73a5cc47b14380b43c71053b4023356a6dec522",
+          368,
+          "80afa76f87aa2e7f87255163fcac286a243c8eb8e8fca199ccf1216fe0dbfb49"
+        ],
+        [
+          "grpo-g16-grpo-s95003",
+          6,
+          80,
+          "749d240799ac466410ab9369f73a5cc47b14380b43c71053b4023356a6dec522",
+          386,
+          "9380cfa4474e8baac4b3affb94bb263d9d6b4c5ee4b891c668aad41511ec1eae"
+        ],
+        [
+          "grpo-g16-grpo-s95003-eight-starts",
+          6,
+          100,
+          "749d240799ac466410ab9369f73a5cc47b14380b43c71053b4023356a6dec522",
+          308,
+          "268d9b32c2b64e5f941f31f585825e1a36d01ec0ed58d1c40edbad0fafd7be8c"
+        ],
+        [
+          "grpo-g16-grpo-s95003-eight-starts",
+          6,
+          100,
+          "749d240799ac466410ab9369f73a5cc47b14380b43c71053b4023356a6dec522",
+          446,
+          "2547f29279c16c6b26eba7fee6df73d2084152bfa70fcdfd7f15da4a3528ece0"
+        ],
+        [
+          "grpo-g16-grpo-s95003-eight-starts",
+          6,
+          100,
+          "749d240799ac466410ab9369f73a5cc47b14380b43c71053b4023356a6dec522",
+          448,
+          "3e15caf2cde4d1d48263ea811d59c0f46228c9517e495bcd10df42d293446298"
+        ],
+        [
+          "grpo-g16-grpo-s95003-eight-starts",
+          6,
+          100,
+          "749d240799ac466410ab9369f73a5cc47b14380b43c71053b4023356a6dec522",
+          568,
+          "642f97424a63ab48762cd0dbbc1fdc40883e556ae0d5ce93967107b36c137060"
+        ],
+        [
+          "grpo-g16-grpo-s95003-eight-starts",
+          6,
+          100,
+          "749d240799ac466410ab9369f73a5cc47b14380b43c71053b4023356a6dec522",
+          569,
+          "c49cadf5f79475e1ba07d8ee8e0f464453223be26838781583d478b67585ec55"
+        ],
+        [
+          "grpo-g16-grpo-s95003-eight-starts",
+          6,
+          100,
+          "749d240799ac466410ab9369f73a5cc47b14380b43c71053b4023356a6dec522",
+          616,
+          "4959917ac37fa0875511af223172a01b886c05dd19bd3f46d6554d503582a178"
+        ],
+        [
+          "grpo-g16-grpo-s95003-service-bridge",
+          6,
+          66,
+          "749d240799ac466410ab9369f73a5cc47b14380b43c71053b4023356a6dec522",
+          296,
+          "5c36607c0f6dc91c4d6faf741e5c7c0263e8e6589a83dc67e9a335ff928d8645"
+        ],
+        [
+          "grpo-g16-grpo-s95003-temperature-050",
+          6,
+          104,
+          "749d240799ac466410ab9369f73a5cc47b14380b43c71053b4023356a6dec522",
+          418,
+          "2fab2acdca41ffe9f2f669f951bd2521c3fc95860b0a9708c8ff19addee195da"
+        ],
+        [
+          "grpo-g16-grpo-s95003-temperature-050",
+          6,
+          104,
+          "749d240799ac466410ab9369f73a5cc47b14380b43c71053b4023356a6dec522",
+          458,
+          "fb10160df003f1783ed2b14db0e2a39daea8bdb89ebaf5e37755a060018676b3"
+        ],
+        [
+          "grpo-g16-grpo-s95003-temperature-050",
+          6,
+          104,
+          "749d240799ac466410ab9369f73a5cc47b14380b43c71053b4023356a6dec522",
+          466,
+          "98688f005babfdd33bc8006c5905e52a2e8b6707c7b66a6c96a373b452c9b1f0"
+        ],
+        [
+          "grpo-g32-grpo-s95002",
+          8,
+          170,
+          "4b5a3d4d29507577309033b80c31b7bdfd8f0c6368c82acac3f8f68aa3f877ba",
+          96,
+          "4bdf384069068a1f818da999295eef1abe196d9c4d703ba31e47559f869adce5"
+        ],
+        [
+          "grpo-g32-grpo-s95002",
+          8,
+          170,
+          "4b5a3d4d29507577309033b80c31b7bdfd8f0c6368c82acac3f8f68aa3f877ba",
+          176,
+          "8aea57bf80ae326909aa4b076887f00fd914f750338ec1542b64a0c1e2ea279f"
+        ],
+        [
+          "grpo-g32-grpo-s95002",
+          8,
+          170,
+          "4b5a3d4d29507577309033b80c31b7bdfd8f0c6368c82acac3f8f68aa3f877ba",
+          240,
+          "b6125d289eaa7f557dbf73f9c0e8901a1636d235b935f381a80a3ad9e90b7b0d"
+        ],
+        [
+          "grpo-g32-grpo-s95003",
+          6,
+          156,
+          "749d240799ac466410ab9369f73a5cc47b14380b43c71053b4023356a6dec522",
+          28,
+          "45489d6576cd141e68da089ee3b15c72b4b0d5210d4eaf4b5407cb9e11238196"
+        ],
+        [
+          "grpo-g32-grpo-s95003",
+          6,
+          156,
+          "749d240799ac466410ab9369f73a5cc47b14380b43c71053b4023356a6dec522",
+          109,
+          "d64884dd0fb7adb8e2b87ea25e3dd646b7e015cc7e71b27b8031a97a881970c2"
+        ],
+        [
+          "grpo-g4-grpo-s95002",
+          56,
+          252,
+          "34257e097df7b782ca37feacaaeef8dac44708bf3bb6b042e53d358dad2f2ce0",
+          566,
+          "6a38374f799497085ff9fe9a70dcf9c4daf24e1fd8d5fa9b6c6af7aca2aef0e3"
+        ],
+        [
+          "llds-g32-grpo-s95002",
+          8,
+          166,
+          "4b5a3d4d29507577309033b80c31b7bdfd8f0c6368c82acac3f8f68aa3f877ba",
+          250,
+          "b0ebf09d146cda0033ebf8e0e245c4cfcc2de26b206141b9b774d05f03bb9414"
+        ],
+        [
+          "llds-g32-grpo-s95003",
+          6,
+          148,
+          "749d240799ac466410ab9369f73a5cc47b14380b43c71053b4023356a6dec522",
+          158,
+          "a2a7b26defcc7f47bb1a7599e1c461c4c5831177c2a211a5361ca2780d90fc19"
+        ],
+        [
+          "stratified-g16-grpo-s95002",
+          8,
+          92,
+          "4b5a3d4d29507577309033b80c31b7bdfd8f0c6368c82acac3f8f68aa3f877ba",
+          136,
+          "f3ff0893b541077cca59e2cab8114a045d137ce5859deccd404db00501c35c3a"
+        ],
+        [
+          "stratified-g16-grpo-s95002",
+          8,
+          92,
+          "4b5a3d4d29507577309033b80c31b7bdfd8f0c6368c82acac3f8f68aa3f877ba",
+          140,
+          "15f9ee2e9f953bc992a8871e7ee370b95cbfde233db2da9cd9cd1498e0e25a75"
+        ]
+      ],
+      "link_columns": [
+        "branch",
+        "prior_group_with_distinct_returns",
+        "updates_after_batch",
+        "training_task_id",
+        "later_group_of_retained_trip",
+        "retained_trip_task_id"
+      ]
+    },
+    "sampling": {
+      "name": "strongest",
+      "seed": 95002,
+      "step": 8192,
+      "batch": 96,
+      "total": 786432,
+      "n_parents": 428,
+      "min_draws": 857,
+      "max_draws": 8029,
+      "after_exposure": 32,
+      "from_exposed": 59682,
+      "state_sha": "bda88775f2403e26663165c9227cd37bfd829e7762418049c2d7f3b0ed0ae4d1",
+      "driver": "1c25c6925e05f6840a78811984c754729dd5e941c1aa212c3bd12302e61aac6c",
+      "sampled_via_active": 59682,
+      "draws_by_tid": {
+        "15f9ee2e9f953bc992a8871e7ee370b95cbfde233db2da9cd9cd1498e0e25a75": 1897,
+        "2547f29279c16c6b26eba7fee6df73d2084152bfa70fcdfd7f15da4a3528ece0": 1864,
+        "268d9b32c2b64e5f941f31f585825e1a36d01ec0ed58d1c40edbad0fafd7be8c": 977,
+        "287b890a380672681f1fee0e778c7385c049f0219d0d8ba84127ca7e71bf8ceb": 977,
+        "2fab2acdca41ffe9f2f669f951bd2521c3fc95860b0a9708c8ff19addee195da": 1554,
+        "3d4af72e19bcd8e96b4156b13bb0ab14cbd4ddb9786252072f48315b0aa62e07": 1900,
+        "3e15caf2cde4d1d48263ea811d59c0f46228c9517e495bcd10df42d293446298": 954,
+        "41bdcd25b6dba6ee230ba8bc9026e7e537c01849cfe503f2a4d99e20e5dcfdb5": 1569,
+        "45489d6576cd141e68da089ee3b15c72b4b0d5210d4eaf4b5407cb9e11238196": 1767,
+        "4959917ac37fa0875511af223172a01b886c05dd19bd3f46d6554d503582a178": 969,
+        "4bdf384069068a1f818da999295eef1abe196d9c4d703ba31e47559f869adce5": 880,
+        "5c36607c0f6dc91c4d6faf741e5c7c0263e8e6589a83dc67e9a335ff928d8645": 1910,
+        "642f97424a63ab48762cd0dbbc1fdc40883e556ae0d5ce93967107b36c137060": 995,
+        "6a38374f799497085ff9fe9a70dcf9c4daf24e1fd8d5fa9b6c6af7aca2aef0e3": 2176,
+        "7bde42fac06c6401718f0bf9db6871dd440c4b3b58071efb5a320e85e8ff5768": 1522,
+        "80afa76f87aa2e7f87255163fcac286a243c8eb8e8fca199ccf1216fe0dbfb49": 1911,
+        "8aea57bf80ae326909aa4b076887f00fd914f750338ec1542b64a0c1e2ea279f": 1896,
+        "8e3ab015e0b6cd6964ae6eb6133b6d4b1a060fb7831c16ab8c5982218bb412fb": 1012,
+        "9380cfa4474e8baac4b3affb94bb263d9d6b4c5ee4b891c668aad41511ec1eae": 924,
+        "98688f005babfdd33bc8006c5905e52a2e8b6707c7b66a6c96a373b452c9b1f0": 4170,
+        "988d1af8fd4a1335c28b3e53c275c6326bb47781780c70adf4d1b7aa7ad36aee": 4620,
+        "a2a7b26defcc7f47bb1a7599e1c461c4c5831177c2a211a5361ca2780d90fc19": 1745,
+        "b0ebf09d146cda0033ebf8e0e245c4cfcc2de26b206141b9b774d05f03bb9414": 2305,
+        "b6125d289eaa7f557dbf73f9c0e8901a1636d235b935f381a80a3ad9e90b7b0d": 958,
+        "baf5b560368410a2500d8d0f9bb3a8052df5bd56c1034ae042032b3caa6a0687": 1871,
+        "c2b74b5e507c0aac3413f28e5e44c79a6d95e04ad6931c689805065a5ec7184d": 3996,
+        "c49cadf5f79475e1ba07d8ee8e0f464453223be26838781583d478b67585ec55": 913,
+        "c59ef300b2cfc9fd5f2bd2efb588dde8219dbc19469fadc52aecb1dc70c2851d": 921,
+        "d64884dd0fb7adb8e2b87ea25e3dd646b7e015cc7e71b27b8031a97a881970c2": 2306,
+        "f3ff0893b541077cca59e2cab8114a045d137ce5859deccd404db00501c35c3a": 1883,
+        "fa8e17f10630d90f5719d8d0b86496c96155129355f3c750ff7f30e8eaaf8356": 1708,
+        "fb10160df003f1783ed2b14db0e2a39daea8bdb89ebaf5e37755a060018676b3": 4632
+      },
+      "same_generator_state": true
+    },
+    "online_group_counts": {
+      "D25": {
+        "frontier": 708,
+        "total": 796,
+        "bank_1_to_5": 88,
+        "same_as_adaptive_choice": 16,
+        "distinct": 717
+      },
+      "R28": {
+        "frontier": 366,
+        "total": 413,
+        "bank_1_to_5": 47,
+        "same_as_adaptive_choice": 13,
+        "distinct": 372
+      },
+      "R34": {
+        "frontier": 402,
+        "total": 446,
+        "bank_1_to_5": 44,
+        "same_as_adaptive_choice": 10,
+        "distinct": 402
+      },
+      "H33": {
+        "frontier": 53,
+        "total": 58,
+        "bank_1_to_5": 5,
+        "same_as_adaptive_choice": 3,
+        "distinct": 53
+      },
+      "X32": {
+        "frontier": 449,
+        "total": 501,
+        "bank_1_to_5": 52,
+        "same_as_adaptive_choice": 12,
+        "distinct": 451
+      },
+      "R39": {
+        "frontier": 53,
+        "total": 58,
+        "bank_1_to_5": 5,
+        "same_as_adaptive_choice": 2,
+        "distinct": 53
+      },
+      "R40": {
+        "frontier": 135,
+        "total": 150,
+        "bank_1_to_5": 15,
+        "same_as_adaptive_choice": 5,
+        "distinct": 135
+      },
+      "R43": {
+        "frontier": 47,
+        "total": 52,
+        "bank_1_to_5": 5,
+        "same_as_adaptive_choice": 3,
+        "distinct": 47
+      },
+      "R44": {
+        "frontier": 16,
+        "total": 17,
+        "bank_1_to_5": 1,
+        "distinct": 16
+      },
+      "R45": {
+        "frontier": 16,
+        "total": 17,
+        "bank_1_to_5": 1,
+        "distinct": 16
+      },
+      "R46": {
+        "frontier": 14,
+        "total": 15,
+        "bank_1_to_5": 1,
+        "distinct": 14
+      },
+      "R47": {
+        "frontier": 16,
+        "total": 17,
+        "bank_1_to_5": 1,
+        "distinct": 16
+      },
+      "R48": {
+        "frontier": 16,
+        "total": 17,
+        "bank_1_to_5": 1,
+        "distinct": 16
+      },
+      "RN49": {
+        "frontier": 17,
+        "total": 18,
+        "bank_1_to_5": 1,
+        "same_as_adaptive_choice": 1,
+        "distinct": 17
+      },
+      "RB49": {
+        "frontier": 17,
+        "total": 18,
+        "bank_1_to_5": 1,
+        "same_as_adaptive_choice": 1,
+        "distinct": 17
+      },
+      "RD100": {
+        "frontier": 16,
+        "total": 17,
+        "bank_1_to_5": 1,
+        "distinct": 16
+      },
+      "RD50": {
+        "frontier": 14,
+        "total": 15,
+        "bank_1_to_5": 1,
+        "distinct": 14
+      },
+      "M1": {
+        "frontier": 17,
+        "total": 18,
+        "bank_1_to_5": 1,
+        "same_as_adaptive_choice": 1,
+        "distinct": 17
+      },
+      "M2": {
+        "frontier": 32,
+        "total": 32,
+        "same_as_adaptive_choice": 1,
+        "distinct": 26
+      },
+      "M3": {
+        "frontier": 42,
+        "total": 42,
+        "same_as_adaptive_choice": 3,
+        "distinct": 14
+      },
+      "M4": {
+        "frontier": 42,
+        "total": 42,
+        "same_as_adaptive_choice": 3,
+        "distinct": 14
+      },
+      "M5": {
+        "frontier": 42,
+        "total": 42,
+        "same_as_adaptive_choice": 3,
+        "distinct": 14
+      }
+    }
+  },
+  "limitations": "Восстановление исходного состояния, расчёт на прежних действиях и проверка последовательности семплирования. Веса не обновлялись. Величина и знак изменения качества после переобучения не измерены."
+}

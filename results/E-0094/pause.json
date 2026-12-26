@@ -1,0 +1,65 @@
+{
+  "status": "paused",
+  "reason": "Команда пользователя после завершения текущего зачёта",
+  "recorded_at": "2026-12-04T11:45:37.907570+03:00",
+  "last_validation": "C94-V-100",
+  "last_candidate": "C94-100-REINFORCE-R1",
+  "validation_finished": "2026-12-04T08:44:22.161241+00:00",
+  "maps": 100,
+  "score": 0,
+  "selected_weights": "runs/C94-100-REINFORCE-R1/step-131072.pt",
+  "selected_weights_sha256": "ff954eb92ad459baa834baba971442aba4d1087b098cef1c390c80e8d1ca24d1",
+  "latest_training_checkpoint": "runs/C94-100-REINFORCE-R1/step-262144.pt",
+  "official_outcomes_sha256": "9f51be3aa4b7ee1706f57d5eca0cebb05f48405e9d340b8a75ab4846d45d1ce3",
+  "audit": {
+    "stop": null,
+    "closed_cells": 16,
+    "remaining": [
+      "C94-1000-PPO",
+      "C94-1000-Q",
+      "C94-1000-REINFORCE",
+      "C94-1000-SARSA",
+      "C94-500-PPO",
+      "C94-500-Q",
+      "C94-500-REINFORCE",
+      "C94-500-SARSA",
+      "C94-700-PPO",
+      "C94-700-Q",
+      "C94-700-REINFORCE",
+      "C94-700-SARSA"
+    ],
+    "verified_training_runs": 23,
+    "verified_validation": {
+      "10": [
+        "C94-10-Q",
+        0
+      ],
+      "100": [
+        "C94-100-REINFORCE-R1",
+        0
+      ],
+      "200": [
+        "C94-200-Q",
+        0
+      ],
+      "50": [
+        "C94-50-SARSA",
+        0
+      ]
+    },
+    "first_eligible_by_reward": {
+      "half": "C94-200-PPO",
+      "late": null,
+      "curve": "C94-200-Q"
+    },
+    "dataset_release_sha256": "fc9de996dd78db324bbcb4df6b7486fd763af1d4c56131a8f5cb471d82083f0b"
+  },
+  "next_training": "C94-500-Q",
+  "next_block_registered": false,
+  "outstanding_comparisons": [
+    "Основные CNN на 500, 700 и 1000 учебных картах",
+    "Выбрать две лучшие CNN полной матрицы и завершить их повторы по dev",
+    "Для лучшей CNN завершить обязательную пару с меньшим α и сравнение с average pooling",
+    "Провести оставшиеся зарегистрированные по плану зачёты"
+  ]
+}

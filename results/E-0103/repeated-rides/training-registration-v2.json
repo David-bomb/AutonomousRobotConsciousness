@@ -1,0 +1,33 @@
+{
+  "driver": "49da1da4c78376528acf062a387899da2120b787b5a1d26cf7d6dfcdbd2ebb88",
+  "preparer": "47a2d3b4a6172477455e34d98e7739097703c7242b47e9d7ea38e657cf00de75",
+  "data_plan": "ae1197da5936ae7e053981d777669e7df2138f46eafc521b0cc1b8cbfd92b458",
+  "native": "de3662ad388af196c493e6ebf2e8d51c5e0527d5ee32081e6e5ae178ef6b73e5",
+  "parent": "8cf83f382bd227cb4142423e3f3c76bf3d12b3f7b77b3944fa120e39e365b0a7",
+  "seed": 95002,
+  "device": "cuda",
+  "arms": [
+    "single",
+    "multiple"
+  ],
+  "steps": [
+    128,
+    512,
+    2048,
+    8192
+  ],
+  "batch": 96,
+  "lr": 0.0001,
+  "T": 0.25,
+  "sample": "Start both branches from the true native online 28 with fresh Adam. Identical uniformly drawn family, parent, orientation and relative time per example, equal update counts. One arm always learns from the shortest observed native success; the other samples a uniformly random trajectory among the registered actual successes on that same parent. The physical terminal reward weights each action. No diversity term in the loss.",
+  "transfer": "Rank each preparation arm on held native40, d32, d16, lower update count. Both nominees get fresh online GRPO with four trajectories per start and sixteen starts per optimizer batch, lr=.000025, on the same retry-uniform course as the earlier 28. Only an independently reproduced >=50/100 online native dev score meets the goal.",
+  "online": [
+    4096,
+    16384,
+    65536,
+    131072
+  ],
+  "previous_registration": "d92a798baf6c271aca498eab53a20d730fcb1708c923fa3afa62eb18dd1e8eb1",
+  "online_transfer": "e73c433f1ae68e3efc3c243cbf8b4912abd7857fe59b39acd59a14b183b0e886",
+  "nominee_order": "e59aa4462a3b0005f75007ad0c928f39e92a8db836e30b5f31a2c007347a5e68"
+}

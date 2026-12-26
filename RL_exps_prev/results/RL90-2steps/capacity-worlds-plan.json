@@ -1,0 +1,7 @@
+{
+  "purpose": "Infer the viability of the entire service sequence from ordinary sensor-compatible completions, including both possible health phases.",
+  "input": "Normal current observation and the previous two real station readings. Do not pass map, time, seed, family, or simulated future observations.",
+  "sampling": "Draw up to 128 conditioned mixed layouts, rotating four proposal styles, accepting up to 16 distinct maps matching both pairs of gauges. Per-action votes distinguish hypothetical worlds in which at least one ordinary legal move permits completion after a virtual reserve deduction of 0,2,4,8,16,32 turns. Each phase has equal weight.",
+  "audit": "First compare the frozen selector on the pre-existing 368 training snapshots, separated into last viable, matched successes and earlier states. Include support, harms, recoveries, and both phases. These diagnostics do not count toward the three hundreds.",
+  "selection": "Only a separately registered physical selection can advance a policy to fresh games. Do not open or use historical control trajectories."
+}

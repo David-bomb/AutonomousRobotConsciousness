@@ -1,0 +1,497 @@
+{
+  "n": 67,
+  "required": [
+    "c95-stage-s4-001",
+    "c95-stage-s4-002",
+    "c95-stage-s4-005",
+    "c95-stage-s4-006",
+    "c95-stage-s4-009",
+    "c95-stage-s4-010",
+    "c95-stage-s4-013",
+    "c95-stage-s4-014",
+    "c95-stage-s4-017",
+    "c95-stage-s4-018",
+    "c95-stage-s5-001",
+    "c95-stage-s5-002",
+    "c95-stage-s5-003",
+    "c95-stage-s5-004",
+    "c95-stage-s5-005",
+    "c95-stage-s5-006",
+    "c95-stage-s5-007",
+    "c95-stage-s5-008",
+    "c95-stage-s5-009",
+    "c95-stage-s5-010",
+    "c95-stage-s5-011",
+    "c95-stage-s5-012",
+    "c95-stage-s5-013",
+    "c95-stage-s5-014",
+    "c95-stage-s5-015",
+    "c95-stage-s5-016",
+    "c95-stage-s5-017",
+    "c95-stage-s5-018",
+    "c95-stage-s5-019",
+    "c95-stage-s5-020"
+  ],
+  "ever_proven": [
+    "c95-stage-s4-005",
+    "c95-stage-s4-009",
+    "c95-stage-s4-010",
+    "c95-stage-s4-013",
+    "c95-stage-s4-018",
+    "c95-stage-s5-004",
+    "c95-stage-s5-007",
+    "c95-stage-s5-013",
+    "c95-stage-s5-016",
+    "c95-stage-s5-020"
+  ],
+  "by_snapshot": {
+    "baselines/grpo-95002": {
+      "first_service_by_stage": {
+        "4": 1
+      },
+      "physical_finishes": 1,
+      "proven": [
+        "c95-stage-s4-009"
+      ]
+    },
+    "baselines/grpo-95003": {
+      "first_service_by_stage": {
+        "4": 1
+      },
+      "physical_finishes": 1,
+      "proven": [
+        "c95-stage-s4-009"
+      ]
+    },
+    "baselines/ppo-95002": {
+      "first_service_by_stage": {},
+      "physical_finishes": 0,
+      "proven": []
+    },
+    "baselines/sarsa-95002": {
+      "first_service_by_stage": {},
+      "physical_finishes": 0,
+      "proven": []
+    },
+    "baselines/sarsa-95003": {
+      "first_service_by_stage": {},
+      "physical_finishes": 0,
+      "proven": []
+    },
+    "baselines/scratch-95002": {
+      "first_service_by_stage": {},
+      "physical_finishes": 0,
+      "proven": []
+    },
+    "baselines/scratch-95003": {
+      "first_service_by_stage": {},
+      "physical_finishes": 0,
+      "proven": []
+    },
+    "runs/dapo-g16-grpo-s95002/65536": {
+      "first_service_by_stage": {
+        "4": 2,
+        "5": 3
+      },
+      "physical_finishes": 3,
+      "proven": [
+        "c95-stage-s4-009",
+        "c95-stage-s5-016",
+        "c95-stage-s4-018"
+      ]
+    },
+    "runs/dapo-g16-sarsa-s95002/65536": {
+      "first_service_by_stage": {},
+      "physical_finishes": 0,
+      "proven": []
+    },
+    "runs/dapo-g16-scratch-s95002/65536": {
+      "first_service_by_stage": {},
+      "physical_finishes": 0,
+      "proven": []
+    },
+    "runs/dapo-g32-grpo-s95002/65536": {
+      "first_service_by_stage": {
+        "5": 1,
+        "4": 1
+      },
+      "physical_finishes": 1,
+      "proven": [
+        "c95-stage-s4-018"
+      ]
+    },
+    "runs/dapo-g32-sarsa-s95002/65536": {
+      "first_service_by_stage": {},
+      "physical_finishes": 0,
+      "proven": []
+    },
+    "runs/dapo-g32-scratch-s95002/65536": {
+      "first_service_by_stage": {},
+      "physical_finishes": 0,
+      "proven": []
+    },
+    "runs/dcpo-g16-grpo-s95002/65536": {
+      "first_service_by_stage": {
+        "4": 2,
+        "5": 2
+      },
+      "physical_finishes": 1,
+      "proven": [
+        "c95-stage-s4-018"
+      ]
+    },
+    "runs/dcpo-g16-sarsa-s95002/262144": {
+      "first_service_by_stage": {},
+      "physical_finishes": 0,
+      "proven": []
+    },
+    "runs/dcpo-g16-sarsa-s95002/65536": {
+      "first_service_by_stage": {
+        "4": 1
+      },
+      "physical_finishes": 0,
+      "proven": []
+    },
+    "runs/dcpo-g16-sarsa-s95003/262144": {
+      "first_service_by_stage": {},
+      "physical_finishes": 0,
+      "proven": []
+    },
+    "runs/dcpo-g16-scratch-s95002/65536": {
+      "first_service_by_stage": {},
+      "physical_finishes": 0,
+      "proven": []
+    },
+    "runs/dcpo-g32-grpo-s95002/65536": {
+      "first_service_by_stage": {
+        "4": 2,
+        "5": 4
+      },
+      "physical_finishes": 3,
+      "proven": [
+        "c95-stage-s4-005",
+        "c95-stage-s5-007",
+        "c95-stage-s4-018"
+      ]
+    },
+    "runs/dcpo-g32-sarsa-s95002/65536": {
+      "first_service_by_stage": {},
+      "physical_finishes": 0,
+      "proven": []
+    },
+    "runs/dcpo-g32-scratch-s95002/262144": {
+      "first_service_by_stage": {},
+      "physical_finishes": 0,
+      "proven": []
+    },
+    "runs/dcpo-g32-scratch-s95002/65536": {
+      "first_service_by_stage": {},
+      "physical_finishes": 0,
+      "proven": []
+    },
+    "runs/dcpo-g32-scratch-s95003/262144": {
+      "first_service_by_stage": {},
+      "physical_finishes": 0,
+      "proven": []
+    },
+    "runs/grpo-g16-grpo-s95002/262144": {
+      "first_service_by_stage": {
+        "5": 1,
+        "4": 1
+      },
+      "physical_finishes": 0,
+      "proven": []
+    },
+    "runs/grpo-g16-grpo-s95002/65536": {
+      "first_service_by_stage": {
+        "4": 2,
+        "5": 2
+      },
+      "physical_finishes": 1,
+      "proven": [
+        "c95-stage-s4-018"
+      ]
+    },
+    "runs/grpo-g16-grpo-s95002-obstacle-bridge/262144": {
+      "first_service_by_stage": {
+        "5": 2
+      },
+      "physical_finishes": 1,
+      "proven": [
+        "c95-stage-s5-007"
+      ]
+    },
+    "runs/grpo-g16-grpo-s95002-obstacle-bridge/65536": {
+      "first_service_by_stage": {
+        "4": 1
+      },
+      "physical_finishes": 1,
+      "proven": [
+        "c95-stage-s4-009"
+      ]
+    },
+    "runs/grpo-g16-grpo-s95002-service-bridge/262144": {
+      "first_service_by_stage": {
+        "4": 1,
+        "5": 1
+      },
+      "physical_finishes": 1,
+      "proven": [
+        "c95-stage-s4-009"
+      ]
+    },
+    "runs/grpo-g16-grpo-s95002-service-bridge/65536": {
+      "first_service_by_stage": {},
+      "physical_finishes": 0,
+      "proven": []
+    },
+    "runs/grpo-g16-grpo-s95003/262144": {
+      "first_service_by_stage": {},
+      "physical_finishes": 0,
+      "proven": []
+    },
+    "runs/grpo-g16-grpo-s95003-service-bridge/262144": {
+      "first_service_by_stage": {
+        "4": 1,
+        "5": 1
+      },
+      "physical_finishes": 1,
+      "proven": [
+        "c95-stage-s4-009"
+      ]
+    },
+    "runs/grpo-g16-sarsa-s95002/262144": {
+      "first_service_by_stage": {},
+      "physical_finishes": 0,
+      "proven": []
+    },
+    "runs/grpo-g16-sarsa-s95002/65536": {
+      "first_service_by_stage": {},
+      "physical_finishes": 0,
+      "proven": []
+    },
+    "runs/grpo-g16-sarsa-s95003/262144": {
+      "first_service_by_stage": {},
+      "physical_finishes": 0,
+      "proven": []
+    },
+    "runs/grpo-g16-scratch-s95002/65536": {
+      "first_service_by_stage": {},
+      "physical_finishes": 0,
+      "proven": []
+    },
+    "runs/grpo-g32-grpo-s95002/262144": {
+      "first_service_by_stage": {
+        "4": 1,
+        "5": 3
+      },
+      "physical_finishes": 3,
+      "proven": [
+        "c95-stage-s4-010",
+        "c95-stage-s5-007",
+        "c95-stage-s5-020"
+      ]
+    },
+    "runs/grpo-g32-grpo-s95002/65536": {
+      "first_service_by_stage": {
+        "4": 1,
+        "5": 1
+      },
+      "physical_finishes": 1,
+      "proven": [
+        "c95-stage-s4-009"
+      ]
+    },
+    "runs/grpo-g32-grpo-s95003/262144": {
+      "first_service_by_stage": {
+        "4": 1,
+        "5": 3
+      },
+      "physical_finishes": 1,
+      "proven": [
+        "c95-stage-s4-010"
+      ]
+    },
+    "runs/grpo-g32-ppo-s95002/262144": {
+      "first_service_by_stage": {},
+      "physical_finishes": 0,
+      "proven": []
+    },
+    "runs/grpo-g32-sarsa-s95002/65536": {
+      "first_service_by_stage": {},
+      "physical_finishes": 0,
+      "proven": []
+    },
+    "runs/grpo-g32-scratch-s95002/262144": {
+      "first_service_by_stage": {},
+      "physical_finishes": 0,
+      "proven": []
+    },
+    "runs/grpo-g32-scratch-s95002/65536": {
+      "first_service_by_stage": {},
+      "physical_finishes": 0,
+      "proven": []
+    },
+    "runs/grpo-g32-scratch-s95003/262144": {
+      "first_service_by_stage": {},
+      "physical_finishes": 0,
+      "proven": []
+    },
+    "runs/grpo-g4-grpo-s95002/65536": {
+      "first_service_by_stage": {
+        "5": 1
+      },
+      "physical_finishes": 0,
+      "proven": []
+    },
+    "runs/grpo-g4-sarsa-s95002/65536": {
+      "first_service_by_stage": {},
+      "physical_finishes": 0,
+      "proven": []
+    },
+    "runs/grpo-g4-scratch-s95002/65536": {
+      "first_service_by_stage": {},
+      "physical_finishes": 0,
+      "proven": []
+    },
+    "runs/gspo-g16-grpo-s95002/65536": {
+      "first_service_by_stage": {
+        "4": 2,
+        "5": 1
+      },
+      "physical_finishes": 2,
+      "proven": [
+        "c95-stage-s4-009",
+        "c95-stage-s4-018"
+      ]
+    },
+    "runs/gspo-g16-sarsa-s95002/65536": {
+      "first_service_by_stage": {},
+      "physical_finishes": 0,
+      "proven": []
+    },
+    "runs/gspo-g16-scratch-s95002/65536": {
+      "first_service_by_stage": {},
+      "physical_finishes": 0,
+      "proven": []
+    },
+    "runs/gspo-g32-grpo-s95002/65536": {
+      "first_service_by_stage": {
+        "4": 1,
+        "5": 1
+      },
+      "physical_finishes": 1,
+      "proven": [
+        "c95-stage-s4-009"
+      ]
+    },
+    "runs/gspo-g32-sarsa-s95002/65536": {
+      "first_service_by_stage": {},
+      "physical_finishes": 0,
+      "proven": []
+    },
+    "runs/gspo-g32-scratch-s95002/65536": {
+      "first_service_by_stage": {},
+      "physical_finishes": 0,
+      "proven": []
+    },
+    "runs/llds-g16-grpo-s95002/65536": {
+      "first_service_by_stage": {
+        "5": 1,
+        "4": 1
+      },
+      "physical_finishes": 1,
+      "proven": [
+        "c95-stage-s4-018"
+      ]
+    },
+    "runs/llds-g16-sarsa-s95002/65536": {
+      "first_service_by_stage": {},
+      "physical_finishes": 0,
+      "proven": []
+    },
+    "runs/llds-g16-scratch-s95002/65536": {
+      "first_service_by_stage": {},
+      "physical_finishes": 0,
+      "proven": []
+    },
+    "runs/llds-g32-grpo-s95002/262144": {
+      "first_service_by_stage": {},
+      "physical_finishes": 0,
+      "proven": []
+    },
+    "runs/llds-g32-grpo-s95002/65536": {
+      "first_service_by_stage": {},
+      "physical_finishes": 0,
+      "proven": []
+    },
+    "runs/llds-g32-grpo-s95003/262144": {
+      "first_service_by_stage": {
+        "4": 1,
+        "5": 4
+      },
+      "physical_finishes": 4,
+      "proven": [
+        "c95-stage-s4-013",
+        "c95-stage-s5-004",
+        "c95-stage-s5-013"
+      ]
+    },
+    "runs/llds-g32-ppo-s95002/262144": {
+      "first_service_by_stage": {},
+      "physical_finishes": 0,
+      "proven": []
+    },
+    "runs/llds-g32-sarsa-s95002/65536": {
+      "first_service_by_stage": {},
+      "physical_finishes": 0,
+      "proven": []
+    },
+    "runs/llds-g32-scratch-s95002/65536": {
+      "first_service_by_stage": {},
+      "physical_finishes": 0,
+      "proven": []
+    },
+    "runs/sapo-g16-grpo-s95002/65536": {
+      "first_service_by_stage": {
+        "4": 1,
+        "5": 1
+      },
+      "physical_finishes": 1,
+      "proven": [
+        "c95-stage-s4-009"
+      ]
+    },
+    "runs/sapo-g16-sarsa-s95002/65536": {
+      "first_service_by_stage": {},
+      "physical_finishes": 0,
+      "proven": []
+    },
+    "runs/sapo-g16-scratch-s95002/65536": {
+      "first_service_by_stage": {},
+      "physical_finishes": 0,
+      "proven": []
+    },
+    "runs/sapo-g32-grpo-s95002/65536": {
+      "first_service_by_stage": {
+        "4": 2,
+        "5": 1
+      },
+      "physical_finishes": 2,
+      "proven": [
+        "c95-stage-s4-009",
+        "c95-stage-s4-018"
+      ]
+    },
+    "runs/sapo-g32-sarsa-s95002/65536": {
+      "first_service_by_stage": {},
+      "physical_finishes": 0,
+      "proven": []
+    },
+    "runs/sapo-g32-scratch-s95002/65536": {
+      "first_service_by_stage": {},
+      "physical_finishes": 0,
+      "proven": []
+    }
+  }
+}

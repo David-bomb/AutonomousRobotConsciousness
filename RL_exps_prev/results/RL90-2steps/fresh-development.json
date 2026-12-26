@@ -1,0 +1,8 @@
+{
+  "purpose": "Independent training-side check of later algorithm families after the earlier panel has been used repeatedly.",
+  "generator": "results/ARC-dot/source/ARC-stress-100/make_hard_maps.py",
+  "seeds": [28112651, 28112652, 28112653, 28112654],
+  "size": "4 x 100 new geometries, exactly 25 per difficulty in each block, stocks retained as generated",
+  "reference": "Frozen wave 4. The newer training and candidate programs must not use the new maps, layouts, identities, teacher labels or returns to fit parameters.",
+  "rule": "Freeze up to two later candidate families using only previous training returns. Promote if common dev >=87, total fresh paired finishes exceeds wave4 by at least four, and no single fresh block is behind wave4 by more than four. For a tie choose greater minimum fresh score, then total, then common dev. The actual objective remains 90 separately on official I, II and III. Wave5 has its own previous rule and uses A-F instead."
+}

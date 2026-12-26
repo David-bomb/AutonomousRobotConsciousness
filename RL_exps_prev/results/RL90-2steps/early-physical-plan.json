@@ -1,0 +1,7 @@
+{
+ "question":"At already moving early forks, which single action changes the actual terminal result when every subsequent action is selected by unmodified wave9? Compare to both the opening-action diagnostic and the earlier experiments whose tail could be driven by a full-map teacher.",
+ "training":"Use the first 600 spatial-training geometries and their saved baseline actions. Pick up to three distinct early fork locations per map before the first irrecoverable action if known: last affordably reachable fork in a failed run, first post-opening fork, and minimum absolute resource slack (or other nearest fork if the location repeats). Keep successful controls; try every legal movement and execute wave9 normally through the actual terminal. The privileged cutoff changes training sampling only.",
+ "features":"For each fork archive the ordinary input vector, previous native gauges, baseline and auxiliary action scores. Train the corrective predictor using terminal sibling gains and losses. Geometry-level split and frozen physical transfer required. Use the baseline on later service planning.",
+ "selection":"Select at most one method by fit80 and pick100; require at least four paired net wins and no losing hundred at two fixed fresh seeds (291130210 and 291130211) before central testing.",
+ "seeds":[291130210,291130211]
+}

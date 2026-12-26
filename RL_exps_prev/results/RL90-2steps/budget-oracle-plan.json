@@ -1,0 +1,7 @@
+{
+  "question":"When the incumbent's proposed step would make both the exit and a needed service physically unreachable, how much is gained by replacing only that step? Test full trajectories at every phase.",
+  "sample":"The same 600 training starts with saved original wave9 trajectories, ordinary inventory and period two. No historical or development test maps.",
+  "arms":["Unchanged wave9.","Actual successor F/R and exit distances.","Actual successor F/R readings and optimistic public exit distance.","Conservative public possible successor F/R readings and actual exit distance.","Actual successor F/R and estimated exit distance with toll one per unseen axial traversal and two per unseen diagonal traversal."],
+  "movement":"If the incumbent action is declared impossible and at least one legal action is retained, take the highest wave9-scored retained action. Use the health-clock phase most favorable to survival. Goal arrival has precedence. After the change the full controller acts again under the same rule, always observing the resulting actual trajectory. The more favorable health phase and optimistic range/distance bounds cannot turn a physically successful baseline ride into a loss in the first three corrected arms. The fixed travel-price arm need not preserve successes.",
+  "evidence":"Record complete actions, per-event resource budgets and witnesses for source and replacement, final services and outcomes. Repeat them in independent physics, including the complete controls. Privileged arms serve to interpret accessible learning targets."
+}

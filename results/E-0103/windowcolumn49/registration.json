@@ -1,0 +1,163 @@
+{
+  "driver": "ae0ee9ec7616db23f2dac9d051e4c8a622b12470c2926c57dc6340322d245f65",
+  "device": "cuda",
+  "seed": 95002,
+  "weights": "ec478d3d4923e1b2f0175e7acb3e3595caa14b28f3b238ad127444dea9f7faee",
+  "bank": "3126b02a46e9b8088e549bd0930ec308eb66957fe1bbee3375d48d8d9accf74e",
+  "train": "de3662ad388af196c493e6ebf2e8d51c5e0527d5ee32081e6e5ae178ef6b73e5",
+  "held": "033e92c2cefa4f36802817ad3cfc635c9e06013792171f91ca8f035761077f4b",
+  "skills_val": "a5148826121d52dc5c3235a878016dbfaac1b2de87ef7ae33b29ce15a6e087eb",
+  "features": [
+    560,
+    574,
+    588,
+    602,
+    553,
+    567,
+    595,
+    609,
+    561,
+    575,
+    589,
+    603,
+    554,
+    568,
+    596,
+    610,
+    564,
+    578,
+    592,
+    606,
+    557,
+    571,
+    599,
+    613,
+    565,
+    579,
+    593,
+    607,
+    558,
+    572,
+    600,
+    614
+  ],
+  "quantiles": [
+    0.0,
+    0.05,
+    0.1,
+    0.2,
+    0.35,
+    0.5,
+    0.65,
+    0.8,
+    0.9,
+    0.95,
+    1.0
+  ],
+  "cap": 18.0,
+  "epsilon": 0.0002,
+  "modes": [
+    "safe",
+    "free"
+  ],
+  "columns": [
+    564,
+    592,
+    606,
+    578,
+    571,
+    613,
+    599,
+    557,
+    565,
+    593,
+    607,
+    579,
+    572,
+    614,
+    600,
+    558,
+    585,
+    586,
+    548,
+    550
+  ],
+  "online": [
+    1024,
+    4096
+  ],
+  "online_lr": 2.5e-05,
+  "T": 0.25,
+  "G": 4,
+  "starts": 16,
+  "epochs": 2,
+  "code": {
+    "service_wake48.py": "e5ddc1d3eb5d6b4562c79130a16a1802877d96440069400aa5a7501b8b7682e4",
+    "service_skillshift48.py": "314604f6368146d23e88ca0b21b03bfb31dd15902fd713fae10397c883bc9889",
+    "service_skills46_training.py": "fcc244e58b10076aceeae4490949a5deaa9c83a796918e009f18b778a8ec8c43",
+    "service_head_training.py": "8e41bdcf3bd81f793c45553c565777ce0546ee7b6804263271e2f4852126e251",
+    "service_window_training.py": "213a6b6dc12a8838e2271f9205268c00d401ad29e51b31898aeea8fd88d6f158",
+    "service_post176.py": "17b01cd2216d3340319c7d78038d60ef46cb1339d4660f71cd8992f702076083",
+    "service_post49.py": "f24e062e493b7001310cc9ec492c53633c9cfd731f0dae1359164ad302b99ff6",
+    "service_post48.py": "a9a7f3cfc2fec1e47e8e4e38c4b606aed926157a8274f2617670fe3284f4ac20",
+    "service_radial47.py": "eaf6d8e8a0249c59f35f3348d321179b01ba5b5cf5ef6e2951c30d7dfbd6c096",
+    "service_lesson48.py": "a01cfaf08cb6c4e1c9ceb2b0777be85244355b195398c536397d7443e7426fa5",
+    "own_grpo_transfer.py": "e73c433f1ae68e3efc3c243cbf8b4912abd7857fe59b39acd59a14b183b0e886",
+    "night.py": "4a15394282be89c56ca8a370cc0111c06005c101b61770f97458e03fdc39b42d",
+    "objectives.py": "9f301d3b0bbbab39e4590b72fcba98e2ff9deb32de40895f1b067372716513a0",
+    "pooled_groups.py": "3eb07197acec3259c8544132efd714e4779f1973cef73076aa10eb41c20a3392",
+    "service_onecolumn49.py": "07d2d679da60cb727b4fb415cc0c12f71b518bae8cd0e7e1900ec6efb87f864b"
+  },
+  "design": "Extend the phase 220 native first-deviation training search to the visible neighbors. Test a single first-layer connection per feature among 128 units. Distinguish wall, floor, fuel and repair in an orthogonal or diagonal neighbor. No center. Rank individual cells within each group by fit reward, wins, fewer losses, fewer changes, smaller absolute shift. Two retention modes as in 220. Keep one top per group and combinations by type and visibility. Require strict preservation on the full joint proposal in the protected mode. Include direct. Unlike a previous action, a neighbor can affect step one. Verify predictions on all train states, and all commands on inactive features. Continue all distinct policies by GRPO under phase 220 rules.",
+  "groups": {
+    "wallside": [
+      560,
+      574,
+      588,
+      602
+    ],
+    "wallcorner": [
+      553,
+      567,
+      595,
+      609
+    ],
+    "floorside": [
+      561,
+      575,
+      589,
+      603
+    ],
+    "floorcorner": [
+      554,
+      568,
+      596,
+      610
+    ],
+    "fuelside": [
+      564,
+      578,
+      592,
+      606
+    ],
+    "fuelcorner": [
+      557,
+      571,
+      599,
+      613
+    ],
+    "repairside": [
+      565,
+      579,
+      593,
+      607
+    ],
+    "repaircorner": [
+      558,
+      572,
+      600,
+      614
+    ]
+  },
+  "prior": "b4ce392945826024e74ff69581df91aa3a3821a2ddf85a5c802ff8a143ae4b50"
+}

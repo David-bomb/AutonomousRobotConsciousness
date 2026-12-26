@@ -1,0 +1,10 @@
+{
+  "code": "73e49b94487cb4a8279bf3ce0a1900065c559523e6d5ca4c99fc0efbc82e83c8",
+  "objective": "9bbe1281935f2b853bfcfebd56fdda96506bf70f1c3c697357dcdfc4b680d286",
+  "donor": "ef553989adad6bc49eab7bdd51a97afaa8a98441559c5373a734d5df33ffac3a",
+  "datasets": [
+    "eaffa441b54fedb02f04849afcc3ac876c0d94a828533cfcb627ff487c2dbfab",
+    "448c879c84bade736134f0b20c056ed22fc8a8d1f45650ab2841738b23da287d"
+  ],
+  "design": "For each archived physically measured training comparison, evaluate the frozen donor on its exact public prefix. For individual relative binary-cross-entropy target (1+d)/2, the optimum student pair gap is donor gap plus log((1+d)/(1-d)); a unit difference has an unbounded positive optimum. Count how often even the exact isolated optimum retains a wrong ordering of the two commands. Verify the sign with the direct double-precision derivative at tied student logits. This is a pairwise ceiling for each isolated loss term only; report separately from actual trained eight-way choices. Absolute comparison uses the same target without donor offset."
+}

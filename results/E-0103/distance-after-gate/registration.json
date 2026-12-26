@@ -1,0 +1,27 @@
+{
+  "driver": "5686b13b61a662494ed0abb2b7decadee085b465e809a2bcab76b7b45f56496d",
+  "source": "e6988ae3e8d639c1ff78e2287bd144d54da3810604da204d13863df09634d19d",
+  "weights": "454c654813bddf24cb47ea3c8c5f4b878231797b1a5420fe6e8295d6b7cf665c",
+  "state": "eb644718d513b35b9439d05eeb08be7f24c6ec5dfba15f5c8d63564f92abd6c3",
+  "tape": "93fb66255e7ae8da03167b8b1d4c969763ab1303f7d3dbe43d4bca546b131da8",
+  "original": "748a70e0de2f93e2720cd3107212fc9c72e6aecbd048fd9f28c44652fb091003",
+  "bank": "6bf525cba103dae2b6c59f1857b833647a7ca4aac8002e2a90318ef2980fe291",
+  "probe": "eac7db8be022831b22ff2f7cba9149ea62ea07212d8a0da89e6c398c7c16581a",
+  "code": {
+    "long_achieved_study.py": "cd12281d77ee14e15c9d567214dc74fdc399520ced3d7875ace323bb1a0cd260",
+    "pooled_groups.py": "3eb07197acec3259c8544132efd714e4779f1973cef73076aa10eb41c20a3392",
+    "objectives.py": "9f301d3b0bbbab39e4590b72fcba98e2ff9deb32de40895f1b067372716513a0",
+    "night.py": "4f1a69ad5e970b066dfa5faf2acf1b99873b1bd8686c8d7b178cff235b29db84"
+  },
+  "device": "cuda",
+  "G": 4,
+  "starts": 16,
+  "seed": 95002,
+  "new_budgets": [
+    16384,
+    65536,
+    131072
+  ],
+  "inherited_commands": 262152,
+  "design": "Same final adaptive source, its exact Adam moments, RNGs and next family/parent draws. Original rule first reached its far-goal gate on the LAST old budget, with 11/16 near and 10/16 far. Compare the next adaptive block actually starting with five far goals per six paired starts to a near-only continuation. Recompute the original adaptive rule after each held16 probe. Count only the new commands and updates. Both arms receive 16384 and 65536 extra commands. Extend both to 131072 if either dev reaches 32 or adaptive beats near by at least two far held pairs at the same budget. If any branch exceeds the series leader 34, repeat both from the same weights and optimizer, with a second seed and fresh schedules, through peak budget. Report exact far exposure, stage and paired native dev finishes. Frozen ordinary native dev50 is verified immediately."
+}

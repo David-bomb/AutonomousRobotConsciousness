@@ -1,0 +1,66 @@
+{
+  "experiment": "E-0076",
+  "run": "P-V",
+  "module": "policy_impl.py",
+  "weights": "runs/P-RT/frozen.pt",
+  "reference": "runs/P-F/ppo.jsonl",
+  "reference_sha256": "450a4a2e579e2ef09a29e4634ed182a8625144429de1bcbac1ad6457db124cda",
+  "runner_sha256": "363c58c43d79617e048f09e6e89438beca8eb872baa28b53db2fc5b336456d4d",
+  "runtime": {
+    "results/E-0076/runs/P-RT/frozen.pt": "6bc63f0f5ba2e08d06f233ab0b2a73600a2dd53de850a18725c7dd653d97912c",
+    "results/E-0076/policy_impl.py": "aa804b56fea623e452791dfddf72293c329032cb81010fc451a9c102d443729b",
+    "results/E-0076/inverse76.py": "033e3f623bc2d9cb508536ae88b832751c6a887717ba4ed567f600164ef0014f",
+    "results/E-0076/prefix76.dll": "90da62f22d60cfec6d22ad5d68a564aba041c79144fcb9d6a63f2ecedf8d7a0b",
+    "results/E-0068/policy_impl.py": "281f201b0a8ef86b12c24ef8d81f1e4a803c2e06114292984332ff876a1afbe7",
+    "results/E-0068/history68.py": "da326b76a880066ca2814da65b86e980a3a013abace3aa237657a2bdc1822f95",
+    "results/E-0018/policy.py": "7ba3f58990515b438311ffe8f4e29a269bb67523e71633712cd5ffa7adedaa2e",
+    "results/E-0042/policy_impl.py": "b8176bf53fb42868c8705ebf06382336218d000a3da1f3e6a87daf345bfe5193",
+    "results/E-0032/policy_impl.py": "d01bee4f2c2f771b42fbcb802ebd6fa0c857efc7882714d934022d48e7b7bc1f",
+    "results/E-0021/conditional/runs/dagger-frozen.pt": "a48044255ad37f80dc8f14ab406f363513eff776e07473f276849afd06b1c980",
+    "results/E-0021/conditional/guarded/policy_impl.py": "b39c81692f1b8dfeaa0b6e44706900ff12da2b575e29dade0d3d6c4e238c89c9",
+    "results/E-0021/conditional/guarded/route_base.py": "5ba8578c5382e425d5068a6c57364ec3c7bb3a99c7bdfa8242a96c6de9cf0fcd",
+    "results/E-0021/conditional/guarded/direction_base.py": "d3b03df32a7997ac8f5c56dc60cf50bc413bf0a7a53ae1db1285e40379d324d3"
+  },
+  "weights_sha256": "6bc63f0f5ba2e08d06f233ab0b2a73600a2dd53de850a18725c7dd653d97912c",
+  "scores": {
+    "g05": 63,
+    "prefix": 58,
+    "graph": 55,
+    "replay": 55,
+    "ppo": 55
+  },
+  "paired": {
+    "g05 -> prefix": {
+      "gain": 4,
+      "loss": 9,
+      "changed": 51
+    },
+    "prefix -> graph": {
+      "gain": 2,
+      "loss": 5,
+      "changed": 66
+    },
+    "prefix -> replay": {
+      "gain": 2,
+      "loss": 5,
+      "changed": 66
+    },
+    "graph -> replay": {
+      "gain": 0,
+      "loss": 0,
+      "changed": 16
+    },
+    "replay -> ppo": {
+      "gain": 0,
+      "loss": 0,
+      "changed": 35
+    },
+    "g05 -> ppo": {
+      "gain": 4,
+      "loss": 12,
+      "changed": 74
+    }
+  },
+  "handoff_sha256": "c639f1470471c02e1ead7e2bb719729d19080d552b550b3a26f95d53b020e278",
+  "dev_sha256": "c4dc05ceba00c75b70904efadc36bfd6a0fbb7fc3574ae751117041fe33c3537"
+}

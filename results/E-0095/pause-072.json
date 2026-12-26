@@ -1,0 +1,60 @@
+{
+  "boundary": "C95-072, SARSA, full mixed bank and nomination completed",
+  "user_request_sha256": "d7ce89fa06e914b745d454f4facafbad2ee8d1026dbb59125df935181ab5257c",
+  "completed": 72,
+  "total": 80,
+  "blocks": 252,
+  "nominees": {
+    "dqn": {
+      "id": "C95-046",
+      "dev": 0,
+      "threshold_reached": false,
+      "total": 100,
+      "weights": "74a78d802896bca27b8ec0967808849faea34e527f1dea10b7dffde641d6d156"
+    },
+    "q": {
+      "id": "C95-068",
+      "dev": 0,
+      "threshold_reached": false,
+      "total": 100,
+      "weights": "b6c7f2f5c4f9d269ae97ba91f2074eebd1d853a2c69b95f9fe4d9d56b42ca9f4"
+    },
+    "sarsa": {
+      "id": "C95-070",
+      "dev": 0,
+      "threshold_reached": false,
+      "total": 100,
+      "weights": "ce2d8ffc06a586c67107c4fec200492a29cb67caebba6e9ef7f1d7c6ff65a4ff"
+    }
+  },
+  "frozen_weights": {
+    "path": "runs/C95-072/s0-n900/weights.pt",
+    "sha256": "125b1ddca83c37a74363510ab3c7582fd59d48e34396773655672d46fbf56c14"
+  },
+  "state": {
+    "path": "runs/C95-072/s0-n900/state.pt.gz",
+    "sha256": "5c0779cc2cc0012129473ac0db9cc65f28f2ae03fd5682ad9ba836e5b5e2d4c6",
+    "config_commands": 267257,
+    "block_commands": 67889,
+    "config_updates": 5604,
+    "methods_state": "Adam, сеть, базовая линия, перемешивание карт, три генератора случайных чисел Python/PyTorch CPU/CUDA. У SARSA нет replay и целевой сети.",
+    "covered": 900
+  },
+  "next_id": "C95-073",
+  "next_files": [
+    "initial.pt",
+    "s1-n16/initial.json",
+    "s1-n16/registered.json"
+  ],
+  "remaining": [
+    "C95-073 ppo adaptive",
+    "C95-074 ppo mixed",
+    "C95-075 ppo adaptive",
+    "C95-076 ppo mixed",
+    "C95-077 reinforce adaptive",
+    "C95-078 reinforce mixed",
+    "C95-079 reinforce adaptive",
+    "C95-080 reinforce mixed"
+  ],
+  "updated_commands_ppo": 0
+}

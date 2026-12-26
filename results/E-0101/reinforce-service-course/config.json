@@ -1,0 +1,14 @@
+{
+  "code": "70dc248313fbc99d07183db9d164603f824015c0ca3ab2cc2d84a0466f8471d5",
+  "parent": "reinforce-mixed-normal/b005-s0-n900-r1/weights.pt",
+  "hash": "b168960188a4454bf69c7e1b6279f769bb566e71f1032eada34e2169d4d5da14",
+  "method": "reinforce",
+  "lr": 0.0001,
+  "service_depths": [
+    1,
+    2,
+    3
+  ],
+  "selection": "dev after all original 900",
+  "reason": "zero visits on all 30 mandatory held-out service fields of observed GRPO; shorten first/second branch"
+}

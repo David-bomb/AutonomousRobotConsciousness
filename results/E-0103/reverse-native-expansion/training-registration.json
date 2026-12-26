@@ -1,0 +1,22 @@
+{
+  "code": "50f7eef2a85747eb772f36ea4b725521a09fe4f87e9f2cb9fb258e5e498ece84",
+  "new": "1ab80ee74d551fca2316da70616043ba1b97030e7fd5554c5523f29df57ab9c4",
+  "base": "cdf439d2883982c29e029ece489ed7179c6e068e271a04073aef929b9d54d730",
+  "baseline_check": "ec3d924b5fa058275c20a8b63d6298643a26426b002eeb85e31c457d1f7b672f",
+  "source": "ef553989adad6bc49eab7bdd51a97afaa8a98441559c5373a734d5df33ffac3a",
+  "seed": 95002,
+  "device": "cuda",
+  "prep": [
+    128,
+    512,
+    2048,
+    8192
+  ],
+  "online": [
+    4096,
+    16384,
+    65536,
+    131072
+  ],
+  "design": "Extend the already registered uniform725 arm, using the same online34 initialization, optimizer, 96 examples per update and uniform family/parent/orientation/time draws. Add five new direct-native parents, then 41 additional strictly inverse-only parents. Preserve exact common tapes, including both-direction successes. Use an independent jumped RNG to substitute new parents with their true family share. All three inputs match exactly when no addition is selected; native730 and inverse771 remain identical on every sample not assigned to an inverse-only parent. Reuse the published uniform725 preparation and online outcomes. Rank separately by held native40/d32/d16/earlier update and apply native G4 x16 GRPO to each new nominee. Training uses only real physical observations/actions from original A to B; direction of acquisition is never a network feature."
+}

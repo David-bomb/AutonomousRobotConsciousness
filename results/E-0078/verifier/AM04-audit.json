@@ -1,0 +1,163 @@
+{
+  "base_fraction": 0.4,
+  "arms": {
+    "SUM": {
+      "paired_physical_trials": 768,
+      "real_totals": {
+        "train_wins": 211,
+        "train_commands": 22765,
+        "control_wins": 248,
+        "control_commands": 23977
+      },
+      "updates": 32,
+      "positive_physical_updates": 32,
+      "best_score": 62,
+      "successful_steps": 4326,
+      "weights_sha": "c4f24fbbf00ba38ed5254dc51c3276267f09b23532d732224c66b84dfa98b7c0",
+      "ranks": [
+        [
+          -61,
+          4247,
+          8,
+          "f9f2c591ad3b29d6a96389a260c622fcc4a9517fe2e90e164fd8ead182c13906",
+          0.00399845140054822
+        ],
+        [
+          -62,
+          4326,
+          16,
+          "c4f24fbbf00ba38ed5254dc51c3276267f09b23532d732224c66b84dfa98b7c0",
+          0.007484406232833862
+        ],
+        [
+          -62,
+          4331,
+          32,
+          "f5bb4410f1a8b0430628595d4032cb0bbb294e0df5772cc6e77ed9f578d96dac",
+          0.013752833008766174
+        ]
+      ],
+      "selected_update": 16,
+      "own_baseline_comparison": {
+        "gained": 1,
+        "lost": 0,
+        "transitions": {
+          "e18-dev-trees-006": [
+            "BROKEN",
+            "SUCCESS"
+          ]
+        },
+        "changed_tapes": 1
+      }
+    },
+    "MAX": {
+      "paired_physical_trials": 768,
+      "real_totals": {
+        "train_wins": 206,
+        "train_commands": 22148,
+        "control_wins": 252,
+        "control_commands": 24376
+      },
+      "updates": 32,
+      "positive_physical_updates": 32,
+      "best_score": 64,
+      "successful_steps": 4444,
+      "weights_sha": "6cc472ee0f821594db45eb5d665b5958fa324f01358ac6689e76e978f0666841",
+      "ranks": [
+        [
+          -64,
+          4444,
+          8,
+          "6cc472ee0f821594db45eb5d665b5958fa324f01358ac6689e76e978f0666841",
+          0.0038616559468209743
+        ],
+        [
+          -64,
+          4444,
+          16,
+          "e86539f3aa2eac0e6538b97fca44cbd8bbc86cf05b82f53732d597f8374c419c",
+          0.007156804203987122
+        ],
+        [
+          -64,
+          4444,
+          32,
+          "a66c912f540c5efd6e6586350376d90bbb202e18b37eefee6bab96d7387eda98",
+          0.014121245592832565
+        ]
+      ],
+      "selected_update": 8,
+      "own_baseline_comparison": {
+        "gained": 0,
+        "lost": 0,
+        "transitions": {},
+        "changed_tapes": 1
+      }
+    }
+  },
+  "initial_max_to_sum": {
+    "gained": 0,
+    "lost": 3,
+    "transitions": {
+      "e18-dev-trees-006": [
+        "SUCCESS",
+        "BROKEN"
+      ],
+      "e18-dev-baffles-010": [
+        "SUCCESS",
+        "BROKEN"
+      ],
+      "e18-dev-baffles-008": [
+        "SUCCESS",
+        "BROKEN"
+      ]
+    },
+    "changed_tapes": 20
+  },
+  "final_max_to_sum": {
+    "gained": 0,
+    "lost": 2,
+    "transitions": {
+      "e18-dev-baffles-010": [
+        "SUCCESS",
+        "BROKEN"
+      ],
+      "e18-dev-baffles-008": [
+        "SUCCESS",
+        "BROKEN"
+      ]
+    },
+    "changed_tapes": 20
+  },
+  "original_to_final_sum": {
+    "gained": 2,
+    "lost": 4,
+    "transitions": {
+      "e18-dev-baffles-001": [
+        "EMPTY",
+        "SUCCESS"
+      ],
+      "e18-dev-baffles-010": [
+        "SUCCESS",
+        "BROKEN"
+      ],
+      "e18-dev-baffles-008": [
+        "SUCCESS",
+        "BROKEN"
+      ],
+      "e18-dev-islands-002": [
+        "SUCCESS",
+        "BROKEN"
+      ],
+      "e18-dev-terraces-009": [
+        "EMPTY",
+        "SUCCESS"
+      ],
+      "e18-dev-baffles-002": [
+        "SUCCESS",
+        "BROKEN"
+      ]
+    },
+    "changed_tapes": 27
+  }
+}

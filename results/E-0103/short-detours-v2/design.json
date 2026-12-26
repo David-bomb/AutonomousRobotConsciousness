@@ -1,0 +1,55 @@
+{
+  "code": "57a3ef1b90b39785b40b0ea9c94f4a6ee5caff8241708584d882409ab755671f",
+  "first": "a249cd051cc8d84c7c53711ce3a8b310d25c4248b876e98d3c2f7b9a4b336209",
+  "seed": 1031214,
+  "parents": {
+    "E-0093/data/train.jsonl": "d27c18c72bc38056257a63799e0a6e30cb84efc38620d72a0f2f1f3aca01c6e2",
+    "E-0095/data/train.jsonl": "5fbdfc7102dc162f64cb67abfe9699f103f91852c442721baca9560142ddf0eb",
+    "E-0095/data/stage.jsonl": "7f791295b76b9d61a25e262aba22afa8e9e89770a96bfcac5cbbc8c34148b953",
+    "E-0018/data/dev.jsonl": "c4dc05ceba00c75b70904efadc36bfd6a0fbb7fc3574ae751117041fe33c3537",
+    "E-0103/train-pools.json": "9f5327a40d440c5feaab6ed8c02cb877101fffe9d84d195e2bdbcbaa8b167db5",
+    "E-0103/family-frontier/train.json": "de3662ad388af196c493e6ebf2e8d51c5e0527d5ee32081e6e5ae178ef6b73e5",
+    "E-0103/family-frontier/probe.json": "033e92c2cefa4f36802817ad3cfc635c9e06013792171f91ca8f035761077f4b",
+    "E-0103/service-bridge/train.json": "e2562532c70e80fb4dc3c8e0939fffc432fcda0efd1d5b2f4d20d6eaf7de33fb",
+    "E-0103/service-stage/probes.json": "0c92b416ef4a5f978f26b4b71881c0155f85bf946806446fb213ae163b902e91",
+    "E-0103/service-goal-holdout/train.json": "0483921760ef010586c49fb48d4122846c91118551b1ae2646d86db99fa8d9eb",
+    "E-0103/service-goal-holdout/probe.json": "4270200628b0c98824e3b8f11ecb955eadab09f6c47979f403854ea6cf39ab46",
+    "E-0103/service-skills-v1/train.json": "114b397a543836d8e4a28feb3b1d322ae958e8cd113314ded6944f95d1744a92",
+    "E-0103/service-skills-v1/validation.json": "a5148826121d52dc5c3235a878016dbfaac1b2de87ef7ae33b29ce15a6e087eb"
+  },
+  "levels": [
+    3,
+    4
+  ],
+  "code_files": {
+    "service_skills_maps.py": "5f208705dd45f65842b3e56349b394970c22f516955830152412d9804483e617",
+    "service_skills_verify.py": "91ee8d3b3e38341acdf1aa5ae801181ae4bea38f026fd4291f653d2574fe516c",
+    "service_shortdetours.py": "f8b8917daaffc6acdd6a3bb27ea0dee414e778e6e8ec9ba1cc86e96563b71c5c"
+  },
+  "reference": "1b1d2b1bb5ec2a67873dfe5151a37f550ec2fff9668e1138cad9e0b294123944",
+  "sizes": {
+    "validation": 10,
+    "train": 50
+  },
+  "excess": [
+    [
+      1,
+      4
+    ],
+    [
+      1,
+      4
+    ]
+  ],
+  "baseline_excess": [
+    [
+      9,
+      14
+    ],
+    [
+      15,
+      24
+    ]
+  ],
+  "plan": "Separate validation first. Match each high-level original map by type, direction, side, service order, spur subtype and size band. Fresh geometry only. Compare small detours in both length bands to prior large ones with the same per-cell sampling procedure. Never supply certificates to policy. Original banks and all external evaluations stay unchanged."
+}

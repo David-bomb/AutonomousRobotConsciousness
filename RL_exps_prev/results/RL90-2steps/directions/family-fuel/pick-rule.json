@@ -1,0 +1,82 @@
+{
+  "rule": "Choose one shared threshold by greatest mean net paired terminal gain, then greatest weaker-arm net, fewest combined lost baseline successes, and fewer physically changed trips; final tie in listed order.",
+  "order": [
+    "exact",
+    "narrow",
+    "certain",
+    "common",
+    "medium",
+    "strong",
+    "urgent",
+    "broad",
+    "strict"
+  ],
+  "presets": {
+    "exact": [
+      0,
+      0.75,
+      0.35,
+      2,
+      1
+    ],
+    "narrow": [
+      1,
+      0.74,
+      0.3,
+      1,
+      2
+    ],
+    "certain": [
+      3,
+      0.85,
+      0.52,
+      1,
+      2
+    ],
+    "common": [
+      2,
+      0.66,
+      0.25,
+      1,
+      2
+    ],
+    "medium": [
+      4,
+      0.66,
+      0.29,
+      1,
+      3
+    ],
+    "strong": [
+      6,
+      0.78,
+      0.42,
+      1,
+      3
+    ],
+    "urgent": [
+      1,
+      0.6,
+      0.18,
+      0,
+      0
+    ],
+    "broad": [
+      4,
+      0.66,
+      0.27,
+      0,
+      2
+    ],
+    "strict": [
+      3,
+      0.63,
+      0.25,
+      2,
+      2
+    ]
+  },
+  "fit_epochs": 12,
+  "batch": 1024,
+  "notes": "The two fresh hundreds stay sealed until both weights and the common threshold are locked."
+}

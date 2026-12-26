@@ -1,0 +1,27 @@
+{
+  "code": "03d19503f4251566c8d0a1c5c2ab422dcd90caa9e74b345136193b98150fc665",
+  "teacher37": "462eeceab9f60dbbdfc703e9108a7c7e55f676aef6730bcd3d0fbf375963bf05",
+  "source38": "740149c9a5de8a6ea3e34fbe9403f3724324c5fda981866391401f83badeeae3",
+  "source39": "3cd2f707d9e2cc31b965d483bdf2a35c4bff8f82375db105cea161d4f9524e43",
+  "state38": "dcc519900eb805f1f8e667de9f8020b21b07dbbc89fb0bc510b1e2259345239d",
+  "old": "d542527794abae5a5659cdce141a463356d1392fbc04dc732e851c6ae82c88c8",
+  "bank": "79cd32dc29bcc3e4b41497eaef10e1caa7a9c2c3f010d46ae93b99420283e7d9",
+  "trainer": "f9bd2560abcf63d17d6a8c453646dd66320e504d40595857fe4f7bf03e97d04d",
+  "device": "cuda",
+  "seed": 95002,
+  "prep": [
+    16,
+    64,
+    128,
+    512,
+    2048
+  ],
+  "online": [
+    1024,
+    4096,
+    16384,
+    65536,
+    131072
+  ],
+  "design": "Reproduce the sequence 37 to 38 by return-weighted native actions plus old policy soft targets, then actual GRPO to 39. First extend the exact former 38 preparatory model, Adam, RNG and step2048 through 4096 and 8192 on identical targets and draws; preserve its original source files. Nominate a continued checkpoint for online only if it matches dev38 or gains on held13 with dev>=30. In a separate matched pair re-initialize from authenticated online39, fresh prep Adam .0001: one arm uses the fixed 37 probabilities, the other re-evaluates the 39 teacher on EXACTLY the same established anchor and decision inputs. All native winning actions, other targets, observations, weights, RNG, quotas of 48+24+24 and physical orientations match. Choose each by held40/d32/d16/early, plus best by dev/stage/early. Transfer all distinct nominees and the unprepared source39 directly to equal-budget native G4 x16 GRPO with fresh Adam .000025. Repeat the best prepared continuation and direct reference on seed+1 if it beats both 39 and same-budget direct. At most one further generation, only if that advantage is also present on seed+1 and the first-seed peak is >39; in that generation the stale teacher is 39 and the fresh teacher is the verified first-seed winner. All updates remain CUDA; training-only soft targets are computed on CPU from public inputs. Retain the single original view for every physical evaluation."
+}

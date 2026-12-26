@@ -1,0 +1,39 @@
+{
+  "data_registration": "ba7609a76adfdb00ac406a0430473f7b2aebad9418ec78a23696c0ef982130f8",
+  "donor": "202c22b66375579dbbc29aaafed88c64b43e190bfd65131616d93e227e9105c1",
+  "seed": 95002,
+  "arms": [
+    "relative-clip",
+    "soft-improvement"
+  ],
+  "steps": [
+    32,
+    128,
+    512,
+    2048
+  ],
+  "batch": 64,
+  "lr": 2.5e-05,
+  "eta": 0.1,
+  "temperature": 0.25,
+  "device": "cuda",
+  "population": "All fixed rollout decisions on 960 native training maps. Half a batch uniform across points where donor greedy fails and another first action wins. Half uniform across the entire data. Identical sample indices and fresh Adam for both arms.",
+  "objectives": "Relative-clip: exact old-policy expectation across all eight candidate first commands of population-normalized clipped GRPO surrogate. Soft-improvement: KL from the closed-form improved distribution proportional to old probability times exp(native return / eta). Returns are from the fixed greedy continuation after each first command. Both are offline, one-decision adaptations.",
+  "selection": "Per arm rank by held-native40, d32, d16, lower budget. For online transfer require winner native40>=5 or dev>=25. A preparatory dev>=50 receives precedence within arm, but success for this comparison requires actual subsequent online GRPO, native dev and independent replay.",
+  "online": {
+    "group": 4,
+    "starts": 16,
+    "lr": 2.5e-05,
+    "epochs": 2,
+    "temperature": 0.25,
+    "budgets": [
+      4096,
+      16384,
+      65536,
+      131072
+    ],
+    "course": "shared 720-task original uniform-retry course; count all physical commands; fresh Adam"
+  },
+  "driver": "ad455683143de53c1df5fdb7400d70445454c578f2df0829d44255c1f7468efc",
+  "collector": "ecffbf67dfe854b83c791a0364d6bd7744af8119037348558ecdea4c5bbf1566"
+}

@@ -1,0 +1,795 @@
+{
+  "split": {
+    "train": {
+      "planned": 480,
+      "with_any_label": 294,
+      "nontrivial": 294
+    },
+    "held": {
+      "planned": 160,
+      "with_any_label": 91,
+      "nontrivial": 91
+    }
+  },
+  "held": {
+    "NLL_maps": 91,
+    "nll": [
+      0.981813341922557,
+      0.9659675273111581
+    ],
+    "external_maps": 91,
+    "external": 994,
+    "correct": [
+      581,
+      590,
+      625
+    ],
+    "map_accuracy": [
+      0.5744103397141535,
+      0.5842912250071267,
+      0.6175980612793797
+    ],
+    "action_changes": [
+      97,
+      99
+    ],
+    "at_least_one_match": 646,
+    "raw": "b6bc02a7872206466c124083e03d3ac45340065ff4f0b690f2d42ac16529f37c"
+  },
+  "training": {
+    "pairs": 512,
+    "success": {
+      "sampled": 145,
+      "control": 188
+    },
+    "steps": {
+      "sampled": 61793,
+      "control": 70610
+    },
+    "gradient_updates": 32,
+    "peak": 23068672,
+    "decisions": 12527,
+    "pilot": {
+      "update": 1,
+      "success": 7,
+      "gradient": 0.8907637000083923,
+      "weight_delta": 0.003999999724328518,
+      "changed_prob": 149,
+      "max_probability_delta": 0.031490206718444824,
+      "peak": 23068672,
+      "decisions": 427,
+      "nonzero": 10,
+      "cpu_cuda_probability_diff": 6.963027676665234e-08,
+      "weights": "3268364d7eabc8f63d9440f799bbd65643689838cd45b3595db44868173f2a9d"
+    },
+    "supervised_peak": 48234496
+  },
+  "dev": {
+    "G05": {
+      "success": 63,
+      "families": {
+        "baffles": {
+          "success": 6,
+          "accepted_maps": 0,
+          "accepted": 0,
+          "changed": 0
+        },
+        "caverns": {
+          "success": 10,
+          "accepted_maps": 0,
+          "accepted": 0,
+          "changed": 0
+        },
+        "chambers": {
+          "success": 6,
+          "accepted_maps": 0,
+          "accepted": 0,
+          "changed": 0
+        },
+        "estuaries": {
+          "success": 8,
+          "accepted_maps": 0,
+          "accepted": 0,
+          "changed": 0
+        },
+        "hubs": {
+          "success": 7,
+          "accepted_maps": 0,
+          "accepted": 0,
+          "changed": 0
+        },
+        "islands": {
+          "success": 6,
+          "accepted_maps": 0,
+          "accepted": 0,
+          "changed": 0
+        },
+        "mazes": {
+          "success": 4,
+          "accepted_maps": 0,
+          "accepted": 0,
+          "changed": 0
+        },
+        "rings": {
+          "success": 6,
+          "accepted_maps": 0,
+          "accepted": 0,
+          "changed": 0
+        },
+        "terraces": {
+          "success": 6,
+          "accepted_maps": 0,
+          "accepted": 0,
+          "changed": 0
+        },
+        "trees": {
+          "success": 4,
+          "accepted_maps": 0,
+          "accepted": 0,
+          "changed": 0
+        }
+      },
+      "terminal": {
+        "SUCCESS": 63,
+        "BROKEN": 13,
+        "EMPTY": 23,
+        "LIMIT": 1
+      },
+      "steps": 8812,
+      "accepted": 0,
+      "accepted_maps": 0,
+      "changed": 0,
+      "changed_maps": 0,
+      "matched": 0,
+      "reasons": {}
+    },
+    "E38": {
+      "success": 62,
+      "families": {
+        "baffles": {
+          "success": 6,
+          "accepted_maps": 0,
+          "accepted": 0,
+          "changed": 0
+        },
+        "caverns": {
+          "success": 10,
+          "accepted_maps": 0,
+          "accepted": 0,
+          "changed": 0
+        },
+        "chambers": {
+          "success": 6,
+          "accepted_maps": 0,
+          "accepted": 0,
+          "changed": 0
+        },
+        "estuaries": {
+          "success": 8,
+          "accepted_maps": 0,
+          "accepted": 0,
+          "changed": 0
+        },
+        "hubs": {
+          "success": 7,
+          "accepted_maps": 0,
+          "accepted": 0,
+          "changed": 0
+        },
+        "islands": {
+          "success": 6,
+          "accepted_maps": 0,
+          "accepted": 0,
+          "changed": 0
+        },
+        "mazes": {
+          "success": 2,
+          "accepted_maps": 0,
+          "accepted": 0,
+          "changed": 0
+        },
+        "rings": {
+          "success": 6,
+          "accepted_maps": 0,
+          "accepted": 0,
+          "changed": 0
+        },
+        "terraces": {
+          "success": 6,
+          "accepted_maps": 0,
+          "accepted": 0,
+          "changed": 0
+        },
+        "trees": {
+          "success": 5,
+          "accepted_maps": 0,
+          "accepted": 0,
+          "changed": 0
+        }
+      },
+      "terminal": {
+        "SUCCESS": 62,
+        "BROKEN": 13,
+        "EMPTY": 24,
+        "LIMIT": 1
+      },
+      "steps": 8467,
+      "accepted": 0,
+      "accepted_maps": 0,
+      "changed": 0,
+      "changed_maps": 0,
+      "matched": 0,
+      "reasons": {}
+    },
+    "MT03U": {
+      "success": 57,
+      "families": {
+        "baffles": {
+          "success": 6,
+          "accepted_maps": 0,
+          "accepted": 0,
+          "changed": 0
+        },
+        "caverns": {
+          "success": 10,
+          "accepted_maps": 0,
+          "accepted": 0,
+          "changed": 0
+        },
+        "chambers": {
+          "success": 6,
+          "accepted_maps": 0,
+          "accepted": 0,
+          "changed": 0
+        },
+        "estuaries": {
+          "success": 8,
+          "accepted_maps": 0,
+          "accepted": 0,
+          "changed": 0
+        },
+        "hubs": {
+          "success": 7,
+          "accepted_maps": 0,
+          "accepted": 0,
+          "changed": 0
+        },
+        "islands": {
+          "success": 6,
+          "accepted_maps": 0,
+          "accepted": 0,
+          "changed": 0
+        },
+        "mazes": {
+          "success": 0,
+          "accepted_maps": 9,
+          "accepted": 493,
+          "changed": 217
+        },
+        "rings": {
+          "success": 5,
+          "accepted_maps": 3,
+          "accepted": 76,
+          "changed": 20
+        },
+        "terraces": {
+          "success": 6,
+          "accepted_maps": 1,
+          "accepted": 44,
+          "changed": 9
+        },
+        "trees": {
+          "success": 3,
+          "accepted_maps": 6,
+          "accepted": 467,
+          "changed": 200
+        }
+      },
+      "terminal": {
+        "SUCCESS": 57,
+        "BROKEN": 15,
+        "EMPTY": 28
+      },
+      "steps": 5848,
+      "accepted": 1080,
+      "accepted_maps": 19,
+      "changed": 446,
+      "changed_maps": 18,
+      "matched": 0,
+      "reasons": {
+        "incompatible": 4193,
+        "exit": 996,
+        "fixed": 84,
+        "ambiguous": 575
+      }
+    },
+    "MT03L": {
+      "success": 56,
+      "families": {
+        "baffles": {
+          "success": 6,
+          "accepted_maps": 0,
+          "accepted": 0,
+          "changed": 0
+        },
+        "caverns": {
+          "success": 10,
+          "accepted_maps": 0,
+          "accepted": 0,
+          "changed": 0
+        },
+        "chambers": {
+          "success": 6,
+          "accepted_maps": 0,
+          "accepted": 0,
+          "changed": 0
+        },
+        "estuaries": {
+          "success": 8,
+          "accepted_maps": 0,
+          "accepted": 0,
+          "changed": 0
+        },
+        "hubs": {
+          "success": 7,
+          "accepted_maps": 0,
+          "accepted": 0,
+          "changed": 0
+        },
+        "islands": {
+          "success": 6,
+          "accepted_maps": 0,
+          "accepted": 0,
+          "changed": 0
+        },
+        "mazes": {
+          "success": 0,
+          "accepted_maps": 9,
+          "accepted": 493,
+          "changed": 214
+        },
+        "rings": {
+          "success": 4,
+          "accepted_maps": 3,
+          "accepted": 2436,
+          "changed": 1205
+        },
+        "terraces": {
+          "success": 6,
+          "accepted_maps": 1,
+          "accepted": 40,
+          "changed": 7
+        },
+        "trees": {
+          "success": 3,
+          "accepted_maps": 6,
+          "accepted": 467,
+          "changed": 195
+        }
+      },
+      "terminal": {
+        "SUCCESS": 56,
+        "BROKEN": 15,
+        "EMPTY": 28,
+        "LIMIT": 1
+      },
+      "steps": 8194,
+      "accepted": 3436,
+      "accepted_maps": 19,
+      "changed": 1621,
+      "changed_maps": 18,
+      "matched": 0,
+      "reasons": {
+        "incompatible": 4183,
+        "exit": 2123,
+        "fixed": 1313,
+        "ambiguous": 575
+      }
+    },
+    "MT03S": {
+      "success": 56,
+      "families": {
+        "baffles": {
+          "success": 6,
+          "accepted_maps": 0,
+          "accepted": 0,
+          "changed": 0
+        },
+        "caverns": {
+          "success": 10,
+          "accepted_maps": 0,
+          "accepted": 0,
+          "changed": 0
+        },
+        "chambers": {
+          "success": 6,
+          "accepted_maps": 0,
+          "accepted": 0,
+          "changed": 0
+        },
+        "estuaries": {
+          "success": 8,
+          "accepted_maps": 0,
+          "accepted": 0,
+          "changed": 0
+        },
+        "hubs": {
+          "success": 7,
+          "accepted_maps": 0,
+          "accepted": 0,
+          "changed": 0
+        },
+        "islands": {
+          "success": 6,
+          "accepted_maps": 0,
+          "accepted": 0,
+          "changed": 0
+        },
+        "mazes": {
+          "success": 0,
+          "accepted_maps": 9,
+          "accepted": 542,
+          "changed": 272
+        },
+        "rings": {
+          "success": 4,
+          "accepted_maps": 3,
+          "accepted": 2436,
+          "changed": 1222
+        },
+        "terraces": {
+          "success": 6,
+          "accepted_maps": 1,
+          "accepted": 40,
+          "changed": 7
+        },
+        "trees": {
+          "success": 3,
+          "accepted_maps": 6,
+          "accepted": 551,
+          "changed": 229
+        }
+      },
+      "terminal": {
+        "SUCCESS": 56,
+        "BROKEN": 14,
+        "EMPTY": 29,
+        "LIMIT": 1
+      },
+      "steps": 8327,
+      "accepted": 3569,
+      "accepted_maps": 19,
+      "changed": 1730,
+      "changed_maps": 19,
+      "matched": 1962,
+      "reasons": {
+        "incompatible": 4183,
+        "exit": 2252,
+        "fixed": 1317,
+        "ambiguous": 575
+      }
+    },
+    "MT05S": {
+      "success": 58,
+      "families": {
+        "baffles": {
+          "success": 6,
+          "accepted_maps": 0,
+          "accepted": 0,
+          "changed": 0
+        },
+        "caverns": {
+          "success": 10,
+          "accepted_maps": 0,
+          "accepted": 0,
+          "changed": 0
+        },
+        "chambers": {
+          "success": 6,
+          "accepted_maps": 0,
+          "accepted": 0,
+          "changed": 0
+        },
+        "estuaries": {
+          "success": 8,
+          "accepted_maps": 0,
+          "accepted": 0,
+          "changed": 0
+        },
+        "hubs": {
+          "success": 7,
+          "accepted_maps": 0,
+          "accepted": 0,
+          "changed": 0
+        },
+        "islands": {
+          "success": 6,
+          "accepted_maps": 0,
+          "accepted": 0,
+          "changed": 0
+        },
+        "mazes": {
+          "success": 1,
+          "accepted_maps": 9,
+          "accepted": 538,
+          "changed": 194
+        },
+        "rings": {
+          "success": 5,
+          "accepted_maps": 3,
+          "accepted": 60,
+          "changed": 17
+        },
+        "terraces": {
+          "success": 6,
+          "accepted_maps": 1,
+          "accepted": 28,
+          "changed": 0
+        },
+        "trees": {
+          "success": 3,
+          "accepted_maps": 6,
+          "accepted": 653,
+          "changed": 258
+        }
+      },
+      "terminal": {
+        "SUCCESS": 58,
+        "BROKEN": 14,
+        "EMPTY": 28
+      },
+      "steps": 6124,
+      "accepted": 1279,
+      "accepted_maps": 19,
+      "changed": 469,
+      "changed_maps": 17,
+      "matched": 840,
+      "reasons": {
+        "incompatible": 4209,
+        "exit": 1144,
+        "fixed": 135,
+        "ambiguous": 575,
+        "cycle": 61
+      }
+    },
+    "MT05U": {
+      "success": 59,
+      "families": {
+        "baffles": {
+          "success": 6,
+          "accepted_maps": 0,
+          "accepted": 0,
+          "changed": 0
+        },
+        "caverns": {
+          "success": 10,
+          "accepted_maps": 0,
+          "accepted": 0,
+          "changed": 0
+        },
+        "chambers": {
+          "success": 6,
+          "accepted_maps": 0,
+          "accepted": 0,
+          "changed": 0
+        },
+        "estuaries": {
+          "success": 8,
+          "accepted_maps": 0,
+          "accepted": 0,
+          "changed": 0
+        },
+        "hubs": {
+          "success": 7,
+          "accepted_maps": 0,
+          "accepted": 0,
+          "changed": 0
+        },
+        "islands": {
+          "success": 6,
+          "accepted_maps": 0,
+          "accepted": 0,
+          "changed": 0
+        },
+        "mazes": {
+          "success": 1,
+          "accepted_maps": 9,
+          "accepted": 528,
+          "changed": 188
+        },
+        "rings": {
+          "success": 6,
+          "accepted_maps": 3,
+          "accepted": 56,
+          "changed": 7
+        },
+        "terraces": {
+          "success": 6,
+          "accepted_maps": 1,
+          "accepted": 48,
+          "changed": 11
+        },
+        "trees": {
+          "success": 3,
+          "accepted_maps": 6,
+          "accepted": 571,
+          "changed": 214
+        }
+      },
+      "terminal": {
+        "SUCCESS": 59,
+        "BROKEN": 14,
+        "EMPTY": 27
+      },
+      "steps": 6016,
+      "accepted": 1203,
+      "accepted_maps": 19,
+      "changed": 420,
+      "changed_maps": 16,
+      "matched": 701,
+      "reasons": {
+        "incompatible": 4189,
+        "exit": 1072,
+        "fixed": 131,
+        "ambiguous": 575,
+        "cycle": 49
+      }
+    },
+    "MT05X": {
+      "success": 58,
+      "families": {
+        "baffles": {
+          "success": 6,
+          "accepted_maps": 0,
+          "accepted": 0,
+          "changed": 0
+        },
+        "caverns": {
+          "success": 10,
+          "accepted_maps": 0,
+          "accepted": 0,
+          "changed": 0
+        },
+        "chambers": {
+          "success": 6,
+          "accepted_maps": 0,
+          "accepted": 0,
+          "changed": 0
+        },
+        "estuaries": {
+          "success": 8,
+          "accepted_maps": 0,
+          "accepted": 0,
+          "changed": 0
+        },
+        "hubs": {
+          "success": 7,
+          "accepted_maps": 0,
+          "accepted": 0,
+          "changed": 0
+        },
+        "islands": {
+          "success": 6,
+          "accepted_maps": 0,
+          "accepted": 0,
+          "changed": 0
+        },
+        "mazes": {
+          "success": 0,
+          "accepted_maps": 9,
+          "accepted": 536,
+          "changed": 163
+        },
+        "rings": {
+          "success": 5,
+          "accepted_maps": 3,
+          "accepted": 60,
+          "changed": 11
+        },
+        "terraces": {
+          "success": 6,
+          "accepted_maps": 1,
+          "accepted": 28,
+          "changed": 0
+        },
+        "trees": {
+          "success": 4,
+          "accepted_maps": 6,
+          "accepted": 583,
+          "changed": 168
+        }
+      },
+      "terminal": {
+        "SUCCESS": 58,
+        "BROKEN": 15,
+        "EMPTY": 27
+      },
+      "steps": 5991,
+      "accepted": 1207,
+      "accepted_maps": 19,
+      "changed": 342,
+      "changed_maps": 15,
+      "matched": 0,
+      "reasons": {
+        "incompatible": 4209,
+        "exit": 1073,
+        "fixed": 134,
+        "ambiguous": 575
+      }
+    }
+  },
+  "paired": {
+    "MT03U_MT03L": {
+      "gained": [],
+      "lost": [
+        "e18-dev-rings-009"
+      ],
+      "identical": 89
+    },
+    "MT03L_MT03S": {
+      "gained": [],
+      "lost": [],
+      "identical": 89
+    },
+    "MT03S_MT05S": {
+      "gained": [
+        "e18-dev-mazes-008",
+        "e18-dev-rings-009"
+      ],
+      "lost": [],
+      "identical": 84
+    },
+    "MT05U_MT05S": {
+      "gained": [],
+      "lost": [
+        "e18-dev-rings-001"
+      ],
+      "identical": 84
+    },
+    "MT05X_MT05S": {
+      "gained": [
+        "e18-dev-mazes-008"
+      ],
+      "lost": [
+        "e18-dev-trees-010"
+      ],
+      "identical": 88
+    },
+    "G05_MT05S": {
+      "gained": [],
+      "lost": [
+        "e18-dev-mazes-001",
+        "e18-dev-mazes-003",
+        "e18-dev-mazes-005",
+        "e18-dev-rings-001",
+        "e18-dev-trees-006"
+      ],
+      "identical": 83
+    },
+    "E38_MT05S": {
+      "gained": [],
+      "lost": [
+        "e18-dev-mazes-005",
+        "e18-dev-rings-001",
+        "e18-dev-trees-006",
+        "e18-dev-trees-007"
+      ],
+      "identical": 83
+    }
+  },
+  "freeze": {
+    "phase": "MT05S",
+    "mode": "S",
+    "weights": "runs/MT04T/model.pt",
+    "weights_sha256": "9d61ccbe85afc80c02ebf0a9a202843608c0002c9f454abeb432b2c1e43308fb",
+    "reference": "runs/MT05S/episodes.jsonl",
+    "reference_sha256": "190511a62e6ffdad6d8dc103ea869d0e0d4c5289bfccf2d42d5cd9c25c082e20",
+    "code_lock": "9ed19a4895d1fd18d93a95b0dae525f06f46aabc4038158c98c9e5b5d1ea9544",
+    "dev": "c4dc05ceba00c75b70904efadc36bfd6a0fbb7fc3574ae751117041fe33c3537",
+    "success": 58
+  },
+  "sources": {
+    "E38": "979da88ede5bc8c3dfa7756aa8f077c9b2bc594c1c463d4c89c530000076ee48",
+    "G05": "ef9d3d3046a3ebc2628180e794311c6ddeb2aa00da92d6ecdb1599418c0b5e44"
+  }
+}

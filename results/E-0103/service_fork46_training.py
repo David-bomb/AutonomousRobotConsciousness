@@ -1,0 +1,154 @@
+"""Первая развилка по собственным поездкам 46 и восьми ориентациям."""
+from contextlib import contextmanager
+from pathlib import Path
+import sys
+import numpy as np
+import torch
+from unittest.mock import patch
+
+from protocol import HERE, SEED,course,digest,read
+import service_head_training as head
+import service_window_training as window
+from service_head_training import ONLINE,TARGET
+from service_fork46_bank import OUT as TRIAL,SOURCE
+from service_window_returns import target
+from frontier_data import FOLDER
+from service_window_training import state
+from service_leaf_training import policy
+
+OUT=HERE/"fork46-training"
+ARMS={"identity":1,"rotate":4,"all":8,"repeat":8}
+STEPS=(32,128,512)
+BETA=8
+COLUMNS=[553+7*i for i in range(9) if i!=4]
+LR=.0001
+
+def register():
+    spec=dict(driver=digest(Path(__file__)),device="cuda",seed=SEED,weights=digest(SOURCE/"weights.pt"),columns=COLUMNS,
+        source=digest(TRIAL/"result.json"),train=digest(FOLDER/"train.json"),held=digest(FOLDER/"probe.json"),
+        code={f:digest(HERE/f) for f in ("service_fork46_bank.py","service_head_training.py","service_window_returns.py",
+             "service_window_training.py","own_grpo_transfer.py","night.py","objectives.py","pooled_groups.py")},
+        arms=ARMS,beta=BETA,batch=96,steps=STEPS,lr=LR,T=.25,G=4,starts=16,online=ONLINE,online_lr=.000025,epochs=2,
+        design="Frozen parent 46. Change only 1024 weights for neighboring wall indicators. First actual train fork visible at the current cell with at least three open directions. Match rotations of train, keep all actions, tilt logits using observed returns. Compare 1/4/8 orientations with same draws and 8 with last 4 of 96 from states where original failed at a noninitial fork and a different action won among all eight recorded alternatives. Fresh direct GRPO without preparation plus per-arm best held native40/d32/d16/earlier and separate best dev/stage/earlier. Repeat best and direct if online >46 with seed+1, stop on verified online dev>=50. Never rotate observations during evaluation.")
+    course.register(OUT/"registration.json",spec)
+
+def load():
+    src=read(TRIAL/"result.json")
+    assert digest(TRIAL/"registration.json")==src["registration"]
+    assert read(TRIAL/"registration.json")["actor"]==digest(SOURCE/"weights.pt")
+    parts=[]
+    for f,h in src["files"].items():
+        assert digest(TRIAL/f)==h
+        with np.load(TRIAL/f,allow_pickle=False) as z:parts.append([torch.tensor(z[k]) for k in ("head","q","r","later")])
+    x,q,r,later=map(torch.cat,zip(*parts))
+    assert x.shape==(7384,627) and q.shape==r.shape==(7384,8)
+    a=q.argmax(1)
+    good=r[torch.arange(len(x)),a]>0
+    assert torch.all(later.reshape(-1,8)==later[::8,None])
+    results=read(HERE/"fork46/result.json")["total"]
+    assert good[::8].sum()==results["baseline"] and (r[::8].max(1).values>0).sum()==results["accessible"]
+    assert ((~good)&(r.max(1).values>0)&later)[::8].sum()==results["rescue_late"]>0
+    return dict(head=x,q=q,rewards=r,action=a,won=good.long(),rescue=(~good)&(r.max(1).values>0),later=later)
+
+def sample(rng,opts,arm):
+    parent=rng.integers(923,size=96)
+    orientation=rng.integers(8,size=96)%ARMS[arm]
+    extra=rng.choice(opts,size=4)
+    if arm=="repeat":parent[-4:]=extra
+    return parent*8+orientation
+
+def fresh(x):
+    return window.limit(policy(SOURCE/"weights.pt","cpu"))
+
+@contextmanager
+def restrict():
+    with patch.object(window,"COLUMNS",COLUMNS),patch.object(head,"OUT",OUT),patch.object(head,"LEADER",SOURCE),patch.object(head,"LR",LR),patch.object(head,"ARMS",{k:(0,False) for k in ARMS}),patch.object(head,"draw",sample),patch.object(head,"fresh",fresh),patch.object(head,"limited",window.limit),patch.object(head,"diff",window.diff):
+        yield
+
+def check():
+    torch.set_num_threads(1)
+    z=load()
+    x=z["head"]
+    t=target(z["q"],z["rewards"],BETA)
+    u=torch.where((z["later"] & z["rescue"])[::8])[0].numpy()
+    with restrict(),torch.no_grad():
+        zero=fresh(x)
+        assert torch.equal(zero.head(x).argmax(1),z["action"])
+        assert torch.allclose(t.sum(1),torch.ones(len(x)))
+        assert torch.all((t*z["rewards"]).sum(1)>=(target(z["q"],z["rewards"],0)*z["rewards"]).sum(1)-1.e-6)
+    rngs={k:np.random.default_rng(SEED) for k in ARMS}
+    used=set()
+    for _ in range(500):
+        a,b,c,d=[sample(rngs[k],u,k) for k in ARMS]
+        assert np.array_equal(a//8,b//8) and np.array_equal(b//8,c//8)
+        assert not (a%8).any() and np.all(b%8<4)
+        assert np.array_equal(c[:-4],d[:-4]) and np.isin(d[-4:]//8,u).all()
+        used.update(map(int,c))
+    assert len(used)>7330
+    with restrict():
+        adam=torch.optim.Adam(zero.parameters(),lr=LR)
+        sd={k:v.clone() for k,v in zero.state_dict().items()}
+        head.objective(zero.head(x[d]),t[d]).backward()
+        adam.step()
+        changed=window.diff(sd,zero.state_dict())
+        assert 0<changed<=1024
+    register()
+    course.register(OUT/"check.json",dict(registration=digest(OUT/"registration.json"),changed=changed,views=len(x),
+        matched_draws=500*96,covered=len(used),original_rescuable=len(u),
+        tilted_late_wins=int((z["later"]&z["rescue"]&(z["rewards"][torch.arange(len(x)),t.argmax(1)]>0))[::8].sum()),
+        phase108=digest(HERE/"entry46-training/check.json")))
+    print(read(OUT/"check.json"),flush=True)
+
+def nominate():
+    z=load()
+    labels=target(z["q"],z["rewards"],BETA).cuda()
+    x=z["head"].cuda()
+    opts=torch.where((z["later"] & z["rescue"])[::8])[0].numpy()
+    results=[]
+    for arm,step in [("direct",0)]+[(k,b) for b in STEPS for k in ARMS]:
+        s=head.train(arm,step,z,x,opts,[labels])
+        folder=OUT/arm/str(step)
+        changes=window.diff(state(SOURCE),state(folder))
+        assert not step or changes>0
+        with torch.no_grad():pred=policy(folder/"weights.pt","cuda").head(x).argmax(1).cpu()
+        results.append(dict(arm=arm,step=step,weights=s["weights"],dev=s["dev"],stage=s["stage"],changed=changes,
+                            corrected=int((z["rescue"]&(z["rewards"][torch.arange(len(x)),pred]>0))[::8].sum()),
+                            corrected_late=int((z["later"]&z["rescue"]&(z["rewards"][torch.arange(len(x)),pred]>0))[::8].sum()),
+                            lost=int(((z["won"]>0)&(z["rewards"][torch.arange(len(x)),pred]==0))[::8].sum()),
+                            **{k:s["probe"][k]["wins"] for k in ("native","d32","d16")}))
+    picks=[results[0]]
+    for arm in ARMS:picks.append(max((p for p in results if p["arm"]==arm),key=lambda p:(p["native"],p["d32"],p["d16"],-p["step"])))
+    top=max(results[1:],key=lambda p:(p["dev"],p["stage"],-p["step"]))
+    if top not in picks:picks.append(top)
+    nominees={f'fork46-{p["arm"]}-{p["step"]}':p for p in picks}
+    course.register(OUT/"nominations.json",dict(points=results,nominees=nominees))
+
+def main():
+    if TARGET.exists() or (OUT/"complete.json").exists():return
+    assert (HERE/"entry46-training/complete.json").exists() and torch.cuda.is_available()
+    torch.set_num_threads(1)
+    register()
+    check=read(OUT/"check.json")
+    assert read(OUT/"admission.json")["check"]==digest(OUT/"check.json") and check["registration"]==digest(OUT/"registration.json")
+    with restrict():
+        nominate()
+        nominees=read(OUT/"nominations.json")["nominees"]
+        results=[]
+        repeat=[]
+        for b in ONLINE:
+            for tag,p in nominees.items():
+                results.append(head.online(tag,p,b,SEED))
+                if TARGET.exists():return
+        best=max(results,key=lambda x:(x["dev"],x["stage"],-x["budget"]))
+        if best["dev"]>46:
+            for b in ONLINE:
+                for tag in dict.fromkeys(("fork46-direct-0",best["origin"])):
+                    repeat.append(head.online(tag,nominees[tag],b,SEED+1))
+                    if TARGET.exists():return
+                if b==best["budget"]:break
+        course.register(OUT/"complete.json",dict(registration=check["registration"],outcomes=results,repeat=repeat))
+
+if __name__=="__main__":
+    if sys.argv[1:]==["--check"]:check()
+    elif not sys.argv[1:]:main()
+    else: raise SystemExit("Use --check or no arguments")

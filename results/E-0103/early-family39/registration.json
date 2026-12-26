@@ -1,0 +1,32 @@
+{
+  "code": "2e889f96be2945e369e7d424005892ff8a30d334ea3e25998db65c1eba5a7cad",
+  "earlier": "9440b1bac52c010b25120a8451708aaf9b76b46fdb39a14cd83055fb3c2b10ec",
+  "source": "460215235d52c9cb7a293c517bcbad6bff73bf3ae4a2fef62e3ff1778c8df242",
+  "weights": {
+    "early-online39": "3cd2f707d9e2cc31b965d483bdf2a35c4bff8f82375db105cea161d4f9524e43",
+    "early-prep38": "740149c9a5de8a6ea3e34fbe9403f3724324c5fda981866391401f83badeeae3"
+  },
+  "training": "5b176fe7f16b32d1bcea4a3060afb2ce64c91b2ede19280b9a467d9d0557fc3e",
+  "frontier": "0fa2c2226cab5059269c292976588af55e95bfb0e63f1940d8d7cd95a6839a3d",
+  "losses": "9f301d3b0bbbab39e4590b72fcba98e2ff9deb32de40895f1b067372716513a0",
+  "seed": 95002,
+  "device": "cuda",
+  "methods": [
+    "grpo",
+    "llds",
+    "sapo",
+    "gspo",
+    "dcpo",
+    "dapo"
+  ],
+  "groups": [
+    16,
+    32
+  ],
+  "budgets": [
+    1024,
+    4096,
+    16384
+  ],
+  "design": "Start all six original GRPO/LLDS/SAPO/GSPO/DCPO/DAPO methods from the independently reproduced online39. Keep the exact native frontier data, one-start groups, sampler, failed-task retry, paper objectives, fresh Adam lr .000025 and T=.25 as the matched 34 series, whose earliest measurement was at 65536. Interleave each budget 1024/4096/16384 across all warm arms. Freeze only at a natural completed group and record actual commands/updates and identical-collector overshoot. For each G select the best non-GRPO across early budgets by dev, stage, lower bumps, earlier budget, then repeat its method and GRPO on the same prep38 before the GRPO that produced 39. Check both at G16/G32 from a true scratch start through 16384, reusing an archived cell only if the task/seed/budget/config are identical. For each G extend best non-GRPO and matching GRPO from 39 to 65536 if either warm arm beats 39 at an early budget. Repeat the best above39 and matched GRPO or best alternative on seed+1 through that early or extended budget. The existing G4 x16 route is an external reference, not a loss-only control. A single native dev50 undergoes independent replay and stops the entire series."
+}

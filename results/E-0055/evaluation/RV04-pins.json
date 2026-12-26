@@ -1,0 +1,35 @@
+{
+  "experiment": "E-0055",
+  "run": "RV04",
+  "module": "policy_impl.py",
+  "weights": "runs/RV02A/u-0256/actor.pt",
+  "reference": "runs/RV03A/episodes.jsonl",
+  "reference_sha256": "e829604d764567ba154a8900db76ac5a858a65043e9da74f2f39d5e3c93237f4",
+  "runtime": {
+    "results/E-0055/policy_impl.py": "99e7df1c4cf55227a140d5133ee03d50d6f549c5ab25fd281f8ef5748f03aa95",
+    "results/E-0039/policy_impl.py": "fdb8285e47dddb345c39e55e3bf9ba253fbfb94f1cc010277b5be128db6c91a5",
+    "results/E-0018/policy.py": "7ba3f58990515b438311ffe8f4e29a269bb67523e71633712cd5ffa7adedaa2e",
+    "results/E-0021/conditional/guarded/direction_base.py": "d3b03df32a7997ac8f5c56dc60cf50bc413bf0a7a53ae1db1285e40379d324d3",
+    "results/E-0021/conditional/guarded/route_base.py": "5ba8578c5382e425d5068a6c57364ec3c7bb3a99c7bdfa8242a96c6de9cf0fcd",
+    "results/E-0055/runs/RV02A/u-0256/actor.pt": "5555c069debad0a85a5a6f89197326086f840f7394e5eed29ee088c671d3882d"
+  },
+  "selection": {
+    "winner": "A",
+    "scores": {
+      "A": 58,
+      "R": 58
+    },
+    "R_vs_A": {
+      "gained": 3,
+      "lost": 3,
+      "identical_commands": 49
+    },
+    "R_vs_initial": {
+      "gained": 4,
+      "lost": 9,
+      "identical_commands": 30
+    },
+    "author_selection_sha256": "6a584ce1bad828d410ab98a629c0d748ced1baf79126926a12c8f47cf0db33b2"
+  },
+  "runner_sha256": "363c58c43d79617e048f09e6e89438beca8eb872baa28b53db2fc5b336456d4d"
+}

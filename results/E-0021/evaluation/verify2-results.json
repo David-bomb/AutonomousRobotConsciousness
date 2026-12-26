@@ -1,0 +1,116 @@
+{
+  "dev_sha256": "c4dc05ceba00c75b70904efadc36bfd6a0fbb7fc3574ae751117041fe33c3537",
+  "results": {
+    "E21-H14a": {
+      "snapshot": "H11-r1, tau=0.90",
+      "weight": "results/E-0021/gating/runs/H11-r1/teacher.pt",
+      "weights_sha256": "05b2c8d2fd6ebf51b390eb74c21ffdbc4bd4584b4969ece4865cdc41a5485194",
+      "reference": "results/E-0021/gating/runs/H11-r1/tau-90.jsonl",
+      "reference_sha256": "494f21beb9a1d3a2234456c8ff231f194176021cad4947f8f316073c85126020",
+      "output": "results/E-0021/evaluation/H14a/outcomes.jsonl",
+      "outcomes_sha256": "77e4b9a48ac41a5b06bf2edee228f886e809a99ca46f83d6845ed653313494bd",
+      "inputs_sha256": "0f57f9346e19cc683470ccbe871fb883bba29bfb47563d6eb7ecc0cbe002ebfe",
+      "result_sha256": "cbc9ad28373bd241274d49f63287c4e2f34c0b3c4eb1c470aeafd79ae9f7a7a0",
+      "maps": 100,
+      "score": 62,
+      "matches": 100,
+      "commands": 6287,
+      "status": {
+        "SUCCESS": 62,
+        "BROKEN": 15,
+        "EMPTY": 23
+      },
+      "previously_completed_independent_replay": false
+    },
+    "E21-H14b": {
+      "snapshot": "H12, RL04",
+      "weight": "results/E-0021/gating/runs/H12/frozen.pt",
+      "weights_sha256": "ce2324bf0fa4b6f968c21c138ec3546314603b4e7c47d2e11e7884d34054c7a4",
+      "reference": "results/E-0021/gating/runs/H12/rl-04.jsonl",
+      "reference_sha256": "e85ec967b695a8a0f3952c3928b209fea8257955dea3355e6bc03843151a27d9",
+      "output": "results/E-0021/evaluation/H14b/outcomes.jsonl",
+      "outcomes_sha256": "8f6606c9252f9d82ee74c006b8531cb40f633322f03805868428b218ba7459a9",
+      "inputs_sha256": "33189261a3a523748eafc12bdb8bab3b4548a60cb63319044c0bf9fd0844c082",
+      "result_sha256": "7661030ab7fe76c4f4aa77185185351495196ae64f140622835a280323007f72",
+      "maps": 100,
+      "score": 59,
+      "matches": 100,
+      "commands": 6128,
+      "status": {
+        "SUCCESS": 59,
+        "BROKEN": 17,
+        "EMPTY": 24
+      },
+      "previously_completed_independent_replay": false
+    },
+    "E24-L04": {
+      "snapshot": "E24-L02, RL04",
+      "weight": "results/E-0024/runs/L02/frozen.pt",
+      "weights_sha256": "507043cec4a4ec466222f34d7ff66ef6c0463eb97e9c2793c61ccf80bb917475",
+      "reference": "results/E-0024/runs/L02/rl-04.jsonl",
+      "reference_sha256": "79dbb927f1765778c39c312ad507c99088065be5f98e2ceade418b4ec20863ea",
+      "output": "results/E-0024/evaluation/L04/outcomes.jsonl",
+      "outcomes_sha256": "4bbe67e03a06ec0128ea6b3efe6e1e0e9171be94c7b68d6d150d2f4d946bdf88",
+      "inputs_sha256": "5c33706842d5afefedbbf845d3a9657855859ae4b1911de9d3fbd9dbdccd83a3",
+      "result_sha256": "1c5f5351f8efb988c397ac31fb7e6716b9ed4676b6835c9acbcd7cc8036af2da",
+      "maps": 100,
+      "score": 60,
+      "matches": 100,
+      "commands": 6101,
+      "status": {
+        "SUCCESS": 60,
+        "BROKEN": 16,
+        "EMPTY": 24
+      },
+      "previously_completed_independent_replay": true
+    },
+    "E21-G06": {
+      "snapshot": "G05-u12",
+      "weight": "results/E-0021/conditional/runs/G05-u12.pt",
+      "weights_sha256": "a48044255ad37f80dc8f14ab406f363513eff776e07473f276849afd06b1c980",
+      "reference": "results/E-0021/conditional/runs/G05-u12-dev.jsonl",
+      "reference_sha256": "ef9d3d3046a3ebc2628180e794311c6ddeb2aa00da92d6ecdb1599418c0b5e44",
+      "output": "results/E-0021/evaluation/G06/outcomes.jsonl",
+      "outcomes_sha256": "5f09330786a8f3cc740a53aac363a337ab0182865cb22c77b37b474faa3e583e",
+      "inputs_sha256": "a8c3e09859fb16475ef777e3ab89bbf6b96ee3a96753c01eb2e319924501f42c",
+      "result_sha256": "ed3e3736c99633ecb750dd3108078be522e3b16f2603a86452904041b918528f",
+      "maps": 100,
+      "score": 63,
+      "matches": 100,
+      "commands": 8812,
+      "status": {
+        "SUCCESS": 63,
+        "BROKEN": 13,
+        "EMPTY": 23,
+        "LIMIT": 1
+      },
+      "previously_completed_independent_replay": false
+    },
+    "E21-L06": {
+      "snapshot": "E21-L05-u16",
+      "weight": "results/E-0021/learned-frontier/runs/E21-L04/u16.pt",
+      "weights_sha256": "e9aee2e9dad1e1aada2f3665ea1d3a539de1c5b93380cc7f308815841b6e888f",
+      "reference": "results/E-0021/learned-frontier/runs/E21-L05/u16.jsonl",
+      "reference_sha256": "fe679bec3497da57751be4758f496fd34accc6d45e584f599c795778ee12a909",
+      "output": "results/E-0021/evaluation/L06/outcomes.jsonl",
+      "outcomes_sha256": "5f7f6d1190b6d2c82dac9f97ae781334cef1abd806f239ee8bb4266541f44618",
+      "inputs_sha256": "e70e0b74c01a3f5234d9bd34c33e6ba48e83d06d59110bfeaa8fbde22129759f",
+      "result_sha256": "4ead0c7ade1540ea3b0d418ffc045d26cc179b4314bb832654f4a51dbb1cfdf6",
+      "maps": 100,
+      "score": 56,
+      "matches": 100,
+      "commands": 7455,
+      "status": {
+        "SUCCESS": 56,
+        "BROKEN": 14,
+        "EMPTY": 30
+      },
+      "previously_completed_independent_replay": false
+    }
+  },
+  "H11_to_H12": {
+    "changed_trajectories": 11,
+    "gains": 0,
+    "losses": 3
+  }
+}

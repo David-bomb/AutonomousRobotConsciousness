@@ -1,0 +1,143 @@
+{
+  "experiment": "E-0080",
+  "run": "F01",
+  "module": "frozen80.py",
+  "weights": "F01.pt",
+  "reference": "D01-u24.jsonl",
+  "reference_sha256": "fa6f02046e7f23b8e4f79436f3269e48146fa023ab147044daea9e715cbc7878",
+  "runtime": {
+    "results/E-0080/frozen80.py": "0554465b2b87cae6af1928138fc070af508756766ee90456f08702778cf7a3e5",
+    "results/E-0080/sensor_policy.py": "5c1c1c130079f642e7843db9a197d260fdb75f08cadbceabf9e3513d6ec4e5ce",
+    "results/E-0080/F01.pt": "22b9fd741644e4298bbad4b47f3b2c32067cac9ca60649bbb767e0464cbee082",
+    "results/E-0018/policy.py": "7ba3f58990515b438311ffe8f4e29a269bb67523e71633712cd5ffa7adedaa2e",
+    "results/E-0021/conditional/runs/G05-u12.pt": "a48044255ad37f80dc8f14ab406f363513eff776e07473f276849afd06b1c980",
+    "results/E-0021/conditional/guarded/policy_impl.py": "b39c81692f1b8dfeaa0b6e44706900ff12da2b575e29dade0d3d6c4e238c89c9",
+    "results/E-0021/conditional/guarded/direction_base.py": "d3b03df32a7997ac8f5c56dc60cf50bc413bf0a7a53ae1db1285e40379d324d3",
+    "results/E-0021/conditional/guarded/route_base.py": "5ba8578c5382e425d5068a6c57364ec3c7bb3a99c7bdfa8242a96c6de9cf0fcd"
+  },
+  "runner_sha256": "363c58c43d79617e048f09e6e89438beca8eb872baa28b53db2fc5b336456d4d",
+  "checkpoint": "u24",
+  "scores": {
+    "u08": 34,
+    "u16": 40,
+    "u24": 42
+  },
+  "score": 42,
+  "mode": "joint-FR-gate",
+  "mask_sha256": "16e68b78af45341bb04406508b0e0f7a4708766c98c774319e91df10995538bd",
+  "gate_sha256": "e14fc0c523c66e9ed3046286772a800aa8764041964351565347278a3e60b8cb",
+  "dev_sha256": "c4dc05ceba00c75b70904efadc36bfd6a0fbb7fc3574ae751117041fe33c3537",
+  "snapshot_sha256": "3798e593938408c96d72790df2085acbfaf486de5db523dc149a271e28f77c23",
+  "selection": {
+    "checkpoint": "u24",
+    "scores": {
+      "initial": 38,
+      "teacher": 33,
+      "force": 32,
+      "unary": 34,
+      "hidden": 30,
+      "u08": 34,
+      "u16": 40,
+      "u24": 42
+    },
+    "paired": {
+      "G05 -> force": {
+        "gain": 0,
+        "loss": 31,
+        "different_traces": 75
+      },
+      "G05 -> u24": {
+        "gain": 1,
+        "loss": 22,
+        "different_traces": 60
+      },
+      "teacher -> u24": {
+        "gain": 9,
+        "loss": 0,
+        "different_traces": 42
+      },
+      "initial -> teacher": {
+        "gain": 3,
+        "loss": 8,
+        "different_traces": 64
+      },
+      "unary -> teacher": {
+        "gain": 0,
+        "loss": 1,
+        "different_traces": 14
+      },
+      "hidden -> teacher": {
+        "gain": 8,
+        "loss": 5,
+        "different_traces": 65
+      }
+    },
+    "actual_conflicts": {
+      "initial": {
+        "other_conflicts": 1919,
+        "nearest_conflicts": 761,
+        "nearest_accepted": 594,
+        "nearest_accepted_decreasing": 452,
+        "other_accepted": 730,
+        "other_accepted_decreasing": 560
+      },
+      "teacher": {
+        "nearest_conflicts": 848,
+        "nearest_accepted": 742,
+        "nearest_accepted_decreasing": 400,
+        "other_conflicts": 2109,
+        "other_accepted": 959,
+        "other_accepted_decreasing": 759
+      },
+      "force": {
+        "nearest_conflicts": 1103,
+        "nearest_accepted": 1103,
+        "nearest_accepted_decreasing": 559,
+        "other_conflicts": 1264,
+        "other_accepted": 1264,
+        "other_accepted_decreasing": 924
+      },
+      "unary": {
+        "nearest_conflicts": 837,
+        "nearest_accepted": 737,
+        "nearest_accepted_decreasing": 397,
+        "other_conflicts": 1797,
+        "other_accepted": 973,
+        "other_accepted_decreasing": 787
+      },
+      "hidden": {
+        "nearest_conflicts": 919,
+        "nearest_accepted": 836,
+        "nearest_accepted_decreasing": 372,
+        "other_conflicts": 1608,
+        "other_accepted": 608,
+        "other_accepted_decreasing": 459
+      },
+      "u08": {
+        "nearest_conflicts": 738,
+        "nearest_accepted": 637,
+        "nearest_accepted_decreasing": 370,
+        "other_conflicts": 2103,
+        "other_accepted": 934,
+        "other_accepted_decreasing": 761
+      },
+      "u16": {
+        "nearest_conflicts": 699,
+        "nearest_accepted": 563,
+        "nearest_accepted_decreasing": 363,
+        "other_conflicts": 2072,
+        "other_accepted": 798,
+        "other_accepted_decreasing": 705
+      },
+      "u24": {
+        "nearest_conflicts": 617,
+        "nearest_accepted": 412,
+        "nearest_accepted_decreasing": 296,
+        "other_conflicts": 1972,
+        "other_accepted": 631,
+        "other_accepted_decreasing": 600
+      }
+    }
+  },
+  "received_handoff_sha256": "e200406d5e1426778706cccbad9b98d7ab25e010a8aa5d71067d9a972efa3102"
+}

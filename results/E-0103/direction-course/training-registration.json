@@ -1,0 +1,37 @@
+{
+  "start": "E-0102 GRPO",
+  "group": 4,
+  "seed": 95002,
+  "device": "cuda",
+  "budgets": [
+    65536,
+    131072,
+    262144,
+    524288
+  ],
+  "variants": [
+    "retry-rotate",
+    "retry-bump"
+  ],
+  "rotation": "one D4 orientation per independent group, all eight before repetition",
+  "temperatures": [
+    0.25,
+    0.5
+  ],
+  "reference": "retry-uniform",
+  "first": [
+    65536,
+    131072,
+    262144
+  ],
+  "second_seed": 95003,
+  "extension": "continue a variant beating both 23 and its paired control to 524288; repeat its best budget on new seed",
+  "combined": "try both together if each individually beats its paired control at a common budget",
+  "source": {
+    "direction_course.py": "31e43e1a1eac264c4bb26f7e245ae87aa0051b03fb821e7023498b94babce3ee",
+    "conditional_exploration.py": "44e9ddda77d1ad21b897173f4bcac85db994f7901391e24b99cbc2d3d7c4c35d",
+    "night.py": "fb6bea40f5f4cbcecbb6f9d196a522c2e0a13220f431d4a0e2edee9c48a3c039",
+    "objectives.py": "9f301d3b0bbbab39e4590b72fcba98e2ff9deb32de40895f1b067372716513a0",
+    "family_report.py": "a31f8d47ac4857f933b77f3a32775612f58309ef257f10a13081ba3a40965efd"
+  }
+}

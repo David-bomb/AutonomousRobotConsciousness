@@ -1,0 +1,28 @@
+{
+  "driver": "3f47da4837c0ac652fa12679d1c88c311556dfac0c070d2b952093670cd979db",
+  "bank": "83723bfab89c84312f8660a7c19b6fd9d5d7879547eb9b23d247ed894d34a5cc",
+  "packer": "03b0dd81b3439d59b3e9f6d0917d522b55f437f8149e2f80a9502d2529687bde",
+  "original_registration": "73525eb4a89ed2ac750aaee15b048f327290f23a95fc5ef78f268a474875e994",
+  "original_control": "b51033dabe9f0e8f1711faa4b5f76241b53fc8c8cf59cf9d154b604142287d9c",
+  "original_weights": "27a20a50ce133c152ec90d9425a4408e74c4fda3a6f4e737eb97dd6f80066b9a",
+  "original_adam": "bda88775f2403e26663165c9227cd37bfd829e7762418049c2d7f3b0ed0ae4d1",
+  "original_steps": 8192,
+  "seed": 95002,
+  "device": "cuda",
+  "budgets": [
+    12288,
+    16384,
+    24576,
+    32768
+  ],
+  "online": [
+    4096,
+    16384,
+    65536,
+    131072
+  ],
+  "preparer": "47a2d3b4a6172477455e34d98e7739097703c7242b47e9d7ea38e657cf00de75",
+  "transfer": "e73c433f1ae68e3efc3c243cbf8b4912abd7857fe59b39acd59a14b183b0e886",
+  "design": "Exact 8192-step precursor weights, Adam, NumPy RNG and accumulated preparation loss that led to online34. Reuse its original 48 native + 48 old hindsight selection stream. For each of those 48 hindsight examples with an exact-parent, exact-native-distance alternative, independently replace with probability 1/2. One-extra arm always uses the first registered eligible extra; all-extra arm samples uniformly among up to three. Same replacement coin, old goal stratum, parent, orientation and relative time in both. Old archived one-goal continuation is the shared control. All 1865 strata remain; every geometric change is limited to the floor-cell endpoint. Replay-only preparatory CE on actual positive actions. A full single greedy native policy is evaluated on standard dev.",
+  "promotion": "Use the same cumulative 12288/16384/24576/32768 preparation budgets as the archived control. Select each by held native40, d32, d16, lower budget. Both go through fresh online GRPO at G4, 16 starts, lr .000025 and all four registered online budgets, on the same retry-uniform task sampler. If a treatment exceeds 34, compare strongest to the original one-goal nominee on seed+1 through its best budget."
+}

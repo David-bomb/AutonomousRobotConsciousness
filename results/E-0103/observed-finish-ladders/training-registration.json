@@ -1,0 +1,23 @@
+{
+  "code": "d7f36dfb382ca1f7dea97b219294cade11ea82ae24816644d654c015c3e39601",
+  "parents": "0493b54620284558591b2dc0b7f6b699db1784f46a774926b96f03ff2ed46934",
+  "train": "9b5917bc5e155d873816ac3ad9e3615caeaea44d28b6071ece8579dbf0ef5aa1",
+  "held": "942af08e46b85705fcc98b10f306ab08c38965f814102ad205e9a70099a33567",
+  "baseline": "da1568e38940f22403d5ae384ba4b51a6e49ae62cef031b20d403c335808914e",
+  "source": "462eeceab9f60dbbdfc703e9108a7c7e55f676aef6730bcd3d0fbf375963bf05",
+  "native": "de3662ad388af196c493e6ebf2e8d51c5e0527d5ee32081e6e5ae178ef6b73e5",
+  "seed": 95002,
+  "device": "cuda",
+  "group": 4,
+  "starts": 16,
+  "lr": 2.5e-05,
+  "epochs": 2,
+  "temperature": 0.25,
+  "budgets": [
+    16384,
+    65536,
+    131072,
+    262144
+  ],
+  "design": "Use only parents with all five nested start bands 6–8/10–12/14–16/20–24/26–32 from a single observed route ending on original B: 120 training parents, 20 absolutely disjoint held. Each ten original GRPO groups contain six nested starts, one hard native A, one ordinary native start, one previous skill and one failed task retry (or a native start). Both warm arms start at the same cap chosen from the initial held20: open the next tier only after >=65% success and >=60% on earlier tiers. Re-assess after each block, move at most one tier, retreat if the current tier falls below 35%. Uniform samples all open levels equally. Frontier keeps a level per parent, initially its first known greedy failure within the held cap, raising one on >=3/4 successes and dropping one on 0/4, otherwise repeating. Fixed family/parent decks and same background policy in both arms. Never use witness commands for gradient updates or at evaluation. Re-drive all held20 at every tier and original held40 independently; native dev is unchanged. After the four warm budgets run the better course cold through 131072 (starts at lowest tier, no warm parent scores). Repeat warm pair on seed+1 through the best point when dev exceeds 37."
+}

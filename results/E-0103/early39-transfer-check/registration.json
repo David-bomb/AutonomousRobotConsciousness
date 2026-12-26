@@ -1,0 +1,38 @@
+{
+  "code": "73e503b6d3724e8f1c673b32bbd9b4dc7d28fabccdbcea8d1e69267550d8e0cc",
+  "previous": "b2c8190a68a8d71af18246e02e1ec2764b74744405dd75584532221d08f62e61",
+  "trials": "fe4632fe9da53aaf841e7703547757a01a81b65c998104e3ddbe68e92736d853",
+  "actors": "efb82f20195255a7dc0d1210d31f70d6f9ac558b1e90c5e6e16f3577b1c859a2",
+  "native": "de3662ad388af196c493e6ebf2e8d51c5e0527d5ee32081e6e5ae178ef6b73e5",
+  "points": [
+    [
+      "prior-native",
+      2048
+    ],
+    [
+      "prior-rotated",
+      2048
+    ],
+    [
+      "margin-native",
+      2048
+    ],
+    [
+      "margin-rotated",
+      2048
+    ],
+    [
+      "hard-rotated",
+      2048
+    ],
+    [
+      "prior-native",
+      16
+    ],
+    [
+      "margin-native",
+      16
+    ]
+  ],
+  "design": "Exclude all 301 parents with an explicit original choice correction or preservation target. Only on the remaining original train geometries, pick one outcome-changing top-two pair per parent from the union of both early trial arms. Prefer the smallest gap, then earliest. Freeze selection before inspecting student responses. Count how often each previously frozen student picks the winning action at the identical observation, retains the exact source prefix, and finishes when driving independently. Compare native and augmented margin targets with the matching prior, plus hard targets. This is generalization to untrained decisions, not to entirely unseen maps. Report pilot and confirmation separately. The original 40 held, dev and stage are excluded. Results are diagnostic only."
+}

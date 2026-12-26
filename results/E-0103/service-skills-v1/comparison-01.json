@@ -1,0 +1,2640 @@
+{
+  "spec": [
+    "recovery39",
+    "gspo",
+    32,
+    95002
+  ],
+  "points": [
+    {
+      "folder": "service-skills-v1/runs/gspo-g32-sv1-recovery39-original-s95002-skills-v1/4096",
+      "config": {
+        "method": "gspo",
+        "group": 32,
+        "seed": 95002,
+        "origin": "sv1-recovery39-original",
+        "course": "skills-v1",
+        "arm": "original",
+        "budget": 4096,
+        "band": 0,
+        "prefix": 250,
+        "learning_rate": 2.5e-05,
+        "temperature": 0.25,
+        "starts_per_batch": 1,
+        "source_weights": "bb49f33944df9b69fb5171f3bf811bcf3e20fe35dddb9a8052234a49c1c01969",
+        "study": "d063fd7d93a2a06bcb8df2fbbd7bafda6a9e827fad506ac93bab4733a3dbc176"
+      },
+      "service": {
+        "1": {
+          "through": {
+            "n": 10,
+            "success": 2,
+            "qualified": 2,
+            "visited": 2,
+            "clean_shortest": 2,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 7,
+            "steps": 59
+          },
+          "return": {
+            "n": 10,
+            "success": 1,
+            "qualified": 0,
+            "visited": 3,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 8,
+            "steps": 63
+          },
+          "both-through": {
+            "n": 10,
+            "success": 5,
+            "qualified": 5,
+            "visited": 5,
+            "clean_shortest": 5,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 0,
+            "steps": 71
+          },
+          "both-return": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 5,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 201,
+            "steps": 239
+          },
+          "skip": {
+            "n": 10,
+            "success": 9,
+            "qualified": 8,
+            "visited": 2,
+            "clean_shortest": 7,
+            "zero_service_needed": 10,
+            "unneeded": 2,
+            "bumps": 67,
+            "steps": 157
+          }
+        },
+        "2": {
+          "through": {
+            "n": 10,
+            "success": 3,
+            "qualified": 3,
+            "visited": 3,
+            "clean_shortest": 3,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 0,
+            "steps": 119
+          },
+          "return": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 3,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 100,
+            "steps": 184
+          },
+          "both-through": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 0,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 3,
+            "steps": 36
+          },
+          "both-return": {
+            "n": 10,
+            "success": 1,
+            "qualified": 1,
+            "visited": 7,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 19,
+            "steps": 318
+          },
+          "skip": {
+            "n": 10,
+            "success": 6,
+            "qualified": 4,
+            "visited": 4,
+            "clean_shortest": 2,
+            "zero_service_needed": 10,
+            "unneeded": 4,
+            "bumps": 163,
+            "steps": 473
+          }
+        },
+        "3": {
+          "through": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 0,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 7,
+            "steps": 121
+          },
+          "return": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 1,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 7,
+            "steps": 139
+          },
+          "both-through": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 0,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 0,
+            "steps": 67
+          },
+          "both-return": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 2,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 47,
+            "steps": 124
+          },
+          "skip": {
+            "n": 10,
+            "success": 4,
+            "qualified": 2,
+            "visited": 4,
+            "clean_shortest": 1,
+            "zero_service_needed": 10,
+            "unneeded": 4,
+            "bumps": 222,
+            "steps": 537
+          }
+        },
+        "4": {
+          "through": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 0,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 33,
+            "steps": 222
+          },
+          "return": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 3,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 58,
+            "steps": 217
+          },
+          "both-through": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 2,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 6,
+            "steps": 168
+          },
+          "both-return": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 1,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 11,
+            "steps": 294
+          },
+          "skip": {
+            "n": 10,
+            "success": 4,
+            "qualified": 3,
+            "visited": 2,
+            "clean_shortest": 2,
+            "zero_service_needed": 10,
+            "unneeded": 2,
+            "bumps": 134,
+            "steps": 535
+          }
+        }
+      },
+      "dev": 38,
+      "stage": 49,
+      "skills": [
+        9,
+        16,
+        12,
+        10,
+        0,
+        2
+      ],
+      "weights": "93a96eb8d19f3d085744e4aace0424bf89af598cffbb70b70181c45b0dbf93c2",
+      "groups": 4,
+      "updates": 64,
+      "commands": 4133
+    },
+    {
+      "folder": "service-skills-v1/runs/gspo-g32-sv1-recovery39-balanced-s95002-skills-v1/4096",
+      "config": {
+        "method": "gspo",
+        "group": 32,
+        "seed": 95002,
+        "origin": "sv1-recovery39-balanced",
+        "course": "skills-v1",
+        "arm": "balanced",
+        "budget": 4096,
+        "band": 0,
+        "prefix": 250,
+        "learning_rate": 2.5e-05,
+        "temperature": 0.25,
+        "starts_per_batch": 1,
+        "source_weights": "bb49f33944df9b69fb5171f3bf811bcf3e20fe35dddb9a8052234a49c1c01969",
+        "study": "d063fd7d93a2a06bcb8df2fbbd7bafda6a9e827fad506ac93bab4733a3dbc176"
+      },
+      "service": {
+        "1": {
+          "through": {
+            "n": 10,
+            "success": 2,
+            "qualified": 2,
+            "visited": 2,
+            "clean_shortest": 2,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 7,
+            "steps": 59
+          },
+          "return": {
+            "n": 10,
+            "success": 1,
+            "qualified": 0,
+            "visited": 3,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 8,
+            "steps": 63
+          },
+          "both-through": {
+            "n": 10,
+            "success": 4,
+            "qualified": 4,
+            "visited": 4,
+            "clean_shortest": 4,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 0,
+            "steps": 65
+          },
+          "both-return": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 5,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 201,
+            "steps": 239
+          },
+          "skip": {
+            "n": 10,
+            "success": 9,
+            "qualified": 8,
+            "visited": 2,
+            "clean_shortest": 7,
+            "zero_service_needed": 10,
+            "unneeded": 2,
+            "bumps": 67,
+            "steps": 157
+          }
+        },
+        "2": {
+          "through": {
+            "n": 10,
+            "success": 4,
+            "qualified": 4,
+            "visited": 4,
+            "clean_shortest": 4,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 0,
+            "steps": 127
+          },
+          "return": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 3,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 100,
+            "steps": 184
+          },
+          "both-through": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 0,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 3,
+            "steps": 36
+          },
+          "both-return": {
+            "n": 10,
+            "success": 1,
+            "qualified": 1,
+            "visited": 7,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 19,
+            "steps": 318
+          },
+          "skip": {
+            "n": 10,
+            "success": 7,
+            "qualified": 4,
+            "visited": 4,
+            "clean_shortest": 2,
+            "zero_service_needed": 10,
+            "unneeded": 4,
+            "bumps": 163,
+            "steps": 345
+          }
+        },
+        "3": {
+          "through": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 0,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 7,
+            "steps": 121
+          },
+          "return": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 1,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 7,
+            "steps": 139
+          },
+          "both-through": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 0,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 1,
+            "steps": 67
+          },
+          "both-return": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 2,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 47,
+            "steps": 124
+          },
+          "skip": {
+            "n": 10,
+            "success": 4,
+            "qualified": 2,
+            "visited": 3,
+            "clean_shortest": 1,
+            "zero_service_needed": 10,
+            "unneeded": 3,
+            "bumps": 246,
+            "steps": 467
+          }
+        },
+        "4": {
+          "through": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 0,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 33,
+            "steps": 222
+          },
+          "return": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 2,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 58,
+            "steps": 217
+          },
+          "both-through": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 2,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 6,
+            "steps": 168
+          },
+          "both-return": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 1,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 11,
+            "steps": 294
+          },
+          "skip": {
+            "n": 10,
+            "success": 4,
+            "qualified": 3,
+            "visited": 2,
+            "clean_shortest": 2,
+            "zero_service_needed": 10,
+            "unneeded": 2,
+            "bumps": 134,
+            "steps": 535
+          }
+        }
+      },
+      "dev": 36,
+      "stage": 49,
+      "skills": [
+        9,
+        16,
+        12,
+        10,
+        0,
+        2
+      ],
+      "weights": "68a3ebb275fc7bff2259faf3d7ff862605bd8f386ef5adc4cf4c7fffbcf47a93",
+      "groups": 6,
+      "updates": 96,
+      "commands": 5734
+    },
+    {
+      "folder": "service-skills-v1/runs/gspo-g32-sv1-recovery39-original-s95002-skills-v1/16384",
+      "config": {
+        "method": "gspo",
+        "group": 32,
+        "seed": 95002,
+        "origin": "sv1-recovery39-original",
+        "course": "skills-v1",
+        "arm": "original",
+        "budget": 16384,
+        "band": 0,
+        "prefix": 250,
+        "learning_rate": 2.5e-05,
+        "temperature": 0.25,
+        "starts_per_batch": 1,
+        "source_weights": "bb49f33944df9b69fb5171f3bf811bcf3e20fe35dddb9a8052234a49c1c01969",
+        "study": "d063fd7d93a2a06bcb8df2fbbd7bafda6a9e827fad506ac93bab4733a3dbc176"
+      },
+      "service": {
+        "1": {
+          "through": {
+            "n": 10,
+            "success": 1,
+            "qualified": 1,
+            "visited": 2,
+            "clean_shortest": 1,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 7,
+            "steps": 56
+          },
+          "return": {
+            "n": 10,
+            "success": 1,
+            "qualified": 0,
+            "visited": 3,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 8,
+            "steps": 63
+          },
+          "both-through": {
+            "n": 10,
+            "success": 5,
+            "qualified": 5,
+            "visited": 5,
+            "clean_shortest": 5,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 0,
+            "steps": 71
+          },
+          "both-return": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 5,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 201,
+            "steps": 239
+          },
+          "skip": {
+            "n": 10,
+            "success": 9,
+            "qualified": 8,
+            "visited": 2,
+            "clean_shortest": 7,
+            "zero_service_needed": 10,
+            "unneeded": 2,
+            "bumps": 67,
+            "steps": 157
+          }
+        },
+        "2": {
+          "through": {
+            "n": 10,
+            "success": 2,
+            "qualified": 2,
+            "visited": 2,
+            "clean_shortest": 2,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 0,
+            "steps": 110
+          },
+          "return": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 4,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 184,
+            "steps": 268
+          },
+          "both-through": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 0,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 3,
+            "steps": 36
+          },
+          "both-return": {
+            "n": 10,
+            "success": 1,
+            "qualified": 1,
+            "visited": 7,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 19,
+            "steps": 318
+          },
+          "skip": {
+            "n": 10,
+            "success": 6,
+            "qualified": 4,
+            "visited": 4,
+            "clean_shortest": 2,
+            "zero_service_needed": 10,
+            "unneeded": 4,
+            "bumps": 163,
+            "steps": 382
+          }
+        },
+        "3": {
+          "through": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 0,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 7,
+            "steps": 121
+          },
+          "return": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 1,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 7,
+            "steps": 139
+          },
+          "both-through": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 0,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 1,
+            "steps": 67
+          },
+          "both-return": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 2,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 47,
+            "steps": 124
+          },
+          "skip": {
+            "n": 10,
+            "success": 4,
+            "qualified": 2,
+            "visited": 5,
+            "clean_shortest": 1,
+            "zero_service_needed": 10,
+            "unneeded": 5,
+            "bumps": 261,
+            "steps": 582
+          }
+        },
+        "4": {
+          "through": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 0,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 34,
+            "steps": 222
+          },
+          "return": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 2,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 58,
+            "steps": 217
+          },
+          "both-through": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 2,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 6,
+            "steps": 168
+          },
+          "both-return": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 1,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 11,
+            "steps": 294
+          },
+          "skip": {
+            "n": 10,
+            "success": 4,
+            "qualified": 3,
+            "visited": 2,
+            "clean_shortest": 2,
+            "zero_service_needed": 10,
+            "unneeded": 2,
+            "bumps": 135,
+            "steps": 535
+          }
+        }
+      },
+      "dev": 35,
+      "stage": 49,
+      "skills": [
+        9,
+        16,
+        12,
+        10,
+        0,
+        2
+      ],
+      "weights": "3757562da57861210174478019e8fb5a7fd930f277e9d8718a00f4fc138d916b",
+      "groups": 12,
+      "updates": 192,
+      "commands": 16762
+    },
+    {
+      "folder": "service-skills-v1/runs/gspo-g32-sv1-recovery39-balanced-s95002-skills-v1/16384",
+      "config": {
+        "method": "gspo",
+        "group": 32,
+        "seed": 95002,
+        "origin": "sv1-recovery39-balanced",
+        "course": "skills-v1",
+        "arm": "balanced",
+        "budget": 16384,
+        "band": 0,
+        "prefix": 250,
+        "learning_rate": 2.5e-05,
+        "temperature": 0.25,
+        "starts_per_batch": 1,
+        "source_weights": "bb49f33944df9b69fb5171f3bf811bcf3e20fe35dddb9a8052234a49c1c01969",
+        "study": "d063fd7d93a2a06bcb8df2fbbd7bafda6a9e827fad506ac93bab4733a3dbc176"
+      },
+      "service": {
+        "1": {
+          "through": {
+            "n": 10,
+            "success": 2,
+            "qualified": 2,
+            "visited": 2,
+            "clean_shortest": 2,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 7,
+            "steps": 59
+          },
+          "return": {
+            "n": 10,
+            "success": 1,
+            "qualified": 0,
+            "visited": 3,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 8,
+            "steps": 63
+          },
+          "both-through": {
+            "n": 10,
+            "success": 4,
+            "qualified": 4,
+            "visited": 4,
+            "clean_shortest": 4,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 0,
+            "steps": 65
+          },
+          "both-return": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 5,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 200,
+            "steps": 239
+          },
+          "skip": {
+            "n": 10,
+            "success": 9,
+            "qualified": 6,
+            "visited": 4,
+            "clean_shortest": 6,
+            "zero_service_needed": 10,
+            "unneeded": 4,
+            "bumps": 67,
+            "steps": 173
+          }
+        },
+        "2": {
+          "through": {
+            "n": 10,
+            "success": 4,
+            "qualified": 4,
+            "visited": 4,
+            "clean_shortest": 4,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 0,
+            "steps": 127
+          },
+          "return": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 3,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 100,
+            "steps": 184
+          },
+          "both-through": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 0,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 3,
+            "steps": 36
+          },
+          "both-return": {
+            "n": 10,
+            "success": 1,
+            "qualified": 1,
+            "visited": 7,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 113,
+            "steps": 198
+          },
+          "skip": {
+            "n": 10,
+            "success": 7,
+            "qualified": 4,
+            "visited": 4,
+            "clean_shortest": 2,
+            "zero_service_needed": 10,
+            "unneeded": 4,
+            "bumps": 164,
+            "steps": 346
+          }
+        },
+        "3": {
+          "through": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 0,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 7,
+            "steps": 121
+          },
+          "return": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 1,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 7,
+            "steps": 139
+          },
+          "both-through": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 0,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 1,
+            "steps": 67
+          },
+          "both-return": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 2,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 47,
+            "steps": 124
+          },
+          "skip": {
+            "n": 10,
+            "success": 4,
+            "qualified": 3,
+            "visited": 2,
+            "clean_shortest": 2,
+            "zero_service_needed": 10,
+            "unneeded": 2,
+            "bumps": 246,
+            "steps": 461
+          }
+        },
+        "4": {
+          "through": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 0,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 19,
+            "steps": 222
+          },
+          "return": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 3,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 58,
+            "steps": 217
+          },
+          "both-through": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 2,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 6,
+            "steps": 168
+          },
+          "both-return": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 1,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 11,
+            "steps": 294
+          },
+          "skip": {
+            "n": 10,
+            "success": 3,
+            "qualified": 2,
+            "visited": 2,
+            "clean_shortest": 1,
+            "zero_service_needed": 10,
+            "unneeded": 2,
+            "bumps": 134,
+            "steps": 584
+          }
+        }
+      },
+      "dev": 35,
+      "stage": 49,
+      "skills": [
+        9,
+        16,
+        12,
+        10,
+        0,
+        2
+      ],
+      "weights": "a2e155742d3615dc907fa5da263f9988da14bcb817043d18c2497b4cdb73d4c6",
+      "groups": 17,
+      "updates": 272,
+      "commands": 35616
+    },
+    {
+      "folder": "service-skills-v1/runs/gspo-g32-sv1-recovery39-original-s95002-skills-v1/32768",
+      "config": {
+        "method": "gspo",
+        "group": 32,
+        "seed": 95002,
+        "origin": "sv1-recovery39-original",
+        "course": "skills-v1",
+        "arm": "original",
+        "budget": 32768,
+        "band": 0,
+        "prefix": 250,
+        "learning_rate": 2.5e-05,
+        "temperature": 0.25,
+        "starts_per_batch": 1,
+        "source_weights": "bb49f33944df9b69fb5171f3bf811bcf3e20fe35dddb9a8052234a49c1c01969",
+        "study": "d063fd7d93a2a06bcb8df2fbbd7bafda6a9e827fad506ac93bab4733a3dbc176"
+      },
+      "service": {
+        "1": {
+          "through": {
+            "n": 10,
+            "success": 1,
+            "qualified": 1,
+            "visited": 2,
+            "clean_shortest": 1,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 7,
+            "steps": 56
+          },
+          "return": {
+            "n": 10,
+            "success": 1,
+            "qualified": 0,
+            "visited": 3,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 12,
+            "steps": 63
+          },
+          "both-through": {
+            "n": 10,
+            "success": 5,
+            "qualified": 5,
+            "visited": 5,
+            "clean_shortest": 5,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 0,
+            "steps": 71
+          },
+          "both-return": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 5,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 201,
+            "steps": 239
+          },
+          "skip": {
+            "n": 10,
+            "success": 10,
+            "qualified": 8,
+            "visited": 2,
+            "clean_shortest": 7,
+            "zero_service_needed": 10,
+            "unneeded": 2,
+            "bumps": 0,
+            "steps": 98
+          }
+        },
+        "2": {
+          "through": {
+            "n": 10,
+            "success": 2,
+            "qualified": 2,
+            "visited": 2,
+            "clean_shortest": 2,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 0,
+            "steps": 110
+          },
+          "return": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 3,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 100,
+            "steps": 184
+          },
+          "both-through": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 0,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 3,
+            "steps": 36
+          },
+          "both-return": {
+            "n": 10,
+            "success": 1,
+            "qualified": 1,
+            "visited": 7,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 119,
+            "steps": 198
+          },
+          "skip": {
+            "n": 10,
+            "success": 6,
+            "qualified": 4,
+            "visited": 4,
+            "clean_shortest": 2,
+            "zero_service_needed": 10,
+            "unneeded": 4,
+            "bumps": 163,
+            "steps": 473
+          }
+        },
+        "3": {
+          "through": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 0,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 7,
+            "steps": 121
+          },
+          "return": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 1,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 7,
+            "steps": 139
+          },
+          "both-through": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 0,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 0,
+            "steps": 67
+          },
+          "both-return": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 2,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 47,
+            "steps": 124
+          },
+          "skip": {
+            "n": 10,
+            "success": 3,
+            "qualified": 1,
+            "visited": 4,
+            "clean_shortest": 1,
+            "zero_service_needed": 10,
+            "unneeded": 4,
+            "bumps": 287,
+            "steps": 528
+          }
+        },
+        "4": {
+          "through": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 0,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 34,
+            "steps": 222
+          },
+          "return": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 1,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 58,
+            "steps": 217
+          },
+          "both-through": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 2,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 6,
+            "steps": 168
+          },
+          "both-return": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 1,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 10,
+            "steps": 294
+          },
+          "skip": {
+            "n": 10,
+            "success": 4,
+            "qualified": 3,
+            "visited": 2,
+            "clean_shortest": 2,
+            "zero_service_needed": 10,
+            "unneeded": 2,
+            "bumps": 190,
+            "steps": 535
+          }
+        }
+      },
+      "dev": 35,
+      "stage": 49,
+      "skills": [
+        9,
+        16,
+        12,
+        10,
+        0,
+        2
+      ],
+      "weights": "017d5553e95a0c106e3bd592fe7e0630831fc533adcee551ac0a9f0949442b4a",
+      "groups": 17,
+      "updates": 272,
+      "commands": 33055
+    },
+    {
+      "folder": "service-skills-v1/runs/gspo-g32-sv1-recovery39-balanced-s95002-skills-v1/32768",
+      "config": {
+        "method": "gspo",
+        "group": 32,
+        "seed": 95002,
+        "origin": "sv1-recovery39-balanced",
+        "course": "skills-v1",
+        "arm": "balanced",
+        "budget": 32768,
+        "band": 0,
+        "prefix": 250,
+        "learning_rate": 2.5e-05,
+        "temperature": 0.25,
+        "starts_per_batch": 1,
+        "source_weights": "bb49f33944df9b69fb5171f3bf811bcf3e20fe35dddb9a8052234a49c1c01969",
+        "study": "d063fd7d93a2a06bcb8df2fbbd7bafda6a9e827fad506ac93bab4733a3dbc176"
+      },
+      "service": {
+        "1": {
+          "through": {
+            "n": 10,
+            "success": 2,
+            "qualified": 2,
+            "visited": 2,
+            "clean_shortest": 2,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 7,
+            "steps": 59
+          },
+          "return": {
+            "n": 10,
+            "success": 1,
+            "qualified": 0,
+            "visited": 3,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 8,
+            "steps": 63
+          },
+          "both-through": {
+            "n": 10,
+            "success": 4,
+            "qualified": 4,
+            "visited": 4,
+            "clean_shortest": 4,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 0,
+            "steps": 65
+          },
+          "both-return": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 5,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 200,
+            "steps": 239
+          },
+          "skip": {
+            "n": 10,
+            "success": 9,
+            "qualified": 6,
+            "visited": 4,
+            "clean_shortest": 6,
+            "zero_service_needed": 10,
+            "unneeded": 4,
+            "bumps": 67,
+            "steps": 173
+          }
+        },
+        "2": {
+          "through": {
+            "n": 10,
+            "success": 4,
+            "qualified": 4,
+            "visited": 4,
+            "clean_shortest": 4,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 0,
+            "steps": 127
+          },
+          "return": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 3,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 100,
+            "steps": 184
+          },
+          "both-through": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 0,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 3,
+            "steps": 36
+          },
+          "both-return": {
+            "n": 10,
+            "success": 1,
+            "qualified": 1,
+            "visited": 7,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 113,
+            "steps": 198
+          },
+          "skip": {
+            "n": 10,
+            "success": 7,
+            "qualified": 4,
+            "visited": 4,
+            "clean_shortest": 2,
+            "zero_service_needed": 10,
+            "unneeded": 4,
+            "bumps": 164,
+            "steps": 346
+          }
+        },
+        "3": {
+          "through": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 0,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 7,
+            "steps": 121
+          },
+          "return": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 1,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 7,
+            "steps": 139
+          },
+          "both-through": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 0,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 1,
+            "steps": 67
+          },
+          "both-return": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 2,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 47,
+            "steps": 124
+          },
+          "skip": {
+            "n": 10,
+            "success": 4,
+            "qualified": 3,
+            "visited": 2,
+            "clean_shortest": 2,
+            "zero_service_needed": 10,
+            "unneeded": 2,
+            "bumps": 246,
+            "steps": 461
+          }
+        },
+        "4": {
+          "through": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 0,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 19,
+            "steps": 222
+          },
+          "return": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 3,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 58,
+            "steps": 217
+          },
+          "both-through": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 2,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 6,
+            "steps": 168
+          },
+          "both-return": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 1,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 11,
+            "steps": 294
+          },
+          "skip": {
+            "n": 10,
+            "success": 3,
+            "qualified": 2,
+            "visited": 2,
+            "clean_shortest": 1,
+            "zero_service_needed": 10,
+            "unneeded": 2,
+            "bumps": 134,
+            "steps": 584
+          }
+        }
+      },
+      "dev": 35,
+      "stage": 49,
+      "skills": [
+        9,
+        16,
+        12,
+        10,
+        0,
+        2
+      ],
+      "weights": "a2e155742d3615dc907fa5da263f9988da14bcb817043d18c2497b4cdb73d4c6",
+      "groups": 17,
+      "updates": 272,
+      "commands": 35616
+    },
+    {
+      "folder": "service-skills-v1/runs/gspo-g32-sv1-recovery39-original-s95002-skills-v1/49152",
+      "config": {
+        "method": "gspo",
+        "group": 32,
+        "seed": 95002,
+        "origin": "sv1-recovery39-original",
+        "course": "skills-v1",
+        "arm": "original",
+        "budget": 49152,
+        "band": 0,
+        "prefix": 250,
+        "learning_rate": 2.5e-05,
+        "temperature": 0.25,
+        "starts_per_batch": 1,
+        "source_weights": "bb49f33944df9b69fb5171f3bf811bcf3e20fe35dddb9a8052234a49c1c01969",
+        "study": "d063fd7d93a2a06bcb8df2fbbd7bafda6a9e827fad506ac93bab4733a3dbc176"
+      },
+      "service": {
+        "1": {
+          "through": {
+            "n": 10,
+            "success": 2,
+            "qualified": 2,
+            "visited": 2,
+            "clean_shortest": 2,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 7,
+            "steps": 59
+          },
+          "return": {
+            "n": 10,
+            "success": 1,
+            "qualified": 0,
+            "visited": 3,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 8,
+            "steps": 63
+          },
+          "both-through": {
+            "n": 10,
+            "success": 5,
+            "qualified": 5,
+            "visited": 5,
+            "clean_shortest": 5,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 0,
+            "steps": 71
+          },
+          "both-return": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 5,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 201,
+            "steps": 239
+          },
+          "skip": {
+            "n": 10,
+            "success": 10,
+            "qualified": 8,
+            "visited": 2,
+            "clean_shortest": 7,
+            "zero_service_needed": 10,
+            "unneeded": 2,
+            "bumps": 0,
+            "steps": 98
+          }
+        },
+        "2": {
+          "through": {
+            "n": 10,
+            "success": 3,
+            "qualified": 3,
+            "visited": 3,
+            "clean_shortest": 3,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 0,
+            "steps": 118
+          },
+          "return": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 3,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 100,
+            "steps": 184
+          },
+          "both-through": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 0,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 3,
+            "steps": 36
+          },
+          "both-return": {
+            "n": 10,
+            "success": 1,
+            "qualified": 1,
+            "visited": 7,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 19,
+            "steps": 318
+          },
+          "skip": {
+            "n": 10,
+            "success": 7,
+            "qualified": 4,
+            "visited": 4,
+            "clean_shortest": 2,
+            "zero_service_needed": 10,
+            "unneeded": 4,
+            "bumps": 163,
+            "steps": 345
+          }
+        },
+        "3": {
+          "through": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 0,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 7,
+            "steps": 121
+          },
+          "return": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 1,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 7,
+            "steps": 139
+          },
+          "both-through": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 0,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 1,
+            "steps": 67
+          },
+          "both-return": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 2,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 47,
+            "steps": 124
+          },
+          "skip": {
+            "n": 10,
+            "success": 4,
+            "qualified": 2,
+            "visited": 5,
+            "clean_shortest": 1,
+            "zero_service_needed": 10,
+            "unneeded": 5,
+            "bumps": 261,
+            "steps": 582
+          }
+        },
+        "4": {
+          "through": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 0,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 34,
+            "steps": 222
+          },
+          "return": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 2,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 58,
+            "steps": 217
+          },
+          "both-through": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 2,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 6,
+            "steps": 168
+          },
+          "both-return": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 1,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 11,
+            "steps": 294
+          },
+          "skip": {
+            "n": 10,
+            "success": 4,
+            "qualified": 3,
+            "visited": 2,
+            "clean_shortest": 2,
+            "zero_service_needed": 10,
+            "unneeded": 2,
+            "bumps": 134,
+            "steps": 535
+          }
+        }
+      },
+      "dev": 36,
+      "stage": 49,
+      "skills": [
+        9,
+        16,
+        12,
+        10,
+        0,
+        2
+      ],
+      "weights": "20c51e92e12d617721f3f8f792782e3a8f1e8d3c94e7bd64649c8faa7f640123",
+      "groups": 29,
+      "updates": 464,
+      "commands": 49953
+    },
+    {
+      "folder": "service-skills-v1/runs/gspo-g32-sv1-recovery39-balanced-s95002-skills-v1/49152",
+      "config": {
+        "method": "gspo",
+        "group": 32,
+        "seed": 95002,
+        "origin": "sv1-recovery39-balanced",
+        "course": "skills-v1",
+        "arm": "balanced",
+        "budget": 49152,
+        "band": 0,
+        "prefix": 250,
+        "learning_rate": 2.5e-05,
+        "temperature": 0.25,
+        "starts_per_batch": 1,
+        "source_weights": "bb49f33944df9b69fb5171f3bf811bcf3e20fe35dddb9a8052234a49c1c01969",
+        "study": "d063fd7d93a2a06bcb8df2fbbd7bafda6a9e827fad506ac93bab4733a3dbc176"
+      },
+      "service": {
+        "1": {
+          "through": {
+            "n": 10,
+            "success": 2,
+            "qualified": 2,
+            "visited": 2,
+            "clean_shortest": 2,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 7,
+            "steps": 59
+          },
+          "return": {
+            "n": 10,
+            "success": 1,
+            "qualified": 0,
+            "visited": 3,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 8,
+            "steps": 63
+          },
+          "both-through": {
+            "n": 10,
+            "success": 5,
+            "qualified": 5,
+            "visited": 5,
+            "clean_shortest": 5,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 0,
+            "steps": 71
+          },
+          "both-return": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 5,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 201,
+            "steps": 239
+          },
+          "skip": {
+            "n": 10,
+            "success": 9,
+            "qualified": 7,
+            "visited": 3,
+            "clean_shortest": 7,
+            "zero_service_needed": 10,
+            "unneeded": 3,
+            "bumps": 67,
+            "steps": 167
+          }
+        },
+        "2": {
+          "through": {
+            "n": 10,
+            "success": 3,
+            "qualified": 3,
+            "visited": 3,
+            "clean_shortest": 3,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 0,
+            "steps": 118
+          },
+          "return": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 3,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 100,
+            "steps": 184
+          },
+          "both-through": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 0,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 3,
+            "steps": 36
+          },
+          "both-return": {
+            "n": 10,
+            "success": 1,
+            "qualified": 1,
+            "visited": 7,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 119,
+            "steps": 198
+          },
+          "skip": {
+            "n": 10,
+            "success": 7,
+            "qualified": 4,
+            "visited": 4,
+            "clean_shortest": 2,
+            "zero_service_needed": 10,
+            "unneeded": 4,
+            "bumps": 163,
+            "steps": 345
+          }
+        },
+        "3": {
+          "through": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 0,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 7,
+            "steps": 121
+          },
+          "return": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 1,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 7,
+            "steps": 139
+          },
+          "both-through": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 0,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 1,
+            "steps": 67
+          },
+          "both-return": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 2,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 47,
+            "steps": 124
+          },
+          "skip": {
+            "n": 10,
+            "success": 4,
+            "qualified": 2,
+            "visited": 3,
+            "clean_shortest": 1,
+            "zero_service_needed": 10,
+            "unneeded": 3,
+            "bumps": 246,
+            "steps": 467
+          }
+        },
+        "4": {
+          "through": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 0,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 48,
+            "steps": 222
+          },
+          "return": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 1,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 58,
+            "steps": 217
+          },
+          "both-through": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 2,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 6,
+            "steps": 168
+          },
+          "both-return": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 1,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 11,
+            "steps": 294
+          },
+          "skip": {
+            "n": 10,
+            "success": 4,
+            "qualified": 3,
+            "visited": 2,
+            "clean_shortest": 2,
+            "zero_service_needed": 10,
+            "unneeded": 2,
+            "bumps": 133,
+            "steps": 535
+          }
+        }
+      },
+      "dev": 37,
+      "stage": 49,
+      "skills": [
+        9,
+        16,
+        12,
+        10,
+        0,
+        2
+      ],
+      "weights": "e2036cff89f3440825daa20c8dcb794d50c7352d72e57daa11a212b8089628d3",
+      "groups": 31,
+      "updates": 496,
+      "commands": 49500
+    },
+    {
+      "folder": "service-skills-v1/runs/gspo-g32-sv1-recovery39-original-s95002-skills-v1/65536",
+      "config": {
+        "method": "gspo",
+        "group": 32,
+        "seed": 95002,
+        "origin": "sv1-recovery39-original",
+        "course": "skills-v1",
+        "arm": "original",
+        "budget": 65536,
+        "band": 0,
+        "prefix": 250,
+        "learning_rate": 2.5e-05,
+        "temperature": 0.25,
+        "starts_per_batch": 1,
+        "source_weights": "bb49f33944df9b69fb5171f3bf811bcf3e20fe35dddb9a8052234a49c1c01969",
+        "study": "d063fd7d93a2a06bcb8df2fbbd7bafda6a9e827fad506ac93bab4733a3dbc176"
+      },
+      "service": {
+        "1": {
+          "through": {
+            "n": 10,
+            "success": 1,
+            "qualified": 1,
+            "visited": 2,
+            "clean_shortest": 1,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 7,
+            "steps": 56
+          },
+          "return": {
+            "n": 10,
+            "success": 1,
+            "qualified": 0,
+            "visited": 3,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 8,
+            "steps": 63
+          },
+          "both-through": {
+            "n": 10,
+            "success": 5,
+            "qualified": 5,
+            "visited": 5,
+            "clean_shortest": 5,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 0,
+            "steps": 71
+          },
+          "both-return": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 5,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 201,
+            "steps": 239
+          },
+          "skip": {
+            "n": 10,
+            "success": 10,
+            "qualified": 8,
+            "visited": 2,
+            "clean_shortest": 7,
+            "zero_service_needed": 10,
+            "unneeded": 2,
+            "bumps": 0,
+            "steps": 98
+          }
+        },
+        "2": {
+          "through": {
+            "n": 10,
+            "success": 2,
+            "qualified": 2,
+            "visited": 2,
+            "clean_shortest": 2,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 0,
+            "steps": 110
+          },
+          "return": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 3,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 100,
+            "steps": 184
+          },
+          "both-through": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 0,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 3,
+            "steps": 36
+          },
+          "both-return": {
+            "n": 10,
+            "success": 1,
+            "qualified": 1,
+            "visited": 7,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 19,
+            "steps": 318
+          },
+          "skip": {
+            "n": 10,
+            "success": 7,
+            "qualified": 4,
+            "visited": 4,
+            "clean_shortest": 2,
+            "zero_service_needed": 10,
+            "unneeded": 4,
+            "bumps": 163,
+            "steps": 345
+          }
+        },
+        "3": {
+          "through": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 0,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 7,
+            "steps": 121
+          },
+          "return": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 1,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 7,
+            "steps": 139
+          },
+          "both-through": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 0,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 0,
+            "steps": 67
+          },
+          "both-return": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 2,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 47,
+            "steps": 124
+          },
+          "skip": {
+            "n": 10,
+            "success": 4,
+            "qualified": 2,
+            "visited": 4,
+            "clean_shortest": 1,
+            "zero_service_needed": 10,
+            "unneeded": 4,
+            "bumps": 287,
+            "steps": 512
+          }
+        },
+        "4": {
+          "through": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 0,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 34,
+            "steps": 222
+          },
+          "return": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 1,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 58,
+            "steps": 217
+          },
+          "both-through": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 2,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 6,
+            "steps": 168
+          },
+          "both-return": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 0,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 11,
+            "steps": 194
+          },
+          "skip": {
+            "n": 10,
+            "success": 4,
+            "qualified": 3,
+            "visited": 2,
+            "clean_shortest": 2,
+            "zero_service_needed": 10,
+            "unneeded": 2,
+            "bumps": 135,
+            "steps": 535
+          }
+        }
+      },
+      "dev": 36,
+      "stage": 49,
+      "skills": [
+        9,
+        16,
+        12,
+        10,
+        0,
+        2
+      ],
+      "weights": "2866ee78b72f6dc60467ffb6b0d783dce504116b1a3fc6d8bdc21a836449cec2",
+      "groups": 38,
+      "updates": 608,
+      "commands": 67430
+    },
+    {
+      "folder": "service-skills-v1/runs/gspo-g32-sv1-recovery39-balanced-s95002-skills-v1/65536",
+      "config": {
+        "method": "gspo",
+        "group": 32,
+        "seed": 95002,
+        "origin": "sv1-recovery39-balanced",
+        "course": "skills-v1",
+        "arm": "balanced",
+        "budget": 65536,
+        "band": 0,
+        "prefix": 250,
+        "learning_rate": 2.5e-05,
+        "temperature": 0.25,
+        "starts_per_batch": 1,
+        "source_weights": "bb49f33944df9b69fb5171f3bf811bcf3e20fe35dddb9a8052234a49c1c01969",
+        "study": "d063fd7d93a2a06bcb8df2fbbd7bafda6a9e827fad506ac93bab4733a3dbc176"
+      },
+      "service": {
+        "1": {
+          "through": {
+            "n": 10,
+            "success": 1,
+            "qualified": 1,
+            "visited": 2,
+            "clean_shortest": 1,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 8,
+            "steps": 56
+          },
+          "return": {
+            "n": 10,
+            "success": 1,
+            "qualified": 0,
+            "visited": 3,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 12,
+            "steps": 63
+          },
+          "both-through": {
+            "n": 10,
+            "success": 4,
+            "qualified": 4,
+            "visited": 4,
+            "clean_shortest": 4,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 0,
+            "steps": 65
+          },
+          "both-return": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 5,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 204,
+            "steps": 239
+          },
+          "skip": {
+            "n": 10,
+            "success": 9,
+            "qualified": 8,
+            "visited": 2,
+            "clean_shortest": 8,
+            "zero_service_needed": 10,
+            "unneeded": 2,
+            "bumps": 67,
+            "steps": 157
+          }
+        },
+        "2": {
+          "through": {
+            "n": 10,
+            "success": 2,
+            "qualified": 2,
+            "visited": 2,
+            "clean_shortest": 2,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 0,
+            "steps": 111
+          },
+          "return": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 3,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 100,
+            "steps": 184
+          },
+          "both-through": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 0,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 3,
+            "steps": 36
+          },
+          "both-return": {
+            "n": 10,
+            "success": 1,
+            "qualified": 1,
+            "visited": 6,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 113,
+            "steps": 190
+          },
+          "skip": {
+            "n": 10,
+            "success": 6,
+            "qualified": 5,
+            "visited": 3,
+            "clean_shortest": 3,
+            "zero_service_needed": 10,
+            "unneeded": 3,
+            "bumps": 162,
+            "steps": 456
+          }
+        },
+        "3": {
+          "through": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 0,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 16,
+            "steps": 121
+          },
+          "return": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 1,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 7,
+            "steps": 139
+          },
+          "both-through": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 0,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 1,
+            "steps": 67
+          },
+          "both-return": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 2,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 47,
+            "steps": 124
+          },
+          "skip": {
+            "n": 10,
+            "success": 3,
+            "qualified": 1,
+            "visited": 4,
+            "clean_shortest": 1,
+            "zero_service_needed": 10,
+            "unneeded": 4,
+            "bumps": 259,
+            "steps": 483
+          }
+        },
+        "4": {
+          "through": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 0,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 66,
+            "steps": 222
+          },
+          "return": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 1,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 67,
+            "steps": 217
+          },
+          "both-through": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 2,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 6,
+            "steps": 168
+          },
+          "both-return": {
+            "n": 10,
+            "success": 0,
+            "qualified": 0,
+            "visited": 1,
+            "clean_shortest": 0,
+            "zero_service_needed": 0,
+            "unneeded": 0,
+            "bumps": 11,
+            "steps": 294
+          },
+          "skip": {
+            "n": 10,
+            "success": 3,
+            "qualified": 2,
+            "visited": 2,
+            "clean_shortest": 1,
+            "zero_service_needed": 10,
+            "unneeded": 2,
+            "bumps": 207,
+            "steps": 584
+          }
+        }
+      },
+      "dev": 31,
+      "stage": 48,
+      "skills": [
+        9,
+        16,
+        11,
+        10,
+        0,
+        2
+      ],
+      "weights": "e9474909f00ca85eebcfe4875e9ad389c36141ba83c5496eb1731be5d0e45fe8",
+      "groups": 55,
+      "updates": 880,
+      "commands": 66191
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "code": "95250b25d3aaded16c29a8f48581fff9db3c9e443c885ea3f1f75d7a2afe7819",
+  "parent": "grpo-mixed-low/b005-s0-n900-r1/weights.pt",
+  "weights": "e4889738d10c41ed36f5a8210c988df5b4a31fcfb47d28622fc6e15d960e1934",
+  "lr": 0.0001,
+  "bands": [
+    2,
+    4,
+    8,
+    16,
+    32,
+    64
+  ],
+  "initial_band": 8,
+  "rule": "p>=.75 advance, p<=.25 retreat, otherwise repeat",
+  "sizes": [
+    100,
+    200
+  ],
+  "repeats_before_expansion": 2,
+  "max_teaching_blocks": 6,
+  "final_original": 900,
+  "group": 4,
+  "service_slots": "2 of each 10 teaching groups"
+}

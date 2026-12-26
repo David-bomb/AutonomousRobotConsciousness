@@ -1,0 +1,62 @@
+{
+  "seconds": 0.019266099996457342,
+  "conflict": [
+    {
+      "grid": [
+        "#######",
+        "#..F..#",
+        "#.#####",
+        "#.#####",
+        "#.#####",
+        "#....B#",
+        "#######"
+      ],
+      "d": 8,
+      "decreasing": [
+        "WEST"
+      ]
+    },
+    {
+      "grid": [
+        "#######",
+        "#..F..#",
+        "#####.#",
+        "#####.#",
+        "#####.#",
+        "#....B#",
+        "#######"
+      ],
+      "d": 8,
+      "decreasing": [
+        "EAST"
+      ]
+    }
+  ],
+  "identical_view": true,
+  "distribution": {
+    "unary_nll": 2.696483619638653,
+    "pair_nll": 0.6931594690601536,
+    "unary_marginals": [
+      0.5000000028120296,
+      0.5000000028120296,
+      0.5000000028120296,
+      0.5000000028120296
+    ],
+    "pair_marginals": [
+      0.49999692795045014,
+      0.49999692795045014,
+      0.49999692795045014,
+      0.49999692795045014
+    ],
+    "expected_membership_any_action": 0.5,
+    "tie_action": 0
+  },
+  "route": {
+    "method": "manual",
+    "initial_fuel": 3,
+    "initial_health": 2,
+    "corridor": "FA.F.B",
+    "via_farther": "EEEE: SUCCESS on step 4",
+    "via_nearest": "WEEE: BROKEN on step 4"
+  }
+}

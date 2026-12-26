@@ -1,0 +1,7 @@
+{
+  "question":"Can an ordinary robot predict a fatal one-step resource shortfall from sensor-compatible sampled mazes, including rooms and loops, and use that estimate to finish more maps?",
+  "data":"Replay the original, unchanged W9 trajectories on the first 1600 spatial training maps. Sample at most four distinct real forks per map, with fuel gap or two-step repair gap in [-1,2]. Include one largest physical contrast on training maps and random other states. Actual map distances are only targets here, never runtime inputs. Reserve every seventh geometry for prediction checks.",
+  "learning":"Fit a shared per-action ridge-regularised logistic model for the actual joint fuel/repair budget failure. Compare it with raw equally weighted guided/unguided votes on the same states. Store the per-action training data and feature schema. The output is an estimate; matched hypothetical mazes need not be the active maze.",
+  "selection":"Calibrate three frozen families of risk estimates plus their mixture with twelve threshold/margin choices on 80 fit and 100 pick starts, then one selected candidate on two untouched balanced hundreds. Require a net four additional finishes and no losing block before an independent four-hundred replication.",
+  "seeds":[291135601,291135602]
+}

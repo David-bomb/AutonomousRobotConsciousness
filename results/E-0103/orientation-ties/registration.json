@@ -1,0 +1,42 @@
+{
+  "driver": "abf4e36dc2517ec64a236e7bd76a11cbacfa099c2a0cf2195c83fb37f2bf6747",
+  "train": "de3662ad388af196c493e6ebf2e8d51c5e0527d5ee32081e6e5ae178ef6b73e5",
+  "probe": "033e92c2cefa4f36802817ad3cfc635c9e06013792171f91ca8f035761077f4b",
+  "bank": "5767764a4c263548c36d4c6546e6a9fa1abd1c5d712c33d304be96a8565e2896",
+  "evidence": "91c0a56ecbe46177009277f671ecf6335244935dfddc95a37c243dd76ab73989",
+  "code": {
+    "rotation_probe.py": "461501735595580105f365c67064804d86345daad294305354da8dcf38c96eb7",
+    "remaining_native_training.py": "a85df898add1b017754a7f80b7a3307bb5f3530cf241fbcf2d2736b4f2d93384",
+    "elite_budget_checkpoint.py": "f9bd2560abcf63d17d6a8c453646dd66320e504d40595857fe4f7bf03e97d04d",
+    "own_grpo_transfer.py": "e73c433f1ae68e3efc3c243cbf8b4912abd7857fe59b39acd59a14b183b0e886",
+    "night.py": "4f1a69ad5e970b066dfa5faf2acf1b99873b1bd8686c8d7b178cff235b29db84",
+    "objectives.py": "9f301d3b0bbbab39e4590b72fcba98e2ff9deb32de40895f1b067372716513a0",
+    "pooled_groups.py": "3eb07197acec3259c8544132efd714e4779f1973cef73076aa10eb41c20a3392"
+  },
+  "navigator": "ebe3cb3cd3cc9a8a57e2178d958bb7c1018555d0fbabd9a455ffe079a5750832",
+  "arms": {
+    "free": 1,
+    "rot": 4,
+    "dihedral": 8
+  },
+  "steps": [
+    2048,
+    8192,
+    24576
+  ],
+  "online": [
+    1024,
+    4096,
+    16384
+  ],
+  "seed": 95002,
+  "prep": {
+    "batch": 96,
+    "T": 0.25,
+    "lr": 0.0001,
+    "device": "cuda",
+    "source": "uniform725",
+    "init": "scratch"
+  },
+  "design": "Same sampled states from previously certified successful training trajectories and seed. Same return weighted cross entropy, Adam and center coordinates folded into the bias in every arm. Share parameter values per rotation orbit (C4), rotation/reflection orbit (D4) or none. Start each orbit at its first original random coefficient. Non-divisible sides can break symmetry through the standard 4x4 pooling. No test-time transform. Choose one per arm by native40, d32, d16, earlier. Export plain Navigator and release all ties in normal G4 x16 GRPO lr 0.000025. Repeat winning tied arm and free control to peak budget with online seed+1 if above both free and 39. Stop on verified online dev50."
+}

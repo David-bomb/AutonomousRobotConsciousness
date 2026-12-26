@@ -1,0 +1,30 @@
+{
+  "run": "C94-200-PPO-HALF-9404",
+  "date": "2026-12-04T02:34:15.362184+03:00",
+  "question": "Парное сравнение с C94-200-PPO",
+  "conditions": "ppo, 200, seed 9404, cnn/half",
+  "method": "ppo",
+  "size": 200,
+  "seed": 9404,
+  "encoder": "cnn",
+  "reward": "half",
+  "parent": "C94-200-PPO",
+  "initialization": "Navigator with manual seed",
+  "budget": 262144,
+  "checkpoints": [
+    0,
+    131072,
+    262144
+  ],
+  "criteria": [
+    "dev finishes",
+    "coverage",
+    "negative bump rate"
+  ],
+  "source_sha": {
+    "train.py": "0d2ee11292e34038329e56815426c0a0544c81d3470b3f330fa0c4dc7d2fda7e",
+    "episodes.py": "c4aa58514b03ee7e680204fc73426eaf95338160656886f21d5ec7a0eafe8cd7",
+    "policy_impl.py": "ebe3cb3cd3cc9a8a57e2178d958bb7c1018555d0fbabd9a455ffe079a5750832"
+  },
+  "splits_sha": "a1ef7f8d888276dd235f3a1e0401475afe185bcc7004107cf3d18d428489b118"
+}

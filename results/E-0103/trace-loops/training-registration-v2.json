@@ -1,0 +1,33 @@
+{
+  "driver": "a3716b5e694ebe362952e2caa22218b55bfd7732b4495623d63d0e2d9a0c9d33",
+  "preparer": "47a2d3b4a6172477455e34d98e7739097703c7242b47e9d7ea38e657cf00de75",
+  "raw_data": "ee829a02d3493375feb92e16df665a661cbceb452613a982b5963706f2900e3e",
+  "diagnostic": "78c6494b6989535ef8599ac7e97fc85c6f859640ee904ee77f766f46dbb75105",
+  "mask_design": "8db10b726db6536b1fba8aff23db75cc55d4c448f8fe8d024e57238eebcd1b85",
+  "device": "cuda",
+  "starts": [
+    "cold",
+    "warm"
+  ],
+  "data": [
+    "unaltered actual success",
+    "verified last-exit subsequence"
+  ],
+  "steps": [
+    128,
+    512,
+    2048,
+    8192
+  ],
+  "batch": 96,
+  "lr": 0.0001,
+  "T": 0.25,
+  "seed": 95002,
+  "parents": 573,
+  "source_weights": "202c22b66375579dbbc29aaafed88c64b43e190bfd65131616d93e227e9105c1",
+  "controls": "Reuse immutable raw-warm 573 branch. Run raw-cold, clean-cold and clean-warm from their matched initializations. Same family, parent, orientation and time draw algorithm, same eight orientations and Adam budgets. Corrected trajectories retain the physical reward at their actual shorter length.",
+  "transfer": "Rank each preparation arm by native40/d32/d16/lower updates, require native40>=5 or dev>=25. Fresh GRPO G4 in pooled 16 native/skill starts at lr=.000025 for 16384/65536/131072 commands. Compare with existing raw-warm 573 online control. Only genuine online dev receives target credit.",
+  "previous_registration": "db8ef6de6bb2a6cc01d70060857f67b5667354af9a205b354c69f39346e75d27",
+  "online_transfer": "e73c433f1ae68e3efc3c243cbf8b4912abd7857fe59b39acd59a14b183b0e886",
+  "nominee_order": "e59aa4462a3b0005f75007ad0c928f39e92a8db836e30b5f31a2c007347a5e68"
+}

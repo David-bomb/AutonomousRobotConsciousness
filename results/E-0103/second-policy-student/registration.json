@@ -1,0 +1,24 @@
+{
+  "driver": "1351300dea213721f59e7831c845f17c2f7ada736cd330818f097a3ce6eecd4a",
+  "bank": "2290fe85c9740fc3f82b3bfc7ef974f88c084fd9770cd6764b5731002ed8a9a8",
+  "source": "462eeceab9f60dbbdfc703e9108a7c7e55f676aef6730bcd3d0fbf375963bf05",
+  "trainer": "f9bd2560abcf63d17d6a8c453646dd66320e504d40595857fe4f7bf03e97d04d",
+  "checkpoint": "5faaa8fe65bc06c296d87824b3584b48fbe592f9075b2b353f249225121f9470",
+  "sampler": "936b125e4a3543768d7373fc475df3d17b76df1b1dec03cf0205539ca1f1b4b9",
+  "early_curve": "55d3177639c35201871c76c6b1d85f21b3e8565546127fda2720cb42cdb43482",
+  "seed": 95002,
+  "device": "cuda",
+  "prep": [
+    64,
+    128,
+    512,
+    2048
+  ],
+  "online": [
+    4096,
+    16384,
+    65536,
+    131072
+  ],
+  "design": "From preparatory dev37 compare: winning blind teacher action in native orientation, current dev37 probabilities in the sampled physical orientation, winning physical action in the SAME sampled orientation. All use the same source37, 48 true own native-success examples, 24 ordinary public anchors from source37, 12 actual disagreement states won by the complementary teacher, 12 won by source37, common return weight, CE/T=.25 and fresh Adam .0001. No planner, winner identifier or orientation ensemble at evaluation. Both short budgets are fully checkpointed. Per arm nominate by held40/d32/d16/earliest. Also nominate the single best preparation across all arms by allowed dev, stage then earlier step. Transfer distinct choices to identical ordinary G4x16 online GRPO with fresh Adam .000025. Report the two selection rules separately. When a new online result exceeds 37, independently repeat that transfer seed+1 through the relevant budget."
+}

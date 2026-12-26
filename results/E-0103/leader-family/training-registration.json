@@ -1,0 +1,34 @@
+{
+  "driver": "27abb494a220d25805885651cf1e7e767c01200ac23ba826889b6c621c846361",
+  "calibration": "f21d3a2fc6db36830b613f462cf70f5b843b3d254a598c6a264ccb386a304a30",
+  "base": "9f5327a40d440c5feaab6ed8c02cb877101fffe9d84d195e2bdbcbaa8b167db5",
+  "native": "de3662ad388af196c493e6ebf2e8d51c5e0527d5ee32081e6e5ae178ef6b73e5",
+  "achieved": "3ec95f86ba1fb0709640522ffb290437f874f045a5e26548289cbf7e0165813c",
+  "donor": "8cf83f382bd227cb4142423e3f3c76bf3d12b3f7b77b3944fa120e39e365b0a7",
+  "method_code": "9f301d3b0bbbab39e4590b72fcba98e2ff9deb32de40895f1b067372716513a0",
+  "main_check": "4aa163636259e5e5eebd451a886f49ebdcd54bf84a96d0a7724f3f6a7f9878ca",
+  "methods": [
+    "grpo",
+    "llds",
+    "sapo",
+    "gspo",
+    "dcpo",
+    "dapo"
+  ],
+  "group_sizes": [
+    16,
+    32
+  ],
+  "short": 65536,
+  "mid": 131072,
+  "long": 262144,
+  "lr": 2.5e-05,
+  "epochs": 2,
+  "temperature": 0.25,
+  "seed": 95002,
+  "device": "cuda",
+  "curriculum": "Each cycle: four recoverable original starts, two uniform native, two attained goals rotating distance bands, one rotating previous skill, one repeat of a training failure. Uniform GRPO replaces the first four with uniform native starts. Family-balanced shuffled decks in each stratum.",
+  "matrix": "For both group sizes, all six original losses from the online 28 donor, additional uniform-start GRPO controls and cold-start directed GRPO. Also cold-start the strongest of the five alternatives at each G. Use original per-method optimizer and population/stock/reward rules.",
+  "extend": "Within each G, strongest warm alternative by dev/stage/lower bumps; compare to both GRPO controls at mid and long if it or directed GRPO reaches 28, or reaches 25 and exceeds uniform GRPO by >=3 at short. If a warm directed candidate exceeds 28, replicate the best candidate and directed GRPO (uniform when the candidate is GRPO) on next seed through its best budget.",
+  "cost": "Frozen 1+8 calibration trips per map charged separately. Each online budget counts full newly executed physical commands. Dev and stage are unchanged one-trip greedy evaluations per map."
+}

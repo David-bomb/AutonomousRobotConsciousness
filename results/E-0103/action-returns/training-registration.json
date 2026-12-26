@@ -1,0 +1,31 @@
+{
+  "seed": 95002,
+  "origin": "E-0102 GRPO",
+  "variants": [
+    "decision-sampled",
+    "decision-eight"
+  ],
+  "group": 32,
+  "states_per_collection": 8,
+  "budget_commands": [
+    131072,
+    262144,
+    524288
+  ],
+  "epochs": 4,
+  "states_per_optimizer_step": 4,
+  "lr": 0.0001,
+  "T": 0.25,
+  "device": "cuda",
+  "objective": "One-decision clipped GRPO; full physical terminal rewards; intact native prefix, one selected command, stochastic suffix. Center and scale per state. For four forced draws of every first action weight by its old policy probability divided by 1/8; sampled-action control has unit weights.",
+  "gate": "If either arm exceeds 25, repeat both to its best budget on seed+1.",
+  "index": "cbced4869178e911a15ddae887d9ba67bb0d2f18d8b5dd898db576d4e74ef238",
+  "pilot": "db7fb23f3a7b73ccd9c3b3daf1231f1672d87d62838dafede91dd2b94f6fb39e",
+  "check": "3828402fb56b7a7a215820f902906cce606055d34ca05cdaa6a45102d26e4fb0",
+  "code": {
+    "decision_course.py": "e06e2700a5cebe96b0bdb6e3dcf386805af87aadc378e27e8c0fc13ca4709e26",
+    "night.py": "fb6bea40f5f4cbcecbb6f9d196a522c2e0a13220f431d4a0e2edee9c48a3c039",
+    "objectives.py": "9f301d3b0bbbab39e4590b72fcba98e2ff9deb32de40895f1b067372716513a0",
+    "measure.py": "a6f58122fe17837e1bd42b7449eeff58e87937b379df705a08434e4d1692f285"
+  }
+}

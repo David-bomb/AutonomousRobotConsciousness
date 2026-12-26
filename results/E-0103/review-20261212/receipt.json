@@ -1,0 +1,138 @@
+{
+  "date": "2026-12-12",
+  "status": "paused",
+  "training": false,
+  "final_validation": false,
+  "user_test": false,
+  "prior_pause": "pause-20261212-1410/receipt.json",
+  "pause_reason_correction": "Остановку в 14:10 вызвало повторное применение прежнего указания о паузе после возобновления цели. Нового указания остановить активную серию не было.",
+  "tests": {
+    "E-0103/test_review_repairs.py": 11,
+    "E-0102/test_review.py": 6
+  },
+  "checks": {
+    "cached_configurations_verified": 835,
+    "first_target_calls_before": {
+      "primary": 53,
+      "extension": 2
+    },
+    "first_target_calls_after": {
+      "primary": 1,
+      "extension": 1
+    },
+    "sarsa_checkpoints_by_experiment": {
+      "E-0098": 14,
+      "E-0099": 7
+    },
+    "sarsa_tensor_count": 210,
+    "prefixes": {
+      "before": {
+        "grids": 34,
+        "geometry": 34,
+        "local": 34,
+        "target": 0
+      },
+      "after": {
+        "grids": 0,
+        "geometry": 0,
+        "local": 0,
+        "target": 0
+      },
+      "before_vs_after": {
+        "grids": 0,
+        "geometry": 0,
+        "local": 0,
+        "target": 0
+      }
+    },
+    "skill_forgery_rejected": true,
+    "common_transfer_drivers": 4,
+    "transfer_check_calls": 4,
+    "dev_records": 83500,
+    "stage_records": 83500,
+    "best": 39,
+    "ties": 15,
+    "cpu_replay": {
+      "reference": "runs/grpo-g4-side-choice-prior-2048-s95002-elite-transfer/4096",
+      "weights": "3cd2f707d9e2cc31b965d483bdf2a35c4bff8f82375db105cea161d4f9524e43",
+      "dev": {
+        "maps": 100,
+        "finishes": 39,
+        "commands": 4853,
+        "tape": "cf3cdbd205f141d93107dd8da9c495e42128f1be12c93a29c4577c748200e5de"
+      },
+      "stage": {
+        "maps": 100,
+        "finishes": 56,
+        "commands": 1982,
+        "tape": "711efdfa498353ea1dc564e4d2c0ccb27922e328d5632ce4229cf695d9801832",
+        "qualified": 49
+      }
+    },
+    "original_driver_requests_read_only": 93,
+    "unchanged_checkpoints": [
+      "whole",
+      "modules"
+    ],
+    "remaining_scripts": [
+      "learn_source_weights.py",
+      "service_positive_preparation.py",
+      "long_achieved_preparation_study.py",
+      "trace_clean_training.py",
+      "repeated_ride_training.py",
+      "consensus_student.py",
+      "first_visit_student.py",
+      "iterated_native.py",
+      "turn_sampling.py",
+      "online_positive_replay.py"
+    ]
+  },
+  "sources": {
+    "E-0103/night.py": "4a15394282be89c56ca8a370cc0111c06005c101b61770f97458e03fdc39b42d",
+    "E-0103/extension.py": "bb53f3a00564bef6e5740948d1dc84ae56794374849e50a6bffe260ed601188e",
+    "E-0103/verify_series.py": "7375a537ded0e8ea55679ee54e2e101c4b769e648e04f4236e016add21a73844",
+    "E-0103/first_visit_student_v2.py": "c411a0e8b8b2514d81d1b4911b2f2a2a7cc017932aa881b1a2e99517e5cd3f15",
+    "E-0103/first_visit_student.py": "e24c8edfa527f06233de34ce3821d5554fb6dc319a53b7bee2e3c80c77fbd036",
+    "E-0103/rollout_values.py": "cd51947e7569670f5f9d203769981fd03ab89fcb786fa764679e4ffc3cc23e45",
+    "E-0103/trace_clean_training.py": "a3716b5e694ebe362952e2caa22218b55bfd7732b4495623d63d0e2d9a0c9d33",
+    "E-0103/repeated_ride_training.py": "49da1da4c78376528acf062a387899da2120b787b5a1d26cf7d6dfcdbd2ebb88",
+    "E-0103/consensus_student.py": "d9a4993de34a355db0841009f2deca1e3c9f6f0db59ec44abbd01f46e6316974",
+    "E-0103/iterated_native.py": "60439477489ddf0991509d2177911a911544ba77413e246c88115ed61dac191b",
+    "E-0103/check_replay_repair.py": "145e4a1efe4ac30e70526810e80efbcce24e1bf8b1a2f8c6190448e0cb761a47",
+    "E-0103/protocol.py": "532e706bca7ffabe4a3577c0c87e1e45c7e0f7556d4cc2ede45b7dcba8fe8e90",
+    "E-0098/study.py": "369faa9dd41e1c1eb65fc900a1b31da1aa0f04ff8bf159901ca8d82e98efa969",
+    "E-0099/run.py": "beab6aa831a8d241cdbe162a3b8c52ee8b92e838b4a332ffd8c9ca14679a893d",
+    "E-0102/paired_curriculum.py": "9c5c13634930c0a0925cac875e080fc008f39581abb4ea74dfb20a1641c0e871",
+    "E-0103/first_visit_exit.py": "32047cb569c0c325823ffdddba713905408a74ec7fd280eac36453e5f4615954",
+    "E-0103/check_iterated_native.py": "2f2e0c6efd61f23f2dc94024001114482c0a3adff500e84986a0f8acbc5c5b84",
+    "E-0103/check_consensus_student.py": "124ad2959653e7abd93fc30f8f1bde93d23e0f2a3997e1c89317d2ef8423cb05",
+    "E-0103/check_repeated_rides.py": "9341e3a3cb38a64a6a0faa98c5ba400ae09ce565f13dc3d7f048f695050ab93b",
+    "E-0103/test_review_repairs.py": "59d2fb6866f026dd74ba98ea5064c4a3445910ae63c71ecdf53168aaecf3983a",
+    "E-0103/review_audit.py": "da8e74ec11c64011e01f88422b84b77a4892deec7e7f7fcd537a97bd2138ff49",
+    "E-0103/review_revision.py": "dc91373960944b9837259126c2436d1d6ac5103cd3188206c8e69cb10b2ca52e",
+    "E-0103/transfer_nominees.py": "e59aa4462a3b0005f75007ad0c928f39e92a8db836e30b5f31a2c007347a5e68"
+  },
+  "evidence": {
+    "E-0098/replay-revision.json": "0d9ee5b7fa4c90d8994d57f390ee1adbe79e01cccd3e703b50e98d91ced09fad",
+    "E-0099/replay-revision.json": "1bd69e2d8ba0247e022f4a579c53cca5e85fc5eaabb7eebbd8707408eb8e31ee",
+    "E-0102/source-revision-v2.json": "3bd03f7df630d033f4a59e8c3b29b0f5791d5dfc7bf663b3abfbbcf99cafeb98",
+    "E-0103/consensus-student/check-v2.json": "7823cf9737cab29708544273ed1fe104182fb9985ebdfc36447ab92ba4601d64",
+    "E-0103/consensus-student/training-registration-v2.json": "36f82f492aae0e7eeb633504e6f907fee0e820679e226f2281664f0341cd5d8c",
+    "E-0103/first-visit-exit/registration-v2.json": "80c5ab8adc369a04745472e1742126c9aef257df53d047593dae97c8b2e8d5ce",
+    "E-0103/first-visit-student/check-v3.json": "60977fab5c059a4fd53dddf0c31c3662bed40536e0c915a288b2b7955662bbd5",
+    "E-0103/first-visit-student/checkpoint-addendum-v2.json": "e77dd890a586e9ca671b4628b028e5d02c8ebcaca7447270d89cefd697e6dc93",
+    "E-0103/first-visit-student/checkpoint-check-v2.json": "575532279be6e1cade6a1f6b2f2dcb1dc2b47cabb9ec693afe86445ea3c8aec7",
+    "E-0103/first-visit-student/registration-v3.json": "a9a3f836ed9d99a64b6084a58b8e87da140daae3e28ba60ddb59fed685d6aae1",
+    "E-0103/iterated-native/check-v2.json": "9c3f33c8279a934d839106a7222572e4fa43ecdf3eb1f3a9650b6244a25d3981",
+    "E-0103/iterated-native/training-registration-v2.json": "1e7518e3bcc686734efec6c5317f1127007523eb6232a2998bef9eb1b0c916f7",
+    "E-0103/repeated-rides/check-v2.json": "c871400c662c80740e627c85def1b19fc45674d27b62d6be18ac396e105592c3",
+    "E-0103/repeated-rides/training-registration-v2.json": "0ebff8ca5a1f21df4ba3984a70e370dc8083436c1911bc81b1d99b3bea34cf8b",
+    "E-0103/review-20261212/before/sha256.json": "655092621dd627fd0e9b3b754f02bd007021833fd6b1cbf716841d079559c490",
+    "E-0103/review-20261212/evaluation-audit.json": "c3567a614f76c56cda74bd5880d40bf96b11ee07c6e759b12131d12b3864bb58",
+    "E-0103/review-20261212/prefix-comparison.json": "933e7d441cf01a22a9745832c0d0880df05dc71971952e79cab5fb6ef376dbbb",
+    "E-0103/review-20261212/sarsa-checkpoints.json": "75f739b6a0fa6e1bc07d9952cef0c0ab538e6049f483303d1ae15aac7cb41be4",
+    "E-0103/review-20261212/transfer-check.json": "8d2c0fc443bd2326be742287b3ec233e6896e6150cb9d829ae2a4f0bacb4140a",
+    "E-0103/rollout-values/data-registration-v2.json": "1862b75b655062293c55e6fa7d37abd66759d4b40200a7c5cef602159de2a9f3",
+    "E-0103/trace-loops/training-registration-v2.json": "27e697bd942512822aa4b0cf14983b4813302831aa79b0c1402ff10abe17e01f"
+  }
+}

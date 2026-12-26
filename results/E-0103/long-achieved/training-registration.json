@@ -1,0 +1,25 @@
+{
+  "driver": "cd12281d77ee14e15c9d567214dc74fdc399520ced3d7875ace323bb1a0cd260",
+  "inventory": "b9d9386f055e477f91d37c4f429ba2c3b0212770d70bbd5b8b0257ff1f9b1ef0",
+  "pairs": "bd15430ac273694e83564c170c93f5fb1b5d8698b11ef255bd21bfc50fc81e3d",
+  "train": "6bf525cba103dae2b6c59f1857b833647a7ca4aac8002e2a90318ef2980fe291",
+  "probe": "eac7db8be022831b22ff2f7cba9149ea62ea07212d8a0da89e6c398c7c16581a",
+  "held_parents": 16,
+  "native": "de3662ad388af196c493e6ebf2e8d51c5e0527d5ee32081e6e5ae178ef6b73e5",
+  "source": "ef553989adad6bc49eab7bdd51a97afaa8a98441559c5373a734d5df33ffac3a",
+  "seed": 95002,
+  "device": "cuda",
+  "G": 4,
+  "starts": 16,
+  "T": 0.25,
+  "epochs": 2,
+  "lr": 2.5e-05,
+  "budgets": [
+    16384,
+    65536,
+    131072,
+    262144
+  ],
+  "design": "Same 442 original matched training parents and shuffled family decks. In each cycle six reached goals, two native goals, one earlier skill, one repeat of an observed failure (or native). Three warm branches from independently verified online34 with fresh Adam. Controls always draw near (17..32) or far (33..96); adaptive begins near. After each block use separate frozen holdout pairs: if near rate >=60%, next block uses 3 of 6 far or 5 when far rate >=55%; if near rate <40%, return to all near; otherwise retain current mix. All physical stock and reward rules retained, single frozen greedy native dev.",
+  "extension": "Train three warm arms to all four budgets, unless native dev reaches 50. Train the strongest course by latest dev/stage/lower bumps from scratch through 131072. If any warm result beats its 34 parent, compare the best warm course to near (far for a near winner) on an independent seed through its best budget."
+}

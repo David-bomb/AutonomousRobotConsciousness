@@ -1,0 +1,61 @@
+{
+  "code": "5512ce7c47e01948120cf54f5a627a7c2126099b5f654ee0be30450e00dae2e6",
+  "preparation": "c661da48cd1c2ff8e06b7cb0f485c8732e8cb4ad1c6dff98c748401ae2942401",
+  "registry": "5813a6fde5c37b4d1de82263d45ca5659b671171942b0ac2f16844e4fa2a2df7",
+  "choices": {
+    "one-extra": {
+      "held": {
+        "arm": "one-extra",
+        "step": 16384,
+        "dev": 21,
+        "stage": 49,
+        "weights": "6cfb087f32e4f34f43700d35e7b6a8d71f1fe7995efacfbe530c643a9f25caa9",
+        "native": 13,
+        "d32": 18,
+        "d16": 26
+      },
+      "dev": {
+        "arm": "one-extra",
+        "step": 24576,
+        "dev": 29,
+        "stage": 49,
+        "weights": "37a7b06f4777af2d5b5701f75ab40c928dbc7e2f75cd765066d74a747a439c07",
+        "native": 11,
+        "d32": 17,
+        "d16": 27
+      }
+    },
+    "all-extra": {
+      "held": {
+        "arm": "all-extra",
+        "step": 16384,
+        "dev": 23,
+        "stage": 49,
+        "weights": "5d137a6f7af1dab795a98bdd8430ea78d689854021fb7691016da2dca4fd5af2",
+        "native": 14,
+        "d32": 18,
+        "d16": 26
+      },
+      "dev": {
+        "arm": "all-extra",
+        "step": 32768,
+        "dev": 30,
+        "stage": 49,
+        "weights": "a041ad1c03de41a1d1e89848b25a359cde74b5f1d76c342c0199373f18fa0ef6",
+        "native": 14,
+        "d32": 17,
+        "d16": 27
+      }
+    }
+  },
+  "transfer": "e73c433f1ae68e3efc3c243cbf8b4912abd7857fe59b39acd59a14b183b0e886",
+  "seed": 95002,
+  "device": "cuda",
+  "online": [
+    4096,
+    16384,
+    65536,
+    131072
+  ],
+  "design": "For both achieved-goal diversity treatments keep the published native40/d32/d16 nomination and its complete GRPO transfer. As a separate development-selected comparison freeze the preparatory checkpoint with most true dev finishes, breaking ties by stage then lower budget. Rank only the already completed four preparation points per arm. Give each distinct alternative the same transfers with uniform retry, G4 x 16 starts, T=.25 and fresh Adam .000025. Report the two selection criteria and the actual paired online differences at all budgets. Development is explicitly reused for candidate selection; personal test and final validation are closed. If the dev-nominated branch exceeds 34 and the matched held-nominated point, repeat the strongest such pair on seed+1 through that budget."
+}

@@ -3,17 +3,22 @@ from math import inf
 
 from .frontier_automaton import _arrive, _paths
 from .frontier_reserve import _lengths, _optimistic
-from .renewable_routes import renewable_routes
+from .planning_resources import planning_period
+from .renewable_routes import renewable_routes, two_step_routes
 from .resource_automaton import service_order
 from .street_trunk import StreetTrunk
 
 
 def can_rejoin(view, stops, roads):
-    for site, (kind, need) in renewable_routes(view.memory, stops).items():
+    period = planning_period(view)
+    routes = two_step_routes if period == 2 else renewable_routes
+    for site, (kind, need) in routes(view.memory, stops).items():
         if site not in roads:
             continue
         length = roads[site][0]
-        after = _arrive(kind, length, view.fuel, view.health) if length else (view.fuel,view.health)
+        after = _arrive(kind, length, view.fuel, view.health, period) if length else (view.fuel,view.health)
+        if period == 2:
+            need = need[(view.health - length) % 2]
         if after and after[1 if kind == "F" else 0] >= need:
             return True
     return False

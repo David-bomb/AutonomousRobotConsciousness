@@ -1,0 +1,24 @@
+{
+  "driver": "fc672e087ad7c95fcd252d7027b63da48b9775e6f4535a3309796f85614d5c17",
+  "baseline": "a5094961c096b8c83a85e52957faa0bde34fc3c5aba794f6ed8a817d141e2963",
+  "pairs": "0c5785d4fb4c412bbca0467cc3dbbb817633d36e40386cfeeed0b8f6b78b4935",
+  "train": "5ca22a2ba928ea3e086af9fa7c878865c737dd5df40c4269a54ea2c1abd74657",
+  "held": "278f373d35f95308866ed10378ddd382707de43e7c7e5e6f305b4aa06d3048e6",
+  "native": "de3662ad388af196c493e6ebf2e8d51c5e0527d5ee32081e6e5ae178ef6b73e5",
+  "donor": "ef553989adad6bc49eab7bdd51a97afaa8a98441559c5373a734d5df33ffac3a",
+  "seed": 95002,
+  "device": "cuda",
+  "group": 4,
+  "starts": 16,
+  "lr": 2.5e-05,
+  "epochs": 2,
+  "temperature": 0.25,
+  "budgets": [
+    16384,
+    65536,
+    131072,
+    262144
+  ],
+  "design": "One frozen warm donor and fresh Adam. Every ten groups draw six matched tasks, two native, one earlier skill, one repeat of an observed failure or native. For every 16 family-balanced paired parent draws, alternate flat/outward from the same parent or present all flat before all corresponding outward. A third control presents the flat version twice. In all three arms the 32 targeted starts cover the same multiset of parent geometries. Physical budgets can cut a block early. Report realized exposure, finish return, and separate flat/outward greedy results on the 29 held geometries. Only one ordinary greedy Navigator on native fixed dev100 counts.",
+  "promotion": "Complete all three warm budgets through 131072. Continue the highest native dev arm at 131072 and the flat control (interleaved if flat wins) to 262144. Run the best mixed schedule at 131072 from scratch at 16384, 65536, 131072. If the best warm result exceeds 34, repeat its arm and the flat control (interleaved for flat winner) at seed+1 through its peak budget. Stop on independently verified native dev >=50."
+}

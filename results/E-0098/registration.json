@@ -1,0 +1,50 @@
+{
+  "code": "a6f6ea1192e9d25181fb4f2c76cc486c82f3a39265fb05b1f08e73f705a7d337",
+  "reference": "cec2207429bb3506e8673d6c5851ed3a924f3839e3f953fcf45a5e8210939119",
+  "fields": "2335a035c83d178b116a448cebecb7e9be6a8142643dbf6d2642e60d1ddf4a39",
+  "new_arms": [
+    [
+      "finish-only",
+      95002
+    ],
+    [
+      "excess-v1",
+      95003
+    ],
+    [
+      "log-v1",
+      95003
+    ]
+  ],
+  "blocks": [
+    [
+      1,
+      16
+    ],
+    [
+      2,
+      16
+    ],
+    [
+      2,
+      32
+    ],
+    [
+      2,
+      80
+    ]
+  ],
+  "config": {
+    "method": "sarsa",
+    "lr": 0.0003,
+    "batch": 48,
+    "epsilon": [
+      0.5,
+      0.1
+    ]
+  },
+  "budget": 65536,
+  "torch": "2.8.0+cu129",
+  "cuda": "12.9",
+  "gpu": "NVIDIA GeForce RTX 3050 Ti Laptop GPU"
+}

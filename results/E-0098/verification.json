@@ -1,0 +1,125 @@
+{
+  "coverage": {
+    "starts": {
+      "p1-n16": {
+        "corner": 1,
+        "top_right_goal_west_distance_1_3": 0,
+        "edge": 7,
+        "inside": 8
+      },
+      "p2-n16": {
+        "inside": 13,
+        "top_right_goal_west_distance_1_3": 0,
+        "edge": 3
+      },
+      "p2-n32": {
+        "inside": 24,
+        "top_right_goal_west_distance_1_3": 0,
+        "edge": 8
+      },
+      "p2-n80": {
+        "inside": 68,
+        "top_right_goal_west_distance_1_3": 0,
+        "edge": 12
+      }
+    },
+    "log_training_exposure": {
+      "p1-n16": {
+        "total_commands": 65598,
+        "total_episodes": 13478,
+        "decisions": 51,
+        "distance_3": 0,
+        "command_NW": 7,
+        "command_W": 5,
+        "episodes": 4
+      },
+      "p2-n16": {
+        "total_commands": 66630,
+        "total_episodes": 4189
+      },
+      "p2-n32": {
+        "total_commands": 65580,
+        "total_episodes": 7981,
+        "decisions": 1,
+        "distance_3": 0,
+        "command_NW": 0,
+        "command_W": 0,
+        "episodes": 1
+      },
+      "p2-n80": {
+        "total_commands": 65593,
+        "total_episodes": 13440
+      }
+    }
+  },
+  "training": {
+    "finish-only-95002": {
+      "episodes": 29312,
+      "commands": 267073,
+      "successes": 27996
+    },
+    "excess-v1-95003": {
+      "episodes": 24941,
+      "commands": 264889,
+      "successes": 23595
+    },
+    "log-v1-95003": {
+      "episodes": 33038,
+      "commands": 264854,
+      "successes": 31781
+    }
+  },
+  "validated_frozen_rides": 1600,
+  "extra_training": {
+    "original": {
+      "episodes": 21811,
+      "commands": 65679,
+      "successes": 21795
+    },
+    "balanced": {
+      "episodes": 15694,
+      "commands": 65580,
+      "successes": 15604
+    }
+  },
+  "extra_validated_rides": 320,
+  "coordinate_reference": {
+    "exact": 160,
+    "max_shortest": 8
+  },
+  "exploration_episodes": 128,
+  "cross_scored_p2": {
+    "excess-v1-95002": {
+      "excess-v1": 0.9949680807278012,
+      "log-v1": 0.9710744911416134,
+      "finish-only": 1.0
+    },
+    "log-v1-95002": {
+      "excess-v1": 0.934990062039648,
+      "log-v1": 0.9230073209812661,
+      "finish-only": 0.9375
+    },
+    "finish-only-95002": {
+      "excess-v1": 0.9343448808564967,
+      "log-v1": 0.9194113573419581,
+      "finish-only": 0.9375
+    },
+    "excess-v1-95003": {
+      "excess-v1": 0.8081093096143185,
+      "log-v1": 0.7880648662301747,
+      "finish-only": 0.8125
+    },
+    "log-v1-95003": {
+      "excess-v1": 0.998087806485178,
+      "log-v1": 0.9894142181114953,
+      "finish-only": 1.0
+    }
+  },
+  "hashes": {
+    "registration.json": "eea4ab05eed4ed5eb730a204b9c967efa74e62729294d0c579de418531392b43",
+    "evaluation.json": "ae414ddfce5e2c416074a5344911bb0f76ad48752793565f7e5926711d21daf6",
+    "focus.json": "1385d66711993ecc4242127d861d7dc2120cf58499148d2cd6d52b863834ec5e",
+    "exploration-result.json": "6800eb92c0d857c861475fff53d27a54d6ed860fa52713d7357fe8eabe65abb7",
+    "coverage-training/result.json": "ac254e9ea7c192d9548a3d3be6362b189430fac49d357f1daa0296448b641ad4"
+  }
+}

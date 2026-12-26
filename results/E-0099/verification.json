@@ -1,0 +1,2198 @@
+{
+  "training": {
+    "uniform-80": {
+      "episodes": 15184,
+      "commands": 65801,
+      "updates": 1397,
+      "p2_draws": 10629,
+      "distinct_p2": 80,
+      "gpu_peak": 190611968
+    },
+    "retry-80": {
+      "episodes": 15048,
+      "commands": 66031,
+      "updates": 1405,
+      "p2_draws": 10534,
+      "distinct_p2": 80,
+      "gpu_peak": 190611968
+    },
+    "uniform-100": {
+      "episodes": 12399,
+      "commands": 65575,
+      "updates": 1388,
+      "p2_draws": 8679,
+      "distinct_p2": 100,
+      "gpu_peak": 190611968
+    },
+    "uniform-200": {
+      "episodes": 15157,
+      "commands": 66411,
+      "updates": 1407,
+      "p2_draws": 10610,
+      "distinct_p2": 200,
+      "gpu_peak": 190611968
+    },
+    "uniform-500": {
+      "episodes": 13303,
+      "commands": 65583,
+      "updates": 1391,
+      "p2_draws": 9312,
+      "distinct_p2": 500,
+      "gpu_peak": 190611968
+    },
+    "order-uniform-80": {
+      "episodes": 13363,
+      "commands": 65645,
+      "updates": 1389,
+      "p2_draws": 9354,
+      "distinct_p2": 80
+    },
+    "order-uniform-200": {
+      "episodes": 15099,
+      "commands": 66664,
+      "updates": 1417,
+      "p2_draws": 10569,
+      "distinct_p2": 200
+    }
+  },
+  "assignments": {
+    "total": 1411,
+    "unique": 80,
+    "from_failure": 54,
+    "from_long": 1357,
+    "from_baseline": 32,
+    "by_map": {
+      "c96-train-p2-044": 12,
+      "c96-train-p2-031": 23,
+      "c96-train-p2-061": 17,
+      "c96-train-p2-005": 23,
+      "c96-train-p2-052": 4,
+      "c96-train-p2-011": 19,
+      "c96-train-p2-042": 26,
+      "c96-train-p2-029": 17,
+      "c96-train-p2-034": 39,
+      "c96-train-p2-012": 10,
+      "c96-train-p2-056": 14,
+      "c96-train-p2-039": 22,
+      "c96-train-p2-079": 32,
+      "c96-train-p2-069": 25,
+      "c96-train-p2-055": 19,
+      "c96-train-p2-023": 31,
+      "c96-train-p2-024": 9,
+      "c96-train-p2-071": 36,
+      "c96-train-p2-013": 25,
+      "c96-train-p2-076": 24,
+      "c96-train-p2-037": 16,
+      "c96-train-p2-066": 23,
+      "c96-train-p2-019": 13,
+      "c96-train-p2-021": 27,
+      "c96-train-p2-053": 29,
+      "c96-train-p2-059": 24,
+      "c96-train-p2-028": 13,
+      "c96-train-p2-060": 16,
+      "c96-train-p2-075": 17,
+      "c96-train-p2-045": 26,
+      "c96-train-p2-051": 12,
+      "c96-train-p2-002": 19,
+      "c96-train-p2-017": 13,
+      "c96-train-p2-040": 12,
+      "c96-train-p2-072": 13,
+      "c96-train-p2-022": 24,
+      "c96-train-p2-064": 18,
+      "c96-train-p2-063": 18,
+      "c96-train-p2-020": 13,
+      "c96-train-p2-077": 22,
+      "c96-train-p2-058": 15,
+      "c96-train-p2-043": 14,
+      "c96-train-p2-068": 10,
+      "c96-train-p2-007": 23,
+      "c96-train-p2-038": 20,
+      "c96-train-p2-080": 11,
+      "c96-train-p2-048": 17,
+      "c96-train-p2-047": 15,
+      "c96-train-p2-035": 22,
+      "c96-train-p2-016": 13,
+      "c96-train-p2-006": 28,
+      "c96-train-p2-073": 10,
+      "c96-train-p2-070": 21,
+      "c96-train-p2-054": 14,
+      "c96-train-p2-078": 11,
+      "c96-train-p2-030": 17,
+      "c96-train-p2-067": 17,
+      "c96-train-p2-062": 19,
+      "c96-train-p2-033": 14,
+      "c96-train-p2-036": 30,
+      "c96-train-p2-050": 14,
+      "c96-train-p2-014": 18,
+      "c96-train-p2-027": 8,
+      "c96-train-p2-026": 16,
+      "c96-train-p2-008": 13,
+      "c96-train-p2-015": 14,
+      "c96-train-p2-032": 22,
+      "c96-train-p2-074": 20,
+      "c96-train-p2-003": 9,
+      "c96-train-p2-049": 12,
+      "c96-train-p2-010": 11,
+      "c96-train-p2-065": 16,
+      "c96-train-p2-004": 16,
+      "c96-train-p2-001": 11,
+      "c96-train-p2-009": 8,
+      "c96-train-p2-018": 11,
+      "c96-train-p2-041": 18,
+      "c96-train-p2-025": 13,
+      "c96-train-p2-057": 9,
+      "c96-train-p2-046": 16
+    }
+  },
+  "comparisons": {
+    "baseline": {
+      "paired": {
+        "baseline": {
+          "p1": {
+            "gains": [],
+            "losses": []
+          },
+          "p2": {
+            "gains": [],
+            "losses": []
+          },
+          "p3": {
+            "gains": [],
+            "losses": []
+          },
+          "transfer": {
+            "gains": [],
+            "losses": []
+          },
+          "novel": {
+            "gains": [],
+            "losses": []
+          },
+          "fresh100": {
+            "gains": [],
+            "losses": []
+          },
+          "train80": {
+            "gains": [],
+            "losses": []
+          }
+        },
+        "uniform-80": {
+          "p1": {
+            "gains": [],
+            "losses": []
+          },
+          "p2": {
+            "gains": [],
+            "losses": []
+          },
+          "p3": {
+            "gains": [],
+            "losses": [
+              "c96-stage-p3-004",
+              "c96-stage-p3-012"
+            ]
+          },
+          "transfer": {
+            "gains": [],
+            "losses": [
+              "c95-stage-s1-015"
+            ]
+          },
+          "novel": {
+            "gains": [],
+            "losses": [
+              "c98-diag-corner-0-2",
+              "c98-diag-corner-1-2",
+              "c98-diag-corner-3-2",
+              "c98-diag-corner-5-2",
+              "c98-diag-corner-6-2",
+              "c98-diag-edge-0-1",
+              "c98-diag-edge-0-2",
+              "c98-diag-edge-1-1",
+              "c98-diag-edge-1-2",
+              "c98-diag-inside-4-1"
+            ]
+          },
+          "fresh100": {
+            "gains": [],
+            "losses": [
+              "c96-fresh-val-p2-011",
+              "c96-fresh-val-p2-032",
+              "c96-fresh-val-p2-043",
+              "c96-fresh-val-p2-055",
+              "c96-fresh-val-p2-079",
+              "c96-fresh-val-p2-092"
+            ]
+          },
+          "train80": {
+            "gains": [],
+            "losses": [
+              "c96-train-p2-011",
+              "c96-train-p2-034",
+              "c96-train-p2-051",
+              "c96-train-p2-059"
+            ]
+          }
+        },
+        "order-uniform-80": {
+          "p1": {
+            "gains": [
+              "c96-stage-p1-012",
+              "c96-stage-p1-014"
+            ],
+            "losses": []
+          },
+          "p2": {
+            "gains": [],
+            "losses": []
+          },
+          "p3": {
+            "gains": [],
+            "losses": [
+              "c96-stage-p3-004",
+              "c96-stage-p3-012"
+            ]
+          },
+          "transfer": {
+            "gains": [
+              "c95-stage-s1-003"
+            ],
+            "losses": [
+              "c95-stage-s1-015"
+            ]
+          },
+          "novel": {
+            "gains": [
+              "c98-diag-corner-4-0",
+              "c98-diag-edge-5-2",
+              "c98-diag-edge-6-2"
+            ],
+            "losses": [
+              "c98-diag-corner-3-2",
+              "c98-diag-corner-6-2",
+              "c98-diag-edge-0-1",
+              "c98-diag-edge-1-1",
+              "c98-diag-inside-4-1"
+            ]
+          },
+          "fresh100": {
+            "gains": [
+              "c96-fresh-val-p2-020",
+              "c96-fresh-val-p2-028",
+              "c96-fresh-val-p2-035",
+              "c96-fresh-val-p2-064",
+              "c96-fresh-val-p2-075",
+              "c96-fresh-val-p2-087"
+            ],
+            "losses": [
+              "c96-fresh-val-p2-011",
+              "c96-fresh-val-p2-032",
+              "c96-fresh-val-p2-079"
+            ]
+          },
+          "train80": {
+            "gains": [
+              "c96-train-p2-003"
+            ],
+            "losses": [
+              "c96-train-p2-011",
+              "c96-train-p2-034",
+              "c96-train-p2-051"
+            ]
+          }
+        }
+      },
+      "hard32": {
+        "n": 32,
+        "finishes": 28,
+        "exact": 0,
+        "qualified": 0
+      },
+      "initial_failures": {
+        "n": 4,
+        "finishes": 0,
+        "exact": 0,
+        "qualified": 0
+      }
+    },
+    "uniform-80": {
+      "paired": {
+        "baseline": {
+          "p1": {
+            "gains": [],
+            "losses": []
+          },
+          "p2": {
+            "gains": [],
+            "losses": []
+          },
+          "p3": {
+            "gains": [
+              "c96-stage-p3-004",
+              "c96-stage-p3-012"
+            ],
+            "losses": []
+          },
+          "transfer": {
+            "gains": [
+              "c95-stage-s1-015"
+            ],
+            "losses": []
+          },
+          "novel": {
+            "gains": [
+              "c98-diag-corner-0-2",
+              "c98-diag-corner-1-2",
+              "c98-diag-corner-3-2",
+              "c98-diag-corner-5-2",
+              "c98-diag-corner-6-2",
+              "c98-diag-edge-0-1",
+              "c98-diag-edge-0-2",
+              "c98-diag-edge-1-1",
+              "c98-diag-edge-1-2",
+              "c98-diag-inside-4-1"
+            ],
+            "losses": []
+          },
+          "fresh100": {
+            "gains": [
+              "c96-fresh-val-p2-011",
+              "c96-fresh-val-p2-032",
+              "c96-fresh-val-p2-043",
+              "c96-fresh-val-p2-055",
+              "c96-fresh-val-p2-079",
+              "c96-fresh-val-p2-092"
+            ],
+            "losses": []
+          },
+          "train80": {
+            "gains": [
+              "c96-train-p2-011",
+              "c96-train-p2-034",
+              "c96-train-p2-051",
+              "c96-train-p2-059"
+            ],
+            "losses": []
+          }
+        },
+        "uniform-80": {
+          "p1": {
+            "gains": [],
+            "losses": []
+          },
+          "p2": {
+            "gains": [],
+            "losses": []
+          },
+          "p3": {
+            "gains": [],
+            "losses": []
+          },
+          "transfer": {
+            "gains": [],
+            "losses": []
+          },
+          "novel": {
+            "gains": [],
+            "losses": []
+          },
+          "fresh100": {
+            "gains": [],
+            "losses": []
+          },
+          "train80": {
+            "gains": [],
+            "losses": []
+          }
+        },
+        "order-uniform-80": {
+          "p1": {
+            "gains": [
+              "c96-stage-p1-012",
+              "c96-stage-p1-014"
+            ],
+            "losses": []
+          },
+          "p2": {
+            "gains": [],
+            "losses": []
+          },
+          "p3": {
+            "gains": [],
+            "losses": []
+          },
+          "transfer": {
+            "gains": [
+              "c95-stage-s1-003"
+            ],
+            "losses": []
+          },
+          "novel": {
+            "gains": [
+              "c98-diag-corner-0-2",
+              "c98-diag-corner-1-2",
+              "c98-diag-corner-4-0",
+              "c98-diag-corner-5-2",
+              "c98-diag-edge-0-2",
+              "c98-diag-edge-1-2",
+              "c98-diag-edge-5-2",
+              "c98-diag-edge-6-2"
+            ],
+            "losses": []
+          },
+          "fresh100": {
+            "gains": [
+              "c96-fresh-val-p2-020",
+              "c96-fresh-val-p2-028",
+              "c96-fresh-val-p2-035",
+              "c96-fresh-val-p2-043",
+              "c96-fresh-val-p2-055",
+              "c96-fresh-val-p2-064",
+              "c96-fresh-val-p2-075",
+              "c96-fresh-val-p2-087",
+              "c96-fresh-val-p2-092"
+            ],
+            "losses": []
+          },
+          "train80": {
+            "gains": [
+              "c96-train-p2-003",
+              "c96-train-p2-059"
+            ],
+            "losses": []
+          }
+        }
+      },
+      "hard32": {
+        "n": 32,
+        "finishes": 32,
+        "exact": 21,
+        "qualified": 26
+      },
+      "initial_failures": {
+        "n": 4,
+        "finishes": 4,
+        "exact": 2,
+        "qualified": 2
+      }
+    },
+    "retry-80": {
+      "paired": {
+        "baseline": {
+          "p1": {
+            "gains": [],
+            "losses": [
+              "c96-stage-p1-001"
+            ]
+          },
+          "p2": {
+            "gains": [],
+            "losses": []
+          },
+          "p3": {
+            "gains": [
+              "c96-stage-p3-004",
+              "c96-stage-p3-012"
+            ],
+            "losses": [
+              "c96-stage-p3-002",
+              "c96-stage-p3-005",
+              "c96-stage-p3-006"
+            ]
+          },
+          "transfer": {
+            "gains": [
+              "c95-stage-s1-015"
+            ],
+            "losses": [
+              "c95-stage-s1-005"
+            ]
+          },
+          "novel": {
+            "gains": [
+              "c98-diag-corner-0-2",
+              "c98-diag-corner-1-2",
+              "c98-diag-corner-3-2",
+              "c98-diag-corner-5-2",
+              "c98-diag-corner-6-2",
+              "c98-diag-edge-0-1",
+              "c98-diag-edge-0-2",
+              "c98-diag-edge-1-1",
+              "c98-diag-edge-1-2",
+              "c98-diag-inside-4-1"
+            ],
+            "losses": [
+              "c98-diag-inside-3-3"
+            ]
+          },
+          "fresh100": {
+            "gains": [
+              "c96-fresh-val-p2-011",
+              "c96-fresh-val-p2-032",
+              "c96-fresh-val-p2-043",
+              "c96-fresh-val-p2-055",
+              "c96-fresh-val-p2-079",
+              "c96-fresh-val-p2-092"
+            ],
+            "losses": []
+          },
+          "train80": {
+            "gains": [
+              "c96-train-p2-011",
+              "c96-train-p2-034",
+              "c96-train-p2-051",
+              "c96-train-p2-059"
+            ],
+            "losses": [
+              "c96-train-p2-002"
+            ]
+          }
+        },
+        "uniform-80": {
+          "p1": {
+            "gains": [],
+            "losses": [
+              "c96-stage-p1-001"
+            ]
+          },
+          "p2": {
+            "gains": [],
+            "losses": []
+          },
+          "p3": {
+            "gains": [],
+            "losses": [
+              "c96-stage-p3-002",
+              "c96-stage-p3-005",
+              "c96-stage-p3-006"
+            ]
+          },
+          "transfer": {
+            "gains": [],
+            "losses": [
+              "c95-stage-s1-005"
+            ]
+          },
+          "novel": {
+            "gains": [],
+            "losses": [
+              "c98-diag-inside-3-3"
+            ]
+          },
+          "fresh100": {
+            "gains": [],
+            "losses": []
+          },
+          "train80": {
+            "gains": [],
+            "losses": [
+              "c96-train-p2-002"
+            ]
+          }
+        },
+        "order-uniform-80": {
+          "p1": {
+            "gains": [
+              "c96-stage-p1-012",
+              "c96-stage-p1-014"
+            ],
+            "losses": [
+              "c96-stage-p1-001"
+            ]
+          },
+          "p2": {
+            "gains": [],
+            "losses": []
+          },
+          "p3": {
+            "gains": [],
+            "losses": [
+              "c96-stage-p3-002",
+              "c96-stage-p3-005",
+              "c96-stage-p3-006"
+            ]
+          },
+          "transfer": {
+            "gains": [
+              "c95-stage-s1-003"
+            ],
+            "losses": [
+              "c95-stage-s1-005"
+            ]
+          },
+          "novel": {
+            "gains": [
+              "c98-diag-corner-0-2",
+              "c98-diag-corner-1-2",
+              "c98-diag-corner-4-0",
+              "c98-diag-corner-5-2",
+              "c98-diag-edge-0-2",
+              "c98-diag-edge-1-2",
+              "c98-diag-edge-5-2",
+              "c98-diag-edge-6-2"
+            ],
+            "losses": [
+              "c98-diag-inside-3-3"
+            ]
+          },
+          "fresh100": {
+            "gains": [
+              "c96-fresh-val-p2-020",
+              "c96-fresh-val-p2-028",
+              "c96-fresh-val-p2-035",
+              "c96-fresh-val-p2-043",
+              "c96-fresh-val-p2-055",
+              "c96-fresh-val-p2-064",
+              "c96-fresh-val-p2-075",
+              "c96-fresh-val-p2-087",
+              "c96-fresh-val-p2-092"
+            ],
+            "losses": []
+          },
+          "train80": {
+            "gains": [
+              "c96-train-p2-003",
+              "c96-train-p2-059"
+            ],
+            "losses": [
+              "c96-train-p2-002"
+            ]
+          }
+        }
+      },
+      "hard32": {
+        "n": 32,
+        "finishes": 31,
+        "exact": 24,
+        "qualified": 29
+      },
+      "initial_failures": {
+        "n": 4,
+        "finishes": 4,
+        "exact": 3,
+        "qualified": 4
+      }
+    },
+    "uniform-100": {
+      "paired": {
+        "baseline": {
+          "p1": {
+            "gains": [],
+            "losses": [
+              "c96-stage-p1-001",
+              "c96-stage-p1-010",
+              "c96-stage-p1-012"
+            ]
+          },
+          "p2": {
+            "gains": [],
+            "losses": []
+          },
+          "p3": {
+            "gains": [],
+            "losses": []
+          },
+          "transfer": {
+            "gains": [
+              "c95-stage-s1-015"
+            ],
+            "losses": []
+          },
+          "novel": {
+            "gains": [
+              "c98-diag-corner-0-2",
+              "c98-diag-corner-1-2",
+              "c98-diag-corner-3-2",
+              "c98-diag-corner-5-2",
+              "c98-diag-corner-6-2",
+              "c98-diag-edge-0-1",
+              "c98-diag-edge-0-2",
+              "c98-diag-edge-1-1",
+              "c98-diag-edge-1-2",
+              "c98-diag-inside-4-1"
+            ],
+            "losses": [
+              "c98-diag-edge-7-2",
+              "c98-diag-inside-4-2"
+            ]
+          },
+          "fresh100": {
+            "gains": [
+              "c96-fresh-val-p2-011",
+              "c96-fresh-val-p2-032",
+              "c96-fresh-val-p2-043",
+              "c96-fresh-val-p2-055",
+              "c96-fresh-val-p2-079",
+              "c96-fresh-val-p2-092"
+            ],
+            "losses": [
+              "c96-fresh-val-p2-049",
+              "c96-fresh-val-p2-097"
+            ]
+          },
+          "train80": {
+            "gains": [
+              "c96-train-p2-011",
+              "c96-train-p2-034",
+              "c96-train-p2-051",
+              "c96-train-p2-059"
+            ],
+            "losses": []
+          }
+        },
+        "uniform-80": {
+          "p1": {
+            "gains": [],
+            "losses": [
+              "c96-stage-p1-001",
+              "c96-stage-p1-010",
+              "c96-stage-p1-012"
+            ]
+          },
+          "p2": {
+            "gains": [],
+            "losses": []
+          },
+          "p3": {
+            "gains": [],
+            "losses": [
+              "c96-stage-p3-004",
+              "c96-stage-p3-012"
+            ]
+          },
+          "transfer": {
+            "gains": [],
+            "losses": []
+          },
+          "novel": {
+            "gains": [],
+            "losses": [
+              "c98-diag-edge-7-2",
+              "c98-diag-inside-4-2"
+            ]
+          },
+          "fresh100": {
+            "gains": [],
+            "losses": [
+              "c96-fresh-val-p2-049",
+              "c96-fresh-val-p2-097"
+            ]
+          },
+          "train80": {
+            "gains": [],
+            "losses": []
+          }
+        },
+        "order-uniform-80": {
+          "p1": {
+            "gains": [
+              "c96-stage-p1-014"
+            ],
+            "losses": [
+              "c96-stage-p1-001",
+              "c96-stage-p1-010"
+            ]
+          },
+          "p2": {
+            "gains": [],
+            "losses": []
+          },
+          "p3": {
+            "gains": [],
+            "losses": [
+              "c96-stage-p3-004",
+              "c96-stage-p3-012"
+            ]
+          },
+          "transfer": {
+            "gains": [
+              "c95-stage-s1-003"
+            ],
+            "losses": []
+          },
+          "novel": {
+            "gains": [
+              "c98-diag-corner-0-2",
+              "c98-diag-corner-1-2",
+              "c98-diag-corner-4-0",
+              "c98-diag-corner-5-2",
+              "c98-diag-edge-0-2",
+              "c98-diag-edge-1-2",
+              "c98-diag-edge-5-2",
+              "c98-diag-edge-6-2"
+            ],
+            "losses": [
+              "c98-diag-edge-7-2",
+              "c98-diag-inside-4-2"
+            ]
+          },
+          "fresh100": {
+            "gains": [
+              "c96-fresh-val-p2-020",
+              "c96-fresh-val-p2-028",
+              "c96-fresh-val-p2-035",
+              "c96-fresh-val-p2-043",
+              "c96-fresh-val-p2-055",
+              "c96-fresh-val-p2-064",
+              "c96-fresh-val-p2-075",
+              "c96-fresh-val-p2-087",
+              "c96-fresh-val-p2-092"
+            ],
+            "losses": [
+              "c96-fresh-val-p2-049",
+              "c96-fresh-val-p2-097"
+            ]
+          },
+          "train80": {
+            "gains": [
+              "c96-train-p2-003",
+              "c96-train-p2-059"
+            ],
+            "losses": []
+          }
+        }
+      },
+      "hard32": {
+        "n": 32,
+        "finishes": 32,
+        "exact": 16,
+        "qualified": 25
+      },
+      "initial_failures": {
+        "n": 4,
+        "finishes": 4,
+        "exact": 3,
+        "qualified": 3
+      }
+    },
+    "uniform-200": {
+      "paired": {
+        "baseline": {
+          "p1": {
+            "gains": [],
+            "losses": [
+              "c96-stage-p1-002",
+              "c96-stage-p1-010"
+            ]
+          },
+          "p2": {
+            "gains": [],
+            "losses": [
+              "c96-stage-p2-001",
+              "c96-stage-p2-002",
+              "c96-stage-p2-005",
+              "c96-stage-p2-006",
+              "c96-stage-p2-007",
+              "c96-stage-p2-008",
+              "c96-stage-p2-009",
+              "c96-stage-p2-010",
+              "c96-stage-p2-013"
+            ]
+          },
+          "p3": {
+            "gains": [],
+            "losses": [
+              "c96-stage-p3-001",
+              "c96-stage-p3-002",
+              "c96-stage-p3-005",
+              "c96-stage-p3-006",
+              "c96-stage-p3-007",
+              "c96-stage-p3-008",
+              "c96-stage-p3-009",
+              "c96-stage-p3-010",
+              "c96-stage-p3-013",
+              "c96-stage-p3-014",
+              "c96-stage-p3-015",
+              "c96-stage-p3-016"
+            ]
+          },
+          "transfer": {
+            "gains": [
+              "c95-stage-s1-015"
+            ],
+            "losses": [
+              "c95-stage-s1-002",
+              "c95-stage-s1-005",
+              "c95-stage-s1-007",
+              "c95-stage-s1-008",
+              "c95-stage-s1-009",
+              "c95-stage-s1-010",
+              "c95-stage-s1-012",
+              "c95-stage-s1-013",
+              "c95-stage-s1-014"
+            ]
+          },
+          "novel": {
+            "gains": [
+              "c98-diag-corner-5-2",
+              "c98-diag-corner-6-2",
+              "c98-diag-edge-0-1",
+              "c98-diag-edge-1-1"
+            ],
+            "losses": [
+              "c98-diag-corner-0-0",
+              "c98-diag-corner-1-0",
+              "c98-diag-corner-1-3",
+              "c98-diag-corner-2-0",
+              "c98-diag-corner-2-3",
+              "c98-diag-corner-3-0",
+              "c98-diag-corner-3-1",
+              "c98-diag-corner-3-3",
+              "c98-diag-corner-4-3",
+              "c98-diag-corner-5-0",
+              "c98-diag-corner-6-0",
+              "c98-diag-corner-6-3",
+              "c98-diag-corner-7-1",
+              "c98-diag-corner-7-2",
+              "c98-diag-corner-7-3",
+              "c98-diag-edge-0-0",
+              "c98-diag-edge-1-0",
+              "c98-diag-edge-1-3",
+              "c98-diag-edge-2-0",
+              "c98-diag-edge-2-3",
+              "c98-diag-edge-3-2",
+              "c98-diag-edge-3-3",
+              "c98-diag-edge-4-3",
+              "c98-diag-edge-5-0",
+              "c98-diag-edge-5-2",
+              "c98-diag-edge-5-3",
+              "c98-diag-edge-6-2",
+              "c98-diag-edge-6-3",
+              "c98-diag-edge-7-1",
+              "c98-diag-edge-7-2",
+              "c98-diag-edge-7-3",
+              "c98-diag-inside-0-0",
+              "c98-diag-inside-0-2",
+              "c98-diag-inside-1-2",
+              "c98-diag-inside-1-3",
+              "c98-diag-inside-2-0",
+              "c98-diag-inside-2-1",
+              "c98-diag-inside-2-2",
+              "c98-diag-inside-2-3",
+              "c98-diag-inside-3-0",
+              "c98-diag-inside-3-1",
+              "c98-diag-inside-3-2",
+              "c98-diag-inside-3-3",
+              "c98-diag-inside-4-2",
+              "c98-diag-inside-4-3",
+              "c98-diag-inside-5-0",
+              "c98-diag-inside-5-2",
+              "c98-diag-inside-6-0",
+              "c98-diag-inside-6-2",
+              "c98-diag-inside-6-3",
+              "c98-diag-inside-7-1",
+              "c98-diag-inside-7-2",
+              "c98-diag-inside-7-3"
+            ]
+          },
+          "fresh100": {
+            "gains": [
+              "c96-fresh-val-p2-011",
+              "c96-fresh-val-p2-032",
+              "c96-fresh-val-p2-043",
+              "c96-fresh-val-p2-055"
+            ],
+            "losses": [
+              "c96-fresh-val-p2-002",
+              "c96-fresh-val-p2-004",
+              "c96-fresh-val-p2-005",
+              "c96-fresh-val-p2-006",
+              "c96-fresh-val-p2-007",
+              "c96-fresh-val-p2-009",
+              "c96-fresh-val-p2-010",
+              "c96-fresh-val-p2-013",
+              "c96-fresh-val-p2-018",
+              "c96-fresh-val-p2-020",
+              "c96-fresh-val-p2-021",
+              "c96-fresh-val-p2-024",
+              "c96-fresh-val-p2-025",
+              "c96-fresh-val-p2-026",
+              "c96-fresh-val-p2-028",
+              "c96-fresh-val-p2-030",
+              "c96-fresh-val-p2-034",
+              "c96-fresh-val-p2-036",
+              "c96-fresh-val-p2-040",
+              "c96-fresh-val-p2-042",
+              "c96-fresh-val-p2-045",
+              "c96-fresh-val-p2-048",
+              "c96-fresh-val-p2-050",
+              "c96-fresh-val-p2-053",
+              "c96-fresh-val-p2-054",
+              "c96-fresh-val-p2-056",
+              "c96-fresh-val-p2-062",
+              "c96-fresh-val-p2-064",
+              "c96-fresh-val-p2-065",
+              "c96-fresh-val-p2-069",
+              "c96-fresh-val-p2-070",
+              "c96-fresh-val-p2-071",
+              "c96-fresh-val-p2-073",
+              "c96-fresh-val-p2-074",
+              "c96-fresh-val-p2-076",
+              "c96-fresh-val-p2-080",
+              "c96-fresh-val-p2-082",
+              "c96-fresh-val-p2-085",
+              "c96-fresh-val-p2-086",
+              "c96-fresh-val-p2-088",
+              "c96-fresh-val-p2-090",
+              "c96-fresh-val-p2-093",
+              "c96-fresh-val-p2-098"
+            ]
+          },
+          "train80": {
+            "gains": [
+              "c96-train-p2-011",
+              "c96-train-p2-051",
+              "c96-train-p2-059"
+            ],
+            "losses": [
+              "c96-train-p2-001",
+              "c96-train-p2-005",
+              "c96-train-p2-009",
+              "c96-train-p2-010",
+              "c96-train-p2-012",
+              "c96-train-p2-013",
+              "c96-train-p2-015",
+              "c96-train-p2-016",
+              "c96-train-p2-017",
+              "c96-train-p2-018",
+              "c96-train-p2-021",
+              "c96-train-p2-023",
+              "c96-train-p2-024",
+              "c96-train-p2-026",
+              "c96-train-p2-028",
+              "c96-train-p2-032",
+              "c96-train-p2-033",
+              "c96-train-p2-036",
+              "c96-train-p2-037",
+              "c96-train-p2-040",
+              "c96-train-p2-041",
+              "c96-train-p2-042",
+              "c96-train-p2-045",
+              "c96-train-p2-048",
+              "c96-train-p2-050",
+              "c96-train-p2-053",
+              "c96-train-p2-054",
+              "c96-train-p2-056",
+              "c96-train-p2-058",
+              "c96-train-p2-062",
+              "c96-train-p2-064",
+              "c96-train-p2-065",
+              "c96-train-p2-066",
+              "c96-train-p2-069",
+              "c96-train-p2-071",
+              "c96-train-p2-074",
+              "c96-train-p2-076",
+              "c96-train-p2-077",
+              "c96-train-p2-080"
+            ]
+          }
+        },
+        "uniform-80": {
+          "p1": {
+            "gains": [],
+            "losses": [
+              "c96-stage-p1-002",
+              "c96-stage-p1-010"
+            ]
+          },
+          "p2": {
+            "gains": [],
+            "losses": [
+              "c96-stage-p2-001",
+              "c96-stage-p2-002",
+              "c96-stage-p2-005",
+              "c96-stage-p2-006",
+              "c96-stage-p2-007",
+              "c96-stage-p2-008",
+              "c96-stage-p2-009",
+              "c96-stage-p2-010",
+              "c96-stage-p2-013"
+            ]
+          },
+          "p3": {
+            "gains": [],
+            "losses": [
+              "c96-stage-p3-001",
+              "c96-stage-p3-002",
+              "c96-stage-p3-004",
+              "c96-stage-p3-005",
+              "c96-stage-p3-006",
+              "c96-stage-p3-007",
+              "c96-stage-p3-008",
+              "c96-stage-p3-009",
+              "c96-stage-p3-010",
+              "c96-stage-p3-012",
+              "c96-stage-p3-013",
+              "c96-stage-p3-014",
+              "c96-stage-p3-015",
+              "c96-stage-p3-016"
+            ]
+          },
+          "transfer": {
+            "gains": [],
+            "losses": [
+              "c95-stage-s1-002",
+              "c95-stage-s1-005",
+              "c95-stage-s1-007",
+              "c95-stage-s1-008",
+              "c95-stage-s1-009",
+              "c95-stage-s1-010",
+              "c95-stage-s1-012",
+              "c95-stage-s1-013",
+              "c95-stage-s1-014"
+            ]
+          },
+          "novel": {
+            "gains": [],
+            "losses": [
+              "c98-diag-corner-0-0",
+              "c98-diag-corner-0-2",
+              "c98-diag-corner-1-0",
+              "c98-diag-corner-1-2",
+              "c98-diag-corner-1-3",
+              "c98-diag-corner-2-0",
+              "c98-diag-corner-2-3",
+              "c98-diag-corner-3-0",
+              "c98-diag-corner-3-1",
+              "c98-diag-corner-3-2",
+              "c98-diag-corner-3-3",
+              "c98-diag-corner-4-3",
+              "c98-diag-corner-5-0",
+              "c98-diag-corner-6-0",
+              "c98-diag-corner-6-3",
+              "c98-diag-corner-7-1",
+              "c98-diag-corner-7-2",
+              "c98-diag-corner-7-3",
+              "c98-diag-edge-0-0",
+              "c98-diag-edge-0-2",
+              "c98-diag-edge-1-0",
+              "c98-diag-edge-1-2",
+              "c98-diag-edge-1-3",
+              "c98-diag-edge-2-0",
+              "c98-diag-edge-2-3",
+              "c98-diag-edge-3-2",
+              "c98-diag-edge-3-3",
+              "c98-diag-edge-4-3",
+              "c98-diag-edge-5-0",
+              "c98-diag-edge-5-2",
+              "c98-diag-edge-5-3",
+              "c98-diag-edge-6-2",
+              "c98-diag-edge-6-3",
+              "c98-diag-edge-7-1",
+              "c98-diag-edge-7-2",
+              "c98-diag-edge-7-3",
+              "c98-diag-inside-0-0",
+              "c98-diag-inside-0-2",
+              "c98-diag-inside-1-2",
+              "c98-diag-inside-1-3",
+              "c98-diag-inside-2-0",
+              "c98-diag-inside-2-1",
+              "c98-diag-inside-2-2",
+              "c98-diag-inside-2-3",
+              "c98-diag-inside-3-0",
+              "c98-diag-inside-3-1",
+              "c98-diag-inside-3-2",
+              "c98-diag-inside-3-3",
+              "c98-diag-inside-4-1",
+              "c98-diag-inside-4-2",
+              "c98-diag-inside-4-3",
+              "c98-diag-inside-5-0",
+              "c98-diag-inside-5-2",
+              "c98-diag-inside-6-0",
+              "c98-diag-inside-6-2",
+              "c98-diag-inside-6-3",
+              "c98-diag-inside-7-1",
+              "c98-diag-inside-7-2",
+              "c98-diag-inside-7-3"
+            ]
+          },
+          "fresh100": {
+            "gains": [],
+            "losses": [
+              "c96-fresh-val-p2-002",
+              "c96-fresh-val-p2-004",
+              "c96-fresh-val-p2-005",
+              "c96-fresh-val-p2-006",
+              "c96-fresh-val-p2-007",
+              "c96-fresh-val-p2-009",
+              "c96-fresh-val-p2-010",
+              "c96-fresh-val-p2-013",
+              "c96-fresh-val-p2-018",
+              "c96-fresh-val-p2-020",
+              "c96-fresh-val-p2-021",
+              "c96-fresh-val-p2-024",
+              "c96-fresh-val-p2-025",
+              "c96-fresh-val-p2-026",
+              "c96-fresh-val-p2-028",
+              "c96-fresh-val-p2-030",
+              "c96-fresh-val-p2-034",
+              "c96-fresh-val-p2-036",
+              "c96-fresh-val-p2-040",
+              "c96-fresh-val-p2-042",
+              "c96-fresh-val-p2-045",
+              "c96-fresh-val-p2-048",
+              "c96-fresh-val-p2-050",
+              "c96-fresh-val-p2-053",
+              "c96-fresh-val-p2-054",
+              "c96-fresh-val-p2-056",
+              "c96-fresh-val-p2-062",
+              "c96-fresh-val-p2-064",
+              "c96-fresh-val-p2-065",
+              "c96-fresh-val-p2-069",
+              "c96-fresh-val-p2-070",
+              "c96-fresh-val-p2-071",
+              "c96-fresh-val-p2-073",
+              "c96-fresh-val-p2-074",
+              "c96-fresh-val-p2-076",
+              "c96-fresh-val-p2-079",
+              "c96-fresh-val-p2-080",
+              "c96-fresh-val-p2-082",
+              "c96-fresh-val-p2-085",
+              "c96-fresh-val-p2-086",
+              "c96-fresh-val-p2-088",
+              "c96-fresh-val-p2-090",
+              "c96-fresh-val-p2-092",
+              "c96-fresh-val-p2-093",
+              "c96-fresh-val-p2-098"
+            ]
+          },
+          "train80": {
+            "gains": [],
+            "losses": [
+              "c96-train-p2-001",
+              "c96-train-p2-005",
+              "c96-train-p2-009",
+              "c96-train-p2-010",
+              "c96-train-p2-012",
+              "c96-train-p2-013",
+              "c96-train-p2-015",
+              "c96-train-p2-016",
+              "c96-train-p2-017",
+              "c96-train-p2-018",
+              "c96-train-p2-021",
+              "c96-train-p2-023",
+              "c96-train-p2-024",
+              "c96-train-p2-026",
+              "c96-train-p2-028",
+              "c96-train-p2-032",
+              "c96-train-p2-033",
+              "c96-train-p2-034",
+              "c96-train-p2-036",
+              "c96-train-p2-037",
+              "c96-train-p2-040",
+              "c96-train-p2-041",
+              "c96-train-p2-042",
+              "c96-train-p2-045",
+              "c96-train-p2-048",
+              "c96-train-p2-050",
+              "c96-train-p2-053",
+              "c96-train-p2-054",
+              "c96-train-p2-056",
+              "c96-train-p2-058",
+              "c96-train-p2-062",
+              "c96-train-p2-064",
+              "c96-train-p2-065",
+              "c96-train-p2-066",
+              "c96-train-p2-069",
+              "c96-train-p2-071",
+              "c96-train-p2-074",
+              "c96-train-p2-076",
+              "c96-train-p2-077",
+              "c96-train-p2-080"
+            ]
+          }
+        },
+        "order-uniform-80": {
+          "p1": {
+            "gains": [
+              "c96-stage-p1-012",
+              "c96-stage-p1-014"
+            ],
+            "losses": [
+              "c96-stage-p1-002",
+              "c96-stage-p1-010"
+            ]
+          },
+          "p2": {
+            "gains": [],
+            "losses": [
+              "c96-stage-p2-001",
+              "c96-stage-p2-002",
+              "c96-stage-p2-005",
+              "c96-stage-p2-006",
+              "c96-stage-p2-007",
+              "c96-stage-p2-008",
+              "c96-stage-p2-009",
+              "c96-stage-p2-010",
+              "c96-stage-p2-013"
+            ]
+          },
+          "p3": {
+            "gains": [],
+            "losses": [
+              "c96-stage-p3-001",
+              "c96-stage-p3-002",
+              "c96-stage-p3-004",
+              "c96-stage-p3-005",
+              "c96-stage-p3-006",
+              "c96-stage-p3-007",
+              "c96-stage-p3-008",
+              "c96-stage-p3-009",
+              "c96-stage-p3-010",
+              "c96-stage-p3-012",
+              "c96-stage-p3-013",
+              "c96-stage-p3-014",
+              "c96-stage-p3-015",
+              "c96-stage-p3-016"
+            ]
+          },
+          "transfer": {
+            "gains": [
+              "c95-stage-s1-003"
+            ],
+            "losses": [
+              "c95-stage-s1-002",
+              "c95-stage-s1-005",
+              "c95-stage-s1-007",
+              "c95-stage-s1-008",
+              "c95-stage-s1-009",
+              "c95-stage-s1-010",
+              "c95-stage-s1-012",
+              "c95-stage-s1-013",
+              "c95-stage-s1-014"
+            ]
+          },
+          "novel": {
+            "gains": [
+              "c98-diag-corner-4-0",
+              "c98-diag-corner-5-2"
+            ],
+            "losses": [
+              "c98-diag-corner-0-0",
+              "c98-diag-corner-1-0",
+              "c98-diag-corner-1-3",
+              "c98-diag-corner-2-0",
+              "c98-diag-corner-2-3",
+              "c98-diag-corner-3-0",
+              "c98-diag-corner-3-1",
+              "c98-diag-corner-3-2",
+              "c98-diag-corner-3-3",
+              "c98-diag-corner-4-3",
+              "c98-diag-corner-5-0",
+              "c98-diag-corner-6-0",
+              "c98-diag-corner-6-3",
+              "c98-diag-corner-7-1",
+              "c98-diag-corner-7-2",
+              "c98-diag-corner-7-3",
+              "c98-diag-edge-0-0",
+              "c98-diag-edge-1-0",
+              "c98-diag-edge-1-3",
+              "c98-diag-edge-2-0",
+              "c98-diag-edge-2-3",
+              "c98-diag-edge-3-2",
+              "c98-diag-edge-3-3",
+              "c98-diag-edge-4-3",
+              "c98-diag-edge-5-0",
+              "c98-diag-edge-5-3",
+              "c98-diag-edge-6-3",
+              "c98-diag-edge-7-1",
+              "c98-diag-edge-7-2",
+              "c98-diag-edge-7-3",
+              "c98-diag-inside-0-0",
+              "c98-diag-inside-0-2",
+              "c98-diag-inside-1-2",
+              "c98-diag-inside-1-3",
+              "c98-diag-inside-2-0",
+              "c98-diag-inside-2-1",
+              "c98-diag-inside-2-2",
+              "c98-diag-inside-2-3",
+              "c98-diag-inside-3-0",
+              "c98-diag-inside-3-1",
+              "c98-diag-inside-3-2",
+              "c98-diag-inside-3-3",
+              "c98-diag-inside-4-1",
+              "c98-diag-inside-4-2",
+              "c98-diag-inside-4-3",
+              "c98-diag-inside-5-0",
+              "c98-diag-inside-5-2",
+              "c98-diag-inside-6-0",
+              "c98-diag-inside-6-2",
+              "c98-diag-inside-6-3",
+              "c98-diag-inside-7-1",
+              "c98-diag-inside-7-2",
+              "c98-diag-inside-7-3"
+            ]
+          },
+          "fresh100": {
+            "gains": [
+              "c96-fresh-val-p2-035",
+              "c96-fresh-val-p2-043",
+              "c96-fresh-val-p2-055",
+              "c96-fresh-val-p2-075",
+              "c96-fresh-val-p2-087"
+            ],
+            "losses": [
+              "c96-fresh-val-p2-002",
+              "c96-fresh-val-p2-004",
+              "c96-fresh-val-p2-005",
+              "c96-fresh-val-p2-006",
+              "c96-fresh-val-p2-007",
+              "c96-fresh-val-p2-009",
+              "c96-fresh-val-p2-010",
+              "c96-fresh-val-p2-013",
+              "c96-fresh-val-p2-018",
+              "c96-fresh-val-p2-021",
+              "c96-fresh-val-p2-024",
+              "c96-fresh-val-p2-025",
+              "c96-fresh-val-p2-026",
+              "c96-fresh-val-p2-030",
+              "c96-fresh-val-p2-034",
+              "c96-fresh-val-p2-036",
+              "c96-fresh-val-p2-040",
+              "c96-fresh-val-p2-042",
+              "c96-fresh-val-p2-045",
+              "c96-fresh-val-p2-048",
+              "c96-fresh-val-p2-050",
+              "c96-fresh-val-p2-053",
+              "c96-fresh-val-p2-054",
+              "c96-fresh-val-p2-056",
+              "c96-fresh-val-p2-062",
+              "c96-fresh-val-p2-065",
+              "c96-fresh-val-p2-069",
+              "c96-fresh-val-p2-070",
+              "c96-fresh-val-p2-071",
+              "c96-fresh-val-p2-073",
+              "c96-fresh-val-p2-074",
+              "c96-fresh-val-p2-076",
+              "c96-fresh-val-p2-079",
+              "c96-fresh-val-p2-080",
+              "c96-fresh-val-p2-082",
+              "c96-fresh-val-p2-085",
+              "c96-fresh-val-p2-086",
+              "c96-fresh-val-p2-088",
+              "c96-fresh-val-p2-090",
+              "c96-fresh-val-p2-093",
+              "c96-fresh-val-p2-098"
+            ]
+          },
+          "train80": {
+            "gains": [
+              "c96-train-p2-003",
+              "c96-train-p2-059"
+            ],
+            "losses": [
+              "c96-train-p2-001",
+              "c96-train-p2-005",
+              "c96-train-p2-009",
+              "c96-train-p2-010",
+              "c96-train-p2-012",
+              "c96-train-p2-013",
+              "c96-train-p2-015",
+              "c96-train-p2-016",
+              "c96-train-p2-017",
+              "c96-train-p2-018",
+              "c96-train-p2-021",
+              "c96-train-p2-023",
+              "c96-train-p2-024",
+              "c96-train-p2-026",
+              "c96-train-p2-028",
+              "c96-train-p2-032",
+              "c96-train-p2-033",
+              "c96-train-p2-034",
+              "c96-train-p2-036",
+              "c96-train-p2-037",
+              "c96-train-p2-040",
+              "c96-train-p2-041",
+              "c96-train-p2-042",
+              "c96-train-p2-045",
+              "c96-train-p2-048",
+              "c96-train-p2-050",
+              "c96-train-p2-053",
+              "c96-train-p2-054",
+              "c96-train-p2-056",
+              "c96-train-p2-058",
+              "c96-train-p2-062",
+              "c96-train-p2-064",
+              "c96-train-p2-065",
+              "c96-train-p2-066",
+              "c96-train-p2-069",
+              "c96-train-p2-071",
+              "c96-train-p2-074",
+              "c96-train-p2-076",
+              "c96-train-p2-077",
+              "c96-train-p2-080"
+            ]
+          }
+        }
+      },
+      "hard32": {
+        "n": 32,
+        "finishes": 15,
+        "exact": 8,
+        "qualified": 9
+      },
+      "initial_failures": {
+        "n": 4,
+        "finishes": 3,
+        "exact": 3,
+        "qualified": 3
+      }
+    },
+    "uniform-500": {
+      "paired": {
+        "baseline": {
+          "p1": {
+            "gains": [],
+            "losses": [
+              "c96-stage-p1-014"
+            ]
+          },
+          "p2": {
+            "gains": [],
+            "losses": []
+          },
+          "p3": {
+            "gains": [
+              "c96-stage-p3-004",
+              "c96-stage-p3-012"
+            ],
+            "losses": [
+              "c96-stage-p3-006"
+            ]
+          },
+          "transfer": {
+            "gains": [
+              "c95-stage-s1-015"
+            ],
+            "losses": []
+          },
+          "novel": {
+            "gains": [
+              "c98-diag-corner-0-2",
+              "c98-diag-corner-1-2",
+              "c98-diag-corner-3-2",
+              "c98-diag-corner-5-2",
+              "c98-diag-corner-6-2",
+              "c98-diag-edge-0-1",
+              "c98-diag-edge-0-2",
+              "c98-diag-edge-1-1",
+              "c98-diag-edge-1-2",
+              "c98-diag-inside-4-1"
+            ],
+            "losses": []
+          },
+          "fresh100": {
+            "gains": [
+              "c96-fresh-val-p2-011",
+              "c96-fresh-val-p2-032",
+              "c96-fresh-val-p2-043",
+              "c96-fresh-val-p2-055",
+              "c96-fresh-val-p2-079",
+              "c96-fresh-val-p2-092"
+            ],
+            "losses": []
+          },
+          "train80": {
+            "gains": [
+              "c96-train-p2-011",
+              "c96-train-p2-034",
+              "c96-train-p2-051",
+              "c96-train-p2-059"
+            ],
+            "losses": []
+          }
+        },
+        "uniform-80": {
+          "p1": {
+            "gains": [],
+            "losses": [
+              "c96-stage-p1-014"
+            ]
+          },
+          "p2": {
+            "gains": [],
+            "losses": []
+          },
+          "p3": {
+            "gains": [],
+            "losses": [
+              "c96-stage-p3-006"
+            ]
+          },
+          "transfer": {
+            "gains": [],
+            "losses": []
+          },
+          "novel": {
+            "gains": [],
+            "losses": []
+          },
+          "fresh100": {
+            "gains": [],
+            "losses": []
+          },
+          "train80": {
+            "gains": [],
+            "losses": []
+          }
+        },
+        "order-uniform-80": {
+          "p1": {
+            "gains": [
+              "c96-stage-p1-012"
+            ],
+            "losses": []
+          },
+          "p2": {
+            "gains": [],
+            "losses": []
+          },
+          "p3": {
+            "gains": [],
+            "losses": [
+              "c96-stage-p3-006"
+            ]
+          },
+          "transfer": {
+            "gains": [
+              "c95-stage-s1-003"
+            ],
+            "losses": []
+          },
+          "novel": {
+            "gains": [
+              "c98-diag-corner-0-2",
+              "c98-diag-corner-1-2",
+              "c98-diag-corner-4-0",
+              "c98-diag-corner-5-2",
+              "c98-diag-edge-0-2",
+              "c98-diag-edge-1-2",
+              "c98-diag-edge-5-2",
+              "c98-diag-edge-6-2"
+            ],
+            "losses": []
+          },
+          "fresh100": {
+            "gains": [
+              "c96-fresh-val-p2-020",
+              "c96-fresh-val-p2-028",
+              "c96-fresh-val-p2-035",
+              "c96-fresh-val-p2-043",
+              "c96-fresh-val-p2-055",
+              "c96-fresh-val-p2-064",
+              "c96-fresh-val-p2-075",
+              "c96-fresh-val-p2-087",
+              "c96-fresh-val-p2-092"
+            ],
+            "losses": []
+          },
+          "train80": {
+            "gains": [
+              "c96-train-p2-003",
+              "c96-train-p2-059"
+            ],
+            "losses": []
+          }
+        }
+      },
+      "hard32": {
+        "n": 32,
+        "finishes": 32,
+        "exact": 28,
+        "qualified": 32
+      },
+      "initial_failures": {
+        "n": 4,
+        "finishes": 4,
+        "exact": 3,
+        "qualified": 4
+      }
+    },
+    "order-uniform-80": {
+      "paired": {
+        "baseline": {
+          "p1": {
+            "gains": [],
+            "losses": [
+              "c96-stage-p1-012",
+              "c96-stage-p1-014"
+            ]
+          },
+          "p2": {
+            "gains": [],
+            "losses": []
+          },
+          "p3": {
+            "gains": [
+              "c96-stage-p3-004",
+              "c96-stage-p3-012"
+            ],
+            "losses": []
+          },
+          "transfer": {
+            "gains": [
+              "c95-stage-s1-015"
+            ],
+            "losses": [
+              "c95-stage-s1-003"
+            ]
+          },
+          "novel": {
+            "gains": [
+              "c98-diag-corner-3-2",
+              "c98-diag-corner-6-2",
+              "c98-diag-edge-0-1",
+              "c98-diag-edge-1-1",
+              "c98-diag-inside-4-1"
+            ],
+            "losses": [
+              "c98-diag-corner-4-0",
+              "c98-diag-edge-5-2",
+              "c98-diag-edge-6-2"
+            ]
+          },
+          "fresh100": {
+            "gains": [
+              "c96-fresh-val-p2-011",
+              "c96-fresh-val-p2-032",
+              "c96-fresh-val-p2-079"
+            ],
+            "losses": [
+              "c96-fresh-val-p2-020",
+              "c96-fresh-val-p2-028",
+              "c96-fresh-val-p2-035",
+              "c96-fresh-val-p2-064",
+              "c96-fresh-val-p2-075",
+              "c96-fresh-val-p2-087"
+            ]
+          },
+          "train80": {
+            "gains": [
+              "c96-train-p2-011",
+              "c96-train-p2-034",
+              "c96-train-p2-051"
+            ],
+            "losses": [
+              "c96-train-p2-003"
+            ]
+          }
+        },
+        "uniform-80": {
+          "p1": {
+            "gains": [],
+            "losses": [
+              "c96-stage-p1-012",
+              "c96-stage-p1-014"
+            ]
+          },
+          "p2": {
+            "gains": [],
+            "losses": []
+          },
+          "p3": {
+            "gains": [],
+            "losses": []
+          },
+          "transfer": {
+            "gains": [],
+            "losses": [
+              "c95-stage-s1-003"
+            ]
+          },
+          "novel": {
+            "gains": [],
+            "losses": [
+              "c98-diag-corner-0-2",
+              "c98-diag-corner-1-2",
+              "c98-diag-corner-4-0",
+              "c98-diag-corner-5-2",
+              "c98-diag-edge-0-2",
+              "c98-diag-edge-1-2",
+              "c98-diag-edge-5-2",
+              "c98-diag-edge-6-2"
+            ]
+          },
+          "fresh100": {
+            "gains": [],
+            "losses": [
+              "c96-fresh-val-p2-020",
+              "c96-fresh-val-p2-028",
+              "c96-fresh-val-p2-035",
+              "c96-fresh-val-p2-043",
+              "c96-fresh-val-p2-055",
+              "c96-fresh-val-p2-064",
+              "c96-fresh-val-p2-075",
+              "c96-fresh-val-p2-087",
+              "c96-fresh-val-p2-092"
+            ]
+          },
+          "train80": {
+            "gains": [],
+            "losses": [
+              "c96-train-p2-003",
+              "c96-train-p2-059"
+            ]
+          }
+        },
+        "order-uniform-80": {
+          "p1": {
+            "gains": [],
+            "losses": []
+          },
+          "p2": {
+            "gains": [],
+            "losses": []
+          },
+          "p3": {
+            "gains": [],
+            "losses": []
+          },
+          "transfer": {
+            "gains": [],
+            "losses": []
+          },
+          "novel": {
+            "gains": [],
+            "losses": []
+          },
+          "fresh100": {
+            "gains": [],
+            "losses": []
+          },
+          "train80": {
+            "gains": [],
+            "losses": []
+          }
+        }
+      },
+      "hard32": {
+        "n": 32,
+        "finishes": 31,
+        "exact": 24,
+        "qualified": 26
+      },
+      "initial_failures": {
+        "n": 4,
+        "finishes": 3,
+        "exact": 1,
+        "qualified": 1
+      }
+    },
+    "order-uniform-200": {
+      "paired": {
+        "baseline": {
+          "p1": {
+            "gains": [],
+            "losses": []
+          },
+          "p2": {
+            "gains": [],
+            "losses": []
+          },
+          "p3": {
+            "gains": [
+              "c96-stage-p3-004",
+              "c96-stage-p3-012"
+            ],
+            "losses": [
+              "c96-stage-p3-003",
+              "c96-stage-p3-009"
+            ]
+          },
+          "transfer": {
+            "gains": [],
+            "losses": [
+              "c95-stage-s1-003",
+              "c95-stage-s1-009",
+              "c95-stage-s1-010",
+              "c95-stage-s1-011",
+              "c95-stage-s1-012",
+              "c95-stage-s1-014"
+            ]
+          },
+          "novel": {
+            "gains": [
+              "c98-diag-corner-3-2",
+              "c98-diag-corner-5-2",
+              "c98-diag-corner-6-2",
+              "c98-diag-edge-0-1",
+              "c98-diag-edge-1-1",
+              "c98-diag-inside-4-1"
+            ],
+            "losses": [
+              "c98-diag-corner-1-0",
+              "c98-diag-inside-4-0"
+            ]
+          },
+          "fresh100": {
+            "gains": [
+              "c96-fresh-val-p2-011",
+              "c96-fresh-val-p2-032",
+              "c96-fresh-val-p2-043",
+              "c96-fresh-val-p2-055",
+              "c96-fresh-val-p2-079"
+            ],
+            "losses": [
+              "c96-fresh-val-p2-020",
+              "c96-fresh-val-p2-027",
+              "c96-fresh-val-p2-028",
+              "c96-fresh-val-p2-035",
+              "c96-fresh-val-p2-054",
+              "c96-fresh-val-p2-075"
+            ]
+          },
+          "train80": {
+            "gains": [
+              "c96-train-p2-011",
+              "c96-train-p2-034",
+              "c96-train-p2-051",
+              "c96-train-p2-059"
+            ],
+            "losses": [
+              "c96-train-p2-006",
+              "c96-train-p2-050"
+            ]
+          }
+        },
+        "uniform-80": {
+          "p1": {
+            "gains": [],
+            "losses": []
+          },
+          "p2": {
+            "gains": [],
+            "losses": []
+          },
+          "p3": {
+            "gains": [],
+            "losses": [
+              "c96-stage-p3-003",
+              "c96-stage-p3-009"
+            ]
+          },
+          "transfer": {
+            "gains": [],
+            "losses": [
+              "c95-stage-s1-003",
+              "c95-stage-s1-009",
+              "c95-stage-s1-010",
+              "c95-stage-s1-011",
+              "c95-stage-s1-012",
+              "c95-stage-s1-014",
+              "c95-stage-s1-015"
+            ]
+          },
+          "novel": {
+            "gains": [],
+            "losses": [
+              "c98-diag-corner-0-2",
+              "c98-diag-corner-1-0",
+              "c98-diag-corner-1-2",
+              "c98-diag-edge-0-2",
+              "c98-diag-edge-1-2",
+              "c98-diag-inside-4-0"
+            ]
+          },
+          "fresh100": {
+            "gains": [],
+            "losses": [
+              "c96-fresh-val-p2-020",
+              "c96-fresh-val-p2-027",
+              "c96-fresh-val-p2-028",
+              "c96-fresh-val-p2-035",
+              "c96-fresh-val-p2-054",
+              "c96-fresh-val-p2-075",
+              "c96-fresh-val-p2-092"
+            ]
+          },
+          "train80": {
+            "gains": [],
+            "losses": [
+              "c96-train-p2-006",
+              "c96-train-p2-050"
+            ]
+          }
+        },
+        "order-uniform-80": {
+          "p1": {
+            "gains": [
+              "c96-stage-p1-012",
+              "c96-stage-p1-014"
+            ],
+            "losses": []
+          },
+          "p2": {
+            "gains": [],
+            "losses": []
+          },
+          "p3": {
+            "gains": [],
+            "losses": [
+              "c96-stage-p3-003",
+              "c96-stage-p3-009"
+            ]
+          },
+          "transfer": {
+            "gains": [],
+            "losses": [
+              "c95-stage-s1-009",
+              "c95-stage-s1-010",
+              "c95-stage-s1-011",
+              "c95-stage-s1-012",
+              "c95-stage-s1-014",
+              "c95-stage-s1-015"
+            ]
+          },
+          "novel": {
+            "gains": [
+              "c98-diag-corner-4-0",
+              "c98-diag-corner-5-2",
+              "c98-diag-edge-5-2",
+              "c98-diag-edge-6-2"
+            ],
+            "losses": [
+              "c98-diag-corner-1-0",
+              "c98-diag-inside-4-0"
+            ]
+          },
+          "fresh100": {
+            "gains": [
+              "c96-fresh-val-p2-043",
+              "c96-fresh-val-p2-055",
+              "c96-fresh-val-p2-064",
+              "c96-fresh-val-p2-087"
+            ],
+            "losses": [
+              "c96-fresh-val-p2-027",
+              "c96-fresh-val-p2-054"
+            ]
+          },
+          "train80": {
+            "gains": [
+              "c96-train-p2-003",
+              "c96-train-p2-059"
+            ],
+            "losses": [
+              "c96-train-p2-006",
+              "c96-train-p2-050"
+            ]
+          }
+        }
+      },
+      "hard32": {
+        "n": 32,
+        "finishes": 32,
+        "exact": 15,
+        "qualified": 23
+      },
+      "initial_failures": {
+        "n": 4,
+        "finishes": 4,
+        "exact": 0,
+        "qualified": 3
+      }
+    }
+  },
+  "original_200_failures": {
+    "failures": 45,
+    "zero_bumps": 37,
+    "final_eight_north_south": 31,
+    "statuses": {
+      "EMPTY": 45
+    }
+  },
+  "order_result_sha256": "3354b259776bb428e45e32816593bff9fab1477c3cd9d11934f46f7792fb23f1",
+  "verified_frozen_rides": 2720,
+  "map_design": {
+    "80": {
+      "starts": {
+        "inside": 68,
+        "edge": 12
+      },
+      "shapes": 23,
+      "directions": {
+        "0": 10,
+        "1": 10,
+        "2": 10,
+        "3": 10,
+        "4": 10,
+        "5": 10,
+        "6": 10,
+        "7": 10
+      }
+    },
+    "100": {
+      "starts": {
+        "inside": 86,
+        "edge": 14
+      },
+      "shapes": 23,
+      "directions": {
+        "0": 13,
+        "1": 13,
+        "2": 13,
+        "3": 13,
+        "4": 12,
+        "5": 12,
+        "6": 12,
+        "7": 12
+      }
+    },
+    "200": {
+      "starts": {
+        "inside": 164,
+        "edge": 35,
+        "corner": 1
+      },
+      "shapes": 23,
+      "directions": {
+        "0": 25,
+        "1": 25,
+        "2": 25,
+        "3": 25,
+        "4": 25,
+        "5": 25,
+        "6": 25,
+        "7": 25
+      }
+    },
+    "500": {
+      "starts": {
+        "inside": 404,
+        "edge": 92,
+        "corner": 4
+      },
+      "shapes": 23,
+      "directions": {
+        "0": 63,
+        "1": 63,
+        "2": 63,
+        "3": 63,
+        "4": 62,
+        "5": 62,
+        "6": 62,
+        "7": 62
+      }
+    },
+    "fresh100": {
+      "starts": {
+        "inside": 79,
+        "edge": 21
+      },
+      "shapes": 5,
+      "directions": {
+        "0": 13,
+        "1": 13,
+        "2": 13,
+        "3": 13,
+        "4": 12,
+        "5": 12,
+        "6": 12,
+        "7": 12
+      }
+    }
+  },
+  "printed_result_sha256": "107a8cbd3efb0e3ff1ba7093ec323601f3256a0890c8dc6854a8ce0456e6dc7d",
+  "physics_sha256": "eaaef3e3a9ca4bcd5852524d635842793b7f187e5f120742ae30c3799fe4df10"
+}

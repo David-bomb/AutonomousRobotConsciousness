@@ -6,6 +6,7 @@ from .frontier_automaton import FrontierAutomaton, _arrive, _frontiers, _paths, 
 from .grid import cell, destination, wave
 from .interface import Move
 from .pilot_automaton import Mode, separation
+from .planning_resources import planning_period
 from .resource_automaton import Automaton as ResourceAutomaton
 from .resource_automaton import possible_directions, service_order
 
@@ -41,7 +42,7 @@ def _service_floors(view, previous, point):
     return out
 
 
-def _relaxed_route(grid, point, goal, fuel, health, stops, floors):
+def _relaxed_route(grid, point, goal, fuel, health, stops, floors, period=1):
     """Нижняя оценка успешного маршрута; None исключает ход, не подтверждает другие."""
     queue = [(point, fuel, health, True)]
     seen = {}
@@ -49,7 +50,7 @@ def _relaxed_route(grid, point, goal, fuel, health, stops, floors):
         p, f, h, first = queue.pop()
         if p == goal:
             return True
-        previous = seen.setdefault((p, first), [])
+        previous = seen.setdefault((p, first, h % period), [])
         if any(of >= f and oh >= h for of, oh in previous):
             continue
         previous[:] = [(of, oh) for of, oh in previous if not (f >= of and h >= oh)]
@@ -60,7 +61,7 @@ def _relaxed_route(grid, point, goal, fuel, health, stops, floors):
                 continue
             if first:
                 distance = max(distance, floors.get(kind, 0))
-            after = _arrive(kind, distance, f, h)
+            after = _arrive(kind, distance, f, h, period)
             if after is not None:
                 queue.append((site, *after, False))
     return False
@@ -131,7 +132,7 @@ class ReserveFrontier(FrontierAutomaton):
         # вернуться к известному сервису по уже открытой дороге.
         best = None
         for length, f, h, first, paths in _service_states(
-                view.memory, view.position, view.fuel, view.health, stops):
+                view.memory, view.position, view.fuel, view.health, stops, planning_period(view)):
             for point in candidates:
                 if point not in paths or point == view.position:
                     continue
@@ -143,7 +144,7 @@ class ReserveFrontier(FrontierAutomaton):
                     ret = _paths(view.memory, station).get(point)
                     if ret is None or not ret[0]:
                         continue
-                    stocks = _arrive(kind, ret[0], *after)
+                    stocks = _arrive(kind, ret[0], *after, planning_period(view))
                     if stocks is None or not self._accept_escape(
                             view, goal, stops, station, length + d + ret[0], stocks):
                         continue
@@ -179,11 +180,11 @@ class ReserveFrontier(FrontierAutomaton):
             if q is None:
                 continue
             kind = "B" if q == goal else cell(view.memory, *q)
-            after = _arrive(kind, 1, view.fuel, view.health)
+            after = _arrive(kind, 1, view.fuel, view.health, planning_period(view))
             if after is None:
                 continue
             floors = _service_floors(view, previous, q)
-            if not _relaxed_route(grid, q, goal, *after, targets, floors):
+            if not _relaxed_route(grid, q, goal, *after, targets, floors, planning_period(view)):
                 continue
             if choice == move:
                 return move

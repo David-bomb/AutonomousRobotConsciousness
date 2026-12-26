@@ -11,6 +11,7 @@ from .interface import Move, Point
 from .last_mission import mission_fields
 from .outer_automaton import OuterService
 from .pilot_automaton import Mode
+from .planning_resources import goal_requirements
 from .remote_station import can_rejoin
 from .resource_automaton import confirmed_route
 from .sight_automaton import window_unknown
@@ -18,9 +19,10 @@ from .street_trunk import StreetTrunkReserve
 
 
 @lru_cache(maxsize=8)
-def continuations(memory,goal):
+def continuations(memory,goal, *, two_step=False):
     sites,fields=mission_fields(memory,goal)
-    return sites,[(model,required_after_stop(sites,model)) for model in fields]
+    requirements = goal_requirements if two_step else required_after_stop
+    return sites,[(model,requirements(sites,model)) for model in fields]
 
 
 @dataclass(frozen=True)

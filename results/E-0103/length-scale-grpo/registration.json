@@ -1,0 +1,17 @@
+{
+  "code": "d4f272ad997ea6cd4590f8b1711061fa2df1f9ab600d34428d5562d0cb85a34c",
+  "objectives": "9f301d3b0bbbab39e4590b72fcba98e2ff9deb32de40895f1b067372716513a0",
+  "pooled": "3eb07197acec3259c8544132efd714e4779f1973cef73076aa10eb41c20a3392",
+  "donor38": "740149c9a5de8a6ea3e34fbe9403f3724324c5fda981866391401f83badeeae3",
+  "donor39": "3cd2f707d9e2cc31b965d483bdf2a35c4bff8f82375db105cea161d4f9524e43",
+  "native": "de3662ad388af196c493e6ebf2e8d51c5e0527d5ee32081e6e5ae178ef6b73e5",
+  "previous": "87ac49a8c61eeafe38317c51f716960ddf9d1f55e1c09922cc103ad533b24d06",
+  "matrix": "09825915607adc31e5d2dc765251f42e58de389ae9112aac9f203d027d882580",
+  "device": "cuda",
+  "floors": [
+    0.025,
+    0.1
+  ],
+  "seed": 95002,
+  "design": "Separate GRPO ablation, independently of the unmodified paper matrix. Keep the environment return and G-way centering. Use max(population group std, floor)+1e-4 in the denominator. A mixed finish group for G<=32 has std at least .85*sqrt(G-1)/G, above .10. A group of successes in [.85,1] has std <=.075. Thus .10 attenuates only within-success length signals, preserves their order, and leaves every finish-versus-failure advantage bit-for-bit unchanged. On the existing 38 start compare floors .025 and .10 to exact original G4x16 control at 4096/16384/65536. Continue the best floor to 131072 and repeat it versus the matched original on seed+1 through its best point if it beats 39 or gains >=3 against control on two budgets. After the early39 paper matrix, compare floor .10 versus exactly its ordinary GRPO at G16 and G32 from online39 on the same curriculum through 1024/4096/16384. If it beats 39 and its same-budget control, repeat both on seed+1 up to that point. All controls preserve original intermediate freeze boundaries. Report the independently changing actual ride/step/Adam counts."
+}

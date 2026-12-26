@@ -1,0 +1,1248 @@
+{
+  "T00": {
+    "comparisons": {
+      "G05 -> PH02": {
+        "B": {
+          "n": 521,
+          "changed": 0,
+          "correct_before": 411,
+          "correct_after": 411,
+          "improved_target": 0,
+          "harmed_target": 0,
+          "service_better_target_worse": 0,
+          "target_better_service_worse": 0
+        },
+        "eligible_farther": {
+          "n": 86,
+          "changed": 6,
+          "correct_before": 61,
+          "correct_after": 61,
+          "improved_target": 3,
+          "harmed_target": 3,
+          "service_better_target_worse": 1,
+          "target_better_service_worse": 0
+        },
+        "eligible_nearest": {
+          "n": 315,
+          "changed": 7,
+          "correct_before": 284,
+          "correct_after": 286,
+          "improved_target": 4,
+          "harmed_target": 2,
+          "service_better_target_worse": 0,
+          "target_better_service_worse": 0
+        },
+        "ineligible": {
+          "n": 38,
+          "changed": 0,
+          "correct_before": 28,
+          "correct_after": 28,
+          "improved_target": 0,
+          "harmed_target": 0,
+          "service_better_target_worse": 0,
+          "target_better_service_worse": 0
+        }
+      },
+      "PH02 -> RL": {
+        "B": {
+          "n": 521,
+          "changed": 4,
+          "correct_before": 411,
+          "correct_after": 409,
+          "improved_target": 0,
+          "harmed_target": 2,
+          "service_better_target_worse": 0,
+          "target_better_service_worse": 0
+        },
+        "eligible_farther": {
+          "n": 86,
+          "changed": 3,
+          "correct_before": 61,
+          "correct_after": 62,
+          "improved_target": 2,
+          "harmed_target": 1,
+          "service_better_target_worse": 0,
+          "target_better_service_worse": 1
+        },
+        "eligible_nearest": {
+          "n": 315,
+          "changed": 1,
+          "correct_before": 286,
+          "correct_after": 287,
+          "improved_target": 1,
+          "harmed_target": 0,
+          "service_better_target_worse": 0,
+          "target_better_service_worse": 0
+        },
+        "ineligible": {
+          "n": 38,
+          "changed": 0,
+          "correct_before": 28,
+          "correct_after": 28,
+          "improved_target": 0,
+          "harmed_target": 0,
+          "service_better_target_worse": 0,
+          "target_better_service_worse": 0
+        }
+      },
+      "PH05 -> RL": {
+        "B": {
+          "n": 521,
+          "changed": 0,
+          "correct_before": 409,
+          "correct_after": 409,
+          "improved_target": 0,
+          "harmed_target": 0,
+          "service_better_target_worse": 0,
+          "target_better_service_worse": 0
+        },
+        "eligible_farther": {
+          "n": 86,
+          "changed": 7,
+          "correct_before": 63,
+          "correct_after": 62,
+          "improved_target": 3,
+          "harmed_target": 4,
+          "service_better_target_worse": 0,
+          "target_better_service_worse": 1
+        },
+        "eligible_nearest": {
+          "n": 315,
+          "changed": 2,
+          "correct_before": 287,
+          "correct_after": 287,
+          "improved_target": 1,
+          "harmed_target": 1,
+          "service_better_target_worse": 0,
+          "target_better_service_worse": 0
+        },
+        "ineligible": {
+          "n": 38,
+          "changed": 0,
+          "correct_before": 28,
+          "correct_after": 28,
+          "improved_target": 0,
+          "harmed_target": 0,
+          "service_better_target_worse": 0,
+          "target_better_service_worse": 0
+        }
+      }
+    },
+    "batch_rounding_disagreements": 0,
+    "examples": [
+      {
+        "contrast": [
+          "G05",
+          "PH02"
+        ],
+        "name": "e20-t00-train-terraces-021",
+        "bank": "T00",
+        "step": 0,
+        "position": [
+          14,
+          13
+        ],
+        "point": [
+          11,
+          18
+        ],
+        "service": "F",
+        "actual": 30,
+        "reading": 18,
+        "gate": 0,
+        "base": 2,
+        "feasible_actions": 2,
+        "joint": false,
+        "old": 2,
+        "new": 0,
+        "target": [
+          0
+        ],
+        "nearest": [
+          0
+        ]
+      },
+      {
+        "contrast": [
+          "G05",
+          "PH02"
+        ],
+        "name": "e20-t00-train-baffles-123",
+        "bank": "T00",
+        "step": 0,
+        "position": [
+          3,
+          1
+        ],
+        "point": [
+          0,
+          3
+        ],
+        "service": "R",
+        "actual": 3,
+        "reading": 3,
+        "gate": 1,
+        "base": 5,
+        "feasible_actions": 7,
+        "joint": true,
+        "old": 5,
+        "new": 6,
+        "target": [
+          3,
+          6
+        ],
+        "nearest": [
+          3,
+          6,
+          7
+        ]
+      },
+      {
+        "contrast": [
+          "G05",
+          "PH02"
+        ],
+        "name": "e20-t00-train-chambers-050",
+        "bank": "T00",
+        "step": 9,
+        "position": [
+          11,
+          27
+        ],
+        "point": [
+          11,
+          15
+        ],
+        "service": "R",
+        "actual": 21,
+        "reading": 21,
+        "gate": 1,
+        "base": 7,
+        "feasible_actions": 7,
+        "joint": true,
+        "old": 7,
+        "new": 4,
+        "target": [
+          0,
+          7
+        ],
+        "nearest": [
+          0,
+          7
+        ]
+      },
+      {
+        "contrast": [
+          "G05",
+          "PH02"
+        ],
+        "name": "e20-t00-train-rings-229",
+        "bank": "T00",
+        "step": 0,
+        "position": [
+          4,
+          9
+        ],
+        "point": [
+          6,
+          6
+        ],
+        "service": "R",
+        "actual": 39,
+        "reading": 17,
+        "gate": 1,
+        "base": 0,
+        "feasible_actions": 2,
+        "joint": true,
+        "old": 0,
+        "new": 2,
+        "target": [
+          2
+        ],
+        "nearest": [
+          2
+        ]
+      },
+      {
+        "contrast": [
+          "G05",
+          "PH02"
+        ],
+        "name": "e20-t00-train-estuaries-108",
+        "bank": "T00",
+        "step": 0,
+        "position": [
+          2,
+          5
+        ],
+        "point": [
+          9,
+          6
+        ],
+        "service": "R",
+        "actual": 14,
+        "reading": 14,
+        "gate": 1,
+        "base": 1,
+        "feasible_actions": 2,
+        "joint": true,
+        "old": 1,
+        "new": 2,
+        "target": [
+          1
+        ],
+        "nearest": [
+          1
+        ]
+      },
+      {
+        "contrast": [
+          "PH02",
+          "RL"
+        ],
+        "name": "e20-t00-train-terraces-021",
+        "bank": "T00",
+        "step": 0,
+        "position": [
+          14,
+          13
+        ],
+        "point": [
+          11,
+          18
+        ],
+        "service": "F",
+        "actual": 30,
+        "reading": 18,
+        "gate": 0,
+        "base": 2,
+        "feasible_actions": 2,
+        "joint": false,
+        "old": 0,
+        "new": 2,
+        "target": [
+          0
+        ],
+        "nearest": [
+          0
+        ]
+      },
+      {
+        "contrast": [
+          "PH02",
+          "RL"
+        ],
+        "name": "e20-t00-train-estuaries-108",
+        "bank": "T00",
+        "step": 0,
+        "position": [
+          2,
+          5
+        ],
+        "point": [
+          9,
+          6
+        ],
+        "service": "R",
+        "actual": 14,
+        "reading": 14,
+        "gate": 1,
+        "base": 1,
+        "feasible_actions": 2,
+        "joint": true,
+        "old": 2,
+        "new": 1,
+        "target": [
+          1
+        ],
+        "nearest": [
+          1
+        ]
+      },
+      {
+        "contrast": [
+          "PH02",
+          "RL"
+        ],
+        "name": "e20-t00-train-chambers-104",
+        "bank": "T00",
+        "step": 8,
+        "position": [
+          7,
+          23
+        ],
+        "point": [
+          15,
+          13
+        ],
+        "service": "R",
+        "actual": 39,
+        "reading": 10,
+        "gate": 1,
+        "base": 5,
+        "feasible_actions": 7,
+        "joint": true,
+        "old": 5,
+        "new": 4,
+        "target": [
+          0,
+          4
+        ],
+        "nearest": [
+          2,
+          5,
+          6
+        ]
+      },
+      {
+        "contrast": [
+          "PH02",
+          "RL"
+        ],
+        "name": "e20-t00-train-caverns-121",
+        "bank": "T00",
+        "step": 9,
+        "position": [
+          22,
+          6
+        ],
+        "point": [
+          16,
+          0
+        ],
+        "service": "R",
+        "actual": 8,
+        "reading": 7,
+        "gate": 1,
+        "base": 6,
+        "feasible_actions": 4,
+        "joint": true,
+        "old": 6,
+        "new": 7,
+        "target": [
+          0,
+          3,
+          4,
+          7
+        ],
+        "nearest": [
+          3,
+          7
+        ]
+      },
+      {
+        "contrast": [
+          "PH02",
+          "RL"
+        ],
+        "name": "e20-t00-train-rings-057",
+        "bank": "T00",
+        "step": 16,
+        "position": [
+          25,
+          29
+        ],
+        "point": [
+          3,
+          35
+        ],
+        "service": "B",
+        "actual": 30,
+        "reading": null,
+        "gate": -1,
+        "base": 1,
+        "feasible_actions": 2,
+        "joint": true,
+        "old": 1,
+        "new": 3,
+        "target": [
+          1
+        ],
+        "nearest": []
+      },
+      {
+        "contrast": [
+          "PH05",
+          "RL"
+        ],
+        "name": "e20-t00-train-mazes-246",
+        "bank": "T00",
+        "step": 0,
+        "position": [
+          6,
+          13
+        ],
+        "point": [
+          2,
+          11
+        ],
+        "service": "R",
+        "actual": 14,
+        "reading": 9,
+        "gate": 1,
+        "base": 1,
+        "feasible_actions": 2,
+        "joint": false,
+        "old": 3,
+        "new": 1,
+        "target": [
+          3
+        ],
+        "nearest": [
+          3
+        ]
+      },
+      {
+        "contrast": [
+          "PH05",
+          "RL"
+        ],
+        "name": "e20-t00-train-mazes-246",
+        "bank": "T00",
+        "step": 12,
+        "position": [
+          4,
+          7
+        ],
+        "point": [
+          13,
+          1
+        ],
+        "service": "F",
+        "actual": 31,
+        "reading": 14,
+        "gate": 0,
+        "base": 1,
+        "feasible_actions": 2,
+        "joint": true,
+        "old": 3,
+        "new": 1,
+        "target": [
+          3
+        ],
+        "nearest": [
+          3
+        ]
+      },
+      {
+        "contrast": [
+          "PH05",
+          "RL"
+        ],
+        "name": "e20-t00-train-chambers-050",
+        "bank": "T00",
+        "step": 9,
+        "position": [
+          11,
+          27
+        ],
+        "point": [
+          11,
+          15
+        ],
+        "service": "R",
+        "actual": 21,
+        "reading": 21,
+        "gate": 1,
+        "base": 7,
+        "feasible_actions": 7,
+        "joint": true,
+        "old": 7,
+        "new": 4,
+        "target": [
+          0,
+          7
+        ],
+        "nearest": [
+          0,
+          7
+        ]
+      },
+      {
+        "contrast": [
+          "PH05",
+          "RL"
+        ],
+        "name": "e20-t00-train-rings-229",
+        "bank": "T00",
+        "step": 0,
+        "position": [
+          4,
+          9
+        ],
+        "point": [
+          6,
+          6
+        ],
+        "service": "R",
+        "actual": 39,
+        "reading": 17,
+        "gate": 1,
+        "base": 0,
+        "feasible_actions": 2,
+        "joint": true,
+        "old": 0,
+        "new": 2,
+        "target": [
+          2
+        ],
+        "nearest": [
+          2
+        ]
+      },
+      {
+        "contrast": [
+          "PH05",
+          "RL"
+        ],
+        "name": "e20-t00-train-chambers-104",
+        "bank": "T00",
+        "step": 8,
+        "position": [
+          7,
+          23
+        ],
+        "point": [
+          15,
+          13
+        ],
+        "service": "R",
+        "actual": 39,
+        "reading": 10,
+        "gate": 1,
+        "base": 5,
+        "feasible_actions": 7,
+        "joint": true,
+        "old": 7,
+        "new": 4,
+        "target": [
+          0,
+          4
+        ],
+        "nearest": [
+          2,
+          5,
+          6
+        ]
+      }
+    ]
+  },
+  "T01": {
+    "comparisons": {
+      "G05 -> PH02": {
+        "B": {
+          "n": 510,
+          "changed": 0,
+          "correct_before": 391,
+          "correct_after": 391,
+          "improved_target": 0,
+          "harmed_target": 0,
+          "service_better_target_worse": 0,
+          "target_better_service_worse": 0
+        },
+        "eligible_farther": {
+          "n": 86,
+          "changed": 9,
+          "correct_before": 38,
+          "correct_after": 39,
+          "improved_target": 2,
+          "harmed_target": 1,
+          "service_better_target_worse": 0,
+          "target_better_service_worse": 1
+        },
+        "eligible_nearest": {
+          "n": 318,
+          "changed": 9,
+          "correct_before": 290,
+          "correct_after": 292,
+          "improved_target": 4,
+          "harmed_target": 2,
+          "service_better_target_worse": 0,
+          "target_better_service_worse": 0
+        },
+        "ineligible": {
+          "n": 35,
+          "changed": 0,
+          "correct_before": 23,
+          "correct_after": 23,
+          "improved_target": 0,
+          "harmed_target": 0,
+          "service_better_target_worse": 0,
+          "target_better_service_worse": 0
+        }
+      },
+      "PH02 -> RL": {
+        "B": {
+          "n": 510,
+          "changed": 6,
+          "correct_before": 391,
+          "correct_after": 393,
+          "improved_target": 2,
+          "harmed_target": 0,
+          "service_better_target_worse": 0,
+          "target_better_service_worse": 0
+        },
+        "eligible_farther": {
+          "n": 86,
+          "changed": 1,
+          "correct_before": 39,
+          "correct_after": 38,
+          "improved_target": 0,
+          "harmed_target": 1,
+          "service_better_target_worse": 0,
+          "target_better_service_worse": 0
+        },
+        "eligible_nearest": {
+          "n": 318,
+          "changed": 3,
+          "correct_before": 292,
+          "correct_after": 290,
+          "improved_target": 0,
+          "harmed_target": 2,
+          "service_better_target_worse": 0,
+          "target_better_service_worse": 0
+        },
+        "ineligible": {
+          "n": 35,
+          "changed": 0,
+          "correct_before": 23,
+          "correct_after": 23,
+          "improved_target": 0,
+          "harmed_target": 0,
+          "service_better_target_worse": 0,
+          "target_better_service_worse": 0
+        }
+      },
+      "PH05 -> RL": {
+        "B": {
+          "n": 510,
+          "changed": 0,
+          "correct_before": 393,
+          "correct_after": 393,
+          "improved_target": 0,
+          "harmed_target": 0,
+          "service_better_target_worse": 0,
+          "target_better_service_worse": 0
+        },
+        "eligible_farther": {
+          "n": 86,
+          "changed": 6,
+          "correct_before": 38,
+          "correct_after": 38,
+          "improved_target": 1,
+          "harmed_target": 1,
+          "service_better_target_worse": 0,
+          "target_better_service_worse": 1
+        },
+        "eligible_nearest": {
+          "n": 318,
+          "changed": 10,
+          "correct_before": 291,
+          "correct_after": 290,
+          "improved_target": 2,
+          "harmed_target": 3,
+          "service_better_target_worse": 0,
+          "target_better_service_worse": 0
+        },
+        "ineligible": {
+          "n": 35,
+          "changed": 0,
+          "correct_before": 23,
+          "correct_after": 23,
+          "improved_target": 0,
+          "harmed_target": 0,
+          "service_better_target_worse": 0,
+          "target_better_service_worse": 0
+        }
+      }
+    },
+    "batch_rounding_disagreements": 0,
+    "examples": [
+      {
+        "contrast": [
+          "G05",
+          "PH02"
+        ],
+        "name": "e20-t01-train-mazes-228",
+        "bank": "T01",
+        "step": 38,
+        "position": [
+          8,
+          21
+        ],
+        "point": [
+          6,
+          10
+        ],
+        "service": "R",
+        "actual": 25,
+        "reading": 25,
+        "gate": 1,
+        "base": 3,
+        "feasible_actions": 2,
+        "joint": true,
+        "old": 3,
+        "new": 0,
+        "target": [
+          0
+        ],
+        "nearest": [
+          0
+        ]
+      },
+      {
+        "contrast": [
+          "G05",
+          "PH02"
+        ],
+        "name": "e20-t01-train-chambers-121",
+        "bank": "T01",
+        "step": 10,
+        "position": [
+          25,
+          16
+        ],
+        "point": [
+          31,
+          10
+        ],
+        "service": "R",
+        "actual": 12,
+        "reading": 12,
+        "gate": 1,
+        "base": 7,
+        "feasible_actions": 5,
+        "joint": true,
+        "old": 7,
+        "new": 4,
+        "target": [
+          3,
+          7
+        ],
+        "nearest": [
+          3,
+          7
+        ]
+      },
+      {
+        "contrast": [
+          "G05",
+          "PH02"
+        ],
+        "name": "e20-t01-train-terraces-600",
+        "bank": "T01",
+        "step": 0,
+        "position": [
+          11,
+          10
+        ],
+        "point": [
+          5,
+          12
+        ],
+        "service": "R",
+        "actual": 28,
+        "reading": 28,
+        "gate": 1,
+        "base": 0,
+        "feasible_actions": 2,
+        "joint": false,
+        "old": 0,
+        "new": 2,
+        "target": [
+          2
+        ],
+        "nearest": [
+          2
+        ]
+      },
+      {
+        "contrast": [
+          "G05",
+          "PH02"
+        ],
+        "name": "e20-t01-train-trees-015",
+        "bank": "T01",
+        "step": 0,
+        "position": [
+          30,
+          14
+        ],
+        "point": [
+          26,
+          3
+        ],
+        "service": "F",
+        "actual": 61,
+        "reading": 32,
+        "gate": 0,
+        "base": 0,
+        "feasible_actions": 2,
+        "joint": true,
+        "old": 0,
+        "new": 2,
+        "target": [
+          2
+        ],
+        "nearest": [
+          2
+        ]
+      },
+      {
+        "contrast": [
+          "G05",
+          "PH02"
+        ],
+        "name": "e20-t01-train-trees-507",
+        "bank": "T01",
+        "step": 0,
+        "position": [
+          18,
+          21
+        ],
+        "point": [
+          14,
+          21
+        ],
+        "service": "R",
+        "actual": 22,
+        "reading": 16,
+        "gate": 1,
+        "base": 2,
+        "feasible_actions": 2,
+        "joint": true,
+        "old": 2,
+        "new": 0,
+        "target": [
+          2
+        ],
+        "nearest": [
+          2
+        ]
+      },
+      {
+        "contrast": [
+          "PH02",
+          "RL"
+        ],
+        "name": "e20-t01-train-mazes-228",
+        "bank": "T01",
+        "step": 11,
+        "position": [
+          4,
+          14
+        ],
+        "point": [
+          6,
+          10
+        ],
+        "service": "R",
+        "actual": 36,
+        "reading": 36,
+        "gate": 1,
+        "base": 2,
+        "feasible_actions": 2,
+        "joint": true,
+        "old": 2,
+        "new": 0,
+        "target": [
+          2
+        ],
+        "nearest": [
+          2
+        ]
+      },
+      {
+        "contrast": [
+          "PH02",
+          "RL"
+        ],
+        "name": "e20-t01-train-trees-015",
+        "bank": "T01",
+        "step": 0,
+        "position": [
+          30,
+          14
+        ],
+        "point": [
+          26,
+          3
+        ],
+        "service": "F",
+        "actual": 61,
+        "reading": 32,
+        "gate": 0,
+        "base": 0,
+        "feasible_actions": 2,
+        "joint": true,
+        "old": 2,
+        "new": 0,
+        "target": [
+          2
+        ],
+        "nearest": [
+          2
+        ]
+      },
+      {
+        "contrast": [
+          "PH02",
+          "RL"
+        ],
+        "name": "e20-t01-train-baffles-507",
+        "bank": "T01",
+        "step": 30,
+        "position": [
+          14,
+          1
+        ],
+        "point": [
+          11,
+          3
+        ],
+        "service": "F",
+        "actual": 14,
+        "reading": 14,
+        "gate": 0,
+        "base": 7,
+        "feasible_actions": 5,
+        "joint": true,
+        "old": 5,
+        "new": 7,
+        "target": [
+          2,
+          5,
+          6
+        ],
+        "nearest": [
+          2,
+          5,
+          6
+        ]
+      },
+      {
+        "contrast": [
+          "PH02",
+          "RL"
+        ],
+        "name": "e20-t01-train-baffles-600",
+        "bank": "T01",
+        "step": 6,
+        "position": [
+          13,
+          6
+        ],
+        "point": [
+          6,
+          16
+        ],
+        "service": "B",
+        "actual": 45,
+        "reading": null,
+        "gate": -1,
+        "base": 7,
+        "feasible_actions": 4,
+        "joint": true,
+        "old": 7,
+        "new": 4,
+        "target": [
+          1,
+          4
+        ],
+        "nearest": []
+      },
+      {
+        "contrast": [
+          "PH02",
+          "RL"
+        ],
+        "name": "e20-t01-train-chambers-327",
+        "bank": "T01",
+        "step": 20,
+        "position": [
+          4,
+          26
+        ],
+        "point": [
+          6,
+          9
+        ],
+        "service": "B",
+        "actual": 48,
+        "reading": null,
+        "gate": -1,
+        "base": 3,
+        "feasible_actions": 4,
+        "joint": true,
+        "old": 3,
+        "new": 6,
+        "target": [
+          2,
+          5,
+          6
+        ],
+        "nearest": []
+      },
+      {
+        "contrast": [
+          "PH05",
+          "RL"
+        ],
+        "name": "e20-t01-train-mazes-228",
+        "bank": "T01",
+        "step": 11,
+        "position": [
+          4,
+          14
+        ],
+        "point": [
+          6,
+          10
+        ],
+        "service": "R",
+        "actual": 36,
+        "reading": 36,
+        "gate": 1,
+        "base": 2,
+        "feasible_actions": 2,
+        "joint": true,
+        "old": 2,
+        "new": 0,
+        "target": [
+          2
+        ],
+        "nearest": [
+          2
+        ]
+      },
+      {
+        "contrast": [
+          "PH05",
+          "RL"
+        ],
+        "name": "e20-t01-train-mazes-228",
+        "bank": "T01",
+        "step": 33,
+        "position": [
+          6,
+          18
+        ],
+        "point": [
+          6,
+          10
+        ],
+        "service": "R",
+        "actual": 30,
+        "reading": 30,
+        "gate": 1,
+        "base": 2,
+        "feasible_actions": 2,
+        "joint": true,
+        "old": 0,
+        "new": 2,
+        "target": [
+          2
+        ],
+        "nearest": [
+          2
+        ]
+      },
+      {
+        "contrast": [
+          "PH05",
+          "RL"
+        ],
+        "name": "e20-t01-train-trees-507",
+        "bank": "T01",
+        "step": 0,
+        "position": [
+          18,
+          21
+        ],
+        "point": [
+          14,
+          21
+        ],
+        "service": "R",
+        "actual": 22,
+        "reading": 16,
+        "gate": 1,
+        "base": 2,
+        "feasible_actions": 2,
+        "joint": true,
+        "old": 2,
+        "new": 0,
+        "target": [
+          2
+        ],
+        "nearest": [
+          2
+        ]
+      },
+      {
+        "contrast": [
+          "PH05",
+          "RL"
+        ],
+        "name": "e20-t01-train-trees-777",
+        "bank": "T01",
+        "step": 0,
+        "position": [
+          8,
+          8
+        ],
+        "point": [
+          24,
+          8
+        ],
+        "service": "F",
+        "actual": 24,
+        "reading": 24,
+        "gate": 0,
+        "base": 1,
+        "feasible_actions": 2,
+        "joint": true,
+        "old": 0,
+        "new": 1,
+        "target": [
+          1
+        ],
+        "nearest": [
+          1
+        ]
+      },
+      {
+        "contrast": [
+          "PH05",
+          "RL"
+        ],
+        "name": "e20-t01-train-rings-741",
+        "bank": "T01",
+        "step": 0,
+        "position": [
+          16,
+          13
+        ],
+        "point": [
+          5,
+          18
+        ],
+        "service": "R",
+        "actual": 32,
+        "reading": 25,
+        "gate": 1,
+        "base": 0,
+        "feasible_actions": 2,
+        "joint": true,
+        "old": 2,
+        "new": 0,
+        "target": [
+          0
+        ],
+        "nearest": [
+          2
+        ]
+      }
+    ]
+  }
+}

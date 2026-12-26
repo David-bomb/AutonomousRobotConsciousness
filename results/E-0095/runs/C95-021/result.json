@@ -1,0 +1,278 @@
+{
+  "id": "C95-021",
+  "eligible": false,
+  "failed_stage": 1,
+  "max_size": 80,
+  "misses": [
+    "c95-stage-s1-001",
+    "c95-stage-s1-002",
+    "c95-stage-s1-004",
+    "c95-stage-s1-005",
+    "c95-stage-s1-006",
+    "c95-stage-s1-007",
+    "c95-stage-s1-008",
+    "c95-stage-s1-009",
+    "c95-stage-s1-010",
+    "c95-stage-s1-011",
+    "c95-stage-s1-012",
+    "c95-stage-s1-013",
+    "c95-stage-s1-014",
+    "c95-stage-s1-015",
+    "c95-stage-s1-016",
+    "c95-stage-s1-003"
+  ],
+  "validation": {
+    "episodes": 16,
+    "commands": 1700,
+    "maps": 16,
+    "geometries": 15,
+    "successes": 0,
+    "qualified": 0,
+    "collisions": 101,
+    "status": {
+      "EMPTY": 15,
+      "BROKEN": 1
+    },
+    "refuels": 49,
+    "repairs": 0,
+    "reached_cap": 0,
+    "bump_rate": 0.05941176470588235,
+    "nonzero_fraction": 0.0,
+    "actual_return_quantiles": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "penalty_quantiles": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "coverage_quantiles": [
+      0.019230769230769232,
+      0.07350247791424262,
+      0.12224462365591399,
+      0.17666666666666667
+    ],
+    "steps_quantiles": [
+      100.0,
+      100.0,
+      100.0,
+      200.0
+    ],
+    "stale_quantiles": [
+      85.0,
+      94.0,
+      99.5,
+      192.0
+    ],
+    "success_penalty_quantiles": [],
+    "stages": {
+      "1": false
+    },
+    "hash_weights": "9b7b97e5da3173e338b438fe6c602c14dbd00ab598cdbe9005490982bf0e1a73",
+    "hash_rides": "3cbc61dc66eceae16b323e0c539cdead2423e81ea93be4ad52c6a68d61a99036"
+  },
+  "train_greedy": {
+    "episodes": 80,
+    "commands": 7637,
+    "maps": 80,
+    "geometries": 68,
+    "successes": 4,
+    "qualified": 1,
+    "collisions": 314,
+    "status": {
+      "SUCCESS": 4,
+      "EMPTY": 76
+    },
+    "refuels": 1,
+    "repairs": 1,
+    "reached_cap": 0,
+    "bump_rate": 0.04111562131727118,
+    "nonzero_fraction": 0.05,
+    "actual_return_quantiles": [
+      0.0,
+      0.0,
+      0.0,
+      0.9965078485211522
+    ],
+    "penalty_quantiles": [
+      0.0,
+      0.0,
+      0.0,
+      0.005222329678670935
+    ],
+    "coverage_quantiles": [
+      0.01728395061728395,
+      0.0648154322457728,
+      0.13286625655046713,
+      0.24107142857142858
+    ],
+    "steps_quantiles": [
+      5.0,
+      100.0,
+      100.0,
+      108.0
+    ],
+    "stale_quantiles": [
+      0.0,
+      94.0,
+      98.0,
+      102.0
+    ],
+    "success_penalty_quantiles": [
+      0.003492151478847891,
+      0.004120213878172712,
+      0.0050249371688325705,
+      0.005222329678670935
+    ],
+    "hash_weights": "9b7b97e5da3173e338b438fe6c602c14dbd00ab598cdbe9005490982bf0e1a73",
+    "hash_rides": "6950656a77a52505f64ac126b8e3d770f6efcc6da07611fa4a55d4cfb05a1c0e"
+  },
+  "training": {
+    "episodes": 863,
+    "commands": 66308,
+    "maps": 80,
+    "geometries": 68,
+    "successes": 356,
+    "qualified": 41,
+    "collisions": 2032,
+    "status": {
+      "SUCCESS": 356,
+      "EMPTY": 496,
+      "BROKEN": 11
+    },
+    "refuels": 650,
+    "repairs": 67,
+    "reached_cap": 0,
+    "bump_rate": 0.030644869397357784,
+    "nonzero_fraction": 0.41251448435689453,
+    "actual_return_quantiles": [
+      0.0,
+      0.0,
+      0.995,
+      0.998599719915972
+    ],
+    "penalty_quantiles": [
+      0.0,
+      0.0,
+      0.012853427895981094,
+      0.05828587278106509
+    ],
+    "coverage_quantiles": [
+      0.012539184952978056,
+      0.09615384615384616,
+      0.17857142857142858,
+      0.40625
+    ],
+    "steps_quantiles": [
+      1.0,
+      100.0,
+      100.0,
+      200.0
+    ],
+    "stale_quantiles": [
+      0.0,
+      9.0,
+      58.0,
+      134.0
+    ],
+    "success_penalty_quantiles": [
+      0.0014002800840280097,
+      0.008741579833858901,
+      0.014799242424242425,
+      0.05828587278106509
+    ],
+    "all_updates": 6280,
+    "updates": 2072,
+    "excess": 772,
+    "covered": [
+      "c95-train-s1-001",
+      "c95-train-s1-002",
+      "c95-train-s1-003",
+      "c95-train-s1-004",
+      "c95-train-s1-005",
+      "c95-train-s1-006",
+      "c95-train-s1-007",
+      "c95-train-s1-008",
+      "c95-train-s1-009",
+      "c95-train-s1-010",
+      "c95-train-s1-011",
+      "c95-train-s1-012",
+      "c95-train-s1-013",
+      "c95-train-s1-014",
+      "c95-train-s1-015",
+      "c95-train-s1-016",
+      "c95-train-s1-017",
+      "c95-train-s1-018",
+      "c95-train-s1-019",
+      "c95-train-s1-020",
+      "c95-train-s1-021",
+      "c95-train-s1-022",
+      "c95-train-s1-023",
+      "c95-train-s1-024",
+      "c95-train-s1-025",
+      "c95-train-s1-026",
+      "c95-train-s1-027",
+      "c95-train-s1-028",
+      "c95-train-s1-029",
+      "c95-train-s1-030",
+      "c95-train-s1-031",
+      "c95-train-s1-032",
+      "c95-train-s1-033",
+      "c95-train-s1-034",
+      "c95-train-s1-035",
+      "c95-train-s1-036",
+      "c95-train-s1-037",
+      "c95-train-s1-038",
+      "c95-train-s1-039",
+      "c95-train-s1-040",
+      "c95-train-s1-041",
+      "c95-train-s1-042",
+      "c95-train-s1-043",
+      "c95-train-s1-044",
+      "c95-train-s1-045",
+      "c95-train-s1-046",
+      "c95-train-s1-047",
+      "c95-train-s1-048",
+      "c95-train-s1-049",
+      "c95-train-s1-050",
+      "c95-train-s1-051",
+      "c95-train-s1-052",
+      "c95-train-s1-053",
+      "c95-train-s1-054",
+      "c95-train-s1-055",
+      "c95-train-s1-056",
+      "c95-train-s1-057",
+      "c95-train-s1-058",
+      "c95-train-s1-059",
+      "c95-train-s1-060",
+      "c95-train-s1-061",
+      "c95-train-s1-062",
+      "c95-train-s1-063",
+      "c95-train-s1-064",
+      "c95-train-s1-065",
+      "c95-train-s1-066",
+      "c95-train-s1-067",
+      "c95-train-s1-068",
+      "c95-train-s1-069",
+      "c95-train-s1-070",
+      "c95-train-s1-071",
+      "c95-train-s1-072",
+      "c95-train-s1-073",
+      "c95-train-s1-074",
+      "c95-train-s1-075",
+      "c95-train-s1-076",
+      "c95-train-s1-077",
+      "c95-train-s1-078",
+      "c95-train-s1-079",
+      "c95-train-s1-080"
+    ],
+    "weights": "9b7b97e5da3173e338b438fe6c602c14dbd00ab598cdbe9005490982bf0e1a73",
+    "state": "5f7c6d37f29c0332ac28d24cbd1f828f525d1c5678e1775619f4d25dfe4b9492"
+  },
+  "bank_checks": "33fc7b0de833534a02ee8b2a1994f510727fa568be892957f4f67d46e930ac9e",
+  "folder": "runs/C95-021/s1-n80"
+}

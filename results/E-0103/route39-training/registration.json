@@ -1,0 +1,31 @@
+{
+  "code": "ce277a4c985dd70e6d9b1fa349b2e83a591063479fe21cd5dd67cc5ca591e2e0",
+  "source": "3cd2f707d9e2cc31b965d483bdf2a35c4bff8f82375db105cea161d4f9524e43",
+  "routes": "45824f961df2fda7350aee294b2bc6f9bb12e6137a571b0b6bc50d407e4fb6a9",
+  "trainer": "f9bd2560abcf63d17d6a8c453646dd66320e504d40595857fe4f7bf03e97d04d",
+  "transfer": "e73c433f1ae68e3efc3c243cbf8b4912abd7857fe59b39acd59a14b183b0e886",
+  "train": "de3662ad388af196c493e6ebf2e8d51c5e0527d5ee32081e6e5ae178ef6b73e5",
+  "seed": 95002,
+  "arms": [
+    "ce-uniform",
+    "ce-close",
+    "gap-uniform",
+    "gap-close"
+  ],
+  "device": "cuda",
+  "temperature": 0.25,
+  "lr": 0.0001,
+  "prep": [
+    32,
+    128,
+    512,
+    2048
+  ],
+  "margin": 0.25,
+  "online": [
+    1024,
+    4096,
+    16384
+  ],
+  "design": "From online39 reuse its 301 free wins and 133 verified one-action rescues with consistent eight-way public decisions along the entire native route. Exclude all five conflicted paths. Per update draw eight rescues at the actual changed step, 44 other commands uniformly, then 44 other commands uniformly or conditional on the old top-two log gap < .25. All four arms share random quantiles. Compare return-weighted hard cross entropy against return-weighted squared positive part of (.25 + strongest other logit - target logit) at temperature .25, alone. Record agreement on all commands of each frozen training route, separating the correction from earlier/later actions. This diagnostic is not free navigation. At each cut also measure normal free native40/d32/d16, dev100 and stage100. For each arm nominate the best by held native40, d32, d16, earlier. Include the overall best by dev, stage, earlier. Send unique nominees through the same actual online GRPO G4x16 as the registered direct 39 control, fresh Adam .000025. Repeat the best online arm and control on seed+1 through the peak budget if it beats both 39 and same-budget direct. Only verified online dev >=50 stops the program. No altered observations or actions in free evaluations."
+}

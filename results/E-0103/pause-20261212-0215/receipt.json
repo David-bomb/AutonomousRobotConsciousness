@@ -1,0 +1,279 @@
+{
+  "reason": "explicit user pause after current frozen CUDA evaluation; exclusive lock gated next branch before training",
+  "code": "b2a53dd66719c4024ac553638c2e1f070dfecda28bca6961dbfd3d8bef5d3076",
+  "roster": "3fbf340c348bdd0532b9bf5eb809c31193f12e85b447a2bd0a67d7ee10a7fa2f",
+  "checkpoints": {
+    "retention39-g1-direct": {
+      "points": {
+        "1024": {
+          "dev": 34,
+          "stage": 49,
+          "commands": 1077,
+          "updates": 28,
+          "groups": 14,
+          "weights": "0042ba66ac90321f551944a218428cdb51126031acbf79384fd6fb96707b4e0b"
+        },
+        "16384": {
+          "dev": 34,
+          "stage": 48,
+          "commands": 16425,
+          "updates": 326,
+          "groups": 163,
+          "weights": "7d725e64f77890e92e2637a179f7210c2cd8347b0786afa1e1ad69993135dd58"
+        },
+        "4096": {
+          "dev": 35,
+          "stage": 49,
+          "commands": 4141,
+          "updates": 116,
+          "groups": 58,
+          "weights": "a9c6fb1ad2c89a23fd585073ada33dc81afc28b5858ad824e04403c63393adf6"
+        }
+      },
+      "state": "69cb1bdf7194257e5d663e8a120ddf64effc4156d81cd0d3643b2bd9972d41e1",
+      "complete_tape": "862bc28115e6d257da730ea8e9fab62cd783c57409b8f721c67cde5eb77285d5"
+    },
+    "own-choice39-prior-native-2048": {
+      "points": {
+        "1024": {
+          "dev": 31,
+          "stage": 49,
+          "commands": 1231,
+          "updates": 34,
+          "groups": 17,
+          "weights": "b6dcf2ae7def562265195fcb3b3873b985b5d5faa8f0748fb81910e61ea83f03"
+        },
+        "16384": {
+          "dev": 30,
+          "stage": 47,
+          "commands": 16905,
+          "updates": 334,
+          "groups": 167,
+          "weights": "77c7f89c2541774b2cbe86a92872e1e58d7f2037ef8d8b1255cb03a3bc95c3d9"
+        },
+        "4096": {
+          "dev": 32,
+          "stage": 48,
+          "commands": 4642,
+          "updates": 116,
+          "groups": 58,
+          "weights": "d653a7441563e138a09fca3b371af3e8fa73f5318c492fb8d1b7d46cadc959a8"
+        }
+      },
+      "state": "b85e12bb93701511e5437c89afb4c56e843d6b226c26c08f20aaf04267a866d4",
+      "complete_tape": "b966aa4e105afd1a80ce3cf062501ca991c8bc81d312e67e825a95ba4f1ceb6c"
+    },
+    "own-choice39-prior-rotated-16": {
+      "points": {
+        "1024": {
+          "dev": 35,
+          "stage": 49,
+          "commands": 1127,
+          "updates": 34,
+          "groups": 17,
+          "weights": "b9f51c920d96670abcea49efe652214230796dfa7bd52d2ab6b4b69a667c48b9"
+        },
+        "16384": {
+          "dev": 33,
+          "stage": 49,
+          "commands": 16388,
+          "updates": 312,
+          "groups": 156,
+          "weights": "c033697df7ccffdc3484e04fbce97355cb538332696fe3bc88ce56f264e877c5"
+        },
+        "4096": {
+          "dev": 35,
+          "stage": 49,
+          "commands": 4120,
+          "updates": 104,
+          "groups": 52,
+          "weights": "89b2d61005152377dbfd541e6947897bec92c467ee9cbe017f591bcae25444dc"
+        }
+      },
+      "state": "30876a3a2d95638a20a20945f97bba8afaed2769bbab34b10615fce0302bbe72",
+      "complete_tape": "36643640689841c1139ed62b683e1266a174929c4ae01ba26fd480c75e8a403e"
+    },
+    "own-choice39-margin-native-16": {
+      "points": {
+        "1024": {
+          "dev": 33,
+          "stage": 48,
+          "commands": 1061,
+          "updates": 34,
+          "groups": 17,
+          "weights": "f50fd87992fd1adde600a689f49e0e948901e28706b1d6ae93be7d1b2a22847b"
+        },
+        "16384": {
+          "dev": 33,
+          "stage": 49,
+          "commands": 16541,
+          "updates": 344,
+          "groups": 172,
+          "weights": "3979eca0bb31dbfd2913aa7fec731a65d2790678cf3cd1307374d206f7de4e3c"
+        },
+        "4096": {
+          "dev": 34,
+          "stage": 48,
+          "commands": 4127,
+          "updates": 110,
+          "groups": 55,
+          "weights": "eeb78facdc4c34b0a319cfd7cb9d5b25a120492d650cb866ea164ffdde86c77f"
+        }
+      },
+      "state": "69e6a6e58fa4d5755832aa31cd74edc6aa315d4b99301b29b82cb3ef2122b70f",
+      "complete_tape": "11fc06985761fac35d433858ba08b290d1ea6cccefc2a19cc91ca8d2d9af7aa3"
+    },
+    "own-choice39-margin-rotated-16": {
+      "points": {
+        "1024": {
+          "dev": 38,
+          "stage": 48,
+          "commands": 1048,
+          "updates": 34,
+          "groups": 17,
+          "weights": "a7df14daca4634cc837c5fabf2b36790bce6f58687f65f2b346400d8c48d7675"
+        },
+        "16384": {
+          "dev": 33,
+          "stage": 49,
+          "commands": 16489,
+          "updates": 316,
+          "groups": 158,
+          "weights": "7807eb5c047ce8b1900006d8ed9162c77fb9144025a78caf473695b5a71b4324"
+        },
+        "4096": {
+          "dev": 33,
+          "stage": 48,
+          "commands": 4229,
+          "updates": 128,
+          "groups": 64,
+          "weights": "699894629fb2c8d7275437f64e982cc5d6687766b768551d87dc4fed11864651"
+        }
+      },
+      "state": "f751a43292d099b71ee5594ad3b3d26bd22a0bee1b327d84c12a5ba205d3eccc",
+      "complete_tape": "44c83befd3f70293ef06ab635c3669a79c658ea8af4767fd40b2cbcf5d8d51df"
+    },
+    "own-choice39-hard-rotated-512": {
+      "points": {
+        "1024": {
+          "dev": 34,
+          "stage": 49,
+          "commands": 1047,
+          "updates": 32,
+          "groups": 16,
+          "weights": "e05a07b319660f8c3c3978bf0b1ff1eaf7955f0b901795a2fee99d127666fa71"
+        },
+        "4096": {
+          "dev": 32,
+          "stage": 51,
+          "commands": 4454,
+          "updates": 80,
+          "groups": 40,
+          "weights": "ae29165adc86ec9259cadf4672885811cefcb684517eb94791838e2c35ac4aec"
+        }
+      },
+      "state": "197cae2f7c16f53c82545b08b5b7d380b553ae1a0bba3fe9a146ace11a5873d4",
+      "complete_tape": "6160e1a46ebf575d5d9601b4bf72170c0edbd347bddc88180aa8f935f3924544"
+    },
+    "own-choice39-prior-native-16": {
+      "points": {
+        "1024": {
+          "dev": 35,
+          "stage": 49,
+          "commands": 1127,
+          "updates": 34,
+          "groups": 17,
+          "weights": "540a3a570deecbf8da2f73f6b18f0eac28af20588397c093d72c0d9070eccb27"
+        },
+        "4096": {
+          "dev": 36,
+          "stage": 49,
+          "commands": 4144,
+          "updates": 106,
+          "groups": 53,
+          "weights": "37c87851617358d8ed2fe415b5233a64702467806808d8e69a6751e2955a66ca"
+        }
+      },
+      "state": "982a4faacb1938d20e89c4e985ad9f6f5d6d65ffc0c30297a003dc7de0fdeb33",
+      "complete_tape": "8be18cbf8e707ff3fc8044b7371ec015ad5ab34cd8184c96daba39288a903b1f"
+    }
+  },
+  "next_budget": 16384,
+  "next_origin": "own-choice39-hard-rotated-512",
+  "stable": {
+    "time": "2026-12-11T23:15:22.386320+00:00",
+    "folder": "runs/grpo-g4-own-choice39-margin-rotated-16-s95002-elite-transfer/16384",
+    "event": "measured",
+    "dev": 33,
+    "stage": 49,
+    "skills": [
+      9,
+      16,
+      12,
+      10,
+      0,
+      2
+    ],
+    "bumps": 0.19208037825059102,
+    "dev_status": {
+      "EMPTY": 34,
+      "BROKEN": 33,
+      "SUCCESS": 33
+    },
+    "weights": "7807eb5c047ce8b1900006d8ed9162c77fb9144025a78caf473695b5a71b4324",
+    "config": {
+      "method": "grpo",
+      "group": 4,
+      "origin": "own-choice39-margin-rotated-16",
+      "course": "elite-transfer",
+      "seed": 95002,
+      "budget": 16384,
+      "starts_per_batch": 16,
+      "learning_rate": 2.5e-05,
+      "family_bank": "de3662ad388af196c493e6ebf2e8d51c5e0527d5ee32081e6e5ae178ef6b73e5",
+      "selection_file": "uniform-diagnostic.json",
+      "selection_sha": "65f433708c17829de012ba6969bd81d618cd9ef1c4ccf897de3bd43c9347d9c4",
+      "source_weights": "1477f8964985e4608a29e1ee64353a849ec393767ba856a3b22c094c6fd0f900"
+    },
+    "commands": 16489,
+    "updates": 316,
+    "groups": 158,
+    "elapsed": 42.09,
+    "initial_dev": 35
+  },
+  "last_closed": "c1929560a11de3723f793736b786dbf12322f8dbcc2af43ccdad17fcef4cfee4",
+  "online_snapshots": 627,
+  "online_branches": 250,
+  "best_dev": 39,
+  "best_weights": "3cd2f707d9e2cc31b965d483bdf2a35c4bff8f82375db105cea161d4f9524e43",
+  "best_commands": 4853,
+  "prep_complete": 25,
+  "full_cpu_route_check": "45824f961df2fda7350aee294b2bc6f9bb12e6137a571b0b6bc50d407e4fb6a9",
+  "attribution": {
+    "margin-native-2048": {
+      "free_shards": 0,
+      "cases": 0,
+      "complete": false
+    },
+    "prior-native-2048": {
+      "free_shards": 48,
+      "cases": 301,
+      "complete": true
+    },
+    "prior-rotated-2048": {
+      "free_shards": 48,
+      "cases": 301,
+      "complete": true
+    }
+  },
+  "sampled_parents": 153,
+  "packed_receipts": 152,
+  "temporary_files": [],
+  "diagnostics_resume": [
+    "cohort39_data.py",
+    "choice39_attribution.py"
+  ],
+  "online_resume": "resume_program.py --resume",
+  "dispatcher_released": true,
+  "all_branch_locks_released": true
+}

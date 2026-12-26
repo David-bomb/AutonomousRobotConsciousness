@@ -1,0 +1,10 @@
+{
+  "data_plan": "c6da3c3c1dac8e831f2af818d74ea32823ac1a64e865bfaf7617eb40c8ad212e",
+  "baseline": "c8812756cd3f8a76bd4ed1c7183ac07349ff0e52801f228d7ca72247b806948d",
+  "base_check": "da087c89b24f9a02df945d99f4ee1d764b0a7ebf5ec72941d1e04cf9e82bb780",
+  "trainer": "47a2d3b4a6172477455e34d98e7739097703c7242b47e9d7ea38e657cf00de75",
+  "code": "b231583717b09b61754e42a5752dbcce65d9a01310b77977408c0d820ff3e5a9",
+  "device": "cuda",
+  "match": "Reuse the identical warm helper, 25/100 parent, 128/512/2048/8192 Adam updates, lr=.0001, T=.25, family/map/orientation/time draws and seed. Baseline is the already frozen 428-map warm branch. Only the available map population changes.",
+  "transfer": "Within each new size use exactly the same held-native40, d32, d16, lower-budget ranking and qualification as the 428-map warm control. Online GRPO G4 mixes 16 starts with fresh Adam .000025 on the identical 720-task course. 16384/65536/131072 physical commands; check dev/stage after each. Success requires verified online dev>=50."
+}

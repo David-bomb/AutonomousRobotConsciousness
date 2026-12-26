@@ -59,7 +59,7 @@ class Reachability:
 
 
 def diagnose(case, factory=PilotAutomaton):
-    env = Environment(case.level)
+    env = Environment(case.level, health_period=1)
     bot = factory()
     oracle = Reachability(case.level)
     critical = None
@@ -101,7 +101,7 @@ def independent_cases(train, val, seed=25112026, exclude=()):
 
 
 def measure(case, factory):
-    env = Environment(case.level)
+    env = Environment(case.level, health_period=1)
     result = run(env, factory())
     return dict(outcome=result.name, steps=env.steps)
 

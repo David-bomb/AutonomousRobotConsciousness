@@ -1,0 +1,7 @@
+{
+  "candidates": ["first", "combined"],
+  "first": "The unchanged first-choice fuel-strict candidate (seal e9fa83cd4cb8099c4ec5bcfe15f69818f9b9ef8bd4a806599a73727c6bfec337) passed 88/100 versus 85/100 on its own ancestry-audited sequence hold, with three rescues and zero losses.",
+  "combined": "Evaluate jointPlan (worker seal e4ca1a72ef56b2c395f9c3848d4faba12b81591cb33125b122c058eab33d1080) against its original wave4 scores. If it changes the chosen move, use its scores. Otherwise use the unchanged first-choice policy. This precedence rule is fixed before any joint performance measurement.",
+  "qualification": "Apply both frozen candidates on common dev and the four development-seven blocks. Wave4 is the paired reference. Require dev>=87, combined gain>=4 on the four fresh hundreds, and no individual fresh hundred losing more than four. Promote at most one: greater lowest block score, then greater total, then greater common dev, then first over combined on an exact tie.",
+  "boundaries": "Only existing observed map types, current F/R instruments, previous physical F/R readings and the standard robot fields. The same decision rule at every step. Evaluate official I, II, III only after registration."
+}

@@ -1,0 +1,245 @@
+{
+  "mode": "strict",
+  "config": {
+    "python": "3.13.2",
+    "numpy": "2.2.6",
+    "torch": "2.8.0+cu129",
+    "cuda": "12.9",
+    "cudnn": 91002,
+    "gpu": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+    "capability": [
+      8,
+      6
+    ],
+    "driver": "617.42",
+    "workspace": ":4096:8",
+    "deterministic": true,
+    "warn_only": false,
+    "cudnn_deterministic": true,
+    "benchmark": false,
+    "tf32_conv": false,
+    "tf32_mm": false,
+    "threads": 1
+  },
+  "waves": [
+    {
+      "index": 1,
+      "first": {
+        "commands": 1297,
+        "updates": 56,
+        "loss": -0.0,
+        "tape": "985c9d76aead620a8f3e10c865eeeda0250d8e9fe51ff117c79a5d76d918743d",
+        "weights": "f2cd06a0e9b5e407c0118addbb01b745b7af7d3f030dbd3ed9d988b25fee0d8b",
+        "adam": "60dfbc6cde0d40f8ea77d631bc47a637d63bc430bc5c96919428099a6e807da7",
+        "gpu": "a4b7a52cc9afc1efe22fb0d8599f21b56376dc0afc64b6262188383803196356",
+        "shuffle": "e64a6e2c299c349c0beff79bbfaee69d6814a65956513e29e5a13b12b5b8f6ef"
+      },
+      "second": {
+        "commands": 1297,
+        "updates": 56,
+        "loss": -0.0,
+        "tape": "985c9d76aead620a8f3e10c865eeeda0250d8e9fe51ff117c79a5d76d918743d",
+        "weights": "f2cd06a0e9b5e407c0118addbb01b745b7af7d3f030dbd3ed9d988b25fee0d8b",
+        "adam": "60dfbc6cde0d40f8ea77d631bc47a637d63bc430bc5c96919428099a6e807da7",
+        "gpu": "a4b7a52cc9afc1efe22fb0d8599f21b56376dc0afc64b6262188383803196356",
+        "shuffle": "e64a6e2c299c349c0beff79bbfaee69d6814a65956513e29e5a13b12b5b8f6ef"
+      },
+      "different": []
+    },
+    {
+      "index": 2,
+      "first": {
+        "commands": 2799,
+        "updates": 120,
+        "loss": -0.09685435891151428,
+        "tape": "4ee62d7e3084c7bd1b386dfe71b87662a9c0e8d94bcc610ecbc4d734f1f253a1",
+        "weights": "187e3107951d7ecded7c9df87d2c64732d4b9499575820e79654159d17ac78e8",
+        "adam": "8f7abd841bbdea62493d7e3062ef439598b3d338a00cd38dc767b0c1c275f1a9",
+        "gpu": "d0da1aafafada65d37f18de05ab2ecbbde327acac6d7510d0802b5dc79242cba",
+        "shuffle": "164ea23ca7537d14fedbf36ec6e462b04e9b0836ff1ffa8c5030db77182c60a4"
+      },
+      "second": {
+        "commands": 2799,
+        "updates": 120,
+        "loss": -0.09685435891151428,
+        "tape": "4ee62d7e3084c7bd1b386dfe71b87662a9c0e8d94bcc610ecbc4d734f1f253a1",
+        "weights": "187e3107951d7ecded7c9df87d2c64732d4b9499575820e79654159d17ac78e8",
+        "adam": "8f7abd841bbdea62493d7e3062ef439598b3d338a00cd38dc767b0c1c275f1a9",
+        "gpu": "d0da1aafafada65d37f18de05ab2ecbbde327acac6d7510d0802b5dc79242cba",
+        "shuffle": "164ea23ca7537d14fedbf36ec6e462b04e9b0836ff1ffa8c5030db77182c60a4"
+      },
+      "different": []
+    },
+    {
+      "index": 3,
+      "first": {
+        "commands": 5268,
+        "updates": 224,
+        "loss": 0.07882983237504959,
+        "tape": "1f224c7866c8ad4c9d1bcc21eaaaa3f9d66b4371eabd5c02388904b0510da4d7",
+        "weights": "b51aa6915b4947c3758626169fa731624ae43e6f5f9b26c878602f9496aba8ff",
+        "adam": "67c863f8ac86b18d40a291e3338ebc0fc582c1b4f863596990096dac3bc8925b",
+        "gpu": "de158c714bc9d372913ecd543a68170912488e972e9d7b7793f9ec61076fc6e9",
+        "shuffle": "d29ce84d66f9d9e09156750af71630921e8bb77ae9f6f4ea0b9b8bae1f7e41aa"
+      },
+      "second": {
+        "commands": 5268,
+        "updates": 224,
+        "loss": 0.07882983237504959,
+        "tape": "1f224c7866c8ad4c9d1bcc21eaaaa3f9d66b4371eabd5c02388904b0510da4d7",
+        "weights": "b51aa6915b4947c3758626169fa731624ae43e6f5f9b26c878602f9496aba8ff",
+        "adam": "67c863f8ac86b18d40a291e3338ebc0fc582c1b4f863596990096dac3bc8925b",
+        "gpu": "de158c714bc9d372913ecd543a68170912488e972e9d7b7793f9ec61076fc6e9",
+        "shuffle": "d29ce84d66f9d9e09156750af71630921e8bb77ae9f6f4ea0b9b8bae1f7e41aa"
+      },
+      "different": []
+    },
+    {
+      "index": 4,
+      "first": {
+        "commands": 9493,
+        "updates": 402,
+        "loss": 0.1160062849521637,
+        "tape": "01120ef6b851d846f225ba3c09ea4017f5c116288746525028a7ef4a4565afad",
+        "weights": "bc1de4d385fbdd781cf30bfec123c80a6403076663a676f52b8aa903481002d0",
+        "adam": "d16a120159d0efb509ed6788bb21da63474d95da34d5d89cf8dd318992e97faf",
+        "gpu": "719a3e9ea2ee762e0bfa643f8bceee56152258e1d720658ed3a9ff7487232c3d",
+        "shuffle": "efdde8b00dcf94354f54645f490338c3e69a8975360d6e0ac4419d555a40a9a8"
+      },
+      "second": {
+        "commands": 9493,
+        "updates": 402,
+        "loss": 0.1160062849521637,
+        "tape": "01120ef6b851d846f225ba3c09ea4017f5c116288746525028a7ef4a4565afad",
+        "weights": "bc1de4d385fbdd781cf30bfec123c80a6403076663a676f52b8aa903481002d0",
+        "adam": "d16a120159d0efb509ed6788bb21da63474d95da34d5d89cf8dd318992e97faf",
+        "gpu": "719a3e9ea2ee762e0bfa643f8bceee56152258e1d720658ed3a9ff7487232c3d",
+        "shuffle": "efdde8b00dcf94354f54645f490338c3e69a8975360d6e0ac4419d555a40a9a8"
+      },
+      "different": []
+    },
+    {
+      "index": 5,
+      "first": {
+        "commands": 12187,
+        "updates": 516,
+        "loss": 0.0026105891447514296,
+        "tape": "b376bf8064e754b6372d0f291f51d41264ef3b3e7ab805658b26cc5a9ac0c097",
+        "weights": "8e7b5b8c26f3e0a29c0caea3ce68704ebd21ca1b27d053e53599abede653bd35",
+        "adam": "8ece4df5d4fa3f552203983c4278597d32f1b26f995a8fc610d0a3a70bc7c345",
+        "gpu": "3847c07c21994ea68b773bc99ca1c71f3207070094977bb810a245595e756197",
+        "shuffle": "0f5546c095e7d884dba0c93205950cb62d69d6b2fdcf190719e0d672a470310d"
+      },
+      "second": {
+        "commands": 12187,
+        "updates": 516,
+        "loss": 0.0026105891447514296,
+        "tape": "b376bf8064e754b6372d0f291f51d41264ef3b3e7ab805658b26cc5a9ac0c097",
+        "weights": "8e7b5b8c26f3e0a29c0caea3ce68704ebd21ca1b27d053e53599abede653bd35",
+        "adam": "8ece4df5d4fa3f552203983c4278597d32f1b26f995a8fc610d0a3a70bc7c345",
+        "gpu": "3847c07c21994ea68b773bc99ca1c71f3207070094977bb810a245595e756197",
+        "shuffle": "0f5546c095e7d884dba0c93205950cb62d69d6b2fdcf190719e0d672a470310d"
+      },
+      "different": []
+    },
+    {
+      "index": 6,
+      "first": {
+        "commands": 14317,
+        "updates": 606,
+        "loss": 0.08898790180683136,
+        "tape": "28ba97151c980f82693777ae8ae14ff8a299685217ee6077ac296e7364eaab0f",
+        "weights": "97b972bdb68798478bfaa0f9fd7307b471e49f2fdf36958adeed3a8bc6d428e5",
+        "adam": "02354776e8e6688787ef63b5e4bea9f1ebaad70017305cc412e305b5d3008758",
+        "gpu": "ad0cd2dd5effc400b1285859c08bca6e2de0679552e31a0e88dc71738e725f78",
+        "shuffle": "2ac7060cd86becd298e4dd6e588e1412dd2494d6f76e8629caeabd7bcfae0f72"
+      },
+      "second": {
+        "commands": 14317,
+        "updates": 606,
+        "loss": 0.08898790180683136,
+        "tape": "28ba97151c980f82693777ae8ae14ff8a299685217ee6077ac296e7364eaab0f",
+        "weights": "97b972bdb68798478bfaa0f9fd7307b471e49f2fdf36958adeed3a8bc6d428e5",
+        "adam": "02354776e8e6688787ef63b5e4bea9f1ebaad70017305cc412e305b5d3008758",
+        "gpu": "ad0cd2dd5effc400b1285859c08bca6e2de0679552e31a0e88dc71738e725f78",
+        "shuffle": "2ac7060cd86becd298e4dd6e588e1412dd2494d6f76e8629caeabd7bcfae0f72"
+      },
+      "different": []
+    },
+    {
+      "index": 7,
+      "first": {
+        "commands": 16562,
+        "updates": 700,
+        "loss": -0.06248663738369942,
+        "tape": "db3bc12a634fc0947af51c0a1751d85ea0940070d7c3401d593323d00b7c4532",
+        "weights": "5a4bb3879762286788a5a7cc15b56bc2c3ab44dd4faf008d1d0a479f806eee93",
+        "adam": "c70497e625f10663e383c6ccc2f018b35a03134c40d8c5154127a351cc4e3c14",
+        "gpu": "35e2cd9e66c35492878108cb85f9bc111f45d6707bd5267fbacc2818b526175c",
+        "shuffle": "f55f8a1f4b1d5ed558e3533b92f9a68916380e9083a7b726497b863c6868dc4d"
+      },
+      "second": {
+        "commands": 16562,
+        "updates": 700,
+        "loss": -0.06248663738369942,
+        "tape": "db3bc12a634fc0947af51c0a1751d85ea0940070d7c3401d593323d00b7c4532",
+        "weights": "5a4bb3879762286788a5a7cc15b56bc2c3ab44dd4faf008d1d0a479f806eee93",
+        "adam": "c70497e625f10663e383c6ccc2f018b35a03134c40d8c5154127a351cc4e3c14",
+        "gpu": "35e2cd9e66c35492878108cb85f9bc111f45d6707bd5267fbacc2818b526175c",
+        "shuffle": "f55f8a1f4b1d5ed558e3533b92f9a68916380e9083a7b726497b863c6868dc4d"
+      },
+      "different": []
+    },
+    {
+      "index": 8,
+      "first": {
+        "commands": 17986,
+        "updates": 760,
+        "loss": 0.057896170765161514,
+        "tape": "c227a0b984ff9b828657b3411d89da1d28610fef2eaa690a154a8b4b0c5ea35f",
+        "weights": "ea3cefaa641ecd133beb8348f15062b04bf314a9e9bf91ad28e9ad7054246991",
+        "adam": "1533ad648278bf3d2e0893d97bfe23a6361d95271781daa96c0cf58281c26cb3",
+        "gpu": "c85fdd937c0aaa82141f86f58cdc07f195778cc8ef633db9d8296e2bc5fb9fce",
+        "shuffle": "d17041cac203eef0b6cdfabb725acbc2d33a0646f2c87dd39d243b91ead8c666"
+      },
+      "second": {
+        "commands": 17986,
+        "updates": 760,
+        "loss": 0.057896170765161514,
+        "tape": "c227a0b984ff9b828657b3411d89da1d28610fef2eaa690a154a8b4b0c5ea35f",
+        "weights": "ea3cefaa641ecd133beb8348f15062b04bf314a9e9bf91ad28e9ad7054246991",
+        "adam": "1533ad648278bf3d2e0893d97bfe23a6361d95271781daa96c0cf58281c26cb3",
+        "gpu": "c85fdd937c0aaa82141f86f58cdc07f195778cc8ef633db9d8296e2bc5fb9fce",
+        "shuffle": "d17041cac203eef0b6cdfabb725acbc2d33a0646f2c87dd39d243b91ead8c666"
+      },
+      "different": []
+    },
+    {
+      "index": 9,
+      "first": {
+        "commands": 19590,
+        "updates": 828,
+        "loss": 0.07034099102020264,
+        "tape": "76ef53a0e7114e725582ef65d1dac84b8d057d796b50fd67c2648df327325f12",
+        "weights": "990ec0de2d5024cf0e82566b864fc2c5dab61b376f8a28ec3ebd0b74b99b54f1",
+        "adam": "d6c43629b75307a5744129f36f61b184065349050bc66f09cef93ce75da03b51",
+        "gpu": "0f11cc43535de690003a7ca6ab771b2d66b4b2a8893b02e86519b5c054a6f0c0",
+        "shuffle": "bb9267985bfce8d859b2c6243687c66b50dd5026476583a05c59652705e9bf37"
+      },
+      "second": {
+        "commands": 19590,
+        "updates": 828,
+        "loss": 0.07034099102020264,
+        "tape": "76ef53a0e7114e725582ef65d1dac84b8d057d796b50fd67c2648df327325f12",
+        "weights": "990ec0de2d5024cf0e82566b864fc2c5dab61b376f8a28ec3ebd0b74b99b54f1",
+        "adam": "d6c43629b75307a5744129f36f61b184065349050bc66f09cef93ce75da03b51",
+        "gpu": "0f11cc43535de690003a7ca6ab771b2d66b4b2a8893b02e86519b5c054a6f0c0",
+        "shuffle": "bb9267985bfce8d859b2c6243687c66b50dd5026476583a05c59652705e9bf37"
+      },
+      "different": []
+    }
+  ],
+  "first": {},
+  "checked_calls": 2160,
+  "collector_pair": "E-0102 / E-0104"
+}

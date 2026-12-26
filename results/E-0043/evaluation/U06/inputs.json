@@ -1,0 +1,87 @@
+{
+  "run": "U06",
+  "registration": {
+    "run": "U06",
+    "selected": {
+      "tag": "rl-10",
+      "success": 62,
+      "success_steps": 4169,
+      "update": 10,
+      "weights_hash": "69ef592ec934e2d8c0d190b0b10cadf6575f5764e98a023217bfd110c04b0e11",
+      "reference_hash": "98c8da10174072009e7510f341b33857afe2684c6ef74e1392085cecdd5034a6"
+    },
+    "candidates": [
+      {
+        "tag": "rl-10",
+        "success": 62,
+        "success_steps": 4169,
+        "update": 10,
+        "weights_hash": "69ef592ec934e2d8c0d190b0b10cadf6575f5764e98a023217bfd110c04b0e11",
+        "reference_hash": "98c8da10174072009e7510f341b33857afe2684c6ef74e1392085cecdd5034a6"
+      },
+      {
+        "tag": "rl-25",
+        "success": 60,
+        "success_steps": 3788,
+        "update": 25,
+        "weights_hash": "ec2b062c6fcfbde1ecd1db334c5a7f25dcc98733817404f9f0968814fb307fe2",
+        "reference_hash": "ffd62aefc3c287c918d5ce51705f0613743cf688cad1bccd7a2836f7a15b9d73"
+      },
+      {
+        "tag": "rl-40",
+        "success": 61,
+        "success_steps": 3901,
+        "update": 40,
+        "weights_hash": "9ec2927c185da49525a52cc8b58a26460bc322eaf09e5743af6f6dea26b51e2a",
+        "reference_hash": "d6e20960c56245429e611818cfa6938f562f3df4079e7444af377e8ac0d9b46d"
+      }
+    ],
+    "weights": "runs/U05/frozen.pt",
+    "reference": "runs/U05/rl-10.jsonl",
+    "sha256": {
+      "E-0018/policy.py": "7ba3f58990515b438311ffe8f4e29a269bb67523e71633712cd5ffa7adedaa2e",
+      "E-0043/policy_impl.py": "56009ab8b8d36f00896014fa9e9b391d3d3d6482d6b9c00fc0d198912add4e1c",
+      "E-0043/guard_base.py": "b39c81692f1b8dfeaa0b6e44706900ff12da2b575e29dade0d3d6c4e238c89c9",
+      "E-0043/direction_base.py": "d3b03df32a7997ac8f5c56dc60cf50bc413bf0a7a53ae1db1285e40379d324d3",
+      "E-0043/route_base.py": "5ba8578c5382e425d5068a6c57364ec3c7bb3a99c7bdfa8242a96c6de9cf0fcd",
+      "E-0043/site_base.py": "9906bacdc467fdc0f50a37fa28a96a0f2b14a6117fe0b06b9fbd1b8b91a00c32",
+      "E-0043/runs/U05/frozen.pt": "69ef592ec934e2d8c0d190b0b10cadf6575f5764e98a023217bfd110c04b0e11",
+      "E-0043/runs/U05/rl-10.jsonl": "98c8da10174072009e7510f341b33857afe2684c6ef74e1392085cecdd5034a6"
+    },
+    "dev_sha256": "c4dc05ceba00c75b70904efadc36bfd6a0fbb7fc3574ae751117041fe33c3537",
+    "runner_sha256": "2f34394326a44c2b10c0e742b3173d7c720bb7263f29aacb152c7a6b402b9496",
+    "engine_sha256": "817b72fed5bc1e6415cec4aaa28828556f9bb8069d29e7becbb1024b4cf6b862",
+    "physics": {
+      "environment": "1c735a6ea91ef7bbcf68f17487974c42a35dc06f2fd53b2a7899bf344712372b",
+      "grid": "e0e0e0a3bc7912a2d08f68210d980cafe78aa810bd7a68bc9d57461d9661d867",
+      "levels": "6b100178a475715d90399ca3aa9cf32530981d94af2ceaa0b6467bb6a247a842",
+      "interface": "71009a026fe9825b31c66f416bd0ae7e8fa21f780d08e42ac5b1ab3d7aab662f",
+      "memory": "026f40914da9f29b687b181884c11dcd1ba521a8b8aa06b4292e90f1bdb67b57"
+    },
+    "scores_sha256": "d56fb4ebc656194f61095d454c67e9276bde0c9eecb4c33e17b39cfd4f79d270"
+  },
+  "dev_sha256": "c4dc05ceba00c75b70904efadc36bfd6a0fbb7fc3574ae751117041fe33c3537",
+  "python": "3.13.2 (tags/v3.13.2:4f8bb39, Feb  4 2025, 15:23:48) [MSC v.1942 64 bit (AMD64)]",
+  "torch": "2.8.0+cu129",
+  "device": "cpu",
+  "threads": 1,
+  "physical_order": [
+    "NORTH",
+    "EAST",
+    "SOUTH",
+    "WEST",
+    "NE",
+    "SE",
+    "SW",
+    "NW"
+  ],
+  "evaluator_sha256": "817b72fed5bc1e6415cec4aaa28828556f9bb8069d29e7becbb1024b4cf6b862",
+  "reference_sha256": "98c8da10174072009e7510f341b33857afe2684c6ef74e1392085cecdd5034a6",
+  "physics": {
+    "levels": "6b100178a475715d90399ca3aa9cf32530981d94af2ceaa0b6467bb6a247a842",
+    "interface": "71009a026fe9825b31c66f416bd0ae7e8fa21f780d08e42ac5b1ab3d7aab662f",
+    "environment": "1c735a6ea91ef7bbcf68f17487974c42a35dc06f2fd53b2a7899bf344712372b",
+    "memory": "026f40914da9f29b687b181884c11dcd1ba521a8b8aa06b4292e90f1bdb67b57",
+    "grid": "e0e0e0a3bc7912a2d08f68210d980cafe78aa810bd7a68bc9d57461d9661d867"
+  }
+}

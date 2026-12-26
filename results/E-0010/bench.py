@@ -156,11 +156,11 @@ def controller(agent):
     return factory()
 
 
-def run_group(agents, case):
-    """У каждого робота своя среда и память. Вычисление ходов идёт в одном потоке."""
+def run_group(agents, case, *, health_period=1, make_controller=controller):
+    """У каждого робота своя среда и память. По умолчанию действуют исторические правила E-0010."""
     split, name, tier, family, level = case
     clear_episode_caches()
-    episodes = {agent: (Environment(level), controller(agent), bytearray(), Counter())
+    episodes = {agent: (Environment(level, health_period=health_period), make_controller(agent), bytearray(), Counter())
                 for agent in agents}
     while episodes:
         for agent, (env, bot, actions, modes) in tuple(episodes.items()):
